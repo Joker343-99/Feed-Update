@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:53:54Z",
+  "updatedAt": "2026-12-27T22:14:21Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -34,132 +34,276 @@
       "sourceUrl": "https://www.worldmonitor.app/"
     },
     {
-      "id": "gdacs-1584496",
-      "title": "Green earthquake (Magnitude 5.5M, Depth:639.433km) in Indonesia 26/12/2026 21:08 UTC, Few people affected in 1",
-      "category": "Natural Hazards",
-      "region": "Indonesia",
+      "id": "bbc-2084392",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "category": "Geopolitics",
+      "region": "Israel / Levant",
       "date": "2026-12-27",
-      "lat": -6.9537,
-      "lon": 123.4662,
-      "summary": "On 12/26/2026 9:08:37 PM, an earthquake occurred in Indonesia potentially affecting Few people affected in 100km. The earthquake had Magnitude 5.5M, Depth:639.433km.",
-      "body": "On 12/26/2026 9:08:37 PM, an earthquake occurred in Indonesia potentially affecting Few people affected in 100km. The earthquake had Magnitude 5.5M, Depth:639.433km.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "lat": 31.32,
+      "lon": 34.76,
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "body": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.\n\nAuto-ingested from BBC World News.",
       "watchpoints": [
-        "GDACS Alert Level: Green",
-        "Cross-check local emergency notices and satellite imagery for evolving impact."
+        "Source: BBC World News",
+        "Open the primary source link below for full reporting and verification."
       ],
-      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584496"
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "gdacs-1584449",
-      "title": "Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.",
-      "category": "Natural Hazards",
-      "region": "China",
+      "id": "bbc-1950163",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "category": "Geopolitics",
+      "region": "Global",
       "date": "2026-12-27",
-      "lat": 29.0843,
-      "lon": 105.6369,
-      "summary": "On 12/26/2026 8:58:07 AM, an earthquake occurred in China potentially affecting 20 million in 100km. The earthquake had Magnitude 5.1M, Depth:10km.",
-      "body": "On 12/26/2026 8:58:07 AM, an earthquake occurred in China potentially affecting 20 million in 100km. The earthquake had Magnitude 5.1M, Depth:10km.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "lat": 51.21,
+      "lon": -0.43,
+      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "body": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.\n\nAuto-ingested from BBC World News.",
       "watchpoints": [
-        "GDACS Alert Level: Orange",
-        "Cross-check local emergency notices and satellite imagery for evolving impact."
+        "Source: BBC World News",
+        "Open the primary source link below for full reporting and verification."
       ],
-      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449"
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "gdacs-1034762",
-      "title": "Green forest fire notification in Australia",
-      "category": "Natural Hazards",
+      "id": "bbc-9372006",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "category": "Geopolitics",
+      "region": "United States",
+      "date": "2026-12-27",
+      "lat": 39.36,
+      "lon": -76.59,
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "body": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.\n\nAuto-ingested from BBC World News.",
+      "watchpoints": [
+        "Source: BBC World News",
+        "Open the primary source link below for full reporting and verification."
+      ],
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "bbc-4890502",
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "category": "Geopolitics",
+      "region": "Global",
+      "date": "2026-12-27",
+      "lat": 52.41,
+      "lon": 0.77,
+      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "body": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.\n\nAuto-ingested from BBC World News.",
+      "watchpoints": [
+        "Source: BBC World News",
+        "Open the primary source link below for full reporting and verification."
+      ],
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "bbc-3824042",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "category": "Geopolitics",
+      "region": "Global",
+      "date": "2026-12-27",
+      "lat": 50.61,
+      "lon": -1.03,
+      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "body": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.\n\nAuto-ingested from BBC World News.",
+      "watchpoints": [
+        "Source: BBC World News",
+        "Open the primary source link below for full reporting and verification."
+      ],
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "gcap-2877035",
+      "title": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
+      "category": "Maritime",
+      "region": "Red Sea / Bab el-Mandeb",
+      "date": "2026-12-27",
+      "lat": 12.55,
+      "lon": 42.75,
+      "summary": "The Saudi-led military coalition in Yemen has targeted four vessels accused of smuggling supplies to the Iran-backed Houthis through the Red Sea port of Ras Isa. Coalition spokesperson Major General...",
+      "body": "The Saudi-led military coalition in Yemen has targeted four vessels accused of smuggling supplies to the Iran-backed Houthis through the Red Sea port of Ras Isa. Coalition spokesperson Major General...\n\nAuto-ingested from gCaptain Maritime.",
+      "watchpoints": [
+        "Source: gCaptain Maritime",
+        "Open the primary source link below for full reporting and verification."
+      ],
+      "sourceUrl": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/"
+    },
+    {
+      "id": "gcap-1528854",
+      "title": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
+      "category": "Maritime",
+      "region": "Global Maritime",
+      "date": "2026-12-27",
+      "lat": 26.3,
+      "lon": 56.2,
+      "summary": "Attacks on commercial shipping continued unabated over the Christmas holiday, leaving two seafarers dead and three injured aboard a tanker off Oman as fresh strikes across the Persian Gulf and...",
+      "body": "Attacks on commercial shipping continued unabated over the Christmas holiday, leaving two seafarers dead and three injured aboard a tanker off Oman as fresh strikes across the Persian Gulf and...\n\nAuto-ingested from gCaptain Maritime.",
+      "watchpoints": [
+        "Source: gCaptain Maritime",
+        "Open the primary source link below for full reporting and verification."
+      ],
+      "sourceUrl": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/"
+    },
+    {
+      "id": "gcap-5795098",
+      "title": "Russia Struggles To Restore Heating And Water In Key Arctic Port",
+      "category": "Maritime",
+      "region": "Russia",
+      "date": "2026-12-27",
+      "lat": 56.2,
+      "lon": 38.07,
+      "summary": "By Bloomberg News Dec 27, 2026 (Bloomberg) –Russia is struggling to fully restore heating and water supplies to the Arctic port city of Dudinka nearly a week after a major power...",
+      "body": "By Bloomberg News Dec 27, 2026 (Bloomberg) –Russia is struggling to fully restore heating and water supplies to the Arctic port city of Dudinka nearly a week after a major power...\n\nAuto-ingested from gCaptain Maritime.",
+      "watchpoints": [
+        "Source: gCaptain Maritime",
+        "Open the primary source link below for full reporting and verification."
+      ],
+      "sourceUrl": "https://gcaptain.com/russia-struggles-to-restore-heating-and-water-in-key-arctic-port/"
+    },
+    {
+      "id": "gcap-3625173",
+      "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
+      "category": "Maritime",
+      "region": "United States",
+      "date": "2026-12-27",
+      "lat": 38.46,
+      "lon": -77.49,
+      "summary": "By Manuela Tobias Dec 26, 2026 (Bloomberg) –The Dominican Republic said it seized a shipment of diesel fuel heading to Cuba Saturday as the US ramps up pressure on Havana. Read...",
+      "body": "By Manuela Tobias Dec 26, 2026 (Bloomberg) –The Dominican Republic said it seized a shipment of diesel fuel heading to Cuba Saturday as the US ramps up pressure on Havana. Read...\n\nAuto-ingested from gCaptain Maritime.",
+      "watchpoints": [
+        "Source: gCaptain Maritime",
+        "Open the primary source link below for full reporting and verification."
+      ],
+      "sourceUrl": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/"
+    },
+    {
+      "id": "bcat-5538568",
+      "title": "Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief",
+      "category": "Aviation & OSINT",
+      "region": "Ukraine",
+      "date": "2026-12-16",
+      "lat": 50.0,
+      "lon": 30.07,
+      "summary": "This article is the result of a collaboration with Jeune Afrique. You can find their corresponding piece here. Livio Spaini, Nicole Kies, Mathis Noizet and Riccardo Giannardi from Bellingcat’s volunteer community contrib...",
+      "body": "This article is the result of a collaboration with Jeune Afrique. You can find their corresponding piece here. Livio Spaini, Nicole Kies, Mathis Noizet and Riccardo Giannardi from Bellingcat’s volunteer community contributed to this report. In September, Kyrylo Budanov, the head of the Office of the President of Ukraine and former chief of Ukraine’s military […] The post Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief appeared first on bellingcat .\n\nAuto-ingested from Bellingcat OSINT.",
+      "watchpoints": [
+        "Source: Bellingcat OSINT",
+        "Open the primary source link below for full reporting and verification."
+      ],
+      "sourceUrl": "https://www.bellingcat.com/news/2026/12/16/ukrainian-intelligence-operatives-pictured-on-drc-frontline-in-photo-shared-by-former-spy-chief/"
+    },
+    {
+      "id": "bcat-6410810",
+      "title": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
+      "category": "Aviation & OSINT",
+      "region": "United States",
+      "date": "2026-12-05",
+      "lat": 38.91,
+      "lon": -77.04,
+      "summary": "This article was co-published with the US nonprofit newsroom 100 Days in Appalachia. The last day of Frank Catone’s life seemed like an ordinary one. The 63-year-old was in his pale blue home in Knoxville, Tennessee, wit...",
+      "body": "This article was co-published with the US nonprofit newsroom 100 Days in Appalachia. The last day of Frank Catone’s life seemed like an ordinary one. The 63-year-old was in his pale blue home in Knoxville, Tennessee, with his housemate, Theresa Hemphill, when a neighbour stopped by to drop off dog supplies. Hemphill went to bed […] The post Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges appeared first on bellingcat .\n\nAuto-ingested from Bellingcat OSINT.",
+      "watchpoints": [
+        "Source: Bellingcat OSINT",
+        "Open the primary source link below for full reporting and verification."
+      ],
+      "sourceUrl": "https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/"
+    },
+    {
+      "id": "bcat-171328",
+      "title": "The December Daily: Test Yourself With Our Geolocation Challenge",
+      "category": "Aviation & OSINT",
+      "region": "Europe / OSINT",
+      "date": "2026-12-01",
+      "lat": 52.67,
+      "lon": 5.2,
+      "summary": "December is here, and so is our new feature: The ‘December Daily’. We’ve gathered 31 photos of unknown locations and we’re asking you, should you accept the challenge, to geolocate one each day. Participants will be able...",
+      "body": "December is here, and so is our new feature: The ‘December Daily’. We’ve gathered 31 photos of unknown locations and we’re asking you, should you accept the challenge, to geolocate one each day. Participants will be able to add their answers to a map and build a streak by solving the challenges on the day […] The post The December Daily: Test Yourself With Our Geolocation Challenge appeared first on bellingcat .\n\nAuto-ingested from Bellingcat OSINT.",
+      "watchpoints": [
+        "Source: Bellingcat OSINT",
+        "Open the primary source link below for full reporting and verification."
+      ],
+      "sourceUrl": "https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/"
+    },
+    {
+      "id": "bcat-1506133",
+      "title": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say",
+      "category": "Aviation & OSINT",
       "region": "Australia",
-      "date": "2026-12-27",
-      "lat": -23.0729,
-      "lon": 126.5199,
-      "summary": "On 26/12/2026, a forest fire started in Australia,  until 27/12/2026.",
-      "body": "On 26/12/2026, a forest fire started in Australia,  until 27/12/2026.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "date": "2026-11-28",
+      "lat": -34.32,
+      "lon": 150.76,
+      "summary": "This article is the result of a collaboration with The Sunday Times. You can find their corresponding piece here. A pilot who died when his plane crashed during a failed drug run in South America last year previously fle...",
+      "body": "This article is the result of a collaboration with The Sunday Times. You can find their corresponding piece here. A pilot who died when his plane crashed during a failed drug run in South America last year previously flew a multimillion dollar cocaine shipment to Australia in the same kit aircraft, authorities have said. Bellingcat […] The post Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say appeared first on bellingcat .\n\nAuto-ingested from Bellingcat OSINT.",
       "watchpoints": [
-        "GDACS Alert Level: Green",
-        "Cross-check local emergency notices and satellite imagery for evolving impact."
+        "Source: Bellingcat OSINT",
+        "Open the primary source link below for full reporting and verification."
       ],
-      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034762"
+      "sourceUrl": "https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/"
     },
     {
-      "id": "gdacs-1584383",
-      "title": "Green earthquake (Magnitude 5.5M, Depth:35km) in Indonesia 25/12/2026 21:52 UTC, 260 thousand in MMI IV.",
-      "category": "Natural Hazards",
-      "region": "Indonesia",
-      "date": "2026-12-27",
-      "lat": 0.8933,
-      "lon": 119.93,
-      "summary": "On 12/25/2026 9:52:23 PM, an earthquake occurred in Indonesia potentially affecting 260 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km.",
-      "body": "On 12/25/2026 9:52:23 PM, an earthquake occurred in Indonesia potentially affecting 260 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "id": "cisa-9976829",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "category": "Cyber & Privacy",
+      "region": "United States",
+      "date": "2026-12-23",
+      "lat": 38.46,
+      "lon": -77.49,
+      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-...",
+      "body": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability CVE-2026-156441 Quantum CatDV Server Missing Authentication for Critical Function Vulnerability CVE-2026-156442 Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities . CISA will continue to add vulnerabilities to the catalog that meet the specified criteria . Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form . Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.\n\nAuto-ingested from CISA Advisories.",
       "watchpoints": [
-        "GDACS Alert Level: Green",
-        "Cross-check local emergency notices and satellite imagery for evolving impact."
+        "Source: CISA Advisories",
+        "Open the primary source link below for full reporting and verification."
       ],
-      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584383"
+      "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
     },
     {
-      "id": "gdacs-1034763",
-      "title": "Green forest fire notification in Australia",
-      "category": "Natural Hazards",
-      "region": "Australia",
-      "date": "2026-12-27",
-      "lat": -18.9118,
-      "lon": 143.6513,
-      "summary": "On 25/12/2026, a forest fire started in Australia,  until 27/12/2026.",
-      "body": "On 25/12/2026, a forest fire started in Australia,  until 27/12/2026.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "id": "cisa-7117338",
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "category": "Cyber & Privacy",
+      "region": "United States",
+      "date": "2026-12-22",
+      "lat": 38.91,
+      "lon": -77.04,
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-1454...",
+      "body": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities . CISA will continue to add vulnerabilities to the catalog that meet the specified criteria . Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form . Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.\n\nAuto-ingested from CISA Advisories.",
       "watchpoints": [
-        "GDACS Alert Level: Green",
-        "Cross-check local emergency notices and satellite imagery for evolving impact."
+        "Source: CISA Advisories",
+        "Open the primary source link below for full reporting and verification."
       ],
-      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034763"
+      "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
     },
     {
-      "id": "gdacs-1034754",
-      "title": "Green forest fire notification in Australia",
-      "category": "Natural Hazards",
-      "region": "Australia",
-      "date": "2026-12-27",
-      "lat": -18.5887,
-      "lon": 142.8753,
-      "summary": "On 24/12/2026, a forest fire started in Australia,  until 26/12/2026.",
-      "body": "On 24/12/2026, a forest fire started in Australia,  until 26/12/2026.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "id": "cisa-1566817",
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "category": "Cyber & Privacy",
+      "region": "United States",
+      "date": "2026-12-18",
+      "lat": 39.36,
+      "lon": -76.59,
+      "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCo...",
+      "body": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability CVE-2026-146888 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-152070 Acronis Backup Improper Authorization Vulnerability CVE-2026-152079 Acronis Backup OS Command Injection Vulnerability CVE-2026-155111 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-155112 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-155117 Mitel MiCollab Improper Input Validation Privilege Escalation Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities . CISA will continue to add vulnerabilities to the catalog that meet the specified criteria . Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form . Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.\n\nAuto-ingested from CISA Advisories.",
       "watchpoints": [
-        "GDACS Alert Level: Green",
-        "Cross-check local emergency notices and satellite imagery for evolving impact."
+        "Source: CISA Advisories",
+        "Open the primary source link below for full reporting and verification."
       ],
-      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034754"
+      "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
     },
     {
-      "id": "gdacs-1034751",
-      "title": "Green forest fire notification in Australia",
-      "category": "Natural Hazards",
-      "region": "Australia",
-      "date": "2026-12-27",
-      "lat": -19.0913,
-      "lon": 142.4145,
-      "summary": "On 24/12/2026, a forest fire started in Australia,  until 26/12/2026.",
-      "body": "On 24/12/2026, a forest fire started in Australia,  until 26/12/2026.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "id": "cisa-7522320",
+      "title": "Inductive Automation Ignition",
+      "category": "Cyber & Privacy",
+      "region": "United States",
+      "date": "2026-12-17",
+      "lat": 38.46,
+      "lon": -77.49,
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected...",
+      "body": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway >=8.3.0| CVSS Vendor Equipment v3 6.5 Inductive Automation Ignition Gateway 1 Vulnerability Incorrect Authorization Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026-146833 Ignition does not correctly enforce the Legacy Database Access client permission on certain database operations. An authenticated Vision client user who lacks this permission could perform unauthorized database operations, including writes, on database connections available to the project. Read More 1 Affected Product Inductive Automation Ignition Gateway >=8.3.0| Product Status: known_affected, known_not_affected Remediations Vendor fix Inductive Automation has fixed this vulnerability in Ignition 8.3.11 and recommends that users upgrade to 8.3.11 or later. For more information, see the Inductive Automation Trust Center. https://security.inductiveautomation.com/ Additional Metrics Relevant CWE: CWE-863 Incorrect Authorization CVSS Version Base Score Base Severity Vector String 3.1 6.5 MEDIUM CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N 4.0 7.1 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N View CVE Details Acknowledgments Tağmaç reported this vulnerability to CISA. Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet . Locate control system networks and remote devices behind firewalls and isolating them from business networks. When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices. CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures. CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics . Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies . CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets . Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies . Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents. CISA also recommends users take the following measures to protect themselves from social engineering attacks: Do not click web links or open attachments in unsolicited email messages. Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams. Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks. No known public exploitation specifically targeting this vulnerability has been reported to CISA at this time. Revision History Initial Release Date: 2026-12-17 Date Revision Summary 2026-12-17 1 Initial Publication Legal Notice and Terms of Use\n\nAuto-ingested from CISA Advisories.",
       "watchpoints": [
-        "GDACS Alert Level: Green",
-        "Cross-check local emergency notices and satellite imagery for evolving impact."
+        "Source: CISA Advisories",
+        "Open the primary source link below for full reporting and verification."
       ],
-      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034751"
-    },
-    {
-      "id": "gdacs-1034752",
-      "title": "Green forest fire notification in Australia",
-      "category": "Natural Hazards",
-      "region": "Australia",
-      "date": "2026-12-27",
-      "lat": -18.0383,
-      "lon": 143.8368,
-      "summary": "On 23/12/2026, a forest fire started in Australia,  until 26/12/2026.",
-      "body": "On 23/12/2026, a forest fire started in Australia,  until 26/12/2026.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
-      "watchpoints": [
-        "GDACS Alert Level: Green",
-        "Cross-check local emergency notices and satellite imagery for evolving impact."
-      ],
-      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034752"
+      "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
     },
     {
       "id": "eonet-EONET_27376",
@@ -169,11 +313,10 @@
       "date": "2026-12-22",
       "lat": -10.3,
       "lon": -147.0,
-      "summary": "Active severe storms tracked via NASA Earth Observatory Natural Event Tracker (EONET v3).",
-      "body": "Event: Tropical Cyclone 08P\nClassification: Severe Storms\nCoordinates: -10.3, -147.0\n\nAuto-ingested from NASA EONET v3 open-event telemetry.",
+      "summary": "Active severe storms tracked via NASA EONET v3.",
+      "body": "Event: Tropical Cyclone 08P\nClassification: Severe Storms\nCoordinates: -10.3, -147.0\n\nAuto-ingested from NASA EONET v3.",
       "watchpoints": [
-        "Hazard Type: Severe Storms",
-        "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor."
+        "Hazard Type: Severe Storms"
       ],
       "sourceUrl": "https://www.metoc.navy.mil/jtwc/products/sh0827.tcw"
     },
@@ -185,11 +328,10 @@
       "date": "2026-12-19",
       "lat": 31.1242,
       "lon": -93.7917,
-      "summary": "Active wildfires tracked via NASA Earth Observatory Natural Event Tracker (EONET v3).",
-      "body": "Event: Prescribed Fire Rx Newton 0510, Newton, Texas\nClassification: Wildfires\nCoordinates: 31.1242, -93.7917\n\nAuto-ingested from NASA EONET v3 open-event telemetry.",
+      "summary": "Active wildfires tracked via NASA EONET v3.",
+      "body": "Event: Prescribed Fire Rx Newton 0510, Newton, Texas\nClassification: Wildfires\nCoordinates: 31.1242, -93.7917\n\nAuto-ingested from NASA EONET v3.",
       "watchpoints": [
-        "Hazard Type: Wildfires",
-        "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor."
+        "Hazard Type: Wildfires"
       ],
       "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXTXS-2610510"
     },
@@ -201,11 +343,10 @@
       "date": "2026-12-15",
       "lat": 29.6921,
       "lon": -93.9398,
-      "summary": "Active wildfires tracked via NASA Earth Observatory Natural Event Tracker (EONET v3).",
-      "body": "Event: Prescribed Fire TPR Texas Point RX, Jefferson, Texas\nClassification: Wildfires\nCoordinates: 29.6921, -93.9398\n\nAuto-ingested from NASA EONET v3 open-event telemetry.",
+      "summary": "Active wildfires tracked via NASA EONET v3.",
+      "body": "Event: Prescribed Fire TPR Texas Point RX, Jefferson, Texas\nClassification: Wildfires\nCoordinates: 29.6921, -93.9398\n\nAuto-ingested from NASA EONET v3.",
       "watchpoints": [
-        "Hazard Type: Wildfires",
-        "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor."
+        "Hazard Type: Wildfires"
       ],
       "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXTPR-000061"
     },
@@ -217,45 +358,27 @@
       "date": "2026-12-15",
       "lat": 28.9141,
       "lon": -95.5661,
-      "summary": "Active wildfires tracked via NASA Earth Observatory Natural Event Tracker (EONET v3).",
-      "body": "Event: Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas\nClassification: Wildfires\nCoordinates: 28.9141, -95.5661\n\nAuto-ingested from NASA EONET v3 open-event telemetry.",
+      "summary": "Active wildfires tracked via NASA EONET v3.",
+      "body": "Event: Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas\nClassification: Wildfires\nCoordinates: 28.9141, -95.5661\n\nAuto-ingested from NASA EONET v3.",
       "watchpoints": [
-        "Hazard Type: Wildfires",
-        "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor."
+        "Hazard Type: Wildfires"
       ],
       "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000011"
     },
     {
-      "id": "eonet-EONET_27299",
-      "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+      "id": "usgs-us7000u8wl",
+      "title": "M5.8 Earthquake — 225 km WSW of Kavieng, Papua New Guinea",
       "category": "Natural Hazards",
-      "region": "Wildfires",
-      "date": "2026-12-15",
-      "lat": 28.7612,
-      "lon": -95.8228,
-      "summary": "Active wildfires tracked via NASA Earth Observatory Natural Event Tracker (EONET v3).",
-      "body": "Event: Prescribed Fire BRR Brood Pond RX, Matagorda, Texas\nClassification: Wildfires\nCoordinates: 28.7612, -95.8228\n\nAuto-ingested from NASA EONET v3 open-event telemetry.",
+      "region": "225 km WSW of Kavieng, Papua New Guinea",
+      "date": "2026-12-27",
+      "lat": -3.5029,
+      "lon": 148.9893,
+      "summary": "USGS confirmed M5.8 seismic event near 225 km WSW of Kavieng, Papua New Guinea at 10.0 km depth.",
+      "body": "Magnitude: M5.8\nLocation: 225 km WSW of Kavieng, Papua New Guinea\nDepth: 10.0 km\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
       "watchpoints": [
-        "Hazard Type: Wildfires",
-        "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor."
+        "Check USGS PAGER impact estimate and aftershock forecast."
       ],
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000020"
-    },
-    {
-      "id": "eonet-EONET_27300",
-      "title": "Prescribed Fire BRR Middle Bayou RX, Brazoria, Texas",
-      "category": "Natural Hazards",
-      "region": "Wildfires",
-      "date": "2026-12-15",
-      "lat": 29.0985,
-      "lon": -95.2711,
-      "summary": "Active wildfires tracked via NASA Earth Observatory Natural Event Tracker (EONET v3).",
-      "body": "Event: Prescribed Fire BRR Middle Bayou RX, Brazoria, Texas\nClassification: Wildfires\nCoordinates: 29.0985, -95.2711\n\nAuto-ingested from NASA EONET v3 open-event telemetry.",
-      "watchpoints": [
-        "Hazard Type: Wildfires",
-        "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor."
-      ],
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000040"
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wl"
     },
     {
       "id": "usgs-us7000u8wj",
@@ -266,10 +389,9 @@
       "lat": -3.4136,
       "lon": 148.6694,
       "summary": "USGS confirmed M5.8 seismic event near 217 km SE of Lorengau, Papua New Guinea at 10.0 km depth.",
-      "body": "Magnitude: M5.8\nLocation: 217 km SE of Lorengau, Papua New Guinea\nDepth: 10.0 km\nCoordinates: -3.4136, 148.6694\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
+      "body": "Magnitude: M5.8\nLocation: 217 km SE of Lorengau, Papua New Guinea\nDepth: 10.0 km\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
       "watchpoints": [
-        "Check USGS PAGER impact estimate and aftershock forecast.",
-        "Monitor tsunami advisories if epicenter is shallow and offshore."
+        "Check USGS PAGER impact estimate and aftershock forecast."
       ],
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wj"
     },
@@ -282,60 +404,11 @@
       "lat": -3.1129,
       "lon": 127.2231,
       "summary": "USGS confirmed M5.4 seismic event near 124 km WNW of Ambon, Indonesia at 10.0 km depth.",
-      "body": "Magnitude: M5.4\nLocation: 124 km WNW of Ambon, Indonesia\nDepth: 10.0 km\nCoordinates: -3.1129, 127.2231\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
+      "body": "Magnitude: M5.4\nLocation: 124 km WNW of Ambon, Indonesia\nDepth: 10.0 km\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
       "watchpoints": [
-        "Check USGS PAGER impact estimate and aftershock forecast.",
-        "Monitor tsunami advisories if epicenter is shallow and offshore."
+        "Check USGS PAGER impact estimate and aftershock forecast."
       ],
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rs"
-    },
-    {
-      "id": "usgs-us7000u8ra",
-      "title": "M5.1 Earthquake — 115 km E of Sarangani, Philippines",
-      "category": "Natural Hazards",
-      "region": "115 km E of Sarangani, Philippines",
-      "date": "2026-12-27",
-      "lat": 5.326,
-      "lon": 126.5033,
-      "summary": "USGS confirmed M5.1 seismic event near 115 km E of Sarangani, Philippines at 96.6 km depth.",
-      "body": "Magnitude: M5.1\nLocation: 115 km E of Sarangani, Philippines\nDepth: 96.6 km\nCoordinates: 5.326, 126.5033\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
-      "watchpoints": [
-        "Check USGS PAGER impact estimate and aftershock forecast.",
-        "Monitor tsunami advisories if epicenter is shallow and offshore."
-      ],
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ra"
-    },
-    {
-      "id": "usgs-us7000u8tj",
-      "title": "M5.0 Earthquake — Reykjanes Ridge",
-      "category": "Natural Hazards",
-      "region": "Reykjanes Ridge",
-      "date": "2026-12-27",
-      "lat": 57.7208,
-      "lon": -32.7721,
-      "summary": "USGS confirmed M5.0 seismic event near Reykjanes Ridge at 10.0 km depth.",
-      "body": "Magnitude: M5.0\nLocation: Reykjanes Ridge\nDepth: 10.0 km\nCoordinates: 57.7208, -32.7721\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
-      "watchpoints": [
-        "Check USGS PAGER impact estimate and aftershock forecast.",
-        "Monitor tsunami advisories if epicenter is shallow and offshore."
-      ],
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tj"
-    },
-    {
-      "id": "usgs-us7000u8sg",
-      "title": "M5.0 Earthquake — South Sandwich Islands region",
-      "category": "Natural Hazards",
-      "region": "South Sandwich Islands region",
-      "date": "2026-12-27",
-      "lat": -60.0381,
-      "lon": -27.9694,
-      "summary": "USGS confirmed M5.0 seismic event near South Sandwich Islands region at 149.9 km depth.",
-      "body": "Magnitude: M5.0\nLocation: South Sandwich Islands region\nDepth: 149.9 km\nCoordinates: -60.0381, -27.9694\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
-      "watchpoints": [
-        "Check USGS PAGER impact estimate and aftershock forecast.",
-        "Monitor tsunami advisories if epicenter is shallow and offshore."
-      ],
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8sg"
     }
   ]
 }
