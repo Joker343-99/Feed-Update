@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T22:14:21Z",
+  "updatedAt": "2026-12-27T22:29:28Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -34,7 +34,7 @@
       "sourceUrl": "https://www.worldmonitor.app/"
     },
     {
-      "id": "bbc-2084392",
+      "id": "bbc-2120004",
       "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "category": "Geopolitics",
       "region": "Israel / Levant",
@@ -50,7 +50,7 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "bbc-1950163",
+      "id": "bbc-9219167",
       "title": "Serbia's student-led movement declares victory in presidential election",
       "category": "Geopolitics",
       "region": "Global",
@@ -66,7 +66,7 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "bbc-9372006",
+      "id": "bbc-7783229",
       "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
       "category": "Geopolitics",
       "region": "United States",
@@ -82,7 +82,7 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "bbc-4890502",
+      "id": "bbc-2127285",
       "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
       "category": "Geopolitics",
       "region": "Global",
@@ -98,7 +98,7 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "bbc-3824042",
+      "id": "bbc-7694542",
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
       "category": "Geopolitics",
       "region": "Global",
@@ -114,7 +114,7 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "gcap-2877035",
+      "id": "gcap-4590741",
       "title": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
       "category": "Maritime",
       "region": "Red Sea / Bab el-Mandeb",
@@ -130,7 +130,7 @@
       "sourceUrl": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/"
     },
     {
-      "id": "gcap-1528854",
+      "id": "gcap-6182129",
       "title": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
       "category": "Maritime",
       "region": "Global Maritime",
@@ -146,7 +146,7 @@
       "sourceUrl": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/"
     },
     {
-      "id": "gcap-5795098",
+      "id": "gcap-6945439",
       "title": "Russia Struggles To Restore Heating And Water In Key Arctic Port",
       "category": "Maritime",
       "region": "Russia",
@@ -162,7 +162,7 @@
       "sourceUrl": "https://gcaptain.com/russia-struggles-to-restore-heating-and-water-in-key-arctic-port/"
     },
     {
-      "id": "gcap-3625173",
+      "id": "gcap-5886653",
       "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
       "category": "Maritime",
       "region": "United States",
@@ -178,7 +178,7 @@
       "sourceUrl": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/"
     },
     {
-      "id": "bcat-5538568",
+      "id": "bcat-9600029",
       "title": "Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief",
       "category": "Aviation & OSINT",
       "region": "Ukraine",
@@ -194,7 +194,7 @@
       "sourceUrl": "https://www.bellingcat.com/news/2026/12/16/ukrainian-intelligence-operatives-pictured-on-drc-frontline-in-photo-shared-by-former-spy-chief/"
     },
     {
-      "id": "bcat-6410810",
+      "id": "bcat-8622880",
       "title": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
       "category": "Aviation & OSINT",
       "region": "United States",
@@ -210,7 +210,7 @@
       "sourceUrl": "https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/"
     },
     {
-      "id": "bcat-171328",
+      "id": "bcat-8823872",
       "title": "The December Daily: Test Yourself With Our Geolocation Challenge",
       "category": "Aviation & OSINT",
       "region": "Europe / OSINT",
@@ -226,7 +226,7 @@
       "sourceUrl": "https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/"
     },
     {
-      "id": "bcat-1506133",
+      "id": "bcat-2644299",
       "title": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say",
       "category": "Aviation & OSINT",
       "region": "Australia",
@@ -242,7 +242,7 @@
       "sourceUrl": "https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/"
     },
     {
-      "id": "cisa-9976829",
+      "id": "cisa-587860",
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
       "category": "Cyber & Privacy",
       "region": "United States",
@@ -258,7 +258,7 @@
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
     },
     {
-      "id": "cisa-7117338",
+      "id": "cisa-1166826",
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
       "category": "Cyber & Privacy",
       "region": "United States",
@@ -274,7 +274,7 @@
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
     },
     {
-      "id": "cisa-1566817",
+      "id": "cisa-5949902",
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
       "category": "Cyber & Privacy",
       "region": "United States",
@@ -290,7 +290,7 @@
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
     },
     {
-      "id": "cisa-7522320",
+      "id": "cisa-8208967",
       "title": "Inductive Automation Ignition",
       "category": "Cyber & Privacy",
       "region": "United States",
