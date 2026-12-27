@@ -33,4 +33,5 @@ jobs:
           else
             git commit -m "Auto-update briefings.json"
             git push
+          curl -X POST -d {} "${{ secrets.NETLIFY_BUILD_HOOK }}"
           fi
