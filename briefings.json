@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T12:48:57Z",
+  "updatedAt": "2026-12-28T16:56:24Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -34,276 +34,304 @@
       "sourceUrl": "https://www.worldmonitor.app/"
     },
     {
-      "id": "bbc-318239",
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "id": "news-2852ba8013",
+      "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
       "category": "Geopolitics",
-      "region": "Global",
+      "region": "Havana, Cuba",
       "date": "2026-12-28",
-      "lat": 50.61,
-      "lon": -1.03,
-      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-      "body": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.\n\nAuto-ingested from BBC World News.",
+      "lat": 23.1136,
+      "lon": -82.3666,
+      "summary": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
+      "body": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.\n\nSource: BBC World (Auto-ingested breaking security/OSINT RSS feed).",
       "watchpoints": [
-        "Source: BBC World News",
-        "Open the primary source link below for full reporting and verification."
+        "Source: BBC World (2026-12-28)",
+        "Theater / Location: Havana, Cuba (23.1136, -82.3666)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "bbc-778596",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "id": "news-eb00d7f5ce",
+      "title": "Why has the US launched an attack on Cuba?",
       "category": "Geopolitics",
-      "region": "China",
+      "region": "Cuba",
       "date": "2026-12-28",
-      "lat": 39.9,
-      "lon": 116.4,
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "body": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.\n\nAuto-ingested from BBC World News.",
+      "lat": 21.5218,
+      "lon": -77.7812,
+      "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+      "body": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.\n\nSource: BBC World (Auto-ingested breaking security/OSINT RSS feed).",
       "watchpoints": [
-        "Source: BBC World News",
-        "Open the primary source link below for full reporting and verification."
+        "Source: BBC World (2026-12-28)",
+        "Theater / Location: Cuba (21.5218, -77.7812)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "bbc-239656",
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "id": "news-067e1dec96",
+      "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
       "category": "Geopolitics",
-      "region": "Singapore",
+      "region": "Havana, Cuba",
       "date": "2026-12-28",
-      "lat": 1.8,
-      "lon": 104.27,
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "body": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.\n\nAuto-ingested from BBC World News.",
+      "lat": 23.1136,
+      "lon": -82.3666,
+      "summary": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
+      "body": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.\n\nSource: BBC World (Auto-ingested breaking security/OSINT RSS feed).",
       "watchpoints": [
-        "Source: BBC World News",
-        "Open the primary source link below for full reporting and verification."
+        "Source: BBC World (2026-12-28)",
+        "Theater / Location: Havana, Cuba (23.1136, -82.3666)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "bbc-398815",
+      "id": "news-f2c2062aec",
+      "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+      "category": "Geopolitics",
+      "region": "Cuba",
+      "date": "2026-12-28",
+      "lat": 21.5218,
+      "lon": -77.7812,
+      "summary": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
+      "body": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.\n\nSource: BBC World (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: BBC World (2026-12-28)",
+        "Theater / Location: Cuba (21.5218, -77.7812)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "news-dfe39431f6",
+      "title": "Democratic ‘gang of eight’ members say they weren’t briefed before Cuba strikes",
+      "category": "Geopolitics",
+      "region": "Cuba",
+      "date": "2026-12-28",
+      "lat": 21.5218,
+      "lon": -77.7812,
+      "summary": "People familiar tell the Guardian senior leaders in Congress weren’t notified despite White House claiming they were US attacks Cuba – live updates Multiple Democratic members of the “gang of eight”, the senior leaders i...",
+      "body": "People familiar tell the Guardian senior leaders in Congress weren’t notified despite White House claiming they were US attacks Cuba – live updates Multiple Democratic members of the “gang of eight”, the senior leaders in Congress who are typically briefed on the most sensitive intelligence and military operations, say they were not briefed or consulted before Donald Trump ’s strikes on Cuba, despite the White House claiming the group had been notified. An administration official told the Wall Street Journal that the “gang of eight” had been notified before the early morning strikes. At a press conference at Mar-a-Lago on Monday morning, Trump said “Marco [Rubio] called everyone last night, some were not there, some didn’t pick up their phone, some did”, referring to his secretary of state. Continue reading...\n\nSource: The Guardian World (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: The Guardian World (2026-12-28)",
+        "Theater / Location: Cuba (21.5218, -77.7812)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction"
+    },
+    {
+      "id": "news-a119a3dfc7",
+      "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+      "category": "Geopolitics",
+      "region": "Havana, Cuba",
+      "date": "2026-12-28",
+      "lat": 23.1136,
+      "lon": -82.3666,
+      "summary": "Hundreds of Cuban Americans in Miami take to the streets with Trump banners and chants to celebrate the US attack US attacks Cuba – live updates The Cuban exile community in Miami’s neighborhood known as Little Havana fi...",
+      "body": "Hundreds of Cuban Americans in Miami take to the streets with Trump banners and chants to celebrate the US attack US attacks Cuba – live updates The Cuban exile community in Miami’s neighborhood known as Little Havana filled the streets early on Monday to celebrate the US strike on their homeland, with police forced to close roads to contain the crowds. Hundreds in the south Florida Cuban-American stronghold west of downtown Miami gathered at the Cafe Versailles, the Cuban restaurant on Calle Ocho, the district’s main thoroughfare. Residents have traditionally assembled at the popular watering hole to mark significant moments in Cuban history, such as the death of dictator Fidel Castro in 2016. Continue reading...\n\nSource: The Guardian World (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: The Guardian World (2026-12-28)",
+        "Theater / Location: Havana, Cuba (23.1136, -82.3666)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction"
+    },
+    {
+      "id": "news-01c0f95a9b",
+      "title": "‘Finally the Americans came – and I slept through it’: limited attack baffles and angers Cubans",
+      "category": "Maritime",
+      "region": "Havana, Cuba",
+      "date": "2026-12-28",
+      "lat": 23.1136,
+      "lon": -82.3666,
+      "summary": "After days of reports of a large US military buildup, many in Havana did not notice their country had been bombed US attacks Cuba – live updates Why has the US attacked Cuba? Evelyn was at the gate of her mother’s house ...",
+      "body": "After days of reports of a large US military buildup, many in Havana did not notice their country had been bombed US attacks Cuba – live updates Why has the US attacked Cuba? Evelyn was at the gate of her mother’s house in Casablanca, a worn and less than prosperous neighbourhood on the eastern edge of Havana Bay. “There were six explosions,” she said. “It was terrifying. I have two children; I threw them under the bed, which is made of iron.” Nearby, a large crowd of people had formed; they too had been woken by the US military’s “precision” attack on a naval shipyard. “The lights flickered after the first hit,” said one man. “Then after the second they went out.” Another noted the risk to the population: “If there had been a slight mistake, the ones who would have suffered would have been the people.” Continue reading...\n\nSource: The Guardian World (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: The Guardian World (2026-12-28)",
+        "Theater / Location: Havana, Cuba (23.1136, -82.3666)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/28/us-limited-attack-baffles-cubans"
+    },
+    {
+      "id": "news-eb95ecd3da",
       "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
       "category": "Geopolitics",
       "region": "Ukraine",
       "date": "2026-12-27",
-      "lat": 50.0,
-      "lon": 30.07,
+      "lat": 48.3794,
+      "lon": 31.1656,
       "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-      "body": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.\n\nAuto-ingested from BBC World News.",
+      "body": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.\n\nSource: BBC World (Auto-ingested breaking security/OSINT RSS feed).",
       "watchpoints": [
-        "Source: BBC World News",
-        "Open the primary source link below for full reporting and verification."
+        "Source: BBC World (2026-12-27)",
+        "Theater / Location: Ukraine (48.3794, 31.1656)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "bbc-5060205",
-      "title": "Serbia's student-led movement declares victory in presidential election",
+      "id": "news-458dd9ea9b",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "category": "Geopolitics",
-      "region": "Global",
-      "date": "2026-12-28",
-      "lat": 50.61,
-      "lon": -1.03,
-      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-      "body": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.\n\nAuto-ingested from BBC World News.",
-      "watchpoints": [
-        "Source: BBC World News",
-        "Open the primary source link below for full reporting and verification."
-      ],
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "gcap-2743312",
-      "title": "Russian LNG Tankers Race to Beat EU Ban as Yamal Fleet Faces Insurance Disruption",
-      "category": "Maritime",
-      "region": "Russia",
-      "date": "2026-12-28",
-      "lat": 55.3,
-      "lon": 37.17,
-      "summary": "Russian LNG carriers are racing to deliver the final cargoes from the Arctic Yamal LNG project to European terminals before a European Union import ban takes effect January 1. Uncertainty over insurance coverage is alrea...",
-      "body": "Russian LNG carriers are racing to deliver the final cargoes from the Arctic Yamal LNG project to European terminals before a European Union import ban takes effect January 1. Uncertainty over insurance coverage is already disrupting the project's specialized ice-class shipping fleet.\n\nAuto-ingested from gCaptain Maritime.",
-      "watchpoints": [
-        "Source: gCaptain Maritime",
-        "Open the primary source link below for full reporting and verification."
-      ],
-      "sourceUrl": "https://gcaptain.com/russian-lng-tankers-race-to-beat-eu-ban-as-yamal-fleet-faces-insurance-disruption/"
-    },
-    {
-      "id": "gcap-2831031",
-      "title": "US Launches ‘Precision Strike’ On Cuba in Dramatic Escalation",
-      "category": "Maritime",
-      "region": "United States",
-      "date": "2026-12-28",
-      "lat": 38.91,
-      "lon": -77.04,
-      "summary": "The US launched airstrikes on a Cuban naval shipyard that officials said was producing attack drones, a major escalation in the Trump administration’s push to weaken — and potentially topple — the country’s Communist reg...",
-      "body": "The US launched airstrikes on a Cuban naval shipyard that officials said was producing attack drones, a major escalation in the Trump administration’s push to weaken — and potentially topple — the country’s Communist regime.\n\nAuto-ingested from gCaptain Maritime.",
-      "watchpoints": [
-        "Source: gCaptain Maritime",
-        "Open the primary source link below for full reporting and verification."
-      ],
-      "sourceUrl": "https://gcaptain.com/us-launches-precision-strike-on-cuba-in-dramatic-escalation/"
-    },
-    {
-      "id": "gcap-1786232",
-      "title": "Australia Sees Nuclear Sub Spending Surging Over $46 Billion",
-      "category": "Maritime",
-      "region": "Australia",
-      "date": "2026-12-28",
-      "lat": -33.42,
-      "lon": 151.66,
-      "summary": "By James Mayger Dec 27, 2026 (Bloomberg) –Australia expects its cost for developing a nuclear-powered sub fleet to increase dramatically, with Canberra now planning to spend at least A$71 billion ($46...",
-      "body": "By James Mayger Dec 27, 2026 (Bloomberg) –Australia expects its cost for developing a nuclear-powered sub fleet to increase dramatically, with Canberra now planning to spend at least A$71 billion ($46...\n\nAuto-ingested from gCaptain Maritime.",
-      "watchpoints": [
-        "Source: gCaptain Maritime",
-        "Open the primary source link below for full reporting and verification."
-      ],
-      "sourceUrl": "https://gcaptain.com/australia-sees-nuclear-sub-spending-surging-over-46-billion/"
-    },
-    {
-      "id": "gcap-7553409",
-      "title": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
-      "category": "Maritime",
-      "region": "Red Sea / Bab el-Mandeb",
+      "region": "Israel",
       "date": "2026-12-27",
-      "lat": 12.55,
-      "lon": 42.75,
-      "summary": "The Saudi-led military coalition in Yemen has targeted four vessels accused of smuggling supplies to the Iran-backed Houthis through the Red Sea port of Ras Isa. Coalition spokesperson Major General...",
-      "body": "The Saudi-led military coalition in Yemen has targeted four vessels accused of smuggling supplies to the Iran-backed Houthis through the Red Sea port of Ras Isa. Coalition spokesperson Major General...\n\nAuto-ingested from gCaptain Maritime.",
+      "lat": 31.0461,
+      "lon": 34.8516,
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "body": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.\n\nSource: BBC World (Auto-ingested breaking security/OSINT RSS feed).",
       "watchpoints": [
-        "Source: gCaptain Maritime",
-        "Open the primary source link below for full reporting and verification."
+        "Source: BBC World (2026-12-27)",
+        "Theater / Location: Israel (31.0461, 34.8516)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
-      "sourceUrl": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/"
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "bcat-6754886",
-      "title": "Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief",
-      "category": "Aviation & OSINT",
-      "region": "Ukraine",
-      "date": "2026-12-16",
-      "lat": 50.0,
-      "lon": 30.07,
-      "summary": "This article is the result of a collaboration with Jeune Afrique. You can find their corresponding piece here. Livio Spaini, Nicole Kies, Mathis Noizet and Riccardo Giannardi from Bellingcat’s volunteer community contrib...",
-      "body": "This article is the result of a collaboration with Jeune Afrique. You can find their corresponding piece here. Livio Spaini, Nicole Kies, Mathis Noizet and Riccardo Giannardi from Bellingcat’s volunteer community contributed to this report. In September, Kyrylo Budanov, the head of the Office of the President of Ukraine and former chief of Ukraine’s military […] The post Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief appeared first on bellingcat .\n\nAuto-ingested from Bellingcat OSINT.",
+      "id": "news-987b85cd30",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "category": "Geopolitics",
+      "region": "Cuba",
+      "date": "2026-12-27",
+      "lat": 21.5218,
+      "lon": -77.7812,
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "body": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.\n\nSource: BBC World (Auto-ingested breaking security/OSINT RSS feed).",
       "watchpoints": [
-        "Source: Bellingcat OSINT",
-        "Open the primary source link below for full reporting and verification."
+        "Source: BBC World (2026-12-27)",
+        "Theater / Location: Cuba (21.5218, -77.7812)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
-      "sourceUrl": "https://www.bellingcat.com/news/2026/12/16/ukrainian-intelligence-operatives-pictured-on-drc-frontline-in-photo-shared-by-former-spy-chief/"
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "bcat-5764138",
-      "title": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
-      "category": "Aviation & OSINT",
-      "region": "United States",
-      "date": "2026-12-05",
-      "lat": 38.91,
-      "lon": -77.04,
-      "summary": "This article was co-published with the US nonprofit newsroom 100 Days in Appalachia. The last day of Frank Catone’s life seemed like an ordinary one. The 63-year-old was in his pale blue home in Knoxville, Tennessee, wit...",
-      "body": "This article was co-published with the US nonprofit newsroom 100 Days in Appalachia. The last day of Frank Catone’s life seemed like an ordinary one. The 63-year-old was in his pale blue home in Knoxville, Tennessee, with his housemate, Theresa Hemphill, when a neighbour stopped by to drop off dog supplies. Hemphill went to bed […] The post Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges appeared first on bellingcat .\n\nAuto-ingested from Bellingcat OSINT.",
+      "id": "news-8bdaed1a05",
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "category": "Geopolitics",
+      "region": "Iran",
+      "date": "2026-12-27",
+      "lat": 32.4279,
+      "lon": 53.688,
+      "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "body": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.\n\nSource: BBC World (Auto-ingested breaking security/OSINT RSS feed).",
       "watchpoints": [
-        "Source: Bellingcat OSINT",
-        "Open the primary source link below for full reporting and verification."
+        "Source: BBC World (2026-12-27)",
+        "Theater / Location: Iran (32.4279, 53.688)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
-      "sourceUrl": "https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/"
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "bcat-1679993",
-      "title": "The December Daily: Test Yourself With Our Geolocation Challenge",
-      "category": "Aviation & OSINT",
-      "region": "Europe / OSINT",
-      "date": "2026-12-01",
-      "lat": 52.67,
-      "lon": 5.2,
-      "summary": "December is here, and so is our new feature: The ‘December Daily’. We’ve gathered 31 photos of unknown locations and we’re asking you, should you accept the challenge, to geolocate one each day. Participants will be able...",
-      "body": "December is here, and so is our new feature: The ‘December Daily’. We’ve gathered 31 photos of unknown locations and we’re asking you, should you accept the challenge, to geolocate one each day. Participants will be able to add their answers to a map and build a streak by solving the challenges on the day […] The post The December Daily: Test Yourself With Our Geolocation Challenge appeared first on bellingcat .\n\nAuto-ingested from Bellingcat OSINT.",
+      "id": "news-d1ee441b87",
+      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+      "category": "Geopolitics",
+      "region": "Niamey, Niger",
+      "date": "2026-12-26",
+      "lat": 13.5116,
+      "lon": 2.1254,
+      "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the cou...",
+      "body": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash. The heavy toll comes amid a resurgence of jihadist attacks in the Lake Chad basin, a vast, marshy expanse between Nigeria, Cameroon, Niger and Chad. Continue reading...\n\nSource: The Guardian World (Auto-ingested breaking security/OSINT RSS feed).",
       "watchpoints": [
-        "Source: Bellingcat OSINT",
-        "Open the primary source link below for full reporting and verification."
+        "Source: The Guardian World (2026-12-26)",
+        "Theater / Location: Niamey, Niger (13.5116, 2.1254)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
-      "sourceUrl": "https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/"
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
     },
     {
-      "id": "bcat-5981975",
-      "title": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say",
-      "category": "Aviation & OSINT",
-      "region": "Australia",
-      "date": "2026-11-28",
-      "lat": -34.32,
-      "lon": 150.76,
-      "summary": "This article is the result of a collaboration with The Sunday Times. You can find their corresponding piece here. A pilot who died when his plane crashed during a failed drug run in South America last year previously fle...",
-      "body": "This article is the result of a collaboration with The Sunday Times. You can find their corresponding piece here. A pilot who died when his plane crashed during a failed drug run in South America last year previously flew a multimillion dollar cocaine shipment to Australia in the same kit aircraft, authorities have said. Bellingcat […] The post Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say appeared first on bellingcat .\n\nAuto-ingested from Bellingcat OSINT.",
+      "id": "gdacs-1584752",
+      "title": "Green earthquake (Magnitude 5.6M, Depth:618.708km) in Fiji 28/12/2026 07:08 UTC, 2 thousand in 100km.",
+      "category": "Natural Hazards",
+      "region": "Fiji",
+      "date": "2026-12-28",
+      "lat": -17.9939,
+      "lon": -177.8961,
+      "summary": "On 12/28/2026 7:08:44 AM, an earthquake occurred in Fiji potentially affecting 2 thousand in 100km. The earthquake had Magnitude 5.6M, Depth:618.708km.",
+      "body": "On 12/28/2026 7:08:44 AM, an earthquake occurred in Fiji potentially affecting 2 thousand in 100km. The earthquake had Magnitude 5.6M, Depth:618.708km.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
       "watchpoints": [
-        "Source: Bellingcat OSINT",
-        "Open the primary source link below for full reporting and verification."
+        "GDACS Alert Level: Green",
+        "Cross-check local emergency notices and satellite imagery for evolving impact."
       ],
-      "sourceUrl": "https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/"
+      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584752"
     },
     {
-      "id": "cisa-2927068",
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "category": "Cyber & Privacy",
-      "region": "United States",
-      "date": "2026-12-23",
-      "lat": 38.46,
-      "lon": -77.49,
-      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-...",
-      "body": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability CVE-2026-156441 Quantum CatDV Server Missing Authentication for Critical Function Vulnerability CVE-2026-156442 Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities . CISA will continue to add vulnerabilities to the catalog that meet the specified criteria . Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form . Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.\n\nAuto-ingested from CISA Advisories.",
+      "id": "gdacs-1584679",
+      "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Papua New Guinea 27/12/2026 21:43 UTC, No people affected in ",
+      "category": "Natural Hazards",
+      "region": "Papua New Guinea",
+      "date": "2026-12-28",
+      "lat": -3.5039,
+      "lon": 148.8987,
+      "summary": "On 12/27/2026 9:43:33 PM, an earthquake occurred in Papua New Guinea potentially affecting No people affected in 100km. The earthquake had Magnitude 5.7M, Depth:10km.",
+      "body": "On 12/27/2026 9:43:33 PM, an earthquake occurred in Papua New Guinea potentially affecting No people affected in 100km. The earthquake had Magnitude 5.7M, Depth:10km.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
       "watchpoints": [
-        "Source: CISA Advisories",
-        "Open the primary source link below for full reporting and verification."
+        "GDACS Alert Level: Green",
+        "Cross-check local emergency notices and satellite imagery for evolving impact."
       ],
-      "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584679"
     },
     {
-      "id": "cisa-6666891",
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "category": "Cyber & Privacy",
-      "region": "United States",
-      "date": "2026-12-22",
-      "lat": 38.91,
-      "lon": -77.04,
-      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-1454...",
-      "body": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities . CISA will continue to add vulnerabilities to the catalog that meet the specified criteria . Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form . Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.\n\nAuto-ingested from CISA Advisories.",
+      "id": "gdacs-1584676",
+      "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in Bismarck Sea 27/12/2026 21:29 UTC, [unknown].",
+      "category": "Natural Hazards",
+      "region": "Bismarck Sea",
+      "date": "2026-12-28",
+      "lat": -3.3174,
+      "lon": 148.6842,
+      "summary": "On 12/27/2026 9:29:19 PM, an earthquake occurred in Bismarck Sea potentially affecting [unknown]. The earthquake had Magnitude 5.8M, Depth:10km.",
+      "body": "On 12/27/2026 9:29:19 PM, an earthquake occurred in Bismarck Sea potentially affecting [unknown]. The earthquake had Magnitude 5.8M, Depth:10km.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
       "watchpoints": [
-        "Source: CISA Advisories",
-        "Open the primary source link below for full reporting and verification."
+        "GDACS Alert Level: Green",
+        "Cross-check local emergency notices and satellite imagery for evolving impact."
       ],
-      "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584676"
     },
     {
-      "id": "cisa-5961687",
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "category": "Cyber & Privacy",
-      "region": "United States",
-      "date": "2026-12-18",
-      "lat": 39.36,
-      "lon": -76.59,
-      "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCo...",
-      "body": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability CVE-2026-146888 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-152070 Acronis Backup Improper Authorization Vulnerability CVE-2026-152079 Acronis Backup OS Command Injection Vulnerability CVE-2026-155111 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-155112 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-155117 Mitel MiCollab Improper Input Validation Privilege Escalation Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities . CISA will continue to add vulnerabilities to the catalog that meet the specified criteria . Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form . Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.\n\nAuto-ingested from CISA Advisories.",
+      "id": "gdacs-1104332",
+      "title": "Green flood alert in Brazil",
+      "category": "Natural Hazards",
+      "region": "Brazil",
+      "date": "2026-12-28",
+      "lat": -23.5507,
+      "lon": -46.6334,
+      "summary": "On 27/12/2026, a flood started in Brazil, lasting until 29/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+      "body": "On 27/12/2026, a flood started in Brazil, lasting until 29/12/2026 (last update). The flood caused 0 deaths and 0 displaced .\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
       "watchpoints": [
-        "Source: CISA Advisories",
-        "Open the primary source link below for full reporting and verification."
+        "GDACS Alert Level: Green",
+        "Cross-check local emergency notices and satellite imagery for evolving impact."
       ],
-      "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104332"
     },
     {
-      "id": "cisa-4129385",
-      "title": "Inductive Automation Ignition",
-      "category": "Cyber & Privacy",
-      "region": "United States",
-      "date": "2026-12-17",
-      "lat": 38.46,
-      "lon": -77.49,
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected...",
-      "body": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway >=8.3.0| CVSS Vendor Equipment v3 6.5 Inductive Automation Ignition Gateway 1 Vulnerability Incorrect Authorization Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026-146833 Ignition does not correctly enforce the Legacy Database Access client permission on certain database operations. An authenticated Vision client user who lacks this permission could perform unauthorized database operations, including writes, on database connections available to the project. Read More 1 Affected Product Inductive Automation Ignition Gateway >=8.3.0| Product Status: known_affected, known_not_affected Remediations Vendor fix Inductive Automation has fixed this vulnerability in Ignition 8.3.11 and recommends that users upgrade to 8.3.11 or later. For more information, see the Inductive Automation Trust Center. https://security.inductiveautomation.com/ Additional Metrics Relevant CWE: CWE-863 Incorrect Authorization CVSS Version Base Score Base Severity Vector String 3.1 6.5 MEDIUM CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N 4.0 7.1 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N View CVE Details Acknowledgments Tağmaç reported this vulnerability to CISA. Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet . Locate control system networks and remote devices behind firewalls and isolating them from business networks. When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices. CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures. CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics . Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies . CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets . Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies . Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents. CISA also recommends users take the following measures to protect themselves from social engineering attacks: Do not click web links or open attachments in unsolicited email messages. Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams. Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks. No known public exploitation specifically targeting this vulnerability has been reported to CISA at this time. Revision History Initial Release Date: 2026-12-17 Date Revision Summary 2026-12-17 1 Initial Publication Legal Notice and Terms of Use\n\nAuto-ingested from CISA Advisories.",
+      "id": "gdacs-1584496",
+      "title": "Green earthquake (Magnitude 5.5M, Depth:639.433km) in Indonesia 26/12/2026 21:08 UTC, Few people affected in 1",
+      "category": "Natural Hazards",
+      "region": "Indonesia",
+      "date": "2026-12-28",
+      "lat": -6.9537,
+      "lon": 123.4662,
+      "summary": "On 12/26/2026 9:08:37 PM, an earthquake occurred in Indonesia potentially affecting Few people affected in 100km. The earthquake had Magnitude 5.5M, Depth:639.433km.",
+      "body": "On 12/26/2026 9:08:37 PM, an earthquake occurred in Indonesia potentially affecting Few people affected in 100km. The earthquake had Magnitude 5.5M, Depth:639.433km.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
       "watchpoints": [
-        "Source: CISA Advisories",
-        "Open the primary source link below for full reporting and verification."
+        "GDACS Alert Level: Green",
+        "Cross-check local emergency notices and satellite imagery for evolving impact."
       ],
-      "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
+      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584496"
+    },
+    {
+      "id": "gdacs-1584449",
+      "title": "Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.",
+      "category": "Natural Hazards",
+      "region": "China",
+      "date": "2026-12-28",
+      "lat": 29.0843,
+      "lon": 105.6369,
+      "summary": "On 12/26/2026 8:58:07 AM, an earthquake occurred in China potentially affecting 20 million in 100km. The earthquake had Magnitude 5.1M, Depth:10km.",
+      "body": "On 12/26/2026 8:58:07 AM, an earthquake occurred in China potentially affecting 20 million in 100km. The earthquake had Magnitude 5.1M, Depth:10km.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "watchpoints": [
+        "GDACS Alert Level: Orange",
+        "Cross-check local emergency notices and satellite imagery for evolving impact."
+      ],
+      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449"
     },
     {
       "id": "eonet-EONET_27376",
@@ -313,10 +341,11 @@
       "date": "2026-12-22",
       "lat": -10.3,
       "lon": -147.0,
-      "summary": "Active severe storms tracked via NASA EONET v3.",
-      "body": "Event: Tropical Cyclone 08P\nClassification: Severe Storms\nCoordinates: -10.3, -147.0\n\nAuto-ingested from NASA EONET v3.",
+      "summary": "Active severe storms tracked via NASA Earth Observatory Natural Event Tracker (EONET v3).",
+      "body": "Event: Tropical Cyclone 08P\nClassification: Severe Storms\nCoordinates: -10.3, -147.0\n\nAuto-ingested from NASA EONET v3 open-event telemetry.",
       "watchpoints": [
-        "Hazard Type: Severe Storms"
+        "Hazard Type: Severe Storms",
+        "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor."
       ],
       "sourceUrl": "https://www.metoc.navy.mil/jtwc/products/sh0827.tcw"
     },
@@ -328,10 +357,11 @@
       "date": "2026-12-19",
       "lat": 31.1242,
       "lon": -93.7917,
-      "summary": "Active wildfires tracked via NASA EONET v3.",
-      "body": "Event: Prescribed Fire Rx Newton 0510, Newton, Texas\nClassification: Wildfires\nCoordinates: 31.1242, -93.7917\n\nAuto-ingested from NASA EONET v3.",
+      "summary": "Active wildfires tracked via NASA Earth Observatory Natural Event Tracker (EONET v3).",
+      "body": "Event: Prescribed Fire Rx Newton 0510, Newton, Texas\nClassification: Wildfires\nCoordinates: 31.1242, -93.7917\n\nAuto-ingested from NASA EONET v3 open-event telemetry.",
       "watchpoints": [
-        "Hazard Type: Wildfires"
+        "Hazard Type: Wildfires",
+        "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor."
       ],
       "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXTXS-2610510"
     },
@@ -343,10 +373,11 @@
       "date": "2026-12-15",
       "lat": 29.6921,
       "lon": -93.9398,
-      "summary": "Active wildfires tracked via NASA EONET v3.",
-      "body": "Event: Prescribed Fire TPR Texas Point RX, Jefferson, Texas\nClassification: Wildfires\nCoordinates: 29.6921, -93.9398\n\nAuto-ingested from NASA EONET v3.",
+      "summary": "Active wildfires tracked via NASA Earth Observatory Natural Event Tracker (EONET v3).",
+      "body": "Event: Prescribed Fire TPR Texas Point RX, Jefferson, Texas\nClassification: Wildfires\nCoordinates: 29.6921, -93.9398\n\nAuto-ingested from NASA EONET v3 open-event telemetry.",
       "watchpoints": [
-        "Hazard Type: Wildfires"
+        "Hazard Type: Wildfires",
+        "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor."
       ],
       "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXTPR-000061"
     },
@@ -358,42 +389,45 @@
       "date": "2026-12-15",
       "lat": 28.9141,
       "lon": -95.5661,
-      "summary": "Active wildfires tracked via NASA EONET v3.",
-      "body": "Event: Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas\nClassification: Wildfires\nCoordinates: 28.9141, -95.5661\n\nAuto-ingested from NASA EONET v3.",
+      "summary": "Active wildfires tracked via NASA Earth Observatory Natural Event Tracker (EONET v3).",
+      "body": "Event: Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas\nClassification: Wildfires\nCoordinates: 28.9141, -95.5661\n\nAuto-ingested from NASA EONET v3 open-event telemetry.",
       "watchpoints": [
-        "Hazard Type: Wildfires"
+        "Hazard Type: Wildfires",
+        "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor."
       ],
       "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000011"
     },
     {
+      "id": "usgs-us7000u8wj",
+      "title": "M5.8 Earthquake — 216 km SE of Lorengau, Papua New Guinea",
+      "category": "Natural Hazards",
+      "region": "216 km SE of Lorengau, Papua New Guinea",
+      "date": "2026-12-27",
+      "lat": -3.3242,
+      "lon": 148.7332,
+      "summary": "USGS confirmed M5.8 seismic event near 216 km SE of Lorengau, Papua New Guinea at 10.0 km depth.",
+      "body": "Magnitude: M5.8\nLocation: 216 km SE of Lorengau, Papua New Guinea\nDepth: 10.0 km\nCoordinates: -3.3242, 148.7332\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
+      "watchpoints": [
+        "Check USGS PAGER impact estimate and aftershock forecast.",
+        "Monitor tsunami advisories if epicenter is shallow and offshore."
+      ],
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wj"
+    },
+    {
       "id": "usgs-us7000u8wl",
-      "title": "M5.8 Earthquake — 234 km WSW of Kavieng, Papua New Guinea",
+      "title": "M5.7 Earthquake — 234 km WSW of Kavieng, Papua New Guinea",
       "category": "Natural Hazards",
       "region": "234 km WSW of Kavieng, Papua New Guinea",
       "date": "2026-12-27",
       "lat": -3.5039,
       "lon": 148.8987,
-      "summary": "USGS confirmed M5.8 seismic event near 234 km WSW of Kavieng, Papua New Guinea at 10.0 km depth.",
-      "body": "Magnitude: M5.8\nLocation: 234 km WSW of Kavieng, Papua New Guinea\nDepth: 10.0 km\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
+      "summary": "USGS confirmed M5.7 seismic event near 234 km WSW of Kavieng, Papua New Guinea at 10.0 km depth.",
+      "body": "Magnitude: M5.7\nLocation: 234 km WSW of Kavieng, Papua New Guinea\nDepth: 10.0 km\nCoordinates: -3.5039, 148.8987\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
       "watchpoints": [
-        "Check USGS PAGER impact estimate and aftershock forecast."
+        "Check USGS PAGER impact estimate and aftershock forecast.",
+        "Monitor tsunami advisories if epicenter is shallow and offshore."
       ],
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wl"
-    },
-    {
-      "id": "usgs-us7000u8wj",
-      "title": "M5.8 Earthquake — 211 km SE of Lorengau, Papua New Guinea",
-      "category": "Natural Hazards",
-      "region": "211 km SE of Lorengau, Papua New Guinea",
-      "date": "2026-12-27",
-      "lat": -3.3174,
-      "lon": 148.6842,
-      "summary": "USGS confirmed M5.8 seismic event near 211 km SE of Lorengau, Papua New Guinea at 10.0 km depth.",
-      "body": "Magnitude: M5.8\nLocation: 211 km SE of Lorengau, Papua New Guinea\nDepth: 10.0 km\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
-      "watchpoints": [
-        "Check USGS PAGER impact estimate and aftershock forecast."
-      ],
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wj"
     },
     {
       "id": "usgs-us7000u8z1",
@@ -404,11 +438,28 @@
       "lat": -17.9939,
       "lon": -177.8961,
       "summary": "USGS confirmed M5.6 seismic event near 295 km E of Levuka, Fiji at 618.7 km depth.",
-      "body": "Magnitude: M5.6\nLocation: 295 km E of Levuka, Fiji\nDepth: 618.7 km\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
+      "body": "Magnitude: M5.6\nLocation: 295 km E of Levuka, Fiji\nDepth: 618.7 km\nCoordinates: -17.9939, -177.8961\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
       "watchpoints": [
-        "Check USGS PAGER impact estimate and aftershock forecast."
+        "Check USGS PAGER impact estimate and aftershock forecast.",
+        "Monitor tsunami advisories if epicenter is shallow and offshore."
       ],
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z1"
+    },
+    {
+      "id": "usgs-us7000u8wr",
+      "title": "M5.3 Earthquake — 43 km NW of Fry, Greece",
+      "category": "Natural Hazards",
+      "region": "43 km NW of Fry, Greece",
+      "date": "2026-12-27",
+      "lat": 35.644,
+      "lon": 26.53,
+      "summary": "USGS confirmed M5.3 seismic event near 43 km NW of Fry, Greece at 10.0 km depth.",
+      "body": "Magnitude: M5.3\nLocation: 43 km NW of Fry, Greece\nDepth: 10.0 km\nCoordinates: 35.644, 26.53\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
+      "watchpoints": [
+        "Check USGS PAGER impact estimate and aftershock forecast.",
+        "Monitor tsunami advisories if epicenter is shallow and offshore."
+      ],
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wr"
     }
   ]
 }
