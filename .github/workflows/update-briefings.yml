@@ -2,8 +2,10 @@ name: Auto-Update Global Briefings
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    # Runs every 2 hours (00:00, 02:00, 04:00, ... UTC)
+    - cron: "0 */2 * * *"
   workflow_dispatch:
+    # Lets you click "Run workflow" manually anytime in GitHub Actions
 
 permissions:
   contents: write
@@ -33,5 +35,4 @@ jobs:
           else
             git commit -m "Auto-update briefings.json"
             git push
-          curl -X POST -d {} "${{ secrets.NETLIFY_BUILD_HOOK }}"
           fi
