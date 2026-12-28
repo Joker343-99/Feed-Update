@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:45:23Z",
+  "updatedAt": "2026-12-28T23:27:00Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -170,6 +170,23 @@
       "sourceUrl": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference"
     },
     {
+      "id": "news-bfa67bafb6",
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "category": "Cyber & Privacy",
+      "region": "Tokyo, Japan",
+      "date": "2026-12-28",
+      "lat": 35.6762,
+      "lon": 139.6503,
+      "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+      "body": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: BleepingComputer (2026-12-28)",
+        "Theater / Location: Tokyo, Japan (35.6762, 139.6503)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+    },
+    {
       "id": "news-90c2aacd18",
       "title": "Blackboard confirms security breach behind global LMS outage",
       "category": "Cyber & Privacy",
@@ -202,23 +219,6 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
-    },
-    {
-      "id": "news-92059da92e",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "category": "Cyber & Privacy",
-      "region": "Paris, France",
-      "date": "2026-12-28",
-      "lat": 48.8566,
-      "lon": 2.3522,
-      "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
-      "body": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: BleepingComputer (2026-12-28)",
-        "Theater / Location: Paris, France (48.8566, 2.3522)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
     },
     {
       "id": "news-db92dcad4d",
