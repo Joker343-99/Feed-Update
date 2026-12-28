@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T18:35:01Z",
+  "updatedAt": "2026-12-28T19:38:49Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -102,21 +102,38 @@
       "sourceUrl": "https://www.twz.com/news-features/u-s-executes-unprecedented-strikes-on-cuba"
     },
     {
-      "id": "news-3f545380be",
-      "title": "Cyberattack on Krakow disrupts parking payments, municipal services",
-      "category": "Cyber & Privacy",
-      "region": "Warsaw, Poland",
+      "id": "news-db92dcad4d",
+      "title": "Kim Says North Korea Has Strengthened Its Nuclear Posture",
+      "category": "Geopolitics",
+      "region": "North Korea",
       "date": "2026-12-28",
-      "lat": 52.2297,
-      "lon": 21.0122,
-      "summary": "A cyberattack on city hall in Krakow, Poland’s second-largest city, has disrupted most of the municipal administration’s electronic services, leaving residents struggling to obtain official documents, make payments and a...",
-      "body": "A cyberattack on city hall in Krakow, Poland’s second-largest city, has disrupted most of the municipal administration’s electronic services, leaving residents struggling to obtain official documents, make payments and access public transportation services.\n\nSource: The Record (Auto-ingested breaking security/OSINT RSS feed).",
+      "lat": 40.3399,
+      "lon": 127.5101,
+      "summary": "Closing a four-day party meeting, the North Korean leader also said new military units are ready to counter the latest threats.",
+      "body": "Closing a four-day party meeting, the North Korean leader also said new military units are ready to counter the latest threats.\n\nSource: The Diplomat (Auto-ingested breaking security/OSINT RSS feed).",
       "watchpoints": [
-        "Source: The Record (2026-12-28)",
-        "Theater / Location: Warsaw, Poland (52.2297, 21.0122)",
+        "Source: The Diplomat (2026-12-28)",
+        "Theater / Location: North Korea (40.3399, 127.5101)",
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
-      "sourceUrl": "https://therecord.media/krakow-poland-cyberattack-outages"
+      "sourceUrl": "https://thediplomat.com/2026/12/kim-says-north-korea-has-strengthened-its-nuclear-posture/"
+    },
+    {
+      "id": "news-ff43636d95",
+      "title": "Japan’s Record FY2027 Defense Budget Prioritizes ‘New Ways of Warfare’",
+      "category": "Geopolitics",
+      "region": "Tokyo, Japan",
+      "date": "2026-12-28",
+      "lat": 35.6762,
+      "lon": 139.6503,
+      "summary": "Tokyo’s proposed 48.2 percent increase in defense spending puts four \"key capabilities\" and four \"key foundations\" at the center of a five-year military buildup.",
+      "body": "Tokyo’s proposed 48.2 percent increase in defense spending puts four \"key capabilities\" and four \"key foundations\" at the center of a five-year military buildup.\n\nSource: The Diplomat (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: The Diplomat (2026-12-28)",
+        "Theater / Location: Tokyo, Japan (35.6762, 139.6503)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://thediplomat.com/2026/12/japans-record-fy2027-defense-budget-prioritizes-new-ways-of-warfare/"
     },
     {
       "id": "news-da8189ba91",
@@ -170,6 +187,23 @@
       "sourceUrl": "https://breakingdefense.com/2026/12/us-launches-military-strikes-on-cuba-in-what-trump-calls-precision-strikes/"
     },
     {
+      "id": "news-a119a3dfc7",
+      "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+      "category": "Geopolitics",
+      "region": "Havana, Cuba",
+      "date": "2026-12-28",
+      "lat": 23.1136,
+      "lon": -82.3666,
+      "summary": "Hundreds of Cuban Americans in Miami take to the streets with Trump banners and chants to celebrate the US attack Why has the US attacked Cuba, and what might happen next? US attacks Cuba – live updates Cuban Americans i...",
+      "body": "Hundreds of Cuban Americans in Miami take to the streets with Trump banners and chants to celebrate the US attack Why has the US attacked Cuba, and what might happen next? US attacks Cuba – live updates Cuban Americans in Miami’s neighborhood known as Little Havana filled the streets on Monday to celebrate the US strike on the Caribbean nation, with many expressing confidence that the military action marked the beginning of the end for the island’s communist regime. A spontaneous street party that started in the south Florida Cuban American stronghold west of downtown Miami in the small hours swelled through the day. Continue reading...\n\nSource: The Guardian World (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: The Guardian World (2026-12-28)",
+        "Theater / Location: Havana, Cuba (23.1136, -82.3666)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction"
+    },
+    {
       "id": "news-eb95ecd3da",
       "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
       "category": "Geopolitics",
@@ -221,6 +255,23 @@
       "sourceUrl": "https://theaviationist.com/2026/12/26/u-s-military-assets-surge-closer-to-cuba-amid-rising-tensions/"
     },
     {
+      "id": "news-d1ee441b87",
+      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+      "category": "Geopolitics",
+      "region": "Niamey, Niger",
+      "date": "2026-12-26",
+      "lat": 13.5116,
+      "lon": 2.1254,
+      "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the cou...",
+      "body": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash. The heavy toll comes amid a resurgence of jihadist attacks in the Lake Chad basin, a vast, marshy expanse between Nigeria, Cameroon, Niger and Chad. Continue reading...\n\nSource: The Guardian World (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: The Guardian World (2026-12-26)",
+        "Theater / Location: Niamey, Niger (13.5116, 2.1254)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+    },
+    {
       "id": "news-27f204a54a",
       "title": "Finland Says Object Shot Down by F/A-18s Was Likely Russian Kh-101 Cruise Missile",
       "category": "Aviation & OSINT",
@@ -236,23 +287,6 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://theaviationist.com/2026/12/25/finland-shot-down-russian-kh-101/"
-    },
-    {
-      "id": "news-6948cf5c8e",
-      "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
-      "category": "Cyber & Privacy",
-      "region": "Washington, D.C.",
-      "date": "2026-12-24",
-      "lat": 38.8719,
-      "lon": -77.0563,
-      "summary": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
-      "body": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.\n\nSource: The Record (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: The Record (2026-12-24)",
-        "Theater / Location: Washington, D.C. (38.8719, -77.0563)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"
     },
     {
       "id": "news-3b4b4b5971",
@@ -289,23 +323,6 @@
       "sourceUrl": "https://www.twz.com/air/finnish-f-a-18-hornet-shot-down-unidentified-craft-in-first-air-to-air-engagement-since-world-war-ii"
     },
     {
-      "id": "news-585214f2e5",
-      "title": "What Burkina Faso’s Chinese Missiles Say About Its Industrial Progress",
-      "category": "Geopolitics",
-      "region": "China",
-      "date": "2026-12-23",
-      "lat": 35.8617,
-      "lon": 104.1954,
-      "summary": "The acquisition of sophisticated air defense systems marks a milestone in Burkina Faso’s industrialization. But what does it reveal about China’s defense industrial reach?",
-      "body": "The acquisition of sophisticated air defense systems marks a milestone in Burkina Faso’s industrialization. But what does it reveal about China’s defense industrial reach?\n\nSource: The Diplomat (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: The Diplomat (2026-12-23)",
-        "Theater / Location: China (35.8617, 104.1954)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://thediplomat.com/2026/12/what-burkina-fasos-chinese-missiles-say-about-its-industrial-progress/"
-    },
-    {
       "id": "news-b9b651fb53",
       "title": "Home-Grown Ukrainian FP-7 Ballistic Missile Gets New Vote Of Confidence",
       "category": "Aviation & OSINT",
@@ -321,23 +338,6 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence"
-    },
-    {
-      "id": "news-2726398dce",
-      "title": "Trump Ties US Troops in Korea to Trade Gap as Lee Visits Mar-a-Lago",
-      "category": "Geopolitics",
-      "region": "Palm Beach, FL",
-      "date": "2026-12-21",
-      "lat": 26.6771,
-      "lon": -80.0369,
-      "summary": "Trump inflated the U.S. troop presence again and invoked a cost-sharing deal that never existed as he treated an ally like an unpaid invoice.",
-      "body": "Trump inflated the U.S. troop presence again and invoked a cost-sharing deal that never existed as he treated an ally like an unpaid invoice.\n\nSource: The Diplomat (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: The Diplomat (2026-12-21)",
-        "Theater / Location: Palm Beach, FL (26.6771, -80.0369)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://thediplomat.com/2026/12/trump-ties-us-troops-in-korea-to-trade-gap-as-lee-visits-mar-a-lago/"
     },
     {
       "id": "gdacs-1584752",
