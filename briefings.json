@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T20:28:04Z",
+  "updatedAt": "2026-12-28T21:07:05Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -32,6 +32,23 @@
         "Watch for regional maritime advisories (UKMTO / MARAD)."
       ],
       "sourceUrl": "https://www.worldmonitor.app/"
+    },
+    {
+      "id": "news-ef03e2ea3f",
+      "title": "Trump Administration Cites U.S. LNG Export Security in Justifying Cuba Strikes",
+      "category": "Maritime",
+      "region": "Cuba",
+      "date": "2026-12-28",
+      "lat": 21.5218,
+      "lon": -77.7812,
+      "summary": "The Trump administration is citing the security of American energy exports as part of its justification for Monday’s military strikes on Cuba, highlighting the island’s strategic position alongside shipping lanes...",
+      "body": "The Trump administration is citing the security of American energy exports as part of its justification for Monday’s military strikes on Cuba, highlighting the island’s strategic position alongside shipping lanes...\n\nSource: gCaptain (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: gCaptain (2026-12-28)",
+        "Theater / Location: Cuba (21.5218, -77.7812)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://gcaptain.com/trump-administration-cites-u-s-lng-export-security-in-justifying-cuba-strikes/"
     },
     {
       "id": "news-3914684493",
@@ -68,38 +85,123 @@
       "sourceUrl": "https://gcaptain.com/cosco-shareholders-approve-massive-36-supertanker-fleet-expansion/"
     },
     {
-      "id": "news-3a9230b6b8",
-      "title": "Iran Says No Talks With Washington Until Naval Blockade Ends",
-      "category": "Maritime",
-      "region": "Washington, D.C.",
-      "date": "2026-12-28",
-      "lat": 38.9072,
-      "lon": -77.0369,
-      "summary": "Iran will not negotiate with the United States unless sanctions are lifted and a US naval blockade ends, Iran's Foreign Ministry spokesperson Esmaeil Baghaei said on Monday, after Washington offered direct talks that exc...",
-      "body": "Iran will not negotiate with the United States unless sanctions are lifted and a US naval blockade ends, Iran's Foreign Ministry spokesperson Esmaeil Baghaei said on Monday, after Washington offered direct talks that excluded both issues.\n\nSource: gCaptain (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: gCaptain (2026-12-28)",
-        "Theater / Location: Washington, D.C. (38.9072, -77.0369)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://gcaptain.com/iran-says-no-talks-with-washington-until-naval-blockade-ends/"
-    },
-    {
-      "id": "news-867d4aff7b",
-      "title": "Everything We Know About The U.S. Strikes On Cuba",
+      "id": "news-e5bee00d2c",
+      "title": "U.S. Executes Unprecedented Strikes On Cuba (Updated)",
       "category": "Aviation & OSINT",
       "region": "Cuba",
       "date": "2026-12-28",
       "lat": 21.5218,
       "lon": -77.7812,
-      "summary": "U.S. officials offered new details and did not rule out additional strikes, while questions grow over the operation's justification. The post Everything We Know About The U.S. Strikes On Cuba appeared first on TWZ .",
-      "body": "U.S. officials offered new details and did not rule out additional strikes, while questions grow over the operation's justification. The post Everything We Know About The U.S. Strikes On Cuba appeared first on TWZ .\n\nSource: The War Zone (Auto-ingested breaking security/OSINT RSS feed).",
+      "summary": "U.S. F-35s spearheaded the strikes which, according to President Trump, were limited to Cuba's \"offensive drone and missile program.\" The post U.S. Executes Unprecedented Strikes On Cuba (Updated) appeared first on TWZ .",
+      "body": "U.S. F-35s spearheaded the strikes which, according to President Trump, were limited to Cuba's \"offensive drone and missile program.\" The post U.S. Executes Unprecedented Strikes On Cuba (Updated) appeared first on TWZ .\n\nSource: The War Zone (Auto-ingested breaking security/OSINT RSS feed).",
       "watchpoints": [
         "Source: The War Zone (2026-12-28)",
         "Theater / Location: Cuba (21.5218, -77.7812)",
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
-      "sourceUrl": "https://www.twz.com/news-features/everything-we-know-about-the-u-s-strikes-on-cuba"
+      "sourceUrl": "https://www.twz.com/news-features/u-s-executes-unprecedented-strikes-on-cuba"
+    },
+    {
+      "id": "news-ac144a8424",
+      "title": "University of Arizona delays classes after cyberattack",
+      "category": "Cyber & Privacy",
+      "region": "Global / Cyber",
+      "date": "2026-12-28",
+      "lat": 34.0,
+      "lon": -40.0,
+      "summary": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.",
+      "body": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.\n\nSource: The Record (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: The Record (2026-12-28)",
+        "Theater / Location: Global / Cyber (34.0, -40.0)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://therecord.media/arizona-cyberattack-university-ai"
+    },
+    {
+      "id": "news-6faebe163d",
+      "title": "Cyberattack disrupts access to hundreds of scientific journals",
+      "category": "Cyber & Privacy",
+      "region": "Global / Cyber",
+      "date": "2026-12-28",
+      "lat": 34.0,
+      "lon": -40.0,
+      "summary": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.",
+      "body": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.\n\nSource: The Record (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: The Record (2026-12-28)",
+        "Theater / Location: Global / Cyber (34.0, -40.0)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://therecord.media/cyberattack-disrupts-access-to-science-journals"
+    },
+    {
+      "id": "news-26014d0954",
+      "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+      "category": "Cyber & Privacy",
+      "region": "Washington, D.C.",
+      "date": "2026-12-28",
+      "lat": 38.8899,
+      "lon": -77.0091,
+      "summary": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.",
+      "body": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.\n\nSource: The Record (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: The Record (2026-12-28)",
+        "Theater / Location: Washington, D.C. (38.8899, -77.0091)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference"
+    },
+    {
+      "id": "news-c2b0198c65",
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "category": "Cyber & Privacy",
+      "region": "Global / Cyber",
+      "date": "2026-12-28",
+      "lat": 34.0,
+      "lon": -40.0,
+      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+      "body": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: BleepingComputer (2026-12-28)",
+        "Theater / Location: Global / Cyber (34.0, -40.0)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+    },
+    {
+      "id": "news-92059da92e",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "category": "Cyber & Privacy",
+      "region": "Paris, France",
+      "date": "2026-12-28",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+      "body": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: BleepingComputer (2026-12-28)",
+        "Theater / Location: Paris, France (48.8566, 2.3522)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+    },
+    {
+      "id": "news-75dd2d893b",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "category": "Cyber & Privacy",
+      "region": "Global / Cyber",
+      "date": "2026-12-28",
+      "lat": 34.0,
+      "lon": -40.0,
+      "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+      "body": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: BleepingComputer (2026-12-28)",
+        "Theater / Location: Global / Cyber (34.0, -40.0)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
     },
     {
       "id": "news-db92dcad4d",
@@ -170,55 +272,21 @@
       "sourceUrl": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/"
     },
     {
-      "id": "news-4d3863b391",
-      "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
-      "category": "Maritime",
-      "region": "Havana, Cuba",
+      "id": "news-86c1642523",
+      "title": "US launches military attack on Cuba, in what Trump calls ‘precision strikes’",
+      "category": "Aviation & OSINT",
+      "region": "Cuba",
       "date": "2026-12-28",
-      "lat": 23.1136,
-      "lon": -82.3666,
-      "summary": "US president says ‘all options’ are on the table after he launched military attacks on naval shipyard in Havana Why has the US attacked Cuba, and what might happen next? US attacks Cuba - live updates Donald Trump defend...",
-      "body": "US president says ‘all options’ are on the table after he launched military attacks on naval shipyard in Havana Why has the US attacked Cuba, and what might happen next? US attacks Cuba - live updates Donald Trump defended strikes on Cuba by claiming it had posed a “direct threat” to the US as he declared “all options” to be on the table. In a press conference at his Mar-a-Lago resort in Florida on Monday morning, the US president warned his officials were only prepared to talk to the regime in Havana for a short period of time. Continue reading...\n\nSource: The Guardian World (Auto-ingested breaking security/OSINT RSS feed).",
+      "lat": 21.5218,
+      "lon": -77.7812,
+      "summary": "Defense Secretary Pete Hegseth said F-35 fighter jets were used in the attack.",
+      "body": "Defense Secretary Pete Hegseth said F-35 fighter jets were used in the attack.\n\nSource: Breaking Defense (Auto-ingested breaking security/OSINT RSS feed).",
       "watchpoints": [
-        "Source: The Guardian World (2026-12-28)",
-        "Theater / Location: Havana, Cuba (23.1136, -82.3666)",
+        "Source: Breaking Defense (2026-12-28)",
+        "Theater / Location: Cuba (21.5218, -77.7812)",
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
-      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference"
-    },
-    {
-      "id": "news-eb95ecd3da",
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "category": "Geopolitics",
-      "region": "Ukraine",
-      "date": "2026-12-27",
-      "lat": 48.3794,
-      "lon": 31.1656,
-      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-      "body": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.\n\nSource: BBC World (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: BBC World (2026-12-27)",
-        "Theater / Location: Ukraine (48.3794, 31.1656)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "news-458dd9ea9b",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "category": "Geopolitics",
-      "region": "Israel",
-      "date": "2026-12-27",
-      "lat": 31.0461,
-      "lon": 34.8516,
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "body": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.\n\nSource: BBC World (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: BBC World (2026-12-27)",
-        "Theater / Location: Israel (31.0461, 34.8516)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+      "sourceUrl": "https://breakingdefense.com/2026/12/us-launches-military-strikes-on-cuba-in-what-trump-calls-precision-strikes/"
     },
     {
       "id": "news-6ab895f5f9",
@@ -236,23 +304,6 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://theaviationist.com/2026/12/26/u-s-military-assets-surge-closer-to-cuba-amid-rising-tensions/"
-    },
-    {
-      "id": "news-d1ee441b87",
-      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-      "category": "Geopolitics",
-      "region": "Niamey, Niger",
-      "date": "2026-12-26",
-      "lat": 13.5116,
-      "lon": 2.1254,
-      "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the cou...",
-      "body": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash. The heavy toll comes amid a resurgence of jihadist attacks in the Lake Chad basin, a vast, marshy expanse between Nigeria, Cameroon, Niger and Chad. Continue reading...\n\nSource: The Guardian World (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: The Guardian World (2026-12-26)",
-        "Theater / Location: Niamey, Niger (13.5116, 2.1254)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
     },
     {
       "id": "news-27f204a54a",
@@ -306,23 +357,6 @@
       "sourceUrl": "https://www.twz.com/air/finnish-f-a-18-hornet-shot-down-unidentified-craft-in-first-air-to-air-engagement-since-world-war-ii"
     },
     {
-      "id": "news-8617dfd388",
-      "title": "A NATO ‘victory’ blueprint and the death of FCAS: 2026 in review",
-      "category": "Geopolitics",
-      "region": "Brussels, NATO HQ",
-      "date": "2026-12-23",
-      "lat": 50.8764,
-      "lon": 4.4258,
-      "summary": "Ultimately, an industrial dispute between Airbus and Dassault over leadership and workshare issues relating to the New Generation Fighter, the centerpiece of FCAS, led to cancellation of the multibillion euro combat airc...",
-      "body": "Ultimately, an industrial dispute between Airbus and Dassault over leadership and workshare issues relating to the New Generation Fighter, the centerpiece of FCAS, led to cancellation of the multibillion euro combat aircraft.\n\nSource: Breaking Defense (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: Breaking Defense (2026-12-23)",
-        "Theater / Location: Brussels, NATO HQ (50.8764, 4.4258)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://breakingdefense.com/2026/12/a-nato-victory-blueprint-and-the-death-of-fcas-2026-in-review/"
-    },
-    {
       "id": "news-b9b651fb53",
       "title": "Home-Grown Ukrainian FP-7 Ballistic Missile Gets New Vote Of Confidence",
       "category": "Aviation & OSINT",
@@ -338,6 +372,40 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence"
+    },
+    {
+      "id": "news-e033e3e120",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "category": "Cyber & Privacy",
+      "region": "Global / Cyber",
+      "date": "2026-12-16",
+      "lat": 34.0,
+      "lon": -40.0,
+      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn the...",
+      "body": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.\n\nSource: Krebs on Security (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: Krebs on Security (2026-12-16)",
+        "Theater / Location: Global / Cyber (34.0, -40.0)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+    },
+    {
+      "id": "news-e2e6822f9f",
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "category": "Cyber & Privacy",
+      "region": "Russia",
+      "date": "2026-12-11",
+      "lat": 55.7558,
+      "lon": 37.6173,
+      "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. ...",
+      "body": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name \"Enigmoss\" -- has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange's domains are seized or sanctioned.\n\nSource: Krebs on Security (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: Krebs on Security (2026-12-11)",
+        "Theater / Location: Russia (55.7558, 37.6173)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/"
     },
     {
       "id": "gdacs-1584752",
@@ -357,14 +425,14 @@
     },
     {
       "id": "gdacs-1584679",
-      "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Papua New Guinea 27/12/2026 21:43 UTC, No people affected in ",
+      "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Papua New Guinea 27/12/2026 21:43 UTC, Few people affected in",
       "category": "Natural Hazards",
       "region": "Papua New Guinea",
       "date": "2026-12-28",
       "lat": -3.5039,
       "lon": 148.8987,
-      "summary": "On 12/27/2026 9:43:33 PM, an earthquake occurred in Papua New Guinea potentially affecting No people affected in 100km. The earthquake had Magnitude 5.7M, Depth:10km.",
-      "body": "On 12/27/2026 9:43:33 PM, an earthquake occurred in Papua New Guinea potentially affecting No people affected in 100km. The earthquake had Magnitude 5.7M, Depth:10km.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "summary": "On 12/27/2026 9:43:33 PM, an earthquake occurred in Papua New Guinea potentially affecting Few people affected in MMI III. The earthquake had Magnitude 5.7M, Depth:10km.",
+      "body": "On 12/27/2026 9:43:33 PM, an earthquake occurred in Papua New Guinea potentially affecting Few people affected in MMI III. The earthquake had Magnitude 5.7M, Depth:10km.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
       "watchpoints": [
         "GDACS Alert Level: Green",
         "Cross-check local emergency notices and satellite imagery for evolving impact."
