@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T00:45:54Z",
+  "updatedAt": "2026-12-28T07:10:15Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -34,29 +34,61 @@
       "sourceUrl": "https://www.worldmonitor.app/"
     },
     {
-      "id": "bbc-8454840",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "id": "bbc-6749372",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "category": "Geopolitics",
-      "region": "Israel / Levant",
-      "date": "2026-12-27",
-      "lat": 31.32,
-      "lon": 34.76,
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "body": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.\n\nAuto-ingested from BBC World News.",
+      "region": "China",
+      "date": "2026-12-28",
+      "lat": 39.45,
+      "lon": 115.95,
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "body": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.\n\nAuto-ingested from BBC World News.",
       "watchpoints": [
         "Source: BBC World News",
         "Open the primary source link below for full reporting and verification."
       ],
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "bbc-8424379",
+      "id": "bbc-9263249",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "category": "Geopolitics",
+      "region": "Singapore",
+      "date": "2026-12-28",
+      "lat": 1.35,
+      "lon": 103.82,
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "body": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.\n\nAuto-ingested from BBC World News.",
+      "watchpoints": [
+        "Source: BBC World News",
+        "Open the primary source link below for full reporting and verification."
+      ],
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "bbc-6836960",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "category": "Geopolitics",
+      "region": "Ukraine",
+      "date": "2026-12-27",
+      "lat": 50.9,
+      "lon": 30.97,
+      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "body": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.\n\nAuto-ingested from BBC World News.",
+      "watchpoints": [
+        "Source: BBC World News",
+        "Open the primary source link below for full reporting and verification."
+      ],
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "bbc-8176147",
       "title": "Serbia's student-led movement declares victory in presidential election",
       "category": "Geopolitics",
       "region": "Global",
-      "date": "2026-12-27",
-      "lat": 51.21,
-      "lon": -0.43,
+      "date": "2026-12-28",
+      "lat": 52.41,
+      "lon": 0.77,
       "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
       "body": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.\n\nAuto-ingested from BBC World News.",
       "watchpoints": [
@@ -66,61 +98,45 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "bbc-4321147",
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "category": "Geopolitics",
-      "region": "United States",
-      "date": "2026-12-27",
-      "lat": 39.36,
-      "lon": -76.59,
-      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-      "body": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.\n\nAuto-ingested from BBC World News.",
-      "watchpoints": [
-        "Source: BBC World News",
-        "Open the primary source link below for full reporting and verification."
-      ],
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "bbc-4822811",
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "id": "bbc-9854230",
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
       "category": "Geopolitics",
       "region": "Global",
-      "date": "2026-12-27",
-      "lat": 52.41,
-      "lon": 0.77,
-      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-      "body": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.\n\nAuto-ingested from BBC World News.",
-      "watchpoints": [
-        "Source: BBC World News",
-        "Open the primary source link below for full reporting and verification."
-      ],
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "bbc-3930360",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "category": "Geopolitics",
-      "region": "Global",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "lat": 50.61,
       "lon": -1.03,
-      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "body": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.\n\nAuto-ingested from BBC World News.",
+      "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+      "body": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.\n\nAuto-ingested from BBC World News.",
       "watchpoints": [
         "Source: BBC World News",
         "Open the primary source link below for full reporting and verification."
       ],
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "gcap-7871212",
+      "id": "gcap-7007756",
+      "title": "Australia Sees Nuclear Sub Spending Surging Over $46 Billion",
+      "category": "Maritime",
+      "region": "Australia",
+      "date": "2026-12-28",
+      "lat": -34.32,
+      "lon": 150.76,
+      "summary": "By James Mayger Dec 27, 2026 (Bloomberg) –Australia expects its cost for developing a nuclear-powered sub fleet to increase dramatically, with Canberra now planning to spend at least A$71 billion ($46...",
+      "body": "By James Mayger Dec 27, 2026 (Bloomberg) –Australia expects its cost for developing a nuclear-powered sub fleet to increase dramatically, with Canberra now planning to spend at least A$71 billion ($46...\n\nAuto-ingested from gCaptain Maritime.",
+      "watchpoints": [
+        "Source: gCaptain Maritime",
+        "Open the primary source link below for full reporting and verification."
+      ],
+      "sourceUrl": "https://gcaptain.com/australia-sees-nuclear-sub-spending-surging-over-46-billion/"
+    },
+    {
+      "id": "gcap-1082450",
       "title": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
       "category": "Maritime",
       "region": "Red Sea / Bab el-Mandeb",
       "date": "2026-12-27",
-      "lat": 12.55,
-      "lon": 42.75,
+      "lat": 13.0,
+      "lon": 43.2,
       "summary": "The Saudi-led military coalition in Yemen has targeted four vessels accused of smuggling supplies to the Iran-backed Houthis through the Red Sea port of Ras Isa. Coalition spokesperson Major General...",
       "body": "The Saudi-led military coalition in Yemen has targeted four vessels accused of smuggling supplies to the Iran-backed Houthis through the Red Sea port of Ras Isa. Coalition spokesperson Major General...\n\nAuto-ingested from gCaptain Maritime.",
       "watchpoints": [
@@ -130,13 +146,13 @@
       "sourceUrl": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/"
     },
     {
-      "id": "gcap-9312322",
+      "id": "gcap-9473187",
       "title": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
       "category": "Maritime",
       "region": "Global Maritime",
       "date": "2026-12-27",
-      "lat": 26.3,
-      "lon": 56.2,
+      "lat": 26.9,
+      "lon": 56.8,
       "summary": "Attacks on commercial shipping continued unabated over the Christmas holiday, leaving two seafarers dead and three injured aboard a tanker off Oman as fresh strikes across the Persian Gulf and...",
       "body": "Attacks on commercial shipping continued unabated over the Christmas holiday, leaving two seafarers dead and three injured aboard a tanker off Oman as fresh strikes across the Persian Gulf and...\n\nAuto-ingested from gCaptain Maritime.",
       "watchpoints": [
@@ -146,13 +162,13 @@
       "sourceUrl": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/"
     },
     {
-      "id": "gcap-6346781",
+      "id": "gcap-5888047",
       "title": "Russia Struggles To Restore Heating And Water In Key Arctic Port",
       "category": "Maritime",
       "region": "Russia",
       "date": "2026-12-27",
-      "lat": 56.2,
-      "lon": 38.07,
+      "lat": 55.3,
+      "lon": 37.17,
       "summary": "By Bloomberg News Dec 27, 2026 (Bloomberg) –Russia is struggling to fully restore heating and water supplies to the Arctic port city of Dudinka nearly a week after a major power...",
       "body": "By Bloomberg News Dec 27, 2026 (Bloomberg) –Russia is struggling to fully restore heating and water supplies to the Arctic port city of Dudinka nearly a week after a major power...\n\nAuto-ingested from gCaptain Maritime.",
       "watchpoints": [
@@ -162,23 +178,7 @@
       "sourceUrl": "https://gcaptain.com/russia-struggles-to-restore-heating-and-water-in-key-arctic-port/"
     },
     {
-      "id": "gcap-5788771",
-      "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
-      "category": "Maritime",
-      "region": "United States",
-      "date": "2026-12-27",
-      "lat": 38.46,
-      "lon": -77.49,
-      "summary": "By Manuela Tobias Dec 26, 2026 (Bloomberg) –The Dominican Republic said it seized a shipment of diesel fuel heading to Cuba Saturday as the US ramps up pressure on Havana. Read...",
-      "body": "By Manuela Tobias Dec 26, 2026 (Bloomberg) –The Dominican Republic said it seized a shipment of diesel fuel heading to Cuba Saturday as the US ramps up pressure on Havana. Read...\n\nAuto-ingested from gCaptain Maritime.",
-      "watchpoints": [
-        "Source: gCaptain Maritime",
-        "Open the primary source link below for full reporting and verification."
-      ],
-      "sourceUrl": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/"
-    },
-    {
-      "id": "bcat-811006",
+      "id": "bcat-5621216",
       "title": "Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief",
       "category": "Aviation & OSINT",
       "region": "Ukraine",
@@ -194,7 +194,7 @@
       "sourceUrl": "https://www.bellingcat.com/news/2026/12/16/ukrainian-intelligence-operatives-pictured-on-drc-frontline-in-photo-shared-by-former-spy-chief/"
     },
     {
-      "id": "bcat-5063088",
+      "id": "bcat-7963718",
       "title": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
       "category": "Aviation & OSINT",
       "region": "United States",
@@ -210,7 +210,7 @@
       "sourceUrl": "https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/"
     },
     {
-      "id": "bcat-4914138",
+      "id": "bcat-4016988",
       "title": "The December Daily: Test Yourself With Our Geolocation Challenge",
       "category": "Aviation & OSINT",
       "region": "Europe / OSINT",
@@ -226,7 +226,7 @@
       "sourceUrl": "https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/"
     },
     {
-      "id": "bcat-7565959",
+      "id": "bcat-7431442",
       "title": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say",
       "category": "Aviation & OSINT",
       "region": "Australia",
@@ -242,7 +242,7 @@
       "sourceUrl": "https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/"
     },
     {
-      "id": "cisa-9906667",
+      "id": "cisa-605141",
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
       "category": "Cyber & Privacy",
       "region": "United States",
@@ -258,7 +258,7 @@
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
     },
     {
-      "id": "cisa-3638005",
+      "id": "cisa-8750193",
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
       "category": "Cyber & Privacy",
       "region": "United States",
@@ -274,7 +274,7 @@
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
     },
     {
-      "id": "cisa-1187216",
+      "id": "cisa-9101790",
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
       "category": "Cyber & Privacy",
       "region": "United States",
@@ -290,7 +290,7 @@
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
     },
     {
-      "id": "cisa-5331926",
+      "id": "cisa-6265604",
       "title": "Inductive Automation Ignition",
       "category": "Cyber & Privacy",
       "region": "United States",
@@ -396,19 +396,19 @@
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wj"
     },
     {
-      "id": "usgs-us7000u8rs",
-      "title": "M5.4 Earthquake — 124 km WNW of Ambon, Indonesia",
+      "id": "usgs-us7000u8wr",
+      "title": "M5.3 Earthquake — 43 km NW of Fry, Greece",
       "category": "Natural Hazards",
-      "region": "124 km WNW of Ambon, Indonesia",
+      "region": "43 km NW of Fry, Greece",
       "date": "2026-12-27",
-      "lat": -3.1129,
-      "lon": 127.2231,
-      "summary": "USGS confirmed M5.4 seismic event near 124 km WNW of Ambon, Indonesia at 10.0 km depth.",
-      "body": "Magnitude: M5.4\nLocation: 124 km WNW of Ambon, Indonesia\nDepth: 10.0 km\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
+      "lat": 35.644,
+      "lon": 26.53,
+      "summary": "USGS confirmed M5.3 seismic event near 43 km NW of Fry, Greece at 10.0 km depth.",
+      "body": "Magnitude: M5.3\nLocation: 43 km NW of Fry, Greece\nDepth: 10.0 km\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
       "watchpoints": [
         "Check USGS PAGER impact estimate and aftershock forecast."
       ],
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rs"
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wr"
     }
   ]
 }
