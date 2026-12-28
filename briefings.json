@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T17:16:23Z",
+  "updatedAt": "2026-12-28T17:37:01Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -170,6 +170,23 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
     },
     {
+      "id": "news-458dd9ea9b",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "category": "Geopolitics",
+      "region": "Israel",
+      "date": "2026-12-27",
+      "lat": 31.0461,
+      "lon": 34.8516,
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "body": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.\n\nSource: BBC World (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: BBC World (2026-12-27)",
+        "Theater / Location: Israel (31.0461, 34.8516)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "id": "news-6ab895f5f9",
       "title": "U.S. Military Assets Surge Closer to Cuba Amid Rising Tensions",
       "category": "Aviation & OSINT",
@@ -219,23 +236,6 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"
-    },
-    {
-      "id": "news-bf5f9e4b39",
-      "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
-      "category": "Cyber & Privacy",
-      "region": "Washington, D.C.",
-      "date": "2026-12-24",
-      "lat": 38.9072,
-      "lon": -77.0369,
-      "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested w...",
-      "body": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government.\n\nSource: The Record (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: The Record (2026-12-24)",
-        "Theater / Location: Washington, D.C. (38.9072, -77.0369)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits"
     },
     {
       "id": "news-3b4b4b5971",
