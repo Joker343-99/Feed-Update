@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T21:12:38Z",
+  "updatedAt": "2026-12-28T21:50:45Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -153,6 +153,23 @@
       "sourceUrl": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference"
     },
     {
+      "id": "news-90c2aacd18",
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "category": "Cyber & Privacy",
+      "region": "Global / Cyber",
+      "date": "2026-12-28",
+      "lat": 34.0,
+      "lon": -40.0,
+      "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+      "body": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: BleepingComputer (2026-12-28)",
+        "Theater / Location: Global / Cyber (34.0, -40.0)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+    },
+    {
       "id": "news-c2b0198c65",
       "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
       "category": "Cyber & Privacy",
@@ -185,23 +202,6 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
-    },
-    {
-      "id": "news-75dd2d893b",
-      "title": "Academic publishing giant Springer Nature hit by cyberattack",
-      "category": "Cyber & Privacy",
-      "region": "Global / Cyber",
-      "date": "2026-12-28",
-      "lat": 34.0,
-      "lon": -40.0,
-      "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
-      "body": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: BleepingComputer (2026-12-28)",
-        "Theater / Location: Global / Cyber (34.0, -40.0)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
     },
     {
       "id": "news-db92dcad4d",
@@ -568,38 +568,6 @@
       "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000011"
     },
     {
-      "id": "usgs-us7000u8wj",
-      "title": "M5.8 Earthquake — 216 km SE of Lorengau, Papua New Guinea",
-      "category": "Natural Hazards",
-      "region": "216 km SE of Lorengau, Papua New Guinea",
-      "date": "2026-12-27",
-      "lat": -3.3242,
-      "lon": 148.7332,
-      "summary": "USGS confirmed M5.8 seismic event near 216 km SE of Lorengau, Papua New Guinea at 10.0 km depth.",
-      "body": "Magnitude: M5.8\nLocation: 216 km SE of Lorengau, Papua New Guinea\nDepth: 10.0 km\nCoordinates: -3.3242, 148.7332\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
-      "watchpoints": [
-        "Check USGS PAGER impact estimate and aftershock forecast.",
-        "Monitor tsunami advisories if epicenter is shallow and offshore."
-      ],
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wj"
-    },
-    {
-      "id": "usgs-us7000u8wl",
-      "title": "M5.7 Earthquake — 234 km WSW of Kavieng, Papua New Guinea",
-      "category": "Natural Hazards",
-      "region": "234 km WSW of Kavieng, Papua New Guinea",
-      "date": "2026-12-27",
-      "lat": -3.5039,
-      "lon": 148.8987,
-      "summary": "USGS confirmed M5.7 seismic event near 234 km WSW of Kavieng, Papua New Guinea at 10.0 km depth.",
-      "body": "Magnitude: M5.7\nLocation: 234 km WSW of Kavieng, Papua New Guinea\nDepth: 10.0 km\nCoordinates: -3.5039, 148.8987\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
-      "watchpoints": [
-        "Check USGS PAGER impact estimate and aftershock forecast.",
-        "Monitor tsunami advisories if epicenter is shallow and offshore."
-      ],
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wl"
-    },
-    {
       "id": "usgs-us7000u8z1",
       "title": "M5.6 Earthquake — 295 km E of Levuka, Fiji",
       "category": "Natural Hazards",
@@ -630,6 +598,38 @@
         "Monitor tsunami advisories if epicenter is shallow and offshore."
       ],
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u928"
+    },
+    {
+      "id": "usgs-us7000u8wr",
+      "title": "M5.3 Earthquake — 43 km NW of Fry, Greece",
+      "category": "Natural Hazards",
+      "region": "43 km NW of Fry, Greece",
+      "date": "2026-12-27",
+      "lat": 35.644,
+      "lon": 26.53,
+      "summary": "USGS confirmed M5.3 seismic event near 43 km NW of Fry, Greece at 10.0 km depth.",
+      "body": "Magnitude: M5.3\nLocation: 43 km NW of Fry, Greece\nDepth: 10.0 km\nCoordinates: 35.644, 26.53\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
+      "watchpoints": [
+        "Check USGS PAGER impact estimate and aftershock forecast.",
+        "Monitor tsunami advisories if epicenter is shallow and offshore."
+      ],
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wr"
+    },
+    {
+      "id": "usgs-us7000u91t",
+      "title": "M5.1 Earthquake — 61 km WSW of Ternate, Indonesia",
+      "category": "Natural Hazards",
+      "region": "61 km WSW of Ternate, Indonesia",
+      "date": "2026-12-28",
+      "lat": 0.5208,
+      "lon": 126.9013,
+      "summary": "USGS confirmed M5.1 seismic event near 61 km WSW of Ternate, Indonesia at 64.5 km depth.",
+      "body": "Magnitude: M5.1\nLocation: 61 km WSW of Ternate, Indonesia\nDepth: 64.5 km\nCoordinates: 0.5208, 126.9013\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
+      "watchpoints": [
+        "Check USGS PAGER impact estimate and aftershock forecast.",
+        "Monitor tsunami advisories if epicenter is shallow and offshore."
+      ],
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91t"
     }
   ]
 }
