@@ -23,13 +23,21 @@ OUTPUT_FILE = os.path.join(ROOT, "briefings.json")
 USER_AGENT = "ThomasTraderBriefingsBot/2.0 (+https://thomastrader.com)"
 TIMEOUT = 15
 
-# Free, keyless world & defense RSS feeds
+# Free, keyless world, defense, maritime, aviation & cyber RSS feeds
+# Tuple format: (Source Name, RSS URL, Default Category or None, Max Items Per Run)
 NEWS_FEEDS = [
-    ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml"),
-    ("The Guardian World", "https://www.theguardian.com/world/rss"),
-    ("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml"),
-    ("Defense One", "https://www.defenseone.com/rss/all/"),
-    ("Breaking Defense", "https://breakingdefense.com/feed/"),
+    # Specialist off-the-beaten-path feeds (high signal, balanced per category)
+    ("gCaptain", "https://gcaptain.com/feed/", "Maritime", 3),
+    ("The War Zone", "https://www.twz.com/feed", "Aviation & OSINT", 3),
+    ("The Aviationist", "https://theaviationist.com/feed/", "Aviation & OSINT", 2),
+    ("The Record", "https://therecord.media/feed/", "Cyber & Privacy", 3),
+    ("The Diplomat", "https://thediplomat.com/feed/", "Geopolitics", 2),
+    # Core defense & global wires
+    ("Defense One", "https://www.defenseone.com/rss/all/", None, 2),
+    ("Breaking Defense", "https://breakingdefense.com/feed/", None, 2),
+    ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml", None, 2),
+    ("The Guardian World", "https://www.theguardian.com/world/rss", None, 2),
+    ("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml", None, 2),
 ]
 
 # High-signal keywords for military actions, strikes, maritime/aviation & cyber events
@@ -37,12 +45,14 @@ MILITARY_KEYWORDS = re.compile(
     r"\b("
     r"strike|strikes|airstrike|airstrikes|missile|missiles|drone|drones|"
     r"military|navy|naval|warship|warships|carrier|submarine|destroyer|"
-    r"fighter jet|f-35|bomber|bombing|shelling|artillery|rocket|rockets|"
+    r"fighter jet|f-35|f-15|bomber|bombing|shelling|artillery|rocket|rockets|stealth|"
     r"blockade|troops|soldiers|pentagon|southcom|centcom|eucom|indopacom|nato|"
     r"attack|attacks|attacked|retaliat\w*|escalation|explosion|explosions|"
     r"shipyard|airbase|air base|air defense|airspace|faa|notam|intercept\w*|"
     r"incursion|ceasefire|invasion|offensive|combat|deployment|sanctions|"
+    r"tanker|shipping|vessel|maritime|seized|piracy|fleet|patrol|"
     r"cyberattack|cyber-attack|ransomware|espionage|sabotage|nuclear|warhead|"
+    r"breach|hacked|malware|spyware|zero-day|surveillance|fisa|"
     r"strait of hormuz|red sea|houthi|hezbollah|hamas|wagner|coup"
     r")\b",
     re.IGNORECASE,
@@ -185,15 +195,15 @@ def geocode_text(text: str):
     return None
 
 
-def classify_news(text: str) -> str:
+def classify_news(text: str, default_cat=None) -> str:
     low = text.lower()
-    if re.search(r"\b(cyberattack|cyber-attack|ransomware|hack|breach|spyware|espionage)\b", low):
+    if re.search(r"\b(cyberattack|cyber-attack|ransomware|hack|hacked|breach|malware|spyware|zero-day|surveillance|fisa|espionage)\b", low):
         return "Cyber & Privacy"
-    if re.search(r"\b(airspace|faa|notam|f-35|fighter jet|bomber|airport|flight|aviation)\b", low):
+    if re.search(r"\b(airspace|faa|notam|f-35|f-15|fighter jet|bomber|drone|stealth|airbase|air force|airport|flight|aviation)\b", low):
         return "Aviation & OSINT"
-    if re.search(r"\b(navy|naval|warship|shipyard|tanker|shipping|vessel|strait|red sea|hormuz|blockade|port of|harbor)\b", low):
+    if re.search(r"\b(navy|naval|warship|shipyard|tanker|shipping|vessel|maritime|strait|red sea|hormuz|blockade|port of|harbor|submarine|carrier)\b", low):
         return "Maritime"
-    return "Geopolitics"
+    return default_cat or "Geopolitics"
 
 
 def title_tokens(title: str) -> set:
@@ -215,17 +225,18 @@ def is_similar(t1: str, existing_titles: list) -> bool:
     return False
 
 
-def fetch_breaking_military_news(max_items: int = 12) -> list:
+def fetch_breaking_military_news(max_items: int = 18) -> list:
     """Pulls breaking military, strike, maritime, aviation & geopolitical news from open RSS feeds."""
     items = []
     seen_titles = []
 
-    for source_name, feed_url in NEWS_FEEDS:
+    for source_name, feed_url, default_cat, per_feed_cap in NEWS_FEEDS:
         try:
             xml_text = http_get_text(feed_url)
             root = ET.fromstring(xml_text)
             entries = root.findall(".//item")
             if not entries:
+                # Atom fallback
                 entries = root.findall(".//{http://www.w3.org/2005/Atom}entry")
 
             fetched_here = 0
@@ -264,7 +275,7 @@ def fetch_breaking_military_news(max_items: int = 12) -> list:
                     continue
 
                 region, lat, lon = geo
-                cat = classify_news(combined)
+                cat = classify_news(combined, default_cat)
                 date_str = parse_pub_date(pub)
                 uid = hashlib.sha1((title + link).encode("utf-8")).hexdigest()[:10]
 
@@ -273,213 +284,4 @@ def fetch_breaking_military_news(max_items: int = 12) -> list:
                     "title": title[:115],
                     "category": cat,
                     "region": region,
-                    "date": date_str,
-                    "lat": lat,
-                    "lon": lon,
-                    "summary": (desc[:220] + ("..." if len(desc) > 220 else "")) or title,
-                    "body": f"{desc or title}\n\nSource: {source_name} (Auto-ingested breaking security/OSINT RSS feed).",
-                    "watchpoints": [
-                        f"Source: {source_name} ({date_str})",
-                        f"Theater / Location: {region} ({lat}, {lon})",
-                        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry.",
-                    ],
-                    "sourceUrl": link or feed_url,
-                })
-                seen_titles.append(title)
-                fetched_here += 1
-                if len(items) >= max_items:
-                    break
-            print(f"[ok] {source_name}: matched {fetched_here} military/geopolitical items")
-        except Exception as exc:
-            print(f"[warn] {source_name} skipped: {exc}")
-        if len(items) >= max_items:
-            break
-
-    items.sort(key=lambda x: x.get("date", ""), reverse=True)
-    return items
-
-
-def load_manual_notes() -> list:
-    if not os.path.exists(MANUAL_FILE):
-        return []
-    try:
-        with open(MANUAL_FILE, "r", encoding="utf-8") as f:
-            data = json.load(f)
-            return data if isinstance(data, list) else []
-    except Exception as exc:
-        print(f"[warn] Could not read {MANUAL_FILE}: {exc}")
-        return []
-
-
-def fetch_gdacs(limit: int = 6) -> list:
-    """Pulls global disaster alerts (cyclones, floods, quakes, volcanoes, wildfires) from GDACS RSS."""
-    url = "https://www.gdacs.org/xml/rss.xml"
-    items = []
-    try:
-        xml_text = http_get_text(url)
-        root = ET.fromstring(xml_text)
-        ns = {
-            "geo": "http://www.w3.org/2003/01/geo/wgs84_pos#",
-            "gdacs": "http://www.gdacs.org",
-        }
-        for item in root.findall(".//item"):
-            title = clean_text(item.findtext("title") or "")
-            link = (item.findtext("link") or "https://www.gdacs.org/").strip()
-            desc = clean_text(item.findtext("description") or "")
-            lat_el = item.find("geo:Point/geo:lat", ns)
-            if lat_el is None:
-                lat_el = item.find("geo:lat", ns)
-            lon_el = item.find("geo:Point/geo:long", ns)
-            if lon_el is None:
-                lon_el = item.find("geo:long", ns)
-            if lat_el is None or lon_el is None or not lat_el.text or not lon_el.text:
-                continue
-            lat = round(float(lat_el.text.strip()), 4)
-            lon = round(float(lon_el.text.strip()), 4)
-            alert_level = (item.findtext("gdacs:alertlevel", default="", namespaces=ns) or "").strip()
-            country = (item.findtext("gdacs:country", default="", namespaces=ns) or "Global").strip()
-            event_id = (item.findtext("gdacs:eventid", default="", namespaces=ns) or "").strip()
-            pub_date = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-
-            items.append({
-                "id": f"gdacs-{event_id or abs(hash(title)) % 1000000}",
-                "title": title[:110],
-                "category": "Natural Hazards",
-                "region": country or "Global",
-                "date": pub_date,
-                "lat": lat,
-                "lon": lon,
-                "summary": (desc[:220] + ("..." if len(desc) > 220 else "")) or title,
-                "body": f"{desc}\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
-                "watchpoints": [
-                    f"GDACS Alert Level: {alert_level or 'Monitored'}",
-                    "Cross-check local emergency notices and satellite imagery for evolving impact.",
-                ],
-                "sourceUrl": link,
-            })
-            if len(items) >= limit:
-                break
-        print(f"[ok] GDACS: fetched {len(items)} items")
-    except Exception as exc:
-        print(f"[warn] GDACS fetch skipped: {exc}")
-    return items
-
-
-def fetch_nasa_eonet(limit: int = 4) -> list:
-    """Pulls active natural events (wildfires, storms, volcanoes) from NASA EONET v3."""
-    url = f"https://eonet.gsfc.nasa.gov/api/v3/events/geojson?status=open&limit={limit}"
-    items = []
-    try:
-        data = json.loads(http_get_text(url))
-        for feat in data.get("features", []):
-            props = feat.get("properties", {}) or {}
-            geom = feat.get("geometry", {}) or {}
-            coords = geom.get("coordinates")
-            if not coords or geom.get("type") != "Point":
-                continue
-            lon, lat = round(float(coords[0]), 4), round(float(coords[1]), 4)
-            title = (props.get("title") or "NASA EONET Event").strip()
-            cats = props.get("categories") or []
-            cat_title = cats[0].get("title", "Natural Hazards") if cats else "Natural Hazards"
-            sources = props.get("sources") or []
-            src_url = sources[0].get("url", "https://eonet.gsfc.nasa.gov/") if sources else "https://eonet.gsfc.nasa.gov/"
-            date_str = str(props.get("date") or "")[:10] or datetime.now(timezone.utc).strftime("%Y-%m-%d")
-
-            items.append({
-                "id": f"eonet-{props.get('id', abs(hash(title)) % 1000000)}",
-                "title": title[:110],
-                "category": "Natural Hazards",
-                "region": cat_title,
-                "date": date_str,
-                "lat": lat,
-                "lon": lon,
-                "summary": f"Active {cat_title.lower()} tracked via NASA Earth Observatory Natural Event Tracker (EONET v3).",
-                "body": f"Event: {title}\nClassification: {cat_title}\nCoordinates: {lat}, {lon}\n\nAuto-ingested from NASA EONET v3 open-event telemetry.",
-                "watchpoints": [
-                    f"Hazard Type: {cat_title}",
-                    "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor.",
-                ],
-                "sourceUrl": src_url,
-            })
-        print(f"[ok] NASA EONET: fetched {len(items)} items")
-    except Exception as exc:
-        print(f"[warn] NASA EONET fetch skipped: {exc}")
-    return items
-
-
-def fetch_usgs_quakes(min_mag: float = 5.0, limit: int = 4) -> list:
-    """Pulls significant M5.0+ earthquakes from the past 24 hours via USGS GeoJSON."""
-    url = "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson"
-    items = []
-    try:
-        data = json.loads(http_get_text(url))
-        feats = [
-            f for f in data.get("features", [])
-            if (f.get("properties", {}).get("mag") or 0) >= min_mag
-        ]
-        feats.sort(key=lambda f: f.get("properties", {}).get("mag") or 0, reverse=True)
-        for feat in feats[:limit]:
-            props = feat.get("properties", {}) or {}
-            coords = (feat.get("geometry") or {}).get("coordinates") or []
-            if len(coords) < 2:
-                continue
-            lon, lat = round(float(coords[0]), 4), round(float(coords[1]), 4)
-            depth = round(float(coords[2]), 1) if len(coords) > 2 else 0.0
-            mag = props.get("mag")
-            place = props.get("place") or "Global"
-            ts_ms = props.get("time")
-            date_str = (
-                datetime.fromtimestamp(ts_ms / 1000, tz=timezone.utc).strftime("%Y-%m-%d")
-                if ts_ms else datetime.now(timezone.utc).strftime("%Y-%m-%d")
-            )
-            items.append({
-                "id": f"usgs-{feat.get('id', abs(hash(place)) % 1000000)}",
-                "title": f"M{mag:.1f} Earthquake — {place}",
-                "category": "Natural Hazards",
-                "region": place,
-                "date": date_str,
-                "lat": lat,
-                "lon": lon,
-                "summary": f"USGS confirmed M{mag:.1f} seismic event near {place} at {depth} km depth.",
-                "body": f"Magnitude: M{mag:.1f}\nLocation: {place}\nDepth: {depth} km\nCoordinates: {lat}, {lon}\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
-                "watchpoints": [
-                    "Check USGS PAGER impact estimate and aftershock forecast.",
-                    "Monitor tsunami advisories if epicenter is shallow and offshore.",
-                ],
-                "sourceUrl": props.get("url") or "https://earthquake.usgs.gov/earthquakes/map/",
-            })
-        print(f"[ok] USGS M{min_mag}+: fetched {len(items)} items")
-    except Exception as exc:
-        print(f"[warn] USGS fetch skipped: {exc}")
-    return items
-
-
-def main():
-    manual = load_manual_notes()
-    auto_items = []
-    auto_items.extend(fetch_breaking_military_news(max_items=12))
-    auto_items.extend(fetch_gdacs(limit=6))
-    auto_items.extend(fetch_nasa_eonet(limit=4))
-    auto_items.extend(fetch_usgs_quakes(min_mag=5.0, limit=4))
-
-    seen = set()
-    merged = []
-    for item in manual + auto_items:
-        item_id = item.get("id")
-        if item_id and item_id in seen:
-            continue
-        if item_id:
-            seen.add(item_id)
-        merged.append(item)
-
-    payload = {
-        "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "briefings": merged,
-    }
-    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        json.dump(payload, f, indent=2, ensure_ascii=False)
-    print(f"[done] Wrote {len(merged)} briefings ({len(manual)} manual + {len(merged) - len(manual)} auto) to {OUTPUT_FILE}")
-
-
-if __name__ == "__main__":
-    main()
+                    "date
