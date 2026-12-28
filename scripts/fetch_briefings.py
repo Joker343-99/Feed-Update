@@ -31,6 +31,8 @@ NEWS_FEEDS = [
     ("The War Zone", "https://www.twz.com/feed", "Aviation & OSINT", 3),
     ("The Aviationist", "https://theaviationist.com/feed/", "Aviation & OSINT", 2),
     ("The Record", "https://therecord.media/feed/", "Cyber & Privacy", 3),
+    ("BleepingComputer", "https://www.bleepingcomputer.com/feed/", "Cyber & Privacy", 3),
+    ("Krebs on Security", "https://krebsonsecurity.com/feed/", "Cyber & Privacy", 2),
     ("The Diplomat", "https://thediplomat.com/feed/", "Geopolitics", 2),
     # Core defense & global wires
     ("Defense One", "https://www.defenseone.com/rss/all/", None, 2),
@@ -85,6 +87,22 @@ GEO_LOOKUP = [
     ("washington", "Washington, D.C.", 38.9072, -77.0369),
     ("mar-a-lago", "Palm Beach, FL", 26.6771, -80.0369),
     ("florida", "Florida, USA", 25.7617, -80.1918),
+    ("cisa", "Washington, D.C.", 38.9072, -77.0369),
+    ("fbi", "Washington, D.C.", 38.9072, -77.0369),
+    ("senate", "Washington, D.C.", 38.8899, -77.0091),
+    ("congress", "Washington, D.C.", 38.8899, -77.0091),
+    ("united states", "United States", 39.8283, -98.5795),
+    ("u.s.", "United States", 39.8283, -98.5795),
+    ("canada", "Ottawa, Canada", 45.4215, -75.6972),
+    ("canadian", "Ottawa, Canada", 45.4215, -75.6972),
+    ("britain", "London, UK", 51.5074, -0.1278),
+    ("british", "London, UK", 51.5074, -0.1278),
+    ("uk", "London, UK", 51.5074, -0.1278),
+    ("france", "Paris, France", 48.8566, 2.3522),
+    ("germany", "Berlin, Germany", 52.5200, 13.4050),
+    ("italy", "Rome, Italy", 41.9028, 12.4964),
+    ("european union", "Brussels, EU", 50.8503, 4.3517),
+    ("australia", "Canberra, Australia", -35.2809, 149.1300),
     # Europe & Russia/Ukraine
     ("kyiv", "Kyiv, Ukraine", 50.4501, 30.5234),
     ("kharkiv", "Kharkiv, Ukraine", 49.9935, 36.2304),
@@ -225,7 +243,7 @@ def is_similar(t1: str, existing_titles: list) -> bool:
     return False
 
 
-def fetch_breaking_military_news(max_items: int = 18) -> list:
+def fetch_breaking_military_news(max_items: int = 22) -> list:
     """Pulls breaking military, strike, maritime, aviation & geopolitical news from open RSS feeds."""
     items = []
     seen_titles = []
@@ -268,14 +286,17 @@ def fetch_breaking_military_news(max_items: int = 18) -> list:
                 if not MILITARY_KEYWORDS.search(combined):
                     continue
 
+                cat = classify_news(combined, default_cat)
                 geo = geocode_text(combined)
                 if not geo:
-                    continue
+                    if cat == "Cyber & Privacy":
+                        geo = ("Global / Cyber", 34.0, -40.0)
+                    else:
+                        continue
                 if is_similar(title, seen_titles):
                     continue
 
                 region, lat, lon = geo
-                cat = classify_news(combined, default_cat)
                 date_str = parse_pub_date(pub)
                 uid = hashlib.sha1((title + link).encode("utf-8")).hexdigest()[:10]
 
@@ -470,7 +491,7 @@ def main():
     manual = load_manual_notes()
     auto_items = []
     # Breaking military & geopolitical news first so strikes/conflicts appear at the top
-    auto_items.extend(fetch_breaking_military_news(max_items=18))
+    auto_items.extend(fetch_breaking_military_news(max_items=22))
     auto_items.extend(fetch_gdacs(limit=6))
     auto_items.extend(fetch_nasa_eonet(limit=4))
     auto_items.extend(fetch_usgs_quakes(min_mag=5.0, limit=4))
