@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T07:10:15Z",
+  "updatedAt": "2026-12-28T12:48:57Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -34,13 +34,29 @@
       "sourceUrl": "https://www.worldmonitor.app/"
     },
     {
-      "id": "bbc-6749372",
+      "id": "bbc-318239",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "category": "Geopolitics",
+      "region": "Global",
+      "date": "2026-12-28",
+      "lat": 50.61,
+      "lon": -1.03,
+      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "body": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.\n\nAuto-ingested from BBC World News.",
+      "watchpoints": [
+        "Source: BBC World News",
+        "Open the primary source link below for full reporting and verification."
+      ],
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "bbc-778596",
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "category": "Geopolitics",
       "region": "China",
       "date": "2026-12-28",
-      "lat": 39.45,
-      "lon": 115.95,
+      "lat": 39.9,
+      "lon": 116.4,
       "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
       "body": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.\n\nAuto-ingested from BBC World News.",
       "watchpoints": [
@@ -50,13 +66,13 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "bbc-9263249",
+      "id": "bbc-239656",
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
       "category": "Geopolitics",
       "region": "Singapore",
       "date": "2026-12-28",
-      "lat": 1.35,
-      "lon": 103.82,
+      "lat": 1.8,
+      "lon": 104.27,
       "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
       "body": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.\n\nAuto-ingested from BBC World News.",
       "watchpoints": [
@@ -66,13 +82,13 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "bbc-6836960",
+      "id": "bbc-398815",
       "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
       "category": "Geopolitics",
       "region": "Ukraine",
       "date": "2026-12-27",
-      "lat": 50.9,
-      "lon": 30.97,
+      "lat": 50.0,
+      "lon": 30.07,
       "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
       "body": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.\n\nAuto-ingested from BBC World News.",
       "watchpoints": [
@@ -82,13 +98,13 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "bbc-8176147",
+      "id": "bbc-5060205",
       "title": "Serbia's student-led movement declares victory in presidential election",
       "category": "Geopolitics",
       "region": "Global",
       "date": "2026-12-28",
-      "lat": 52.41,
-      "lon": 0.77,
+      "lat": 50.61,
+      "lon": -1.03,
       "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
       "body": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.\n\nAuto-ingested from BBC World News.",
       "watchpoints": [
@@ -98,29 +114,45 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "bbc-9854230",
-      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-      "category": "Geopolitics",
-      "region": "Global",
+      "id": "gcap-2743312",
+      "title": "Russian LNG Tankers Race to Beat EU Ban as Yamal Fleet Faces Insurance Disruption",
+      "category": "Maritime",
+      "region": "Russia",
       "date": "2026-12-28",
-      "lat": 50.61,
-      "lon": -1.03,
-      "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
-      "body": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.\n\nAuto-ingested from BBC World News.",
+      "lat": 55.3,
+      "lon": 37.17,
+      "summary": "Russian LNG carriers are racing to deliver the final cargoes from the Arctic Yamal LNG project to European terminals before a European Union import ban takes effect January 1. Uncertainty over insurance coverage is alrea...",
+      "body": "Russian LNG carriers are racing to deliver the final cargoes from the Arctic Yamal LNG project to European terminals before a European Union import ban takes effect January 1. Uncertainty over insurance coverage is already disrupting the project's specialized ice-class shipping fleet.\n\nAuto-ingested from gCaptain Maritime.",
       "watchpoints": [
-        "Source: BBC World News",
+        "Source: gCaptain Maritime",
         "Open the primary source link below for full reporting and verification."
       ],
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
+      "sourceUrl": "https://gcaptain.com/russian-lng-tankers-race-to-beat-eu-ban-as-yamal-fleet-faces-insurance-disruption/"
     },
     {
-      "id": "gcap-7007756",
+      "id": "gcap-2831031",
+      "title": "US Launches ‘Precision Strike’ On Cuba in Dramatic Escalation",
+      "category": "Maritime",
+      "region": "United States",
+      "date": "2026-12-28",
+      "lat": 38.91,
+      "lon": -77.04,
+      "summary": "The US launched airstrikes on a Cuban naval shipyard that officials said was producing attack drones, a major escalation in the Trump administration’s push to weaken — and potentially topple — the country’s Communist reg...",
+      "body": "The US launched airstrikes on a Cuban naval shipyard that officials said was producing attack drones, a major escalation in the Trump administration’s push to weaken — and potentially topple — the country’s Communist regime.\n\nAuto-ingested from gCaptain Maritime.",
+      "watchpoints": [
+        "Source: gCaptain Maritime",
+        "Open the primary source link below for full reporting and verification."
+      ],
+      "sourceUrl": "https://gcaptain.com/us-launches-precision-strike-on-cuba-in-dramatic-escalation/"
+    },
+    {
+      "id": "gcap-1786232",
       "title": "Australia Sees Nuclear Sub Spending Surging Over $46 Billion",
       "category": "Maritime",
       "region": "Australia",
       "date": "2026-12-28",
-      "lat": -34.32,
-      "lon": 150.76,
+      "lat": -33.42,
+      "lon": 151.66,
       "summary": "By James Mayger Dec 27, 2026 (Bloomberg) –Australia expects its cost for developing a nuclear-powered sub fleet to increase dramatically, with Canberra now planning to spend at least A$71 billion ($46...",
       "body": "By James Mayger Dec 27, 2026 (Bloomberg) –Australia expects its cost for developing a nuclear-powered sub fleet to increase dramatically, with Canberra now planning to spend at least A$71 billion ($46...\n\nAuto-ingested from gCaptain Maritime.",
       "watchpoints": [
@@ -130,13 +162,13 @@
       "sourceUrl": "https://gcaptain.com/australia-sees-nuclear-sub-spending-surging-over-46-billion/"
     },
     {
-      "id": "gcap-1082450",
+      "id": "gcap-7553409",
       "title": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
       "category": "Maritime",
       "region": "Red Sea / Bab el-Mandeb",
       "date": "2026-12-27",
-      "lat": 13.0,
-      "lon": 43.2,
+      "lat": 12.55,
+      "lon": 42.75,
       "summary": "The Saudi-led military coalition in Yemen has targeted four vessels accused of smuggling supplies to the Iran-backed Houthis through the Red Sea port of Ras Isa. Coalition spokesperson Major General...",
       "body": "The Saudi-led military coalition in Yemen has targeted four vessels accused of smuggling supplies to the Iran-backed Houthis through the Red Sea port of Ras Isa. Coalition spokesperson Major General...\n\nAuto-ingested from gCaptain Maritime.",
       "watchpoints": [
@@ -146,39 +178,7 @@
       "sourceUrl": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/"
     },
     {
-      "id": "gcap-9473187",
-      "title": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
-      "category": "Maritime",
-      "region": "Global Maritime",
-      "date": "2026-12-27",
-      "lat": 26.9,
-      "lon": 56.8,
-      "summary": "Attacks on commercial shipping continued unabated over the Christmas holiday, leaving two seafarers dead and three injured aboard a tanker off Oman as fresh strikes across the Persian Gulf and...",
-      "body": "Attacks on commercial shipping continued unabated over the Christmas holiday, leaving two seafarers dead and three injured aboard a tanker off Oman as fresh strikes across the Persian Gulf and...\n\nAuto-ingested from gCaptain Maritime.",
-      "watchpoints": [
-        "Source: gCaptain Maritime",
-        "Open the primary source link below for full reporting and verification."
-      ],
-      "sourceUrl": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/"
-    },
-    {
-      "id": "gcap-5888047",
-      "title": "Russia Struggles To Restore Heating And Water In Key Arctic Port",
-      "category": "Maritime",
-      "region": "Russia",
-      "date": "2026-12-27",
-      "lat": 55.3,
-      "lon": 37.17,
-      "summary": "By Bloomberg News Dec 27, 2026 (Bloomberg) –Russia is struggling to fully restore heating and water supplies to the Arctic port city of Dudinka nearly a week after a major power...",
-      "body": "By Bloomberg News Dec 27, 2026 (Bloomberg) –Russia is struggling to fully restore heating and water supplies to the Arctic port city of Dudinka nearly a week after a major power...\n\nAuto-ingested from gCaptain Maritime.",
-      "watchpoints": [
-        "Source: gCaptain Maritime",
-        "Open the primary source link below for full reporting and verification."
-      ],
-      "sourceUrl": "https://gcaptain.com/russia-struggles-to-restore-heating-and-water-in-key-arctic-port/"
-    },
-    {
-      "id": "bcat-5621216",
+      "id": "bcat-6754886",
       "title": "Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief",
       "category": "Aviation & OSINT",
       "region": "Ukraine",
@@ -194,7 +194,7 @@
       "sourceUrl": "https://www.bellingcat.com/news/2026/12/16/ukrainian-intelligence-operatives-pictured-on-drc-frontline-in-photo-shared-by-former-spy-chief/"
     },
     {
-      "id": "bcat-7963718",
+      "id": "bcat-5764138",
       "title": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
       "category": "Aviation & OSINT",
       "region": "United States",
@@ -210,7 +210,7 @@
       "sourceUrl": "https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/"
     },
     {
-      "id": "bcat-4016988",
+      "id": "bcat-1679993",
       "title": "The December Daily: Test Yourself With Our Geolocation Challenge",
       "category": "Aviation & OSINT",
       "region": "Europe / OSINT",
@@ -226,7 +226,7 @@
       "sourceUrl": "https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/"
     },
     {
-      "id": "bcat-7431442",
+      "id": "bcat-5981975",
       "title": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say",
       "category": "Aviation & OSINT",
       "region": "Australia",
@@ -242,7 +242,7 @@
       "sourceUrl": "https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/"
     },
     {
-      "id": "cisa-605141",
+      "id": "cisa-2927068",
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
       "category": "Cyber & Privacy",
       "region": "United States",
@@ -258,7 +258,7 @@
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
     },
     {
-      "id": "cisa-8750193",
+      "id": "cisa-6666891",
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
       "category": "Cyber & Privacy",
       "region": "United States",
@@ -274,7 +274,7 @@
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
     },
     {
-      "id": "cisa-9101790",
+      "id": "cisa-5961687",
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
       "category": "Cyber & Privacy",
       "region": "United States",
@@ -290,7 +290,7 @@
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
     },
     {
-      "id": "cisa-6265604",
+      "id": "cisa-4129385",
       "title": "Inductive Automation Ignition",
       "category": "Cyber & Privacy",
       "region": "United States",
@@ -396,19 +396,19 @@
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wj"
     },
     {
-      "id": "usgs-us7000u8wr",
-      "title": "M5.3 Earthquake — 43 km NW of Fry, Greece",
+      "id": "usgs-us7000u8z1",
+      "title": "M5.6 Earthquake — 295 km E of Levuka, Fiji",
       "category": "Natural Hazards",
-      "region": "43 km NW of Fry, Greece",
-      "date": "2026-12-27",
-      "lat": 35.644,
-      "lon": 26.53,
-      "summary": "USGS confirmed M5.3 seismic event near 43 km NW of Fry, Greece at 10.0 km depth.",
-      "body": "Magnitude: M5.3\nLocation: 43 km NW of Fry, Greece\nDepth: 10.0 km\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
+      "region": "295 km E of Levuka, Fiji",
+      "date": "2026-12-28",
+      "lat": -17.9939,
+      "lon": -177.8961,
+      "summary": "USGS confirmed M5.6 seismic event near 295 km E of Levuka, Fiji at 618.7 km depth.",
+      "body": "Magnitude: M5.6\nLocation: 295 km E of Levuka, Fiji\nDepth: 618.7 km\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
       "watchpoints": [
         "Check USGS PAGER impact estimate and aftershock forecast."
       ],
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wr"
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z1"
     }
   ]
 }
