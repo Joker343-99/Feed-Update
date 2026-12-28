@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T22:29:28Z",
+  "updatedAt": "2026-12-28T00:45:54Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -34,7 +34,7 @@
       "sourceUrl": "https://www.worldmonitor.app/"
     },
     {
-      "id": "bbc-2120004",
+      "id": "bbc-8454840",
       "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "category": "Geopolitics",
       "region": "Israel / Levant",
@@ -50,7 +50,7 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "bbc-9219167",
+      "id": "bbc-8424379",
       "title": "Serbia's student-led movement declares victory in presidential election",
       "category": "Geopolitics",
       "region": "Global",
@@ -66,7 +66,7 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "bbc-7783229",
+      "id": "bbc-4321147",
       "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
       "category": "Geopolitics",
       "region": "United States",
@@ -82,7 +82,7 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "bbc-2127285",
+      "id": "bbc-4822811",
       "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
       "category": "Geopolitics",
       "region": "Global",
@@ -98,7 +98,7 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "bbc-7694542",
+      "id": "bbc-3930360",
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
       "category": "Geopolitics",
       "region": "Global",
@@ -114,7 +114,7 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "gcap-4590741",
+      "id": "gcap-7871212",
       "title": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
       "category": "Maritime",
       "region": "Red Sea / Bab el-Mandeb",
@@ -130,7 +130,7 @@
       "sourceUrl": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/"
     },
     {
-      "id": "gcap-6182129",
+      "id": "gcap-9312322",
       "title": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
       "category": "Maritime",
       "region": "Global Maritime",
@@ -146,7 +146,7 @@
       "sourceUrl": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/"
     },
     {
-      "id": "gcap-6945439",
+      "id": "gcap-6346781",
       "title": "Russia Struggles To Restore Heating And Water In Key Arctic Port",
       "category": "Maritime",
       "region": "Russia",
@@ -162,7 +162,7 @@
       "sourceUrl": "https://gcaptain.com/russia-struggles-to-restore-heating-and-water-in-key-arctic-port/"
     },
     {
-      "id": "gcap-5886653",
+      "id": "gcap-5788771",
       "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
       "category": "Maritime",
       "region": "United States",
@@ -178,7 +178,7 @@
       "sourceUrl": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/"
     },
     {
-      "id": "bcat-9600029",
+      "id": "bcat-811006",
       "title": "Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief",
       "category": "Aviation & OSINT",
       "region": "Ukraine",
@@ -194,7 +194,7 @@
       "sourceUrl": "https://www.bellingcat.com/news/2026/12/16/ukrainian-intelligence-operatives-pictured-on-drc-frontline-in-photo-shared-by-former-spy-chief/"
     },
     {
-      "id": "bcat-8622880",
+      "id": "bcat-5063088",
       "title": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
       "category": "Aviation & OSINT",
       "region": "United States",
@@ -210,7 +210,7 @@
       "sourceUrl": "https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/"
     },
     {
-      "id": "bcat-8823872",
+      "id": "bcat-4914138",
       "title": "The December Daily: Test Yourself With Our Geolocation Challenge",
       "category": "Aviation & OSINT",
       "region": "Europe / OSINT",
@@ -226,7 +226,7 @@
       "sourceUrl": "https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/"
     },
     {
-      "id": "bcat-2644299",
+      "id": "bcat-7565959",
       "title": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say",
       "category": "Aviation & OSINT",
       "region": "Australia",
@@ -242,7 +242,7 @@
       "sourceUrl": "https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/"
     },
     {
-      "id": "cisa-587860",
+      "id": "cisa-9906667",
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
       "category": "Cyber & Privacy",
       "region": "United States",
@@ -258,7 +258,7 @@
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
     },
     {
-      "id": "cisa-1166826",
+      "id": "cisa-3638005",
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
       "category": "Cyber & Privacy",
       "region": "United States",
@@ -274,7 +274,7 @@
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
     },
     {
-      "id": "cisa-5949902",
+      "id": "cisa-1187216",
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
       "category": "Cyber & Privacy",
       "region": "United States",
@@ -290,7 +290,7 @@
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
     },
     {
-      "id": "cisa-8208967",
+      "id": "cisa-5331926",
       "title": "Inductive Automation Ignition",
       "category": "Cyber & Privacy",
       "region": "United States",
@@ -367,14 +367,14 @@
     },
     {
       "id": "usgs-us7000u8wl",
-      "title": "M5.8 Earthquake — 225 km WSW of Kavieng, Papua New Guinea",
+      "title": "M5.8 Earthquake — 234 km WSW of Kavieng, Papua New Guinea",
       "category": "Natural Hazards",
-      "region": "225 km WSW of Kavieng, Papua New Guinea",
+      "region": "234 km WSW of Kavieng, Papua New Guinea",
       "date": "2026-12-27",
-      "lat": -3.5029,
-      "lon": 148.9893,
-      "summary": "USGS confirmed M5.8 seismic event near 225 km WSW of Kavieng, Papua New Guinea at 10.0 km depth.",
-      "body": "Magnitude: M5.8\nLocation: 225 km WSW of Kavieng, Papua New Guinea\nDepth: 10.0 km\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
+      "lat": -3.5039,
+      "lon": 148.8987,
+      "summary": "USGS confirmed M5.8 seismic event near 234 km WSW of Kavieng, Papua New Guinea at 10.0 km depth.",
+      "body": "Magnitude: M5.8\nLocation: 234 km WSW of Kavieng, Papua New Guinea\nDepth: 10.0 km\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
       "watchpoints": [
         "Check USGS PAGER impact estimate and aftershock forecast."
       ],
@@ -382,14 +382,14 @@
     },
     {
       "id": "usgs-us7000u8wj",
-      "title": "M5.8 Earthquake — 217 km SE of Lorengau, Papua New Guinea",
+      "title": "M5.8 Earthquake — 211 km SE of Lorengau, Papua New Guinea",
       "category": "Natural Hazards",
-      "region": "217 km SE of Lorengau, Papua New Guinea",
+      "region": "211 km SE of Lorengau, Papua New Guinea",
       "date": "2026-12-27",
-      "lat": -3.4136,
-      "lon": 148.6694,
-      "summary": "USGS confirmed M5.8 seismic event near 217 km SE of Lorengau, Papua New Guinea at 10.0 km depth.",
-      "body": "Magnitude: M5.8\nLocation: 217 km SE of Lorengau, Papua New Guinea\nDepth: 10.0 km\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
+      "lat": -3.3174,
+      "lon": 148.6842,
+      "summary": "USGS confirmed M5.8 seismic event near 211 km SE of Lorengau, Papua New Guinea at 10.0 km depth.",
+      "body": "Magnitude: M5.8\nLocation: 211 km SE of Lorengau, Papua New Guinea\nDepth: 10.0 km\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
       "watchpoints": [
         "Check USGS PAGER impact estimate and aftershock forecast."
       ],
