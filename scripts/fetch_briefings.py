@@ -112,4 +112,374 @@ GEO_LOOKUP = [
     ("iran", "Iran", 32.4279, 53.6880),
     ("iranian", "Iran", 32.4279, 53.6880),
     ("baghdad", "Baghdad, Iraq", 33.3152, 44.3661),
-    ("
+    ("iraq", "Iraq", 33.2232, 43.6793),
+    ("red sea", "Red Sea", 20.0000, 38.5000),
+    ("bab el-mandeb", "Bab el-Mandeb Strait", 12.5833, 43.3333),
+    ("sanaa", "Sanaa, Yemen", 15.3694, 44.1910),
+    ("houthi", "Red Sea / Yemen", 15.5527, 43.5000),
+    ("yemen", "Yemen", 15.5527, 48.5164),
+    ("suez canal", "Suez Canal, Egypt", 30.5852, 32.2654),
+    ("saudi", "Riyadh, Saudi Arabia", 24.7136, 46.6753),
+    ("turkey", "Ankara, Turkey", 39.9334, 32.8597),
+    # Indo-Pacific
+    ("taiwan strait", "Taiwan Strait", 24.5000, 119.5000),
+    ("taipei", "Taipei, Taiwan", 25.0330, 121.5654),
+    ("taiwan", "Taiwan", 23.6978, 120.9605),
+    ("south china sea", "South China Sea", 12.0000, 114.0000),
+    ("strait of malacca", "Strait of Malacca", 2.5000, 101.2000),
+    ("beijing", "Beijing, China", 39.9042, 116.4074),
+    ("china", "China", 35.8617, 104.1954),
+    ("chinese", "China", 35.8617, 104.1954),
+    ("pyongyang", "Pyongyang, North Korea", 39.0392, 125.7625),
+    ("north korea", "North Korea", 40.3399, 127.5101),
+    ("seoul", "Seoul, South Korea", 37.5665, 126.9780),
+    ("south korea", "South Korea", 35.9078, 127.7669),
+    ("japan", "Tokyo, Japan", 35.6762, 139.6503),
+    ("okinawa", "Okinawa, Japan", 26.2124, 127.6809),
+    ("philippines", "Manila, Philippines", 14.5995, 120.9842),
+    ("india", "New Delhi, India", 28.6139, 77.2090),
+    ("pakistan", "Islamabad, Pakistan", 33.6844, 73.0479),
+    ("myanmar", "Myanmar", 21.9162, 95.9560),
+    ("afghanistan", "Kabul, Afghanistan", 34.5553, 69.2075),
+    # Africa
+    ("khartoum", "Khartoum, Sudan", 15.5007, 32.5599),
+    ("sudan", "Sudan", 12.8628, 30.2176),
+    ("somalia", "Mogadishu, Somalia", 2.0469, 45.3182),
+    ("ethiopia", "Addis Ababa, Ethiopia", 9.0300, 38.7400),
+    ("libya", "Tripoli, Libya", 32.8872, 13.1913),
+    ("niger", "Niamey, Niger", 13.5116, 2.1254),
+    ("mali", "Bamako, Mali", 12.6392, -8.0029),
+    ("congo", "Kinshasa, DRC", -4.4419, 15.2663),
+    ("nigeria", "Abuja, Nigeria", 9.0765, 7.3986),
+]
+
+
+def http_get_text(url: str) -> str:
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+        return resp.read().decode("utf-8", errors="replace")
+
+
+def clean_text(raw: str) -> str:
+    txt = re.sub(r"<[^>]+>", " ", raw or "")
+    txt = html.unescape(txt)
+    return re.sub(r"\s+", " ", txt).strip()
+
+
+def parse_pub_date(raw_date: str) -> str:
+    if not raw_date:
+        return datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    try:
+        dt = email.utils.parsedate_to_datetime(raw_date)
+        return dt.astimezone(timezone.utc).strftime("%Y-%m-%d")
+    except Exception:
+        m = re.search(r"(\d{4}-\d{2}-\d{2})", raw_date)
+        return m.group(1) if m else datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+
+def geocode_text(text: str):
+    low = text.lower()
+    for needle, label, lat, lon in GEO_LOOKUP:
+        if re.search(r"\b" + re.escape(needle) + r"\b", low):
+            return label, lat, lon
+    return None
+
+
+def classify_news(text: str) -> str:
+    low = text.lower()
+    if re.search(r"\b(cyberattack|cyber-attack|ransomware|hack|breach|spyware|espionage)\b", low):
+        return "Cyber & Privacy"
+    if re.search(r"\b(airspace|faa|notam|f-35|fighter jet|bomber|airport|flight|aviation)\b", low):
+        return "Aviation & OSINT"
+    if re.search(r"\b(navy|naval|warship|shipyard|tanker|shipping|vessel|strait|red sea|hormuz|blockade|port of|harbor)\b", low):
+        return "Maritime"
+    return "Geopolitics"
+
+
+def title_tokens(title: str) -> set:
+    stop = {"the", "and", "for", "with", "from", "that", "this", "says", "said", "over", "after", "into", "about", "what", "know"}
+    return {w for w in re.findall(r"[a-z0-9]{3,}", title.lower()) if w not in stop}
+
+
+def is_similar(t1: str, existing_titles: list) -> bool:
+    s1 = title_tokens(t1)
+    if not s1:
+        return False
+    for t2 in existing_titles:
+        s2 = title_tokens(t2)
+        if not s2:
+            continue
+        overlap = len(s1 & s2) / max(1, min(len(s1), len(s2)))
+        if overlap >= 0.55:
+            return True
+    return False
+
+
+def fetch_breaking_military_news(max_items: int = 12) -> list:
+    """Pulls breaking military, strike, maritime, aviation & geopolitical news from open RSS feeds."""
+    items = []
+    seen_titles = []
+
+    for source_name, feed_url in NEWS_FEEDS:
+        try:
+            xml_text = http_get_text(feed_url)
+            root = ET.fromstring(xml_text)
+            entries = root.findall(".//item")
+            if not entries:
+                entries = root.findall(".//{http://www.w3.org/2005/Atom}entry")
+
+            fetched_here = 0
+            for entry in entries[:30]:
+                title = clean_text(
+                    entry.findtext("title")
+                    or entry.findtext("{http://www.w3.org/2005/Atom}title")
+                    or ""
+                )
+                desc = clean_text(
+                    entry.findtext("description")
+                    or entry.findtext("{http://www.w3.org/2005/Atom}summary")
+                    or ""
+                )
+                link = (entry.findtext("link") or "").strip()
+                if not link:
+                    link_el = entry.find("{http://www.w3.org/2005/Atom}link")
+                    if link_el is not None:
+                        link = (link_el.attrib.get("href") or "").strip()
+                pub = (
+                    entry.findtext("pubDate")
+                    or entry.findtext("{http://www.w3.org/2005/Atom}updated")
+                    or ""
+                )
+
+                combined = f"{title} {desc}"
+                if not title or NOISE_KEYWORDS.search(combined):
+                    continue
+                if not MILITARY_KEYWORDS.search(combined):
+                    continue
+
+                geo = geocode_text(combined)
+                if not geo:
+                    continue
+                if is_similar(title, seen_titles):
+                    continue
+
+                region, lat, lon = geo
+                cat = classify_news(combined)
+                date_str = parse_pub_date(pub)
+                uid = hashlib.sha1((title + link).encode("utf-8")).hexdigest()[:10]
+
+                items.append({
+                    "id": f"news-{uid}",
+                    "title": title[:115],
+                    "category": cat,
+                    "region": region,
+                    "date": date_str,
+                    "lat": lat,
+                    "lon": lon,
+                    "summary": (desc[:220] + ("..." if len(desc) > 220 else "")) or title,
+                    "body": f"{desc or title}\n\nSource: {source_name} (Auto-ingested breaking security/OSINT RSS feed).",
+                    "watchpoints": [
+                        f"Source: {source_name} ({date_str})",
+                        f"Theater / Location: {region} ({lat}, {lon})",
+                        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry.",
+                    ],
+                    "sourceUrl": link or feed_url,
+                })
+                seen_titles.append(title)
+                fetched_here += 1
+                if len(items) >= max_items:
+                    break
+            print(f"[ok] {source_name}: matched {fetched_here} military/geopolitical items")
+        except Exception as exc:
+            print(f"[warn] {source_name} skipped: {exc}")
+        if len(items) >= max_items:
+            break
+
+    items.sort(key=lambda x: x.get("date", ""), reverse=True)
+    return items
+
+
+def load_manual_notes() -> list:
+    if not os.path.exists(MANUAL_FILE):
+        return []
+    try:
+        with open(MANUAL_FILE, "r", encoding="utf-8") as f:
+            data = json.load(f)
+            return data if isinstance(data, list) else []
+    except Exception as exc:
+        print(f"[warn] Could not read {MANUAL_FILE}: {exc}")
+        return []
+
+
+def fetch_gdacs(limit: int = 6) -> list:
+    """Pulls global disaster alerts (cyclones, floods, quakes, volcanoes, wildfires) from GDACS RSS."""
+    url = "https://www.gdacs.org/xml/rss.xml"
+    items = []
+    try:
+        xml_text = http_get_text(url)
+        root = ET.fromstring(xml_text)
+        ns = {
+            "geo": "http://www.w3.org/2003/01/geo/wgs84_pos#",
+            "gdacs": "http://www.gdacs.org",
+        }
+        for item in root.findall(".//item"):
+            title = clean_text(item.findtext("title") or "")
+            link = (item.findtext("link") or "https://www.gdacs.org/").strip()
+            desc = clean_text(item.findtext("description") or "")
+            lat_el = item.find("geo:Point/geo:lat", ns)
+            if lat_el is None:
+                lat_el = item.find("geo:lat", ns)
+            lon_el = item.find("geo:Point/geo:long", ns)
+            if lon_el is None:
+                lon_el = item.find("geo:long", ns)
+            if lat_el is None or lon_el is None or not lat_el.text or not lon_el.text:
+                continue
+            lat = round(float(lat_el.text.strip()), 4)
+            lon = round(float(lon_el.text.strip()), 4)
+            alert_level = (item.findtext("gdacs:alertlevel", default="", namespaces=ns) or "").strip()
+            country = (item.findtext("gdacs:country", default="", namespaces=ns) or "Global").strip()
+            event_id = (item.findtext("gdacs:eventid", default="", namespaces=ns) or "").strip()
+            pub_date = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+            items.append({
+                "id": f"gdacs-{event_id or abs(hash(title)) % 1000000}",
+                "title": title[:110],
+                "category": "Natural Hazards",
+                "region": country or "Global",
+                "date": pub_date,
+                "lat": lat,
+                "lon": lon,
+                "summary": (desc[:220] + ("..." if len(desc) > 220 else "")) or title,
+                "body": f"{desc}\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+                "watchpoints": [
+                    f"GDACS Alert Level: {alert_level or 'Monitored'}",
+                    "Cross-check local emergency notices and satellite imagery for evolving impact.",
+                ],
+                "sourceUrl": link,
+            })
+            if len(items) >= limit:
+                break
+        print(f"[ok] GDACS: fetched {len(items)} items")
+    except Exception as exc:
+        print(f"[warn] GDACS fetch skipped: {exc}")
+    return items
+
+
+def fetch_nasa_eonet(limit: int = 4) -> list:
+    """Pulls active natural events (wildfires, storms, volcanoes) from NASA EONET v3."""
+    url = f"https://eonet.gsfc.nasa.gov/api/v3/events/geojson?status=open&limit={limit}"
+    items = []
+    try:
+        data = json.loads(http_get_text(url))
+        for feat in data.get("features", []):
+            props = feat.get("properties", {}) or {}
+            geom = feat.get("geometry", {}) or {}
+            coords = geom.get("coordinates")
+            if not coords or geom.get("type") != "Point":
+                continue
+            lon, lat = round(float(coords[0]), 4), round(float(coords[1]), 4)
+            title = (props.get("title") or "NASA EONET Event").strip()
+            cats = props.get("categories") or []
+            cat_title = cats[0].get("title", "Natural Hazards") if cats else "Natural Hazards"
+            sources = props.get("sources") or []
+            src_url = sources[0].get("url", "https://eonet.gsfc.nasa.gov/") if sources else "https://eonet.gsfc.nasa.gov/"
+            date_str = str(props.get("date") or "")[:10] or datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+            items.append({
+                "id": f"eonet-{props.get('id', abs(hash(title)) % 1000000)}",
+                "title": title[:110],
+                "category": "Natural Hazards",
+                "region": cat_title,
+                "date": date_str,
+                "lat": lat,
+                "lon": lon,
+                "summary": f"Active {cat_title.lower()} tracked via NASA Earth Observatory Natural Event Tracker (EONET v3).",
+                "body": f"Event: {title}\nClassification: {cat_title}\nCoordinates: {lat}, {lon}\n\nAuto-ingested from NASA EONET v3 open-event telemetry.",
+                "watchpoints": [
+                    f"Hazard Type: {cat_title}",
+                    "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor.",
+                ],
+                "sourceUrl": src_url,
+            })
+        print(f"[ok] NASA EONET: fetched {len(items)} items")
+    except Exception as exc:
+        print(f"[warn] NASA EONET fetch skipped: {exc}")
+    return items
+
+
+def fetch_usgs_quakes(min_mag: float = 5.0, limit: int = 4) -> list:
+    """Pulls significant M5.0+ earthquakes from the past 24 hours via USGS GeoJSON."""
+    url = "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson"
+    items = []
+    try:
+        data = json.loads(http_get_text(url))
+        feats = [
+            f for f in data.get("features", [])
+            if (f.get("properties", {}).get("mag") or 0) >= min_mag
+        ]
+        feats.sort(key=lambda f: f.get("properties", {}).get("mag") or 0, reverse=True)
+        for feat in feats[:limit]:
+            props = feat.get("properties", {}) or {}
+            coords = (feat.get("geometry") or {}).get("coordinates") or []
+            if len(coords) < 2:
+                continue
+            lon, lat = round(float(coords[0]), 4), round(float(coords[1]), 4)
+            depth = round(float(coords[2]), 1) if len(coords) > 2 else 0.0
+            mag = props.get("mag")
+            place = props.get("place") or "Global"
+            ts_ms = props.get("time")
+            date_str = (
+                datetime.fromtimestamp(ts_ms / 1000, tz=timezone.utc).strftime("%Y-%m-%d")
+                if ts_ms else datetime.now(timezone.utc).strftime("%Y-%m-%d")
+            )
+            items.append({
+                "id": f"usgs-{feat.get('id', abs(hash(place)) % 1000000)}",
+                "title": f"M{mag:.1f} Earthquake — {place}",
+                "category": "Natural Hazards",
+                "region": place,
+                "date": date_str,
+                "lat": lat,
+                "lon": lon,
+                "summary": f"USGS confirmed M{mag:.1f} seismic event near {place} at {depth} km depth.",
+                "body": f"Magnitude: M{mag:.1f}\nLocation: {place}\nDepth: {depth} km\nCoordinates: {lat}, {lon}\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
+                "watchpoints": [
+                    "Check USGS PAGER impact estimate and aftershock forecast.",
+                    "Monitor tsunami advisories if epicenter is shallow and offshore.",
+                ],
+                "sourceUrl": props.get("url") or "https://earthquake.usgs.gov/earthquakes/map/",
+            })
+        print(f"[ok] USGS M{min_mag}+: fetched {len(items)} items")
+    except Exception as exc:
+        print(f"[warn] USGS fetch skipped: {exc}")
+    return items
+
+
+def main():
+    manual = load_manual_notes()
+    auto_items = []
+    auto_items.extend(fetch_breaking_military_news(max_items=12))
+    auto_items.extend(fetch_gdacs(limit=6))
+    auto_items.extend(fetch_nasa_eonet(limit=4))
+    auto_items.extend(fetch_usgs_quakes(min_mag=5.0, limit=4))
+
+    seen = set()
+    merged = []
+    for item in manual + auto_items:
+        item_id = item.get("id")
+        if item_id and item_id in seen:
+            continue
+        if item_id:
+            seen.add(item_id)
+        merged.append(item)
+
+    payload = {
+        "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "briefings": merged,
+    }
+    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+        json.dump(payload, f, indent=2, ensure_ascii=False)
+    print(f"[done] Wrote {len(merged)} briefings ({len(manual)} manual + {len(merged) - len(manual)} auto) to {OUTPUT_FILE}")
+
+
+if __name__ == "__main__":
+    main()
