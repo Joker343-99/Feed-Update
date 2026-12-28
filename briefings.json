@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T21:57:57Z",
+  "updatedAt": "2026-12-28T22:45:23Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -83,6 +83,23 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://gcaptain.com/cosco-shareholders-approve-massive-36-supertanker-fleet-expansion/"
+    },
+    {
+      "id": "news-6a03d94584",
+      "title": "Were Cuba’s Drones Really A Threat?",
+      "category": "Aviation & OSINT",
+      "region": "Cuba",
+      "date": "2026-12-28",
+      "lat": 21.5218,
+      "lon": -77.7812,
+      "summary": "The arsenal we were shown wasn't impressive even compared to some non-state actors, but that doesn't mean it was harmless. The post Were Cuba’s Drones Really A Threat? appeared first on TWZ .",
+      "body": "The arsenal we were shown wasn't impressive even compared to some non-state actors, but that doesn't mean it was harmless. The post Were Cuba’s Drones Really A Threat? appeared first on TWZ .\n\nSource: The War Zone (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: The War Zone (2026-12-28)",
+        "Theater / Location: Cuba (21.5218, -77.7812)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://www.twz.com/news-features/were-cubas-drones-really-a-threat"
     },
     {
       "id": "news-e5bee00d2c",
@@ -357,23 +374,6 @@
       "sourceUrl": "https://www.twz.com/air/finnish-f-a-18-hornet-shot-down-unidentified-craft-in-first-air-to-air-engagement-since-world-war-ii"
     },
     {
-      "id": "news-b9b651fb53",
-      "title": "Home-Grown Ukrainian FP-7 Ballistic Missile Gets New Vote Of Confidence",
-      "category": "Aviation & OSINT",
-      "region": "Ukraine",
-      "date": "2026-12-22",
-      "lat": 48.3794,
-      "lon": 31.1656,
-      "summary": "Ukraine has announced the \"first 100% effective strike\" for the FP-7, three months after the missile's first claimed use in combat. The post Home-Grown Ukrainian FP-7 Ballistic Missile Gets New Vote Of Confidence appeare...",
-      "body": "Ukraine has announced the \"first 100% effective strike\" for the FP-7, three months after the missile's first claimed use in combat. The post Home-Grown Ukrainian FP-7 Ballistic Missile Gets New Vote Of Confidence appeared first on TWZ .\n\nSource: The War Zone (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: The War Zone (2026-12-22)",
-        "Theater / Location: Ukraine (48.3794, 31.1656)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence"
-    },
-    {
       "id": "news-e033e3e120",
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
       "category": "Cyber & Privacy",
@@ -600,22 +600,6 @@
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u928"
     },
     {
-      "id": "usgs-us7000u8wr",
-      "title": "M5.3 Earthquake — 43 km NW of Fry, Greece",
-      "category": "Natural Hazards",
-      "region": "43 km NW of Fry, Greece",
-      "date": "2026-12-27",
-      "lat": 35.644,
-      "lon": 26.53,
-      "summary": "USGS confirmed M5.3 seismic event near 43 km NW of Fry, Greece at 10.0 km depth.",
-      "body": "Magnitude: M5.3\nLocation: 43 km NW of Fry, Greece\nDepth: 10.0 km\nCoordinates: 35.644, 26.53\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
-      "watchpoints": [
-        "Check USGS PAGER impact estimate and aftershock forecast.",
-        "Monitor tsunami advisories if epicenter is shallow and offshore."
-      ],
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wr"
-    },
-    {
       "id": "usgs-us7000u91t",
       "title": "M5.1 Earthquake — 61 km WSW of Ternate, Indonesia",
       "category": "Natural Hazards",
@@ -630,6 +614,22 @@
         "Monitor tsunami advisories if epicenter is shallow and offshore."
       ],
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91t"
+    },
+    {
+      "id": "usgs-us7000u8zz",
+      "title": "M5.0 Earthquake — 29 km W of Fry, Greece",
+      "category": "Natural Hazards",
+      "region": "29 km W of Fry, Greece",
+      "date": "2026-12-28",
+      "lat": 35.4687,
+      "lon": 26.6019,
+      "summary": "USGS confirmed M5.0 seismic event near 29 km W of Fry, Greece at 10.0 km depth.",
+      "body": "Magnitude: M5.0\nLocation: 29 km W of Fry, Greece\nDepth: 10.0 km\nCoordinates: 35.4687, 26.6019\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
+      "watchpoints": [
+        "Check USGS PAGER impact estimate and aftershock forecast.",
+        "Monitor tsunami advisories if epicenter is shallow and offshore."
+      ],
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zz"
     }
   ]
 }
