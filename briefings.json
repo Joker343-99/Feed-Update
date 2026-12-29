@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T07:53:00Z",
+  "updatedAt": "2026-12-29T08:57:27Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -32,6 +32,40 @@
         "Watch for regional maritime advisories (UKMTO / MARAD)."
       ],
       "sourceUrl": "https://www.worldmonitor.app/"
+    },
+    {
+      "id": "news-93a63d2506",
+      "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
+      "category": "Maritime",
+      "region": "Syria",
+      "date": "2026-12-29",
+      "lat": 34.8021,
+      "lon": 38.9968,
+      "summary": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from th...",
+      "body": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.\n\nSource: gCaptain (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: gCaptain (2026-12-29)",
+        "Theater / Location: Syria (34.8021, 38.9968)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://gcaptain.com/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria/"
+    },
+    {
+      "id": "news-2e9c9e46e5",
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "category": "Cyber & Privacy",
+      "region": "Global / Cyber",
+      "date": "2026-12-29",
+      "lat": 34.0,
+      "lon": -40.0,
+      "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+      "body": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: BleepingComputer (2026-12-29)",
+        "Theater / Location: Global / Cyber (34.0, -40.0)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
     },
     {
       "id": "news-908dc45b08",
@@ -83,23 +117,6 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://gcaptain.com/trump-administration-cites-u-s-lng-export-security-in-justifying-cuba-strikes/"
-    },
-    {
-      "id": "news-3914684493",
-      "title": "U.S. Strikes Cuban Naval Shipyard in Major Escalation Against Havana",
-      "category": "Maritime",
-      "region": "Havana, Cuba",
-      "date": "2026-12-28",
-      "lat": 23.1136,
-      "lon": -82.3666,
-      "summary": "US warplanes bombed military facilities in Cuba's capital Havana in the early hours of Monday to destroy drones and other weapons, President Donald Trump said, after long threatening to bring down the nearby island's com...",
-      "body": "US warplanes bombed military facilities in Cuba's capital Havana in the early hours of Monday to destroy drones and other weapons, President Donald Trump said, after long threatening to bring down the nearby island's communist leadership.\n\nSource: gCaptain (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: gCaptain (2026-12-28)",
-        "Theater / Location: Havana, Cuba (23.1136, -82.3666)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://gcaptain.com/u-s-strikes-cuban-naval-shipyard-in-major-escalation-against-havana/"
     },
     {
       "id": "news-6a03d94584",
@@ -219,23 +236,6 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
-    },
-    {
-      "id": "news-c2b0198c65",
-      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-      "category": "Cyber & Privacy",
-      "region": "Global / Cyber",
-      "date": "2026-12-28",
-      "lat": 34.0,
-      "lon": -40.0,
-      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
-      "body": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: BleepingComputer (2026-12-28)",
-        "Theater / Location: Global / Cyber (34.0, -40.0)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
     },
     {
       "id": "news-db92dcad4d",
@@ -472,6 +472,22 @@
       "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104332"
     },
     {
+      "id": "gdacs-1104340",
+      "title": "Green flood alert in Türkiye",
+      "category": "Natural Hazards",
+      "region": "Türkiye",
+      "date": "2026-12-29",
+      "lat": 36.928,
+      "lon": 30.7277,
+      "summary": "On 27/12/2026, a flood started in Türkiye, lasting until 29/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+      "body": "On 27/12/2026, a flood started in Türkiye, lasting until 29/12/2026 (last update). The flood caused 0 deaths and 0 displaced .\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "watchpoints": [
+        "GDACS Alert Level: Green",
+        "Cross-check local emergency notices and satellite imagery for evolving impact."
+      ],
+      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104340"
+    },
+    {
       "id": "gdacs-1584496",
       "title": "Green earthquake (Magnitude 5.5M, Depth:639.433km) in Indonesia 26/12/2026 21:08 UTC, Few people affected in 1",
       "category": "Natural Hazards",
@@ -486,22 +502,6 @@
         "Cross-check local emergency notices and satellite imagery for evolving impact."
       ],
       "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584496"
-    },
-    {
-      "id": "gdacs-1584449",
-      "title": "Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.",
-      "category": "Natural Hazards",
-      "region": "China",
-      "date": "2026-12-29",
-      "lat": 29.0843,
-      "lon": 105.6369,
-      "summary": "On 12/26/2026 8:58:07 AM, an earthquake occurred in China potentially affecting 20 million in 100km. The earthquake had Magnitude 5.1M, Depth:10km.",
-      "body": "On 12/26/2026 8:58:07 AM, an earthquake occurred in China potentially affecting 20 million in 100km. The earthquake had Magnitude 5.1M, Depth:10km.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
-      "watchpoints": [
-        "GDACS Alert Level: Orange",
-        "Cross-check local emergency notices and satellite imagery for evolving impact."
-      ],
-      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449"
     },
     {
       "id": "eonet-EONET_27376",
