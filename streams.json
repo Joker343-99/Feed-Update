@@ -1,280 +1,203 @@
 {
-  "updatedAt": "2026-12-29T02:37:00Z",
-  "liveCount": 0,
-  "totalChannels": 19,
-  "channels": [
-    {
-      "key": "france24",
-      "group": "Global & Europe",
-      "label": "FRANCE 24 English",
-      "hint": "Official 24/7 international breaking news broadcast (Paris)",
-      "searchUrl": "https://www.youtube.com/@France24_en/streams",
-      "channelId": "UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "videoId": "",
-      "isLive": false,
-      "playableInEmbed": false,
-      "status": "offline",
-      "liveTitle": ""
-    },
-    {
-      "key": "aljazeera",
-      "group": "Global & Europe",
-      "label": "Al Jazeera English",
-      "hint": "Official 24/7 Middle East & global breaking news broadcast",
-      "searchUrl": "https://www.youtube.com/@aljazeeraenglish/streams",
-      "channelId": "UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "videoId": "",
-      "isLive": false,
-      "playableInEmbed": false,
-      "status": "offline",
-      "liveTitle": ""
-    },
-    {
-      "key": "dwnews",
-      "group": "Global & Europe",
-      "label": "DW News",
-      "hint": "Official 24/7 Deutsche Welle European & world news broadcast",
-      "searchUrl": "https://www.youtube.com/@dwnews/streams",
-      "channelId": "UCknLrEdhRCp1aegoMqRaCZg",
-      "videoId": "",
-      "isLive": false,
-      "playableInEmbed": false,
-      "status": "offline",
-      "liveTitle": ""
-    },
-    {
-      "key": "skynews",
-      "group": "Global & Europe",
-      "label": "Sky News",
-      "hint": "Official 24/7 UK & international breaking news live stream",
-      "searchUrl": "https://www.youtube.com/@SkyNews/streams",
-      "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
-      "videoId": "",
-      "isLive": false,
-      "playableInEmbed": false,
-      "status": "offline",
-      "liveTitle": ""
-    },
-    {
-      "key": "trtworld",
-      "group": "Global & Europe",
-      "label": "TRT World",
-      "hint": "Official 24/7 Eurasia, Middle East & world news broadcast",
-      "searchUrl": "https://www.youtube.com/@TRTWorld/streams",
-      "channelId": "UC7fWeaHhqgM4Ry-RMpM2YYw",
-      "videoId": "",
-      "isLive": false,
-      "playableInEmbed": false,
-      "status": "offline",
-      "liveTitle": ""
-    },
-    {
-      "key": "abcnews",
-      "group": "United States",
-      "label": "ABC News Live",
-      "hint": "Official 24/7 U.S. & world breaking news stream",
-      "searchUrl": "https://www.youtube.com/@ABCNews/streams",
-      "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
-      "videoId": "",
-      "isLive": false,
-      "playableInEmbed": false,
-      "status": "offline",
-      "liveTitle": ""
-    },
-    {
-      "key": "nbcnews",
-      "group": "United States",
-      "label": "NBC News NOW",
-      "hint": "Official 24/7 U.S. breaking news & live coverage",
-      "searchUrl": "https://www.youtube.com/@NBCNews/streams",
-      "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
-      "videoId": "",
-      "isLive": false,
-      "playableInEmbed": false,
-      "status": "offline",
-      "liveTitle": ""
-    },
-    {
-      "key": "cbsnews",
-      "group": "United States",
-      "label": "CBS News 24/7",
-      "hint": "Official 24/7 U.S. & global breaking news broadcast",
-      "searchUrl": "https://www.youtube.com/@CBSNews/streams",
-      "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
-      "videoId": "",
-      "isLive": false,
-      "playableInEmbed": false,
-      "status": "offline",
-      "liveTitle": ""
-    },
-    {
-      "key": "bloomberg",
-      "group": "Asia-Pacific & Markets",
-      "label": "Bloomberg Television",
-      "hint": "Official 24/7 global business, markets & macroeconomics live",
-      "searchUrl": "https://www.youtube.com/@markets/streams",
-      "channelId": "UCUMZ7gohGI9HcU9VNsr2FJQ",
-      "videoId": "",
-      "isLive": false,
-      "playableInEmbed": false,
-      "status": "offline",
-      "liveTitle": ""
-    },
-    {
-      "key": "nhkworld",
-      "group": "Asia-Pacific & Markets",
-      "label": "NHK WORLD-JAPAN",
-      "hint": "Official 24/7 Japan & Indo-Pacific news broadcast in English",
-      "searchUrl": "https://www.youtube.com/@NHKWORLDJAPAN/streams",
-      "channelId": "UCSPEjw8F2nQDtmUKPFNF7_A",
-      "videoId": "",
-      "isLive": false,
-      "playableInEmbed": false,
-      "status": "offline",
-      "liveTitle": ""
-    },
-    {
-      "key": "cna",
-      "group": "Asia-Pacific & Markets",
-      "label": "CNA (Channel NewsAsia)",
-      "hint": "Official 24/7 Singapore & Asia-Pacific breaking news",
-      "searchUrl": "https://www.youtube.com/@channelnewsasia/streams",
-      "channelId": "UC83jt4dlz1Gjl58fzQrrKZg",
-      "videoId": "",
-      "isLive": false,
-      "playableInEmbed": false,
-      "status": "offline",
-      "liveTitle": ""
-    },
-    {
-      "key": "wion",
-      "group": "Asia-Pacific & Markets",
-      "label": "WION (World Is One)",
-      "hint": "Official 24/7 South Asia & global geopolitics news broadcast",
-      "searchUrl": "https://www.youtube.com/@WION/streams",
-      "channelId": "UC_gUM8rL-Lrg6O3adPW9K1g",
-      "videoId": "",
-      "isLive": false,
-      "playableInEmbed": false,
-      "status": "offline",
-      "liveTitle": ""
-    },
-    {
-      "key": "taiwanplus",
-      "group": "Specialist & Orbital",
-      "label": "TaiwanPlus News",
-      "hint": "English-language 24/7 news & Indo-Pacific coverage from Taipei",
-      "searchUrl": "https://www.youtube.com/@TaiwanPlusNews/streams",
-      "channelId": "UCCJBSLNtozkO-NqjpPZujiQ",
-      "videoId": "",
-      "isLive": false,
-      "playableInEmbed": false,
-      "status": "offline",
-      "liveTitle": ""
-    },
-    {
-      "key": "arirang",
-      "group": "Specialist & Orbital",
-      "label": "Arirang News",
-      "hint": "English-language 24/7 Korean Peninsula & Asian defense broadcast (Seoul)",
-      "searchUrl": "https://www.youtube.com/@ArirangCoKrArirangNEWS/streams",
-      "channelId": "UCzznO4xSV8BKnUBPyswtCUw",
-      "videoId": "",
-      "isLive": false,
-      "playableInEmbed": false,
-      "status": "offline",
-      "liveTitle": ""
-    },
-    {
-      "key": "euronews",
-      "group": "Specialist & Orbital",
-      "label": "Euronews English",
-      "hint": "Official 24/7 pan-European breaking news & diplomacy broadcast",
-      "searchUrl": "https://www.youtube.com/@euronews/streams",
-      "channelId": "UCSrZ3UV4jOidv8ppoVuvW9Q",
-      "videoId": "",
-      "isLive": false,
-      "playableInEmbed": false,
-      "status": "offline",
-      "liveTitle": ""
-    },
-    {
-      "key": "nasalive",
-      "group": "Specialist & Orbital",
-      "label": "NASA Live / ISS HD",
-      "hint": "Official NASA 24/7 orbital Earth views, launches & mission coverage",
-      "searchUrl": "https://www.youtube.com/@NASA/streams",
-      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "videoId": "",
-      "isLive": false,
-      "playableInEmbed": false,
-      "status": "offline",
-      "liveTitle": ""
-    },
-    {
-      "key": "kilauea",
-      "group": "24/7 Live Cams",
-      "label": "Kilauea Volcano Live (USGS Cams)",
-      "hint": "24/7 live USGS Kilauea volcano cams and Hawaii seismic telemetry",
-      "searchUrl": "https://www.youtube.com/channel/UC-I69toJP1JJGUSID_xwmLw/live",
-      "channelId": "UC-I69toJP1JJGUSID_xwmLw",
-      "videoId": "",
-      "isLive": false,
-      "playableInEmbed": false,
-      "status": "offline",
-      "liveTitle": ""
-    },
-    {
-      "key": "explore",
-      "group": "24/7 Live Cams",
-      "label": "Explore.org Live Nature Cams",
-      "hint": "24/7 live unscripted wildlife and nature webcams worldwide",
-      "searchUrl": "https://www.youtube.com/channel/UC-2KSeUU5SMCX6XLRD-AEvw/live",
-      "channelId": "UC-2KSeUU5SMCX6XLRD-AEvw",
-      "videoId": "",
-      "isLive": false,
-      "playableInEmbed": false,
-      "status": "offline",
-      "liveTitle": ""
-    },
-    {
-      "key": "railfan",
-      "group": "24/7 Live Cams",
-      "label": "Virtual Railfan Live Cams",
-      "hint": "24/7 live freight & passenger rail junction cameras across the U.S.",
-      "searchUrl": "https://www.youtube.com/channel/UCOIkT9bq-1N2BvrsBjhNlag/live",
-      "channelId": "UCOIkT9bq-1N2BvrsBjhNlag",
-      "videoId": "",
-      "isLive": false,
-      "playableInEmbed": false,
-      "status": "offline",
-      "liveTitle": ""
-    }
-  ],
+  "updatedAt": "2026-12-29T02:51:52Z",
+  "liveCount": 16,
   "streams": [
     {
       "id": "slot-1",
       "presetKey": "france24",
       "label": "FRANCE 24 English",
-      "hint": "Official 24/7 international breaking news broadcast (Paris)",
+      "hint": "FRANCE 24 English – LIVE – International Breaking News & Top stories - 24/7 stream",
       "searchUrl": "https://www.youtube.com/@France24_en/streams",
-      "url": "UCQfwfsi5VrQ8yKZ-UWmAEFg"
+      "url": "HvZt-nh9sGg"
     },
     {
       "id": "slot-2",
       "presetKey": "aljazeera",
       "label": "Al Jazeera English",
-      "hint": "Official 24/7 Middle East & global breaking news broadcast",
+      "hint": "🔴 Al Jazeera English | Live",
       "searchUrl": "https://www.youtube.com/@aljazeeraenglish/streams",
-      "url": "UCNye-wNBqNL5ZzHSJj3l8Bg"
+      "url": "gCNeDWCI0vo"
     },
     {
       "id": "slot-3",
       "presetKey": "dwnews",
       "label": "DW News",
-      "hint": "Official 24/7 Deutsche Welle European & world news broadcast",
+      "hint": "DW News livestream | Headline news from around the world",
       "searchUrl": "https://www.youtube.com/@dwnews/streams",
-      "url": "UCknLrEdhRCp1aegoMqRaCZg"
+      "url": "LuKwFajn37U"
+    }
+  ],
+  "channels": [
+    {
+      "key": "france24",
+      "label": "FRANCE 24 English",
+      "status": "live",
+      "isLive": true,
+      "videoId": "HvZt-nh9sGg",
+      "liveTitle": "FRANCE 24 English – LIVE – International Breaking News & Top stories - 24/7 stream",
+      "lastSearchTs": 0
+    },
+    {
+      "key": "aljazeera",
+      "label": "Al Jazeera English",
+      "status": "live",
+      "isLive": true,
+      "videoId": "gCNeDWCI0vo",
+      "liveTitle": "🔴 Al Jazeera English | Live",
+      "lastSearchTs": 1798512709
+    },
+    {
+      "key": "dwnews",
+      "label": "DW News",
+      "status": "live",
+      "isLive": true,
+      "videoId": "LuKwFajn37U",
+      "liveTitle": "DW News livestream | Headline news from around the world",
+      "lastSearchTs": 0
+    },
+    {
+      "key": "skynews",
+      "label": "Sky News",
+      "status": "live",
+      "isLive": true,
+      "videoId": "53SxFKpbKDE",
+      "liveTitle": "Watch Sky News live",
+      "lastSearchTs": 1798512709
+    },
+    {
+      "key": "trtworld",
+      "label": "TRT World",
+      "status": "live",
+      "isLive": true,
+      "videoId": "inJSphFFhaw",
+      "liveTitle": "LIVE: Watch TRT World",
+      "lastSearchTs": 1798512709
+    },
+    {
+      "key": "abcnews",
+      "label": "ABC News Live",
+      "status": "live",
+      "isLive": true,
+      "videoId": "KQhNZQ_Uag8",
+      "liveTitle": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "lastSearchTs": 1798512709
+    },
+    {
+      "key": "nbcnews",
+      "label": "NBC News NOW",
+      "status": "live",
+      "isLive": true,
+      "videoId": "HSplYUJSUqg",
+      "liveTitle": "LIVE: NBC News NOW - Dec. 28",
+      "lastSearchTs": 1798512709
+    },
+    {
+      "key": "cbsnews",
+      "label": "CBS News 24/7",
+      "status": "offline",
+      "isLive": false,
+      "videoId": "",
+      "liveTitle": "",
+      "lastSearchTs": 1798512709
+    },
+    {
+      "key": "bloomberg",
+      "label": "Bloomberg Television",
+      "status": "live",
+      "isLive": true,
+      "videoId": "OlUMDZchivQ",
+      "liveTitle": "Bloomberg Originals LIVE | News, Documentaries &amp; More",
+      "lastSearchTs": 1798512709
+    },
+    {
+      "key": "nhkworld",
+      "label": "NHK WORLD-JAPAN",
+      "status": "live",
+      "isLive": true,
+      "videoId": "IimtbuqYIE8",
+      "liveTitle": "LIVE: NHK WORLD-JAPAN News",
+      "lastSearchTs": 1798512709
+    },
+    {
+      "key": "cna",
+      "label": "CNA (Channel NewsAsia)",
+      "status": "live",
+      "isLive": true,
+      "videoId": "-PWMxjBgr0k",
+      "liveTitle": "CNA 24/7 LIVE: Breaking news on Asia and award-winning documentaries and shows",
+      "lastSearchTs": 1798512709
+    },
+    {
+      "key": "wion",
+      "label": "WION (World Is One)",
+      "status": "live",
+      "isLive": true,
+      "videoId": "LRyHnivHEPg",
+      "liveTitle": "Russia-Ukraine War LIVE: Putin Prepares 70 Missiles to Strike Ukraine's Energy Infrastructure | WION",
+      "lastSearchTs": 0
+    },
+    {
+      "key": "taiwanplus",
+      "label": "TaiwanPlus News",
+      "status": "offline",
+      "isLive": false,
+      "videoId": "",
+      "liveTitle": "",
+      "lastSearchTs": 1798512709
+    },
+    {
+      "key": "arirang",
+      "label": "Arirang News",
+      "status": "offline",
+      "isLive": false,
+      "videoId": "",
+      "liveTitle": "",
+      "lastSearchTs": 1798512709
+    },
+    {
+      "key": "euronews",
+      "label": "Euronews English",
+      "status": "live",
+      "isLive": true,
+      "videoId": "pykpO5kQJ98",
+      "liveTitle": "Euronews English Live",
+      "lastSearchTs": 0
+    },
+    {
+      "key": "nasalive",
+      "label": "Sen 4K ISS Live (Earth from Space)",
+      "status": "live",
+      "isLive": true,
+      "videoId": "fO9e9jnhYK8",
+      "liveTitle": "Live 4K video of Earth and space: 24/7 Livestream of Earth by Sen’s 4K video cameras on the ISS",
+      "lastSearchTs": 0
+    },
+    {
+      "key": "kilauea",
+      "label": "Kilauea Volcano Live (USGS Cams)",
+      "status": "live",
+      "isLive": true,
+      "videoId": "M5-sL0uYMfo",
+      "liveTitle": "Kilauea Volcano Eruption Live, 24/7 Live USGS Cams and Data",
+      "lastSearchTs": 0
+    },
+    {
+      "key": "explore",
+      "label": "Namib Desert Wildlife Cam (24/7 Live)",
+      "status": "live",
+      "isLive": true,
+      "videoId": "ydYDqZQpim8",
+      "liveTitle": "Namibia: Live stream in the Namib Desert",
+      "lastSearchTs": 0
+    },
+    {
+      "key": "railfan",
+      "label": "Virtual Railfan Live Cams",
+      "status": "live",
+      "isLive": true,
+      "videoId": "gjYTAQ42Mrc",
+      "liveTitle": "WINTER WEATHER LIVE | Full Winter Storm Coverage",
+      "lastSearchTs": 0
     }
   ]
 }
