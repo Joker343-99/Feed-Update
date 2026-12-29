@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T15:28:06Z",
+  "updatedAt": "2026-12-29T16:25:54Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -488,20 +488,20 @@
       "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104340"
     },
     {
-      "id": "gdacs-1584496",
-      "title": "Green earthquake (Magnitude 5.5M, Depth:639.433km) in Indonesia 26/12/2026 21:08 UTC, Few people affected in 1",
+      "id": "gdacs-1034785",
+      "title": "Green forest fire notification in South Sudan",
       "category": "Natural Hazards",
-      "region": "Indonesia",
+      "region": "South Sudan",
       "date": "2026-12-29",
-      "lat": -6.9537,
-      "lon": 123.4662,
-      "summary": "On 12/26/2026 9:08:37 PM, an earthquake occurred in Indonesia potentially affecting Few people affected in 100km. The earthquake had Magnitude 5.5M, Depth:639.433km.",
-      "body": "On 12/26/2026 9:08:37 PM, an earthquake occurred in Indonesia potentially affecting Few people affected in 100km. The earthquake had Magnitude 5.5M, Depth:639.433km.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "lat": 6.5243,
+      "lon": 26.7889,
+      "summary": "On 27/12/2026, a forest fire started in South Sudan, until 29/12/2026.",
+      "body": "On 27/12/2026, a forest fire started in South Sudan, until 29/12/2026.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
       "watchpoints": [
         "GDACS Alert Level: Green",
         "Cross-check local emergency notices and satellite imagery for evolving impact."
       ],
-      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584496"
+      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034785"
     },
     {
       "id": "eonet-EONET_27376",
