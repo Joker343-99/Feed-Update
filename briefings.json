@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:32:48Z",
+  "updatedAt": "2026-12-29T15:21:05Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -100,6 +100,23 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach"
+    },
+    {
+      "id": "news-9fd5dfb961",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "category": "Cyber & Privacy",
+      "region": "Global / Cyber",
+      "date": "2026-12-29",
+      "lat": 34.0,
+      "lon": -40.0,
+      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+      "body": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: BleepingComputer (2026-12-29)",
+        "Theater / Location: Global / Cyber (34.0, -40.0)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
     },
     {
       "id": "news-b909e62087",
@@ -270,23 +287,6 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://therecord.media/arizona-cyberattack-university-ai"
-    },
-    {
-      "id": "news-bfa67bafb6",
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "category": "Cyber & Privacy",
-      "region": "Tokyo, Japan",
-      "date": "2026-12-28",
-      "lat": 35.6762,
-      "lon": 139.6503,
-      "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-      "body": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: BleepingComputer (2026-12-28)",
-        "Theater / Location: Tokyo, Japan (35.6762, 139.6503)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
     },
     {
       "id": "news-db92dcad4d",

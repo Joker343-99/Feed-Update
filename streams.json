@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T14:32:49Z",
-  "liveCount": 17,
+  "updatedAt": "2026-12-29T15:21:11Z",
+  "liveCount": 18,
   "streams": [
     {
       "id": "slot-1",
@@ -12,11 +12,11 @@
     },
     {
       "id": "slot-2",
-      "presetKey": "aljazeera",
-      "label": "Al Jazeera English",
-      "hint": "🔴 Al Jazeera English | Live",
-      "searchUrl": "https://www.youtube.com/@aljazeeraenglish/streams",
-      "url": "gCNeDWCI0vo"
+      "presetKey": "cbsnews",
+      "label": "LiveNOW from FOX",
+      "hint": "LIVE BREAKING: UN holds emergency meeting after US strikes on Cuba",
+      "searchUrl": "https://www.youtube.com/@livenowfox/streams",
+      "url": "YbWyC2BHti0"
     },
     {
       "id": "slot-3",
@@ -93,11 +93,11 @@
     },
     {
       "key": "cbsnews",
-      "label": "CBS News 24/7",
-      "status": "offline",
-      "isLive": false,
-      "videoId": "",
-      "liveTitle": "",
+      "label": "LiveNOW from FOX",
+      "status": "live",
+      "isLive": true,
+      "videoId": "YbWyC2BHti0",
+      "liveTitle": "LIVE BREAKING: UN holds emergency meeting after US strikes on Cuba",
       "lastSearchTs": 1798551713
     },
     {
