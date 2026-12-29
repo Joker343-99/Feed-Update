@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T21:03:38Z",
+  "updatedAt": "2026-12-29T21:44:45Z",
   "count": 37,
   "apiItems": 29,
   "rssItems": 8,
@@ -25,6 +25,17 @@
       "title": "The U.S. military strike on Cuba on Dec. 28 has once again raised questions about whether the president could take such action without congressional authorization. Experts have told us that under an o…",
       "url": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/",
       "sourceType": "RSS Feed"
+    },
+    {
+      "id": "fc-videogoesviral782040",
+      "claim": "Video shows Akhilesh Yadav saying Congress does not want an alliance ahead of the 2027 UP Assembly elections.",
+      "claimant": "Social media users",
+      "rating": "False",
+      "publisher": "NewsMeter",
+      "date": "2026-12-25",
+      "title": "Fact Check: 2027 UP elections: Akhilesh Yadav says Congress ...",
+      "url": "https://newsmeter.in/fact-check/fact-check-2027-up-elections-akhilesh-yadav-says-congress-doesnt-want-alliance-no-2023-video-goes-viral-782040",
+      "sourceType": "Google Fact Check API"
     },
     {
       "id": "fc-ingledayforyearshtml",
@@ -270,9 +281,9 @@
     },
     {
       "id": "fc-msaboutinterestrates",
-      "claim": "\"We should have a GDP of 20, and even 25%, and low Interest Rates will let us do that.\"",
+      "claim": "Lowering interest rates \"alone would allow us to develop a major surplus, which would be used to rapidly pay down our 40 Trillion Dollars in Debt.\"",
       "claimant": "Donald Trump",
-      "rating": "Unsupported",
+      "rating": "False",
       "publisher": "FactCheck.org",
       "date": "2026-12-14",
       "title": "Trump's False, Unsupported Claims About Interest Rates",
@@ -379,19 +390,8 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-rumpnewrulescongress",
-      "claim": "In 2026, U.S. President Donald Trump promoted a proposal called \"The TRUMP Rules\" that would restrict legislative lawmakers' privileges and actions.",
-      "claimant": "Unspecified",
-      "rating": "False",
-      "publisher": "Snopes.com",
-      "date": "2026-07-06",
-      "title": "Posts falsely claim Trump proposed new rules restricting Congress ...",
-      "url": "https://www.snopes.com/fact-check/trump-new-rules-congress/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-entuseconomicgrowth",
-      "claim": "\"Under the Biden administration, America was plagued by the nightmare of stagflation, meaning low growth and high inflation, a recipe for misery, failure and decline.\"",
+      "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
