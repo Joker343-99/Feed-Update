@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:57:33Z",
+  "updatedAt": "2026-12-29T23:40:17Z",
   "count": 37,
   "apiItems": 29,
   "rssItems": 8,
@@ -27,6 +27,17 @@
       "sourceType": "RSS Feed"
     },
     {
+      "id": "fc-officeofseafoodusda",
+      "claim": "In December, U.S. President Donald Trump announced that his administration created an \"Office of Seafood\" as part of the Department of Agriculture.",
+      "claimant": "Unspecified",
+      "rating": "True",
+      "publisher": "Snopes",
+      "date": "2026-12-24",
+      "title": "Did Trump announce 'Office of Seafood' within USDA? Tracing the timeline",
+      "url": "https://www.snopes.com/fact-check/trump-office-of-seafood-usda/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
       "id": "fc-ingledayforyearshtml",
       "claim": "Post of President Trump saying “Jesus died once. I have been persecuted every single day for years” is real",
       "claimant": "x.com",
@@ -35,17 +46,6 @@
       "date": "2026-12-24",
       "title": "Fact Check: Trump Did NOT Post On Truth Social Saying, 'Jesus Died Once. I Have Been Persecuted Every Single Day For Years'",
       "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-trump-did-not-post-on-truth-social-saying-jesus-died-once-i-have-been-persecuted-every-single-day-for-years.html",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-comdocafpcomE34U9CT",
-      "claim": "CNN’s Kaitlan Collins asks: Can Trump trust Modi?",
-      "claimant": "Multiple Authors",
-      "rating": "False",
-      "publisher": "AFP Fact Check",
-      "date": "2026-12-24",
-      "title": "AI video fabricates CNN anchor's remarks about Trump and Modi",
-      "url": "https://factcheck.afp.com/doc.afp.com.E34U9CT",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -60,14 +60,14 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-officeofseafoodusda",
-      "claim": "In December, U.S. President Donald Trump announced that his administration created an \"Office of Seafood\" as part of the Department of Agriculture.",
-      "claimant": "Unspecified",
-      "rating": "True",
-      "publisher": "Snopes",
+      "id": "fc-comdocafpcomE34U9CT",
+      "claim": "CNN’s Kaitlan Collins asks: Can Trump trust Modi?",
+      "claimant": "Multiple Authors",
+      "rating": "False",
+      "publisher": "AFP Fact Check",
       "date": "2026-12-24",
-      "title": "Did Trump announce 'Office of Seafood' within USDA? Tracing the timeline",
-      "url": "https://www.snopes.com/fact-check/trump-office-of-seafood-usda/",
+      "title": "AI video fabricates CNN anchor's remarks about Trump and Modi",
+      "url": "https://factcheck.afp.com/doc.afp.com.E34U9CT",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -137,14 +137,14 @@
       "sourceType": "RSS Feed"
     },
     {
-      "id": "fc-slastchristmasletter",
-      "claim": "Donald Trump issued a statement calling on Bill Gates to explain his warning that 200 million Americans will die.",
-      "claimant": "A Facebook user.",
-      "rating": "False. There is no evidence Trump made any such remarks.",
-      "publisher": "aap.com.au",
+      "id": "fc-ghtlogtrumpobamafbi",
+      "claim": "The FBI released flight logs containing a list of names of the people who flew to late sex offender Jeffrey Epstein's island, which includes former U.S. President Barack Obama but not President Donald Trump.",
+      "claimant": "Unspecified",
+      "rating": "False",
+      "publisher": "Snopes",
       "date": "2026-12-22",
-      "title": "Fake Trump quote fuels false claims of Bill Gates' 'last Christmas' letter | AAP",
-      "url": "https://www.aap.com.au/factcheck/fake-trump-quote-fuels-false-claims-of-bill-gates-last-christmas-letter/",
+      "title": "Did FBI release Epstein flight log that includes Obama but not Trump? Here's the truth",
+      "url": "https://www.snopes.com/fact-check/epstein-flight-log-trump-obama-fbi/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -270,7 +270,7 @@
     },
     {
       "id": "fc-msaboutinterestrates",
-      "claim": "\"There is no Inflation.\"",
+      "claim": "Lowering interest rates \"alone would allow us to develop a major surplus, which would be used to rapidly pay down our 40 Trillion Dollars in Debt.\"",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
