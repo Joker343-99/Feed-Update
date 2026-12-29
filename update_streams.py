@@ -43,7 +43,7 @@ CHANNELS = [
     {"key": "nhkworld", "label": "NHK WORLD-JAPAN", "channelId": "UCSPEjw8F2nQDtmUKPFNF7_A", "searchUrl": "https://www.youtube.com/@NHKWORLDJAPAN/streams"},
     {"key": "cna", "label": "CNA (Channel NewsAsia)", "channelId": "UC83jt4dlz1Gjl58fzQrrKZg", "searchUrl": "https://www.youtube.com/@channelnewsasia/streams"},
     {"key": "wion", "label": "WION (World Is One)", "channelId": "UC_gUM8rL-Lrg6O3adPW9K1g", "searchUrl": "https://www.youtube.com/@WION/streams"},
-    {"key": "taiwanplus", "label": "TaiwanPlus News", "channelId": "UCCJBSLNtozkO-NqjpPZujiQ", "searchUrl": "https://www.youtube.com/@TaiwanPlusNews/streams"},
+    {"key": "taiwanplus", "label": "ABC News (Australia)", "channelId": "UCVgO39Bk5sMo66-6o6Spn6Q", "searchUrl": "https://www.youtube.com/@abcnewsaustralia/streams"},
     {"key": "arirang", "label": "Arirang News", "channelId": "UCzznO4xSV8BKnUBPyswtCUw", "searchUrl": "https://www.youtube.com/@ArirangCoKrArirangNEWS/streams"},
     {"key": "euronews", "label": "Euronews English", "channelId": "UCSrZ3UV4jOidv8ppoVuvW9Q", "searchUrl": "https://www.youtube.com/@euronews/streams", "fallbackVideoId": "pykpO5kQJ98"},
     {"key": "nasalive", "label": "Sen 4K ISS Live (Earth from Space)", "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ", "searchUrl": "https://www.youtube.com/@Sen/streams", "fallbackVideoId": "fO9e9jnhYK8"},
