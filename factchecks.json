@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:20:46Z",
+  "updatedAt": "2026-12-29T22:57:33Z",
   "count": 37,
   "apiItems": 29,
   "rssItems": 8,
@@ -401,14 +401,14 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-kbiden15millionjobs",
-      "claim": "The U.S. economy added 15 million jobs between the time U.S. President Joe Biden took office and February 2024.",
-      "claimant": "Unspecified",
-      "rating": "Mixture",
-      "publisher": "Snopes",
-      "date": "2024-03-21",
-      "title": "US Economy Added 15M Jobs During Biden Administration?",
-      "url": "https://www.snopes.com/fact-check/biden-15-million-jobs/",
+      "id": "fc-tariffsboycottthreat",
+      "claim": "Mexico's president threatened a global boycott of US goods in an open letter to US voters.",
+      "claimant": "Facebook user",
+      "rating": "False. There's no evidence Claudia Sheinbaum made the statement, which has been circulating online without attribution since before she became president.",
+      "publisher": "AAP",
+      "date": "2025-04-15",
+      "title": "Mexican president didn't say US economy will 'crumble' in tariffs ...",
+      "url": "https://aap.com.au/factcheck/mexican-president-didnt-say-us-economy-will-crumble-in-tariffs-boycott-threat/",
       "sourceType": "Google Fact Check API"
     }
   ]
