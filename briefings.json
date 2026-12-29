@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T04:53:48Z",
+  "updatedAt": "2026-12-29T06:28:38Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -616,20 +616,20 @@
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91t"
     },
     {
-      "id": "usgs-us7000u8zz",
-      "title": "M5.0 Earthquake — 29 km W of Fry, Greece",
+      "id": "usgs-us7000u94w",
+      "title": "M5.0 Earthquake — southern Mid-Atlantic Ridge",
       "category": "Natural Hazards",
-      "region": "29 km W of Fry, Greece",
-      "date": "2026-12-28",
-      "lat": 35.4687,
-      "lon": 26.6019,
-      "summary": "USGS confirmed M5.0 seismic event near 29 km W of Fry, Greece at 10.0 km depth.",
-      "body": "Magnitude: M5.0\nLocation: 29 km W of Fry, Greece\nDepth: 10.0 km\nCoordinates: 35.4687, 26.6019\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
+      "region": "southern Mid-Atlantic Ridge",
+      "date": "2026-12-29",
+      "lat": -14.2084,
+      "lon": -13.7961,
+      "summary": "USGS confirmed M5.0 seismic event near southern Mid-Atlantic Ridge at 10.0 km depth.",
+      "body": "Magnitude: M5.0\nLocation: southern Mid-Atlantic Ridge\nDepth: 10.0 km\nCoordinates: -14.2084, -13.7961\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
       "watchpoints": [
         "Check USGS PAGER impact estimate and aftershock forecast.",
         "Monitor tsunami advisories if epicenter is shallow and offshore."
       ],
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zz"
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u94w"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T04:53:50Z",
-  "liveCount": 16,
+  "updatedAt": "2026-12-29T06:28:40Z",
+  "liveCount": 17,
   "streams": [
     {
       "id": "slot-1",
@@ -98,7 +98,7 @@
       "isLive": false,
       "videoId": "",
       "liveTitle": "",
-      "lastSearchTs": 1798512709
+      "lastSearchTs": 1798525718
     },
     {
       "key": "bloomberg",
@@ -139,11 +139,11 @@
     {
       "key": "taiwanplus",
       "label": "ABC News (Australia)",
-      "status": "offline",
-      "isLive": false,
-      "videoId": "",
-      "liveTitle": "",
-      "lastSearchTs": 1798512709
+      "status": "live",
+      "isLive": true,
+      "videoId": "vOTiJkg1voo",
+      "liveTitle": "Watch ABC NEWS Australia live | ABC NEWS",
+      "lastSearchTs": 1798525718
     },
     {
       "key": "arirang",
@@ -152,7 +152,7 @@
       "isLive": false,
       "videoId": "",
       "liveTitle": "",
-      "lastSearchTs": 1798512709
+      "lastSearchTs": 1798525718
     },
     {
       "key": "euronews",
