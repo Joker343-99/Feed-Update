@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-29T17:25:20Z",
-  "count": 29,
+  "updatedAt": "2026-12-29T18:18:05Z",
+  "count": 37,
   "apiItems": 29,
-  "rssItems": 0,
+  "rssItems": 8,
   "checks": [
     {
       "id": "fc-isnotrealfootagehtml",
@@ -16,6 +16,17 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "rss-militarystrikeoncuba",
+      "claim": "Did Trump Need Congressional Authorization for Military Strike on Cuba?",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-28",
+      "title": "The U.S. military strike on Cuba on Dec. 28 has once again raised questions about whether the president could take such action without congressional authorization. Experts have told us that under an o…",
+      "url": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/",
+      "sourceType": "RSS Feed"
+    },
+    {
       "id": "fc-pchristmasypostjesus",
       "claim": "A screenshot shows an authentic Truth Social post from December in which U.S. President Donald Trump says, \"Nobody has ever sacrificed more for Christianity than I have.\"",
       "claimant": "Unspecified",
@@ -27,17 +38,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-comdocafpcomE34U9CT",
-      "claim": "CNN’s Kaitlan Collins asks: Can Trump trust Modi?",
-      "claimant": "Multiple Authors",
-      "rating": "False",
-      "publisher": "AFP Fact Check",
-      "date": "2026-12-24",
-      "title": "AI video fabricates CNN anchor's remarks about Trump and Modi",
-      "url": "https://factcheck.afp.com/doc.afp.com.E34U9CT",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-ingledayforyearshtml",
       "claim": "Post of President Trump saying “Jesus died once. I have been persecuted every single day for years” is real",
       "claimant": "x.com",
@@ -46,6 +46,17 @@
       "date": "2026-12-24",
       "title": "Fact Check: Trump Did NOT Post On Truth Social Saying, 'Jesus Died Once. I Have Been Persecuted Every Single Day For Years'",
       "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-trump-did-not-post-on-truth-social-saying-jesus-died-once-i-have-been-persecuted-every-single-day-for-years.html",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-comdocafpcomE34U9CT",
+      "claim": "CNN’s Kaitlan Collins asks: Can Trump trust Modi?",
+      "claimant": "Multiple Authors",
+      "rating": "False",
+      "publisher": "AFP Fact Check",
+      "date": "2026-12-24",
+      "title": "AI video fabricates CNN anchor's remarks about Trump and Modi",
+      "url": "https://factcheck.afp.com/doc.afp.com.E34U9CT",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -104,25 +115,36 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-ectionswereriggedhtml",
-      "claim": "Trump posted about document containing \"devastating evidence\" that the 2026 midterm elections were \"rigged\"",
-      "claimant": "instagram.com",
-      "rating": "Made-Up Post",
-      "publisher": "Lead Stories",
-      "date": "2026-12-22",
-      "title": "Fact Check: Trump Did NOT Say He Saw Document With 'Most Devastating Evidence In American History' Of Rigged Elections",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-trump-did-not-post-about-a-document-containing-the-most-devastating-evidence-that-the-2026-midterm-elections-were-rigged.html",
-      "sourceType": "Google Fact Check API"
+      "id": "rss-militaryinsouthkorea",
+      "claim": "Trump Twists Shared Cost of American Military in South Korea",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-23",
+      "title": "In a meeting at his Mar-a-Lago estate with South Korean President Lee Jae Myung, President Donald Trump reiterated some of his false claims about military cost-sharing, saying that South Korea needed …",
+      "url": "https://www.factcheck.org/2026/12/trump-twists-shared-cost-of-american-military-in-south-korea/",
+      "sourceType": "RSS Feed"
     },
     {
-      "id": "fc-afttakingamidblockade",
-      "claim": "Iran's first domestically made aircraft takes off from Tehran's Mehrabad Airport.",
-      "claimant": "Unspecified",
-      "rating": "misleading",
-      "publisher": "misbar.com",
+      "id": "rss-seclimatechangevideo",
+      "claim": "Lutnick’s ‘Wildly False’ Climate Change Video",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-23",
+      "title": "Invoking a pandemic meme, Commerce Secretary Howard Lutnick posted a video on social media falsely suggesting that climate models are incorrect and that humans aren’t significantly changing the climat…",
+      "url": "https://www.factcheck.org/2026/12/lutnicks-wildly-false-climate-change-video/",
+      "sourceType": "RSS Feed"
+    },
+    {
+      "id": "fc-slastchristmasletter",
+      "claim": "Donald Trump issued a statement calling on Bill Gates to explain his warning that 200 million Americans will die.",
+      "claimant": "A Facebook user.",
+      "rating": "False. There is no evidence Trump made any such remarks.",
+      "publisher": "aap.com.au",
       "date": "2026-12-22",
-      "title": "Does the Video Show Iran’s First Domestically Made Aircraft Taking Off Amid the Blockade?",
-      "url": "https://www.misbar.com/en/factcheck/2026/12/22/does-video-show-iran%E2%80%99s-first-domestically-made-aircraft-taking-amid-blockade",
+      "title": "Fake Trump quote fuels false claims of Bill Gates' 'last Christmas' letter | AAP",
+      "url": "https://www.aap.com.au/factcheck/fake-trump-quote-fuels-false-claims-of-bill-gates-last-christmas-letter/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -134,6 +156,17 @@
       "date": "2026-12-22",
       "title": "Does the Video Show Iran’s Latest Attack on Kuwait’s Ali Al Salem Air Base?",
       "url": "https://www.misbar.com/en/factcheck/2026/12/22/does-video-show-iran%E2%80%99s-latest-attack-kuwait%E2%80%99s-ali-al-salem-air-base",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-afttakingamidblockade",
+      "claim": "Iran's first domestically made aircraft takes off from Tehran's Mehrabad Airport.",
+      "claimant": "Unspecified",
+      "rating": "misleading",
+      "publisher": "misbar.com",
+      "date": "2026-12-22",
+      "title": "Does the Video Show Iran’s First Domestically Made Aircraft Taking Off Amid the Blockade?",
+      "url": "https://www.misbar.com/en/factcheck/2026/12/22/does-video-show-iran%E2%80%99s-first-domestically-made-aircraft-taking-amid-blockade",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -170,6 +203,28 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "rss-trolsinsenatehearing",
+      "claim": "Lutnick Misleads on Chip Export Controls in Senate Hearing",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-18",
+      "title": "Asked to justify why the Commerce Department had not acted sooner to add Megaspeed — an Nvidia customer suspected of smuggling advanced computer chips into China — to a list of companies barred from r…",
+      "url": "https://www.factcheck.org/2026/12/lutnick-misleads-on-chip-export-controls-in-senate-hearing/",
+      "sourceType": "RSS Feed"
+    },
+    {
+      "id": "rss-12thewhoppersof2026",
+      "claim": "The Whoppers of 2026",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-18",
+      "title": "Our annual list of the worst falsehoods of the year. The post The Whoppers of 2026 appeared first on FactCheck.org .",
+      "url": "https://www.factcheck.org/2026/12/the-whoppers-of-2026/",
+      "sourceType": "RSS Feed"
+    },
+    {
       "id": "fc-rryingmissilematerials",
       "claim": "U.S. forces seizing an Iranian cargo ship.",
       "claimant": "Unspecified",
@@ -179,6 +234,17 @@
       "title": "Does the Video Show U.S. Forces Seizing an Iranian Ship Carrying Missile Materials?",
       "url": "https://www.misbar.com/en/factcheck/2026/12/16/does-video-show-us-forces-seizing-iranian-ship-carrying-missile-materials",
       "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "rss-orultraprocessedfoods",
+      "claim": "Q&A on the New Federal Definition for Ultraprocessed Foods",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-16",
+      "title": "The federal government has proposed its first-ever definition of ultraprocessed foods. But for now, the definition is only for research. Here, we explain what this latest action means and what researc…",
+      "url": "https://www.factcheck.org/2026/12/qa-on-the-new-federal-definition-for-ultraprocessed-foods/",
+      "sourceType": "RSS Feed"
     },
     {
       "id": "fc-sonoathcongressbible",
@@ -192,6 +258,17 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "rss-isfallinglacksupport",
+      "claim": "Rollins’ Claims About Why SNAP Enrollment Is Falling Lack Support",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-15",
+      "title": "Since the start of the second Trump administration, the number of people receiving food assistance benefits through the Supplemental Nutrition Assistance Program has dropped by nearly 6.6 million. Agr…",
+      "url": "https://www.factcheck.org/2026/12/rollins-claims-about-why-snap-enrollment-is-falling-lack-support/",
+      "sourceType": "RSS Feed"
+    },
+    {
       "id": "fc-msaboutinterestrates",
       "claim": "\"There is no Inflation.\"",
       "claimant": "Donald Trump",
@@ -201,6 +278,17 @@
       "title": "Trump's False, Unsupported Claims About Interest Rates",
       "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/",
       "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "rss-romotionwebsiteupdate",
+      "claim": "CDC Director Wrongly Suggests Lawsuit Prevents Vaccine Promotion, Website Update",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-11",
+      "title": "Centers for Disease Control and Prevention Director Dr. Erica Schwartz has indicated that a lawsuit brought by the American Academy of Pediatrics and other medical groups prevents her from promoting v…",
+      "url": "https://www.factcheck.org/2026/12/cdc-director-wrongly-suggests-lawsuit-prevents-vaccine-promotion-website-update/",
+      "sourceType": "RSS Feed"
     },
     {
       "id": "fc-imsoffakegdpfigures",
@@ -225,17 +313,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-siehegsethimpeachment",
-      "claim": "After Democrats won a majority in both congressional chambers in 2026, U.S. Rep. Thomas Massie, R-Ky., said he would try to impeach Defense Secretary Pete Hegseth.",
-      "claimant": "Unspecified",
-      "rating": "True",
-      "publisher": "Snopes",
-      "date": "2026-11-05",
-      "title": "Massie said he'll bring back impeachment articles against Hegseth. Here's what would happen next",
-      "url": "https://www.snopes.com/fact-check/massie-hegseth-impeachment/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-midtermelectionvictory",
       "claim": "Australians celebrating the Democrats victory in the U.S. midterm elections and the defeat of President Donald Trumps party in congressional elections.",
       "claimant": "Unspecified",
@@ -244,6 +321,17 @@
       "date": "2026-11-05",
       "title": "Old Video Does Not Show Australians Celebrating Democrats’ U.S. Midterm Election Victory",
       "url": "https://www.misbar.com/en/factcheck/2026/11/05/old-video-does-not-show-australians-celebrating-democrats%E2%80%99-us-midterm-election-victory",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-siehegsethimpeachment",
+      "claim": "After Democrats won a majority in both congressional chambers in 2026, U.S. Rep. Thomas Massie, R-Ky., said he would try to impeach Defense Secretary Pete Hegseth.",
+      "claimant": "Unspecified",
+      "rating": "True",
+      "publisher": "Snopes",
+      "date": "2026-11-05",
+      "title": "Massie said he'll bring back impeachment articles against Hegseth. Here's what would happen next",
+      "url": "https://www.snopes.com/fact-check/massie-hegseth-impeachment/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -303,7 +391,7 @@
     },
     {
       "id": "fc-entuseconomicgrowth",
-      "claim": "\"Under the Biden administration, America was plagued by the nightmare of stagflation, meaning low growth and high inflation, a recipe for misery, failure and decline.\"",
+      "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
