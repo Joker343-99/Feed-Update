@@ -48,7 +48,7 @@ CHANNELS = [
     {"key": "euronews", "label": "Euronews English", "channelId": "UCSrZ3UV4jOidv8ppoVuvW9Q", "searchUrl": "https://www.youtube.com/@euronews/streams", "fallbackVideoId": "pykpO5kQJ98"},
     {"key": "nasalive", "label": "Sen 4K ISS Live (Earth from Space)", "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ", "searchUrl": "https://www.youtube.com/@Sen/streams", "fallbackVideoId": "fO9e9jnhYK8"},
     {"key": "kilauea", "label": "Kilauea Volcano Live (USGS Cams)", "channelId": "UC-I69toJP1JJGUSID_xwmLw", "searchUrl": "https://www.youtube.com/channel/UC-I69toJP1JJGUSID_xwmLw/live"},
-    {"key": "explore", "label": "Explore.org Live Nature Cams", "channelId": "UC-2KSeUU5SMCX6XLRD-AEvw", "searchUrl": "https://www.youtube.com/channel/UC-2KSeUU5SMCX6XLRD-AEvw/live"},
+    {"key": "explore", "label": "Namib Desert Wildlife Cam (24/7 Live)", "channelId": "UC-2KSeUU5SMCX6XLRD-AEvw", "searchUrl": "https://www.youtube.com/@NamibiaCam/streams", "fallbackVideoId": "ydYDqZQpim8"},
     {"key": "railfan", "label": "Virtual Railfan Live Cams", "channelId": "UCOIkT9bq-1N2BvrsBjhNlag", "searchUrl": "https://www.youtube.com/channel/UCOIkT9bq-1N2BvrsBjhNlag/live"},
 ]
 
