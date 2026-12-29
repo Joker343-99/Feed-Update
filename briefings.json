@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T06:28:38Z",
+  "updatedAt": "2026-12-29T07:53:00Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -568,22 +568,6 @@
       "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000011"
     },
     {
-      "id": "usgs-us7000u8z1",
-      "title": "M5.6 Earthquake — 295 km E of Levuka, Fiji",
-      "category": "Natural Hazards",
-      "region": "295 km E of Levuka, Fiji",
-      "date": "2026-12-28",
-      "lat": -17.9939,
-      "lon": -177.8961,
-      "summary": "USGS confirmed M5.6 seismic event near 295 km E of Levuka, Fiji at 618.7 km depth.",
-      "body": "Magnitude: M5.6\nLocation: 295 km E of Levuka, Fiji\nDepth: 618.7 km\nCoordinates: -17.9939, -177.8961\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
-      "watchpoints": [
-        "Check USGS PAGER impact estimate and aftershock forecast.",
-        "Monitor tsunami advisories if epicenter is shallow and offshore."
-      ],
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z1"
-    },
-    {
       "id": "usgs-us7000u928",
       "title": "M5.3 Earthquake — 86 km SSW of Acajutla, El Salvador",
       "category": "Natural Hazards",
@@ -630,6 +614,22 @@
         "Monitor tsunami advisories if epicenter is shallow and offshore."
       ],
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u94w"
+    },
+    {
+      "id": "usgs-us7000u8zz",
+      "title": "M5.0 Earthquake — 29 km W of Fry, Greece",
+      "category": "Natural Hazards",
+      "region": "29 km W of Fry, Greece",
+      "date": "2026-12-28",
+      "lat": 35.4687,
+      "lon": 26.6019,
+      "summary": "USGS confirmed M5.0 seismic event near 29 km W of Fry, Greece at 10.0 km depth.",
+      "body": "Magnitude: M5.0\nLocation: 29 km W of Fry, Greece\nDepth: 10.0 km\nCoordinates: 35.4687, 26.6019\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
+      "watchpoints": [
+        "Check USGS PAGER impact estimate and aftershock forecast.",
+        "Monitor tsunami advisories if epicenter is shallow and offshore."
+      ],
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zz"
     }
   ]
 }
