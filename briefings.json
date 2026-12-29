@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T19:21:40Z",
+  "updatedAt": "2026-12-29T20:12:17Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -424,6 +424,22 @@
       "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584752"
     },
     {
+      "id": "gdacs-1034794",
+      "title": "Green forest fire notification in Central African Republic",
+      "category": "Natural Hazards",
+      "region": "Central African Republic",
+      "date": "2026-12-29",
+      "lat": 8.6159,
+      "lon": 21.2639,
+      "summary": "On 28/12/2026, a forest fire started in Central African Republic, until 29/12/2026.",
+      "body": "On 28/12/2026, a forest fire started in Central African Republic, until 29/12/2026.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "watchpoints": [
+        "GDACS Alert Level: Green",
+        "Cross-check local emergency notices and satellite imagery for evolving impact."
+      ],
+      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034794"
+    },
+    {
       "id": "gdacs-1584679",
       "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Papua New Guinea 27/12/2026 21:43 UTC, Few people affected in",
       "category": "Natural Hazards",
@@ -486,22 +502,6 @@
         "Cross-check local emergency notices and satellite imagery for evolving impact."
       ],
       "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104340"
-    },
-    {
-      "id": "gdacs-1034785",
-      "title": "Green forest fire notification in South Sudan",
-      "category": "Natural Hazards",
-      "region": "South Sudan",
-      "date": "2026-12-29",
-      "lat": 6.5243,
-      "lon": 26.7889,
-      "summary": "On 27/12/2026, a forest fire started in South Sudan, until 29/12/2026.",
-      "body": "On 27/12/2026, a forest fire started in South Sudan, until 29/12/2026.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
-      "watchpoints": [
-        "GDACS Alert Level: Green",
-        "Cross-check local emergency notices and satellite imagery for evolving impact."
-      ],
-      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034785"
     },
     {
       "id": "eonet-EONET_27376",
@@ -582,22 +582,6 @@
         "Monitor tsunami advisories if epicenter is shallow and offshore."
       ],
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97g"
-    },
-    {
-      "id": "usgs-us7000u928",
-      "title": "M5.3 Earthquake — 86 km SSW of Acajutla, El Salvador",
-      "category": "Natural Hazards",
-      "region": "86 km SSW of Acajutla, El Salvador",
-      "date": "2026-12-28",
-      "lat": 12.8949,
-      "lon": -90.1782,
-      "summary": "USGS confirmed M5.3 seismic event near 86 km SSW of Acajutla, El Salvador at 26.2 km depth.",
-      "body": "Magnitude: M5.3\nLocation: 86 km SSW of Acajutla, El Salvador\nDepth: 26.2 km\nCoordinates: 12.8949, -90.1782\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
-      "watchpoints": [
-        "Check USGS PAGER impact estimate and aftershock forecast.",
-        "Monitor tsunami advisories if epicenter is shallow and offshore."
-      ],
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u928"
     },
     {
       "id": "usgs-us7000u983",
