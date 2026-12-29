@@ -38,7 +38,7 @@ CHANNELS = [
     {"key": "trtworld", "label": "TRT World", "channelId": "UC7fWeaHhqgM4Ry-RMpM2YYw", "searchUrl": "https://www.youtube.com/@TRTWorld/streams"},
     {"key": "abcnews", "label": "ABC News Live", "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q", "searchUrl": "https://www.youtube.com/@ABCNews/streams"},
     {"key": "nbcnews", "label": "NBC News NOW", "channelId": "UCeY0bbntWzzVIaj2z3QigXg", "searchUrl": "https://www.youtube.com/@NBCNews/streams"},
-    {"key": "cbsnews", "label": "CBS News 24/7", "channelId": "UC8p1vwvWtl6T73JiExfWs1g", "searchUrl": "https://www.youtube.com/@CBSNews/streams"},
+    {"key": "cbsnews", "label": "LiveNOW from FOX", "channelId": "UCJg9wBPyKMNA5sRDnvzmkdg", "searchUrl": "https://www.youtube.com/@livenowfox/streams"},
     {"key": "bloomberg", "label": "Bloomberg Television", "channelId": "UCUMZ7gohGI9HcU9VNsr2FJQ", "searchUrl": "https://www.youtube.com/@markets/streams"},
     {"key": "nhkworld", "label": "NHK WORLD-JAPAN", "channelId": "UCSPEjw8F2nQDtmUKPFNF7_A", "searchUrl": "https://www.youtube.com/@NHKWORLDJAPAN/streams"},
     {"key": "cna", "label": "CNA (Channel NewsAsia)", "channelId": "UC83jt4dlz1Gjl58fzQrrKZg", "searchUrl": "https://www.youtube.com/@channelnewsasia/streams"},
@@ -52,7 +52,7 @@ CHANNELS = [
     {"key": "railfan", "label": "Virtual Railfan Live Cams", "channelId": "UCOIkT9bq-1N2BvrsBjhNlag", "searchUrl": "https://www.youtube.com/channel/UCOIkT9bq-1N2BvrsBjhNlag/live"},
 ]
 
-DEFAULT_SLOT_KEYS = ["france24", "aljazeera", "dwnews"]
+DEFAULT_SLOT_KEYS = ["france24", "cbsnews", "dwnews"]
 
 
 def http_get(url: str, timeout: int = 15) -> str:
