@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T00:22:31Z",
+  "updatedAt": "2026-12-29T01:50:25Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -34,6 +34,40 @@
       "sourceUrl": "https://www.worldmonitor.app/"
     },
     {
+      "id": "news-908dc45b08",
+      "title": "Can Trump bomb away Cuba’s drone ambitions?",
+      "category": "Aviation & OSINT",
+      "region": "Cuba",
+      "date": "2026-12-29",
+      "lat": 21.5218,
+      "lon": -77.7812,
+      "summary": "Or were Monday’s strikes the first step toward a long, difficult occupation?",
+      "body": "Or were Monday’s strikes the first step toward a long, difficult occupation?\n\nSource: Defense One (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: Defense One (2026-12-29)",
+        "Theater / Location: Cuba (21.5218, -77.7812)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://www.defenseone.com/threats/2026/12/can-trump-bomb-away-cubas-drone-ambitions/418009/"
+    },
+    {
+      "id": "news-fe6ad95168",
+      "title": "U.S. Destroys Another Iranian Mine-Laying Drone Days After Trump Administration Dismisses Hormuz Mine Threat",
+      "category": "Aviation & OSINT",
+      "region": "Strait of Hormuz",
+      "date": "2026-12-28",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "summary": "U.S. forces destroyed another suspected Iranian mine-laying drone in the Strait of Hormuz on Monday, just four days after Treasury Secretary Scott Bessent dismissed Iranian claims of naval mine strikes...",
+      "body": "U.S. forces destroyed another suspected Iranian mine-laying drone in the Strait of Hormuz on Monday, just four days after Treasury Secretary Scott Bessent dismissed Iranian claims of naval mine strikes...\n\nSource: gCaptain (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: gCaptain (2026-12-28)",
+        "Theater / Location: Strait of Hormuz (26.5667, 56.25)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/"
+    },
+    {
       "id": "news-ef03e2ea3f",
       "title": "Trump Administration Cites U.S. LNG Export Security in Justifying Cuba Strikes",
       "category": "Maritime",
@@ -66,23 +100,6 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://gcaptain.com/u-s-strikes-cuban-naval-shipyard-in-major-escalation-against-havana/"
-    },
-    {
-      "id": "news-7933786acf",
-      "title": "COSCO Shareholders Approve Massive 36-Supertanker Fleet Expansion",
-      "category": "Maritime",
-      "region": "China",
-      "date": "2026-12-28",
-      "lat": 35.8617,
-      "lon": 104.1954,
-      "summary": "China’s COSCO Shipping Energy Transportation has secured shareholder approval for a major fleet expansion involving 36 new very large crude carriers (VLCCs), strengthening its position among the world’s largest oil...",
-      "body": "China’s COSCO Shipping Energy Transportation has secured shareholder approval for a major fleet expansion involving 36 new very large crude carriers (VLCCs), strengthening its position among the world’s largest oil...\n\nSource: gCaptain (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: gCaptain (2026-12-28)",
-        "Theater / Location: China (35.8617, 104.1954)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://gcaptain.com/cosco-shareholders-approve-massive-36-supertanker-fleet-expansion/"
     },
     {
       "id": "news-6a03d94584",
@@ -338,23 +355,6 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://theaviationist.com/2026/12/25/finland-shot-down-russian-kh-101/"
-    },
-    {
-      "id": "news-3b4b4b5971",
-      "title": "Pentagon will hire firms to help execute cyber operations, new strategy says",
-      "category": "Geopolitics",
-      "region": "Washington, D.C.",
-      "date": "2026-12-24",
-      "lat": 38.8719,
-      "lon": -77.0563,
-      "summary": "An unclassified summary of the long-awaited cybersecurity framework mentions AI, but not Russia.",
-      "body": "An unclassified summary of the long-awaited cybersecurity framework mentions AI, but not Russia.\n\nSource: Defense One (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: Defense One (2026-12-24)",
-        "Theater / Location: Washington, D.C. (38.8719, -77.0563)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/"
     },
     {
       "id": "news-eb064c2ebd",
