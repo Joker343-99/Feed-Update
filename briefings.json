@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:25:54Z",
+  "updatedAt": "2026-12-29T17:25:13Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -34,6 +34,23 @@
       "sourceUrl": "https://www.worldmonitor.app/"
     },
     {
+      "id": "news-e70e6cd099",
+      "title": "Qatar’s LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens",
+      "category": "Maritime",
+      "region": "Strait of Hormuz",
+      "date": "2026-12-29",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "summary": "Qatar’s liquefied natural gas shipping fleet is coming under increasingly frequent attack as Iran’s campaign against commercial shipping intensifies in the final days of 2026, with another Nakilat LNG carrier...",
+      "body": "Qatar’s liquefied natural gas shipping fleet is coming under increasingly frequent attack as Iran’s campaign against commercial shipping intensifies in the final days of 2026, with another Nakilat LNG carrier...\n\nSource: gCaptain (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: gCaptain (2026-12-29)",
+        "Theater / Location: Strait of Hormuz (26.5667, 56.25)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/"
+    },
+    {
       "id": "news-c97233d2fc",
       "title": "Russia Sends LNG Tanker on Risky Midwinter Arctic Crossing as EU Import Ban Looms",
       "category": "Maritime",
@@ -66,6 +83,23 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://gcaptain.com/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria/"
+    },
+    {
+      "id": "news-4997722b5f",
+      "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+      "category": "Cyber & Privacy",
+      "region": "Global / Cyber",
+      "date": "2026-12-29",
+      "lat": 34.0,
+      "lon": -40.0,
+      "summary": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
+      "body": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.\n\nSource: The Record (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: The Record (2026-12-29)",
+        "Theater / Location: Global / Cyber (34.0, -40.0)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://therecord.media/starlink-hack-vienna-students"
     },
     {
       "id": "news-10d34171e7",
@@ -187,23 +221,6 @@
       "sourceUrl": "https://www.defenseone.com/threats/2026/12/can-trump-bomb-away-cubas-drone-ambitions/418009/"
     },
     {
-      "id": "news-fe6ad95168",
-      "title": "U.S. Destroys Another Iranian Mine-Laying Drone Days After Trump Administration Dismisses Hormuz Mine Threat",
-      "category": "Aviation & OSINT",
-      "region": "Strait of Hormuz",
-      "date": "2026-12-28",
-      "lat": 26.5667,
-      "lon": 56.25,
-      "summary": "U.S. forces destroyed another suspected Iranian mine-laying drone in the Strait of Hormuz on Monday, just four days after Treasury Secretary Scott Bessent dismissed Iranian claims of naval mine strikes...",
-      "body": "U.S. forces destroyed another suspected Iranian mine-laying drone in the Strait of Hormuz on Monday, just four days after Treasury Secretary Scott Bessent dismissed Iranian claims of naval mine strikes...\n\nSource: gCaptain (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: gCaptain (2026-12-28)",
-        "Theater / Location: Strait of Hormuz (26.5667, 56.25)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/"
-    },
-    {
       "id": "news-6a03d94584",
       "title": "Were Cuba’s Drones Really A Threat?",
       "category": "Aviation & OSINT",
@@ -270,23 +287,6 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://theaviationist.com/2026/12/28/us-forces-attack-cuba/"
-    },
-    {
-      "id": "news-ac144a8424",
-      "title": "University of Arizona delays classes after cyberattack",
-      "category": "Cyber & Privacy",
-      "region": "Global / Cyber",
-      "date": "2026-12-28",
-      "lat": 34.0,
-      "lon": -40.0,
-      "summary": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.",
-      "body": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.\n\nSource: The Record (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: The Record (2026-12-28)",
-        "Theater / Location: Global / Cyber (34.0, -40.0)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://therecord.media/arizona-cyberattack-university-ai"
     },
     {
       "id": "news-db92dcad4d",
@@ -616,20 +616,20 @@
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91t"
     },
     {
-      "id": "usgs-us7000u94w",
-      "title": "M5.0 Earthquake — southern Mid-Atlantic Ridge",
+      "id": "usgs-us7000u983",
+      "title": "M5.0 Earthquake — 103 km W of Lata, Solomon Islands",
       "category": "Natural Hazards",
-      "region": "southern Mid-Atlantic Ridge",
+      "region": "103 km W of Lata, Solomon Islands",
       "date": "2026-12-29",
-      "lat": -14.2084,
-      "lon": -13.7961,
-      "summary": "USGS confirmed M5.0 seismic event near southern Mid-Atlantic Ridge at 10.0 km depth.",
-      "body": "Magnitude: M5.0\nLocation: southern Mid-Atlantic Ridge\nDepth: 10.0 km\nCoordinates: -14.2084, -13.7961\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
+      "lat": -10.6589,
+      "lon": 164.8563,
+      "summary": "USGS confirmed M5.0 seismic event near 103 km W of Lata, Solomon Islands at 77.2 km depth.",
+      "body": "Magnitude: M5.0\nLocation: 103 km W of Lata, Solomon Islands\nDepth: 77.2 km\nCoordinates: -10.6589, 164.8563\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
       "watchpoints": [
         "Check USGS PAGER impact estimate and aftershock forecast.",
         "Monitor tsunami advisories if epicenter is shallow and offshore."
       ],
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u94w"
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u983"
     }
   ]
 }

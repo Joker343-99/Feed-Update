@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:26:00Z",
+  "updatedAt": "2026-12-29T17:25:18Z",
   "liveCount": 18,
   "streams": [
     {
@@ -14,7 +14,7 @@
       "id": "slot-2",
       "presetKey": "cbsnews",
       "label": "LiveNOW from FOX",
-      "hint": "LIVE BREAKING: UN holds emergency meeting after US strikes on Cuba",
+      "hint": "LIVE BREAKING: UN holds emergency meeting after US strikes on Cuba, Trump weighs additional strikes",
       "searchUrl": "https://www.youtube.com/@livenowfox/streams",
       "url": "YbWyC2BHti0"
     },
@@ -97,7 +97,7 @@
       "status": "live",
       "isLive": true,
       "videoId": "YbWyC2BHti0",
-      "liveTitle": "LIVE BREAKING: UN holds emergency meeting after US strikes on Cuba",
+      "liveTitle": "LIVE BREAKING: UN holds emergency meeting after US strikes on Cuba, Trump weighs additional strikes",
       "lastSearchTs": 1798551713
     },
     {
@@ -152,7 +152,7 @@
       "isLive": false,
       "videoId": "",
       "liveTitle": "",
-      "lastSearchTs": 1798551713
+      "lastSearchTs": 1798565113
     },
     {
       "key": "euronews",
