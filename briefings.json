@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:48:10Z",
+  "updatedAt": "2026-12-29T12:34:33Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -66,6 +66,23 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://gcaptain.com/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria/"
+    },
+    {
+      "id": "news-b909e62087",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "category": "Cyber & Privacy",
+      "region": "Global / Cyber",
+      "date": "2026-12-29",
+      "lat": 34.0,
+      "lon": -40.0,
+      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+      "body": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: BleepingComputer (2026-12-29)",
+        "Theater / Location: Global / Cyber (34.0, -40.0)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
     },
     {
       "id": "news-b4fc2f3af1",
@@ -270,23 +287,6 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference"
-    },
-    {
-      "id": "news-bfa67bafb6",
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "category": "Cyber & Privacy",
-      "region": "Tokyo, Japan",
-      "date": "2026-12-28",
-      "lat": 35.6762,
-      "lon": 139.6503,
-      "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-      "body": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: BleepingComputer (2026-12-28)",
-        "Theater / Location: Tokyo, Japan (35.6762, 139.6503)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
     },
     {
       "id": "news-db92dcad4d",

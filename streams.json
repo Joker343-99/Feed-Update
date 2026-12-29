@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T11:48:13Z",
-  "liveCount": 18,
+  "updatedAt": "2026-12-29T12:34:38Z",
+  "liveCount": 17,
   "streams": [
     {
       "id": "slot-1",
@@ -148,10 +148,10 @@
     {
       "key": "arirang",
       "label": "Arirang News",
-      "status": "live",
-      "isLive": true,
-      "videoId": "S1I7qBL-smE",
-      "liveTitle": "[LIVE] NEWSCENTER (2026-12-29)",
+      "status": "offline",
+      "isLive": false,
+      "videoId": "",
+      "liveTitle": "",
       "lastSearchTs": 1798538059
     },
     {
