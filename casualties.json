@@ -1,17 +1,71 @@
 {
-  "updatedAt": "2026-12-28T20:45:00-05:00",
+  "updatedAt": "2026-12-28T21:00:00-05:00",
   "theaters": {
     "global": {
-      "focus": "Active Tracked Theaters (Ukraine · Middle East · Myanmar · Cuba)",
+      "focus": "All Tracked Theaters (Ukraine · Iran War / Middle East · Sudan / Africa · Myanmar · Caribbean)",
       "status": "Multi-Theater Active",
       "severity": "high",
-      "civilian": "80,000+ verified floor",
-      "civilianSub": "Conservative sum of verified civilian floors across tracked conflicts",
-      "military": "400,000–750,000+ est.",
-      "militarySub": "Combined military & combatant fatality ranges across active fronts",
-      "note": "Select a specific theater above for conflict-level breakdowns. Figures reflect conservative minimums and published independent ranges.",
-      "source": "UN OHCHR, Mediazona/BBC, Gaza MoH, IDF, ACLED",
-      "asOf": "Dec 28, 2026"
+      "civilian": "105,000+ verified floor",
+      "civilianSub": "Conservative floor across Ukraine, Gaza/Lebanon/Iran, Sudan, Myanmar, Somalia & Caribbean",
+      "military": "450,000–820,000+ est.",
+      "militarySub": "Combined military & armed-faction fatalities across all nations & active fronts",
+      "usMilitary": "25 U.S. dead · 888 WIA",
+      "usMilitarySub": "25 dead (11 hostile, 14 non-combat) in 2026 Iran War / Middle East (DCAS); 0 KIA in Africa, Caribbean, Europe, Indo-Pacific",
+      "forces": [
+        {
+          "nation": "Russia",
+          "count": "300k+ named (490k–720k est.)"
+        },
+        {
+          "nation": "Ukraine",
+          "count": "50,000+ KIA"
+        },
+        {
+          "nation": "North Korea",
+          "count": "~2,000 KIA"
+        },
+        {
+          "nation": "Iran",
+          "count": "1,800–7,650 KIA"
+        },
+        {
+          "nation": "Israel (IDF)",
+          "count": "973+ KIA"
+        },
+        {
+          "nation": "United States",
+          "count": "25 dead (888 WIA)"
+        },
+        {
+          "nation": "Gulf / LAF / UNIFIL",
+          "count": "41+ KIA"
+        },
+        {
+          "nation": "Venezuela / Cuba",
+          "count": "55–79 KIA"
+        },
+        {
+          "nation": "Sudan & Myanmar",
+          "count": "130k+ all-sides"
+        }
+      ],
+      "note": "Select any theater above for nation-by-nation military tolls and direct external trackers. Figures reflect conservative minimums and published ranges.",
+      "source": "Pentagon DCAS, UN OHCHR, Mediazona/BBC, Gaza MoH, IDF, ACLED",
+      "asOf": "Dec 28, 2026",
+      "links": [
+        {
+          "label": "Iran War & Coalition Tracker",
+          "url": "https://militaryspend.org/iran-war-casualties"
+        },
+        {
+          "label": "ACLED 2026 Conflict Index",
+          "url": "https://acleddata.com/series/acled-conflict-index"
+        },
+        {
+          "label": "CFR Global Conflict Tracker",
+          "url": "https://www.cfr.org/global-conflict-tracker"
+        }
+      ]
     },
     "na": {
       "focus": "Continental N. America · NORAD / NORTHCOM Posture",
@@ -20,22 +74,82 @@
       "civilian": "No active interstate war",
       "civilianSub": "0 conflict-related civilian fatalities in continental theater",
       "military": "0 combat KIA (theater)",
-      "militarySub": "See Cuba / Caribbean theater for Dec 28 U.S. airstrikes",
-      "note": "No active interstate armed conflict inside continental North America. Maritime & airspace monitoring remains active.",
+      "militarySub": "No active interstate combat inside continental North America",
+      "usMilitary": "0 U.S. KIA (theater)",
+      "usMilitarySub": "See Middle East, Africa & Cuba / Caribbean for overseas U.S. operations",
+      "forces": [
+        {
+          "nation": "U.S. (NORTHCOM)",
+          "count": "0 KIA"
+        },
+        {
+          "nation": "Canada (CAF)",
+          "count": "0 KIA"
+        },
+        {
+          "nation": "Mexico (interstate)",
+          "count": "0 KIA"
+        }
+      ],
+      "note": "No active interstate armed conflict inside continental North America. Overseas U.S. deployments are tracked under their respective theaters.",
       "source": "Public Defense & OSINT Monitoring",
-      "asOf": "Dec 28, 2026"
+      "asOf": "Dec 28, 2026",
+      "links": [
+        {
+          "label": "ACLED Global Conflict Index",
+          "url": "https://acleddata.com/series/acled-conflict-index"
+        },
+        {
+          "label": "CFR Global Conflict Tracker",
+          "url": "https://www.cfr.org/global-conflict-tracker"
+        }
+      ]
     },
     "cuba": {
-      "focus": "U.S. Strikes on Havana Harbor & 2026 Maritime Blockade",
+      "focus": "Dec 28 Havana Strikes · Op. Southern Spear · Jan 3 Venezuela Raid · Ecuador",
       "status": "Developing Escalation",
       "severity": "elevated",
-      "civilian": "0 confirmed (Dec 28 strike)",
-      "civilianSub": "1 Cuban reported injured in Dec 28 strike; 5 killed in earlier 2026 blockade incidents",
-      "military": "0 U.S. · Unconfirmed Cuban",
-      "militarySub": "No U.S. casualties reported (CBS News); Cuban military toll not independently verified",
-      "note": "Rapidly developing situation following Dec 28, 2026 U.S. airstrikes on Havana Harbor facilities. Initial figures subject to revision.",
-      "source": "CBS News, AP, Official Statements",
-      "asOf": "Dec 28, 2026"
+      "civilian": "2+ confirmed (regional)",
+      "civilianSub": "1 injured in Dec 28 Havana strike; 2 civilians killed in Jan 3 Venezuela raid; 5 killed in 2026 blockade incidents",
+      "military": "312–336+ est. (regional)",
+      "militarySub": "257+ killed in Op. Southern Spear maritime strikes (AP); Venezuelan & Cuban forces killed in Jan 3 raid",
+      "usMilitary": "0 U.S. KIA reported",
+      "usMilitarySub": "No U.S. troops killed or injured in Dec 28 Havana strikes (CBS News) or Jan 3 Venezuela raid",
+      "forces": [
+        {
+          "nation": "United States (SOUTHCOM)",
+          "count": "0 KIA"
+        },
+        {
+          "nation": "Cuba (Mil/Security)",
+          "count": "32 KIA (Jan 3) · 1 inj (Dec 28)"
+        },
+        {
+          "nation": "Venezuela (FANB)",
+          "count": "23–47 KIA (Jan 3)"
+        },
+        {
+          "nation": "Op. Southern Spear (sea)",
+          "count": "257+ killed"
+        }
+      ],
+      "note": "Covers U.S. SOUTHCOM regional operations including Dec 28 Havana Harbor strikes, 2026 Cuba fuel blockade, Jan 3 Venezuela raid, and maritime strikes.",
+      "source": "CBS News, AP, USNI News, Official Statements",
+      "asOf": "Dec 28, 2026",
+      "links": [
+        {
+          "label": "CFR U.S.–Cuba Conflict Tracker",
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/u-s-confrontation-with-cuba"
+        },
+        {
+          "label": "2026 U.S. Attack on Cuba",
+          "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+        },
+        {
+          "label": "2026 U.S. Intervention in Venezuela",
+          "url": "https://en.wikipedia.org/wiki/2026_United_States_intervention_in_Venezuela"
+        }
+      ]
     },
     "europe": {
       "focus": "Russia–Ukraine Full-Scale War (Feb 2022–Present)",
@@ -43,23 +157,157 @@
       "severity": "critical",
       "civilian": "17,257+ verified killed",
       "civilianSub": "53,693+ injured (UN OHCHR verified conservative floor; true toll likely higher)",
-      "military": "350,000–750,000+ killed",
-      "militarySub": "300,131+ named Russian KIA (Mediazona/BBC; est. 490k–720k total) · 50,000+ Ukrainian KIA (official)",
-      "note": "UN OHCHR counts only individually verified civilian deaths; military range spans confirmed named records to demographic estimates.",
-      "source": "UN OHCHR, Mediazona/BBC, Official",
-      "asOf": "Dec 27, 2026"
+      "military": "352,000–770,000+ killed",
+      "militarySub": "Includes Russian, Ukrainian, and deployed North Korean military personnel",
+      "usMilitary": "0 U.S. military KIA",
+      "usMilitarySub": "No U.S. Armed Forces combat deployment; foreign volunteers tracked separately",
+      "forces": [
+        {
+          "nation": "Russia",
+          "count": "300,131+ named (490k–720k est.)"
+        },
+        {
+          "nation": "Ukraine",
+          "count": "50,000+ KIA (~400k WIA)"
+        },
+        {
+          "nation": "North Korea (Kursk)",
+          "count": "~2,000 KIA (~4,700 total cas.)"
+        },
+        {
+          "nation": "U.S. / NATO forces",
+          "count": "0 KIA"
+        }
+      ],
+      "note": "UN OHCHR civilian tally is a verified minimum. North Korean toll reflects South Korean NIS intelligence estimates (~15,000 deployed).",
+      "source": "UN OHCHR, Mediazona/BBC, South Korea NIS, Ukrainian Official",
+      "asOf": "Dec 27, 2026",
+      "links": [
+        {
+          "label": "Mediazona / BBC Russian Count",
+          "url": "https://en.zona.media/article/2026/05/09/casualties_eng-trl"
+        },
+        {
+          "label": "Kyiv Independent (Dec 2026)",
+          "url": "https://kyivindependent.com/media-investigation-identifies-over-300-000-russian-soldiers-killed-in-ukraine/"
+        },
+        {
+          "label": "N. Korea in Ukraine (Wiki)",
+          "url": "https://en.wikipedia.org/wiki/North_Korean_involvement_in_the_Russo-Ukrainian_war_(2022%E2%80%93present)"
+        }
+      ]
     },
     "mideast": {
-      "focus": "Gaza, Lebanon & Multi-Front Regional Conflict (Oct 2023–Present)",
-      "status": "Multi-Front Conflict",
+      "focus": "2026 U.S.–Iran War (Op. Epic Fury) · Gaza · Lebanon · Yemen · Gulf States",
+      "status": "Multi-Front War",
       "severity": "critical",
-      "civilian": "62,000+ est. killed",
-      "civilianSub": "75,000+ total Gaza dead (Gaza MoH, unseparated) · 828+ Israeli civilians (Oct 7) · 4,390+ total Lebanon",
-      "military": "12,000–25,000+ est.",
-      "militarySub": "973+ IDF KIA (Israeli MFA) · 1,000–2,500+ Hezbollah · 9,000–20,000+ militant estimates",
-      "note": "Gaza Health Ministry totals (~75,000 as of Dec 28, 2026) do not separate civilians from combatants; split reflects independent estimates.",
-      "source": "Gaza MoH, Israeli MFA, ACLED",
-      "asOf": "Dec 28, 2026"
+      "civilian": "65,000+ est. killed",
+      "civilianSub": "1,701–3,636 Iranian civilians · 75,000+ Gaza total (MoH, unseparated) · 4,390+ Lebanon · 828+ Israeli · Gulf/Iraq/Syria",
+      "military": "15,000–35,000+ est.",
+      "militarySub": "Iran, Israel, U.S., Lebanon, Gulf states, UNIFIL peacekeepers & non-state armed groups",
+      "usMilitary": "25 U.S. dead · 888 WIA",
+      "usMilitarySub": "11 hostile KIA, 14 non-combat since Feb 28 Iran War start (Pentagon DCAS; indep. est. up to 26 dead / 900 WIA)",
+      "forces": [
+        {
+          "nation": "United States",
+          "count": "25 dead (888 WIA)"
+        },
+        {
+          "nation": "Iran (IRGC/Artesh)",
+          "count": "1,800–7,650 (+48–52 cmdrs)"
+        },
+        {
+          "nation": "Israel (IDF)",
+          "count": "973+ KIA"
+        },
+        {
+          "nation": "Lebanon (LAF)",
+          "count": "27+ KIA"
+        },
+        {
+          "nation": "UNIFIL (FR/ID/etc.)",
+          "count": "7 KIA (21 WIA)"
+        },
+        {
+          "nation": "Kuwait",
+          "count": "4 KIA (82 WIA)"
+        },
+        {
+          "nation": "UAE",
+          "count": "2+ mil (15 total)"
+        },
+        {
+          "nation": "Qatar",
+          "count": "1 KIA"
+        },
+        {
+          "nation": "Hezbollah / Hamas",
+          "count": "10,000–22,500+ est."
+        }
+      ],
+      "note": "2026 Iran War accounts for 9,065–18,375 total dead across all sides (MilitarySpend). Gaza MoH (~75,000) does not separate civilians and fighters.",
+      "source": "Pentagon DCAS, MilitarySpend, Gaza MoH, Israeli MFA, Wikipedia",
+      "asOf": "Dec 28, 2026",
+      "links": [
+        {
+          "label": "Iran War & U.S. DCAS Tracker",
+          "url": "https://militaryspend.org/iran-war-casualties"
+        },
+        {
+          "label": "2026 Iran War Casualties (All Nations)",
+          "url": "https://en.wikipedia.org/wiki/Casualties_of_the_2026_Iran_war"
+        },
+        {
+          "label": "Israeli MFA — IDF Casualties",
+          "url": "https://www.gov.il/en/pages/swords-of-iron-idf-casualties"
+        }
+      ]
+    },
+    "africa": {
+      "focus": "Sudan Civil War · Somalia (AFRICOM) · Nigeria / Sahel · Eastern DRC",
+      "status": "Multi-Conflict Crisis",
+      "severity": "critical",
+      "civilian": "20,000–150,000 est.",
+      "civilianSub": "18,766+ ACLED-verified Sudan civilians (2024–Jun 2026); 44–135 Somalia U.S. strike civilians (New America)",
+      "military": "35,000+ recorded (Sudan/Somalia/Nigeria)",
+      "militarySub": "Sudan SAF vs. RSF (52,904+ ACLED combined fatalities); Nigeria #2 deadliest nation globally (ACLED 2026)",
+      "usMilitary": "0 U.S. KIA (2026 ops)",
+      "usMilitarySub": "113+ U.S. AFRICOM strikes in Somalia in 2026 & May–Jul joint U.S.–Nigeria ops; 0 U.S. KIA reported",
+      "forces": [
+        {
+          "nation": "Sudan (SAF / RSF)",
+          "count": "52,904+ ACLED total (up to 150k est.)"
+        },
+        {
+          "nation": "Nigeria / Sahel",
+          "count": "#2 deadliest (ACLED 2026)"
+        },
+        {
+          "nation": "Somalia (SNA / AU)",
+          "count": "Active vs. Al-Shabaab"
+        },
+        {
+          "nation": "U.S. (AFRICOM)",
+          "count": "0 KIA (113 strikes in 2026)"
+        }
+      ],
+      "note": "Sudan war has displaced ~13M people (UN); ACLED ranks Nigeria #2 deadliest nation globally in 2026. AFRICOM stopped publishing detailed strike casualty counts.",
+      "source": "ACLED, UN, New America, UK Home Office, AFRICOM",
+      "asOf": "Dec 28, 2026",
+      "links": [
+        {
+          "label": "ACLED 2026 Conflict Index",
+          "url": "https://acleddata.com/series/acled-conflict-index"
+        },
+        {
+          "label": "New America — Somalia Strikes",
+          "url": "https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/"
+        },
+        {
+          "label": "UK Sudan Security Note (2026)",
+          "url": "https://www.gov.uk/government/publications/sudan-country-policy-and-information-notes/country-policy-and-information-note-security-situation-sudan-july-2026-accessible"
+        }
+      ]
     },
     "indopac": {
       "focus": "Myanmar Civil War (2021–Present) · Taiwan Strait & SCS Deterrence",
@@ -68,10 +316,36 @@
       "civilian": "100,000+ total (Myanmar)",
       "civilianSub": "ACLED tracks 100,000+ killed across all sides in Myanmar since 2021 (civilians & fighters combined)",
       "military": "Combined w/ armed factions",
-      "militarySub": "0 interstate KIA in Taiwan Strait / South China Sea; active multi-faction combat in Myanmar",
-      "note": "ACLED ranks Myanmar #1 on its 2026 Conflict Index; Taiwan Strait and South China Sea remain gray-zone deterrence theaters.",
+      "militarySub": "Myanmar Junta (Tatmadaw) vs. 1,200+ PDF & ethnic armed groups; 0 interstate KIA in Taiwan Strait / SCS",
+      "usMilitary": "0 U.S. combat KIA",
+      "usMilitarySub": "INDOPACOM remains in deterrence / freedom-of-navigation posture with no active combat fatalities",
+      "forces": [
+        {
+          "nation": "Myanmar (Tatmadaw / PDF / EROs)",
+          "count": "100,000+ all-sides (ACLED)"
+        },
+        {
+          "nation": "U.S. (INDOPACOM)",
+          "count": "0 KIA"
+        },
+        {
+          "nation": "China / Taiwan / Allies",
+          "count": "0 interstate KIA"
+        }
+      ],
+      "note": "ACLED ranks Myanmar #1 on its 2026 Conflict Index (100,000+ killed across all sides); Taiwan Strait and South China Sea remain gray-zone deterrence theaters.",
       "source": "ACLED Conflict Index (2026)",
-      "asOf": "Dec 14, 2026"
+      "asOf": "Dec 14, 2026",
+      "links": [
+        {
+          "label": "ACLED Myanmar Data",
+          "url": "https://acleddata.com/country/myanmar"
+        },
+        {
+          "label": "ACLED 2026 Conflict Index",
+          "url": "https://acleddata.com/series/acled-conflict-index"
+        }
+      ]
     }
   }
 }
