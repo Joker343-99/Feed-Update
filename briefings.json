@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T12:34:33Z",
+  "updatedAt": "2026-12-29T13:41:53Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -68,6 +68,40 @@
       "sourceUrl": "https://gcaptain.com/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria/"
     },
     {
+      "id": "news-10d34171e7",
+      "title": "Citrix says breach exposed customers’ device management credentials",
+      "category": "Cyber & Privacy",
+      "region": "Global / Cyber",
+      "date": "2026-12-29",
+      "lat": 34.0,
+      "lon": -40.0,
+      "summary": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops.",
+      "body": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops.\n\nSource: The Record (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: The Record (2026-12-29)",
+        "Theater / Location: Global / Cyber (34.0, -40.0)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://therecord.media/citrix-cyberattack-breach-cloud"
+    },
+    {
+      "id": "news-0dc11127c5",
+      "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+      "category": "Cyber & Privacy",
+      "region": "Global / Cyber",
+      "date": "2026-12-29",
+      "lat": 34.0,
+      "lon": -40.0,
+      "summary": "The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned...",
+      "body": "The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor identification protocols that protected its virtual private network in October 2024.\n\nSource: The Record (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: The Record (2026-12-29)",
+        "Theater / Location: Global / Cyber (34.0, -40.0)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach"
+    },
+    {
       "id": "news-b909e62087",
       "title": "Red Hat takes Ansible Galaxy offline following security breach",
       "category": "Cyber & Privacy",
@@ -100,23 +134,6 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
-    },
-    {
-      "id": "news-2e9c9e46e5",
-      "title": "Citrix discloses breach, urges customers to rotate credentials",
-      "category": "Cyber & Privacy",
-      "region": "Global / Cyber",
-      "date": "2026-12-29",
-      "lat": 34.0,
-      "lon": -40.0,
-      "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
-      "body": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: BleepingComputer (2026-12-29)",
-        "Theater / Location: Global / Cyber (34.0, -40.0)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
     },
     {
       "id": "news-897831c9a4",
@@ -255,38 +272,21 @@
       "sourceUrl": "https://therecord.media/arizona-cyberattack-university-ai"
     },
     {
-      "id": "news-6faebe163d",
-      "title": "Cyberattack disrupts access to hundreds of scientific journals",
+      "id": "news-bfa67bafb6",
+      "title": "Japan suspends some online services after My Number Portal breach",
       "category": "Cyber & Privacy",
-      "region": "Global / Cyber",
+      "region": "Tokyo, Japan",
       "date": "2026-12-28",
-      "lat": 34.0,
-      "lon": -40.0,
-      "summary": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.",
-      "body": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.\n\nSource: The Record (Auto-ingested breaking security/OSINT RSS feed).",
+      "lat": 35.6762,
+      "lon": 139.6503,
+      "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+      "body": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
       "watchpoints": [
-        "Source: The Record (2026-12-28)",
-        "Theater / Location: Global / Cyber (34.0, -40.0)",
+        "Source: BleepingComputer (2026-12-28)",
+        "Theater / Location: Tokyo, Japan (35.6762, 139.6503)",
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
-      "sourceUrl": "https://therecord.media/cyberattack-disrupts-access-to-science-journals"
-    },
-    {
-      "id": "news-26014d0954",
-      "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
-      "category": "Cyber & Privacy",
-      "region": "Washington, D.C.",
-      "date": "2026-12-28",
-      "lat": 38.8899,
-      "lon": -77.0091,
-      "summary": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.",
-      "body": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.\n\nSource: The Record (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: The Record (2026-12-28)",
-        "Theater / Location: Washington, D.C. (38.8899, -77.0091)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference"
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
     },
     {
       "id": "news-db92dcad4d",
@@ -566,6 +566,22 @@
         "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor."
       ],
       "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000011"
+    },
+    {
+      "id": "usgs-us7000u97g",
+      "title": "M5.3 Earthquake — 48 km E of ‘Ohonua, Tonga",
+      "category": "Natural Hazards",
+      "region": "48 km E of ‘Ohonua, Tonga",
+      "date": "2026-12-29",
+      "lat": -21.3759,
+      "lon": -174.4942,
+      "summary": "USGS confirmed M5.3 seismic event near 48 km E of ‘Ohonua, Tonga at 10.0 km depth.",
+      "body": "Magnitude: M5.3\nLocation: 48 km E of ‘Ohonua, Tonga\nDepth: 10.0 km\nCoordinates: -21.3759, -174.4942\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
+      "watchpoints": [
+        "Check USGS PAGER impact estimate and aftershock forecast.",
+        "Monitor tsunami advisories if epicenter is shallow and offshore."
+      ],
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97g"
     },
     {
       "id": "usgs-us7000u928",
