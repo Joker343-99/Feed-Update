@@ -1,0 +1,77 @@
+{
+  "updatedAt": "2026-12-28T20:45:00-05:00",
+  "theaters": {
+    "global": {
+      "focus": "Active Tracked Theaters (Ukraine · Middle East · Myanmar · Cuba)",
+      "status": "Multi-Theater Active",
+      "severity": "high",
+      "civilian": "80,000+ verified floor",
+      "civilianSub": "Conservative sum of verified civilian floors across tracked conflicts",
+      "military": "400,000–750,000+ est.",
+      "militarySub": "Combined military & combatant fatality ranges across active fronts",
+      "note": "Select a specific theater above for conflict-level breakdowns. Figures reflect conservative minimums and published independent ranges.",
+      "source": "UN OHCHR, Mediazona/BBC, Gaza MoH, IDF, ACLED",
+      "asOf": "Dec 28, 2026"
+    },
+    "na": {
+      "focus": "Continental N. America · NORAD / NORTHCOM Posture",
+      "status": "Deterrence / Monitoring",
+      "severity": "low",
+      "civilian": "No active interstate war",
+      "civilianSub": "0 conflict-related civilian fatalities in continental theater",
+      "military": "0 combat KIA (theater)",
+      "militarySub": "See Cuba / Caribbean theater for Dec 28 U.S. airstrikes",
+      "note": "No active interstate armed conflict inside continental North America. Maritime & airspace monitoring remains active.",
+      "source": "Public Defense & OSINT Monitoring",
+      "asOf": "Dec 28, 2026"
+    },
+    "cuba": {
+      "focus": "U.S. Strikes on Havana Harbor & 2026 Maritime Blockade",
+      "status": "Developing Escalation",
+      "severity": "elevated",
+      "civilian": "0 confirmed (Dec 28 strike)",
+      "civilianSub": "1 Cuban reported injured in Dec 28 strike; 5 killed in earlier 2026 blockade incidents",
+      "military": "0 U.S. · Unconfirmed Cuban",
+      "militarySub": "No U.S. casualties reported (CBS News); Cuban military toll not independently verified",
+      "note": "Rapidly developing situation following Dec 28, 2026 U.S. airstrikes on Havana Harbor facilities. Initial figures subject to revision.",
+      "source": "CBS News, AP, Official Statements",
+      "asOf": "Dec 28, 2026"
+    },
+    "europe": {
+      "focus": "Russia–Ukraine Full-Scale War (Feb 2022–Present)",
+      "status": "High-Intensity War",
+      "severity": "critical",
+      "civilian": "17,257+ verified killed",
+      "civilianSub": "53,693+ injured (UN OHCHR verified conservative floor; true toll likely higher)",
+      "military": "350,000–750,000+ killed",
+      "militarySub": "300,131+ named Russian KIA (Mediazona/BBC; est. 490k–720k total) · 50,000+ Ukrainian KIA (official)",
+      "note": "UN OHCHR counts only individually verified civilian deaths; military range spans confirmed named records to demographic estimates.",
+      "source": "UN OHCHR, Mediazona/BBC, Official",
+      "asOf": "Dec 27, 2026"
+    },
+    "mideast": {
+      "focus": "Gaza, Lebanon & Multi-Front Regional Conflict (Oct 2023–Present)",
+      "status": "Multi-Front Conflict",
+      "severity": "critical",
+      "civilian": "62,000+ est. killed",
+      "civilianSub": "75,000+ total Gaza dead (Gaza MoH, unseparated) · 828+ Israeli civilians (Oct 7) · 4,390+ total Lebanon",
+      "military": "12,000–25,000+ est.",
+      "militarySub": "973+ IDF KIA (Israeli MFA) · 1,000–2,500+ Hezbollah · 9,000–20,000+ militant estimates",
+      "note": "Gaza Health Ministry totals (~75,000 as of Dec 28, 2026) do not separate civilians from combatants; split reflects independent estimates.",
+      "source": "Gaza MoH, Israeli MFA, ACLED",
+      "asOf": "Dec 28, 2026"
+    },
+    "indopac": {
+      "focus": "Myanmar Civil War (2021–Present) · Taiwan Strait & SCS Deterrence",
+      "status": "Active Civil War / Deterrence",
+      "severity": "elevated",
+      "civilian": "100,000+ total (Myanmar)",
+      "civilianSub": "ACLED tracks 100,000+ killed across all sides in Myanmar since 2021 (civilians & fighters combined)",
+      "military": "Combined w/ armed factions",
+      "militarySub": "0 interstate KIA in Taiwan Strait / South China Sea; active multi-faction combat in Myanmar",
+      "note": "ACLED ranks Myanmar #1 on its 2026 Conflict Index; Taiwan Strait and South China Sea remain gray-zone deterrence theaters.",
+      "source": "ACLED Conflict Index (2026)",
+      "asOf": "Dec 14, 2026"
+    }
+  }
+}
