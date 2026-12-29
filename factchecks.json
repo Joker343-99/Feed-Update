@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:12:26Z",
+  "updatedAt": "2026-12-29T21:03:38Z",
   "count": 37,
   "apiItems": 29,
   "rssItems": 8,
@@ -27,17 +27,6 @@
       "sourceType": "RSS Feed"
     },
     {
-      "id": "fc-pchristmasypostjesus",
-      "claim": "A screenshot shows an authentic Truth Social post from December in which U.S. President Donald Trump says, \"Nobody has ever sacrificed more for Christianity than I have.\"",
-      "claimant": "Unspecified",
-      "rating": "Fake",
-      "publisher": "Snopes",
-      "date": "2026-12-24",
-      "title": "Did Trump post that no one has sacrificed more for Christianity than him?",
-      "url": "https://www.snopes.com/fact-check/trump-christmasy-post-jesus/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-ingledayforyearshtml",
       "claim": "Post of President Trump saying “Jesus died once. I have been persecuted every single day for years” is real",
       "claimant": "x.com",
@@ -57,6 +46,17 @@
       "date": "2026-12-24",
       "title": "AI video fabricates CNN anchor's remarks about Trump and Modi",
       "url": "https://factcheck.afp.com/doc.afp.com.E34U9CT",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-pchristmasypostjesus",
+      "claim": "A screenshot shows an authentic Truth Social post from December in which U.S. President Donald Trump says, \"Nobody has ever sacrificed more for Christianity than I have.\"",
+      "claimant": "Unspecified",
+      "rating": "Fake",
+      "publisher": "Snopes",
+      "date": "2026-12-24",
+      "title": "Did Trump post that no one has sacrificed more for Christianity than him?",
+      "url": "https://www.snopes.com/fact-check/trump-christmasy-post-jesus/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -270,9 +270,9 @@
     },
     {
       "id": "fc-msaboutinterestrates",
-      "claim": "\"There is no Inflation.\"",
+      "claim": "\"We should have a GDP of 20, and even 25%, and low Interest Rates will let us do that.\"",
       "claimant": "Donald Trump",
-      "rating": "False",
+      "rating": "Unsupported",
       "publisher": "FactCheck.org",
       "date": "2026-12-14",
       "title": "Trump's False, Unsupported Claims About Interest Rates",

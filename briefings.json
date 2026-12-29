@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:12:17Z",
+  "updatedAt": "2026-12-29T21:03:30Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -34,6 +34,40 @@
       "sourceUrl": "https://www.worldmonitor.app/"
     },
     {
+      "id": "news-e9fe970d28",
+      "title": "Two LNG Tankers Divert Away From Florida Straits After U.S. Strikes on Cuba",
+      "category": "Maritime",
+      "region": "Cuba",
+      "date": "2026-12-29",
+      "lat": 21.5218,
+      "lon": -77.7812,
+      "summary": "Two LNG tankers have changed course away from the Florida Straits and towards the Yucatan Channel, ship tracking data showed on Tuesday, in a possible sign of rising concerns about maritime security in the region after U...",
+      "body": "Two LNG tankers have changed course away from the Florida Straits and towards the Yucatan Channel, ship tracking data showed on Tuesday, in a possible sign of rising concerns about maritime security in the region after US forces struck military facilities in Cuba early on Monday.\n\nSource: gCaptain (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: gCaptain (2026-12-29)",
+        "Theater / Location: Cuba (21.5218, -77.7812)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://gcaptain.com/two-lng-tankers-divert-away-from-florida-straits-after-u-s-strikes-on-cuba/"
+    },
+    {
+      "id": "news-2d77d795fa",
+      "title": "Drone Attack Kills Indian Seafarer in Strait of Hormuz",
+      "category": "Aviation & OSINT",
+      "region": "Strait of Hormuz",
+      "date": "2026-12-29",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "summary": "A drone attack on an Antigua and Barbuda-flagged commercial vessel in the Strait of Hormuz killed an Indian seafarer, India said on Tuesday, as tensions continue to escalate in the Middle East.",
+      "body": "A drone attack on an Antigua and Barbuda-flagged commercial vessel in the Strait of Hormuz killed an Indian seafarer, India said on Tuesday, as tensions continue to escalate in the Middle East.\n\nSource: gCaptain (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: gCaptain (2026-12-29)",
+        "Theater / Location: Strait of Hormuz (26.5667, 56.25)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://gcaptain.com/drone-attack-kills-indian-seafarer-in-strait-of-hormuz/"
+    },
+    {
       "id": "news-e70e6cd099",
       "title": "Qatar’s LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens",
       "category": "Maritime",
@@ -49,40 +83,6 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/"
-    },
-    {
-      "id": "news-c97233d2fc",
-      "title": "Russia Sends LNG Tanker on Risky Midwinter Arctic Crossing as EU Import Ban Looms",
-      "category": "Maritime",
-      "region": "Russia",
-      "date": "2026-12-29",
-      "lat": 55.7558,
-      "lon": 37.6173,
-      "summary": "Russia is sending a liquefied natural gas tanker east along the Northern Sea Route in the depths of winter, nearly four years after the last comparable voyages.",
-      "body": "Russia is sending a liquefied natural gas tanker east along the Northern Sea Route in the depths of winter, nearly four years after the last comparable voyages.\n\nSource: gCaptain (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: gCaptain (2026-12-29)",
-        "Theater / Location: Russia (55.7558, 37.6173)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://gcaptain.com/russia-sends-lng-tanker-on-risky-midwinter-arctic-crossing-as-eu-import-ban-looms/"
-    },
-    {
-      "id": "news-93a63d2506",
-      "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
-      "category": "Maritime",
-      "region": "Syria",
-      "date": "2026-12-29",
-      "lat": 34.8021,
-      "lon": 38.9968,
-      "summary": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from th...",
-      "body": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.\n\nSource: gCaptain (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: gCaptain (2026-12-29)",
-        "Theater / Location: Syria (34.8021, 38.9968)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://gcaptain.com/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria/"
     },
     {
       "id": "news-4997722b5f",
@@ -136,6 +136,23 @@
       "sourceUrl": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach"
     },
     {
+      "id": "news-1cab48b121",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "category": "Cyber & Privacy",
+      "region": "Global / Cyber",
+      "date": "2026-12-29",
+      "lat": 34.0,
+      "lon": -40.0,
+      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+      "body": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: BleepingComputer (2026-12-29)",
+        "Theater / Location: Global / Cyber (34.0, -40.0)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
+    },
+    {
       "id": "news-e50cb44868",
       "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
       "category": "Cyber & Privacy",
@@ -168,23 +185,6 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
-    },
-    {
-      "id": "news-b909e62087",
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "category": "Cyber & Privacy",
-      "region": "Global / Cyber",
-      "date": "2026-12-29",
-      "lat": 34.0,
-      "lon": -40.0,
-      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
-      "body": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: BleepingComputer (2026-12-29)",
-        "Theater / Location: Global / Cyber (34.0, -40.0)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
     },
     {
       "id": "news-c667a5d665",
@@ -255,21 +255,21 @@
       "sourceUrl": "https://www.twz.com/news-features/were-cubas-drones-really-a-threat"
     },
     {
-      "id": "news-867d4aff7b",
-      "title": "Everything We Know About The U.S. Strikes On Cuba",
+      "id": "news-e5bee00d2c",
+      "title": "U.S. Executes Unprecedented Strikes On Cuba (Updated)",
       "category": "Aviation & OSINT",
       "region": "Cuba",
       "date": "2026-12-28",
       "lat": 21.5218,
       "lon": -77.7812,
-      "summary": "U.S. officials offered new details and did not rule out additional strikes, while questions grow over the operation's justification. The post Everything We Know About The U.S. Strikes On Cuba appeared first on TWZ .",
-      "body": "U.S. officials offered new details and did not rule out additional strikes, while questions grow over the operation's justification. The post Everything We Know About The U.S. Strikes On Cuba appeared first on TWZ .\n\nSource: The War Zone (Auto-ingested breaking security/OSINT RSS feed).",
+      "summary": "U.S. F-35s spearheaded the strikes which, according to President Trump, were limited to Cuba's \"offensive drone and missile program.\" The post U.S. Executes Unprecedented Strikes On Cuba (Updated) appeared first on TWZ .",
+      "body": "U.S. F-35s spearheaded the strikes which, according to President Trump, were limited to Cuba's \"offensive drone and missile program.\" The post U.S. Executes Unprecedented Strikes On Cuba (Updated) appeared first on TWZ .\n\nSource: The War Zone (Auto-ingested breaking security/OSINT RSS feed).",
       "watchpoints": [
         "Source: The War Zone (2026-12-28)",
         "Theater / Location: Cuba (21.5218, -77.7812)",
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
-      "sourceUrl": "https://www.twz.com/news-features/everything-we-know-about-the-u-s-strikes-on-cuba"
+      "sourceUrl": "https://www.twz.com/news-features/u-s-executes-unprecedented-strikes-on-cuba"
     },
     {
       "id": "news-cacaf599d4",
@@ -340,6 +340,23 @@
       "sourceUrl": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/"
     },
     {
+      "id": "news-86c1642523",
+      "title": "US launches military attack on Cuba, in what Trump calls ‘precision strikes’",
+      "category": "Aviation & OSINT",
+      "region": "Cuba",
+      "date": "2026-12-28",
+      "lat": 21.5218,
+      "lon": -77.7812,
+      "summary": "Defense Secretary Pete Hegseth said F-35 fighter jets were used in the attack.",
+      "body": "Defense Secretary Pete Hegseth said F-35 fighter jets were used in the attack.\n\nSource: Breaking Defense (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: Breaking Defense (2026-12-28)",
+        "Theater / Location: Cuba (21.5218, -77.7812)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://breakingdefense.com/2026/12/us-launches-military-strikes-on-cuba-in-what-trump-calls-precision-strikes/"
+    },
+    {
       "id": "news-eb064c2ebd",
       "title": "Finnish F/A-18 Hornet Shot Down Unidentified Craft In First Air-To-Air Engagement Since World War II",
       "category": "Aviation & OSINT",
@@ -355,23 +372,6 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://www.twz.com/air/finnish-f-a-18-hornet-shot-down-unidentified-craft-in-first-air-to-air-engagement-since-world-war-ii"
-    },
-    {
-      "id": "news-8617dfd388",
-      "title": "A NATO ‘victory’ blueprint and the death of FCAS: 2026 in review",
-      "category": "Geopolitics",
-      "region": "Brussels, NATO HQ",
-      "date": "2026-12-23",
-      "lat": 50.8764,
-      "lon": 4.4258,
-      "summary": "Ultimately, an industrial dispute between Airbus and Dassault over leadership and workshare issues relating to the New Generation Fighter, the centerpiece of FCAS, led to cancellation of the multibillion euro combat airc...",
-      "body": "Ultimately, an industrial dispute between Airbus and Dassault over leadership and workshare issues relating to the New Generation Fighter, the centerpiece of FCAS, led to cancellation of the multibillion euro combat aircraft.\n\nSource: Breaking Defense (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: Breaking Defense (2026-12-23)",
-        "Theater / Location: Brussels, NATO HQ (50.8764, 4.4258)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://breakingdefense.com/2026/12/a-nato-victory-blueprint-and-the-death-of-fcas-2026-in-review/"
     },
     {
       "id": "news-e033e3e120",
