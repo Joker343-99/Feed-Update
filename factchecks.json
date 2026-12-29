@@ -1,0 +1,63 @@
+{
+  "updatedAt": "2026-12-29T14:20:00Z",
+  "count": 5,
+  "apiItems": 0,
+  "rssItems": 0,
+  "checks": [
+    {
+      "id": "fc-pf-chips-2026",
+      "claim": "When I took office two years ago, America was on track to lose the (computer) chip race entirely.",
+      "claimant": "Donald Trump",
+      "rating": "Reviewed",
+      "publisher": "PolitiFact",
+      "date": "2026-12-08",
+      "title": "Fact-check of Dec 4, 2026 speech on U.S. semiconductor manufacturing.",
+      "url": "https://politifact.com/personalities/donald-trump/",
+      "sourceType": "Verified Baseline"
+    },
+    {
+      "id": "fc-pf-econ-2026",
+      "claim": "It was just revealed that the REAL numbers on the economy, published before the Election, were FAKE, and a correction was issued.",
+      "claimant": "Donald Trump",
+      "rating": "Reviewed",
+      "publisher": "PolitiFact",
+      "date": "2026-12-03",
+      "title": "Truth Social post regarding pre-election economic statistics and revisions.",
+      "url": "https://politifact.com/personalities/donald-trump/",
+      "sourceType": "Verified Baseline"
+    },
+    {
+      "id": "fc-org-drugs-2026",
+      "claim": "Trump Officials Overstate Role in Drug-Death Decline",
+      "claimant": "Trump Administration",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-11-25",
+      "title": "CDC data shows fatal overdoses continued a downward trend that began in 2023; experts cite multiple factors.",
+      "url": "https://www.factcheck.org/2026/11/trump-officials-overstate-role-in-drug-death-decline/",
+      "sourceType": "Verified Baseline"
+    },
+    {
+      "id": "fc-pf-iran-2026",
+      "claim": "I stated, numerous times, that it would take 4-6 weeks to get rid of THE IRAN NUCLEAR THREAT, and I did it in one night!",
+      "claimant": "Donald Trump",
+      "rating": "Reviewed",
+      "publisher": "PolitiFact",
+      "date": "2026-10-02",
+      "title": "Truth Social post on timeline for Iran nuclear threat claims.",
+      "url": "https://politifact.com/personalities/donald-trump/",
+      "sourceType": "Verified Baseline"
+    },
+    {
+      "id": "fc-pf-gas-2026",
+      "claim": "Gasoline prices have come down very substantially today.",
+      "claimant": "Donald Trump",
+      "rating": "Reviewed",
+      "publisher": "PolitiFact",
+      "date": "2026-05-08",
+      "title": "White House remarks to reporters on daily gasoline price changes.",
+      "url": "https://politifact.com/personalities/donald-trump/",
+      "sourceType": "Verified Baseline"
+    }
+  ]
+}
