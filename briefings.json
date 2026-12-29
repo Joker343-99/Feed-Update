@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:17:58Z",
+  "updatedAt": "2026-12-29T19:21:40Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -136,6 +136,23 @@
       "sourceUrl": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach"
     },
     {
+      "id": "news-e50cb44868",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "category": "Cyber & Privacy",
+      "region": "Global / Cyber",
+      "date": "2026-12-29",
+      "lat": 34.0,
+      "lon": -40.0,
+      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "body": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: BleepingComputer (2026-12-29)",
+        "Theater / Location: Global / Cyber (34.0, -40.0)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+    },
+    {
       "id": "news-9fd5dfb961",
       "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
       "category": "Cyber & Privacy",
@@ -170,38 +187,38 @@
       "sourceUrl": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
     },
     {
-      "id": "news-b4fc2f3af1",
-      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-      "category": "Cyber & Privacy",
-      "region": "Washington, D.C.",
+      "id": "news-c667a5d665",
+      "title": "Why China’s Aircraft Carrier Sailed Through the Philippines – Twice",
+      "category": "Maritime",
+      "region": "Beijing, China",
       "date": "2026-12-29",
-      "lat": 38.9072,
-      "lon": -77.0369,
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their sys...",
-      "body": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: BleepingComputer (2026-12-29)",
-        "Theater / Location: Washington, D.C. (38.9072, -77.0369)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
-    },
-    {
-      "id": "news-897831c9a4",
-      "title": "Vietnam Reaffirms Support for Cuba, Condemns US Air Assaults",
-      "category": "Geopolitics",
-      "region": "Cuba",
-      "date": "2026-12-29",
-      "lat": 21.5218,
-      "lon": -77.7812,
-      "summary": "Several other Southeast Asian governments also condemned the attack, demanding a full respect for sovereignty and a return to peaceful dialogue.",
-      "body": "Several other Southeast Asian governments also condemned the attack, demanding a full respect for sovereignty and a return to peaceful dialogue.\n\nSource: The Diplomat (Auto-ingested breaking security/OSINT RSS feed).",
+      "lat": 39.9042,
+      "lon": 116.4074,
+      "summary": "The Liaoning’s repeated passage through Basilan Strait highlights an emerging southern route through the First Island Chain and Beijing’s growing capacity to sustain prolonged operations at sea.",
+      "body": "The Liaoning’s repeated passage through Basilan Strait highlights an emerging southern route through the First Island Chain and Beijing’s growing capacity to sustain prolonged operations at sea.\n\nSource: The Diplomat (Auto-ingested breaking security/OSINT RSS feed).",
       "watchpoints": [
         "Source: The Diplomat (2026-12-29)",
-        "Theater / Location: Cuba (21.5218, -77.7812)",
+        "Theater / Location: Beijing, China (39.9042, 116.4074)",
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
-      "sourceUrl": "https://thediplomat.com/2026/12/vietnam-reaffirms-support-for-cuba-condemns-us-air-assaults/"
+      "sourceUrl": "https://thediplomat.com/2026/12/why-chinas-aircraft-carrier-sailed-through-the-philippines-twice/"
+    },
+    {
+      "id": "news-53190a224f",
+      "title": "India’s Fighter Aircraft Redux",
+      "category": "Geopolitics",
+      "region": "New Delhi, India",
+      "date": "2026-12-29",
+      "lat": 28.6139,
+      "lon": 77.209,
+      "summary": "As deliveries, development, and acquisition of combat jets take off, India appears to be on a shopping spree. It is actually a belated catch-up.",
+      "body": "As deliveries, development, and acquisition of combat jets take off, India appears to be on a shopping spree. It is actually a belated catch-up.\n\nSource: The Diplomat (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: The Diplomat (2026-12-29)",
+        "Theater / Location: New Delhi, India (28.6139, 77.209)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://thediplomat.com/2026/12/indias-fighter-aircraft-redux/"
     },
     {
       "id": "news-908dc45b08",
@@ -287,23 +304,6 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://theaviationist.com/2026/12/28/us-forces-attack-cuba/"
-    },
-    {
-      "id": "news-db92dcad4d",
-      "title": "Kim Says North Korea Has Strengthened Its Nuclear Posture",
-      "category": "Geopolitics",
-      "region": "North Korea",
-      "date": "2026-12-28",
-      "lat": 40.3399,
-      "lon": 127.5101,
-      "summary": "Closing a four-day party meeting, the North Korean leader also said new military units are ready to counter the latest threats.",
-      "body": "Closing a four-day party meeting, the North Korean leader also said new military units are ready to counter the latest threats.\n\nSource: The Diplomat (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: The Diplomat (2026-12-28)",
-        "Theater / Location: North Korea (40.3399, 127.5101)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://thediplomat.com/2026/12/kim-says-north-korea-has-strengthened-its-nuclear-posture/"
     },
     {
       "id": "news-da8189ba91",
@@ -600,22 +600,6 @@
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u928"
     },
     {
-      "id": "usgs-us7000u91t",
-      "title": "M5.1 Earthquake — 61 km WSW of Ternate, Indonesia",
-      "category": "Natural Hazards",
-      "region": "61 km WSW of Ternate, Indonesia",
-      "date": "2026-12-28",
-      "lat": 0.5208,
-      "lon": 126.9013,
-      "summary": "USGS confirmed M5.1 seismic event near 61 km WSW of Ternate, Indonesia at 64.5 km depth.",
-      "body": "Magnitude: M5.1\nLocation: 61 km WSW of Ternate, Indonesia\nDepth: 64.5 km\nCoordinates: 0.5208, 126.9013\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
-      "watchpoints": [
-        "Check USGS PAGER impact estimate and aftershock forecast.",
-        "Monitor tsunami advisories if epicenter is shallow and offshore."
-      ],
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91t"
-    },
-    {
       "id": "usgs-us7000u983",
       "title": "M5.0 Earthquake — 103 km W of Lata, Solomon Islands",
       "category": "Natural Hazards",
@@ -630,6 +614,22 @@
         "Monitor tsunami advisories if epicenter is shallow and offshore."
       ],
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u983"
+    },
+    {
+      "id": "usgs-us7000u94w",
+      "title": "M5.0 Earthquake — southern Mid-Atlantic Ridge",
+      "category": "Natural Hazards",
+      "region": "southern Mid-Atlantic Ridge",
+      "date": "2026-12-29",
+      "lat": -14.2084,
+      "lon": -13.7961,
+      "summary": "USGS confirmed M5.0 seismic event near southern Mid-Atlantic Ridge at 10.0 km depth.",
+      "body": "Magnitude: M5.0\nLocation: southern Mid-Atlantic Ridge\nDepth: 10.0 km\nCoordinates: -14.2084, -13.7961\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
+      "watchpoints": [
+        "Check USGS PAGER impact estimate and aftershock forecast.",
+        "Monitor tsunami advisories if epicenter is shallow and offshore."
+      ],
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u94w"
     }
   ]
 }
