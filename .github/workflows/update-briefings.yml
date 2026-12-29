@@ -27,7 +27,7 @@ jobs:
 
       - name: Fetch latest live streams
         env:
-          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YT_API_KEY }}
         run: python3 update_streams.py
 
       - name: Commit updated briefings.json and streams.json
