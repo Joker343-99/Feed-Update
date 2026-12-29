@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T21:44:45Z",
+  "updatedAt": "2026-12-29T22:20:46Z",
   "count": 37,
   "apiItems": 29,
   "rssItems": 8,
@@ -25,17 +25,6 @@
       "title": "The U.S. military strike on Cuba on Dec. 28 has once again raised questions about whether the president could take such action without congressional authorization. Experts have told us that under an o…",
       "url": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/",
       "sourceType": "RSS Feed"
-    },
-    {
-      "id": "fc-videogoesviral782040",
-      "claim": "Video shows Akhilesh Yadav saying Congress does not want an alliance ahead of the 2027 UP Assembly elections.",
-      "claimant": "Social media users",
-      "rating": "False",
-      "publisher": "NewsMeter",
-      "date": "2026-12-25",
-      "title": "Fact Check: 2027 UP elections: Akhilesh Yadav says Congress ...",
-      "url": "https://newsmeter.in/fact-check/fact-check-2027-up-elections-akhilesh-yadav-says-congress-doesnt-want-alliance-no-2023-video-goes-viral-782040",
-      "sourceType": "Google Fact Check API"
     },
     {
       "id": "fc-ingledayforyearshtml",
@@ -281,7 +270,7 @@
     },
     {
       "id": "fc-msaboutinterestrates",
-      "claim": "Lowering interest rates \"alone would allow us to develop a major surplus, which would be used to rapidly pay down our 40 Trillion Dollars in Debt.\"",
+      "claim": "\"There is no Inflation.\"",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
@@ -390,6 +379,17 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "fc-rumpnewrulescongress",
+      "claim": "In 2026, U.S. President Donald Trump promoted a proposal called \"The TRUMP Rules\" that would restrict legislative lawmakers' privileges and actions.",
+      "claimant": "Unspecified",
+      "rating": "False",
+      "publisher": "Snopes.com",
+      "date": "2026-07-06",
+      "title": "Posts falsely claim Trump proposed new rules restricting Congress ...",
+      "url": "https://www.snopes.com/fact-check/trump-new-rules-congress/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
       "id": "fc-entuseconomicgrowth",
       "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
       "claimant": "Donald Trump",
@@ -401,14 +401,14 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-tariffsboycottthreat",
-      "claim": "Mexico's president threatened a global boycott of US goods in an open letter to US voters.",
-      "claimant": "Facebook user",
-      "rating": "False. There's no evidence Claudia Sheinbaum made the statement, which has been circulating online without attribution since before she became president.",
-      "publisher": "AAP",
-      "date": "2025-04-15",
-      "title": "Mexican president didn't say US economy will 'crumble' in tariffs ...",
-      "url": "https://aap.com.au/factcheck/mexican-president-didnt-say-us-economy-will-crumble-in-tariffs-boycott-threat/",
+      "id": "fc-kbiden15millionjobs",
+      "claim": "The U.S. economy added 15 million jobs between the time U.S. President Joe Biden took office and February 2024.",
+      "claimant": "Unspecified",
+      "rating": "Mixture",
+      "publisher": "Snopes",
+      "date": "2024-03-21",
+      "title": "US Economy Added 15M Jobs During Biden Administration?",
+      "url": "https://www.snopes.com/fact-check/biden-15-million-jobs/",
       "sourceType": "Google Fact Check API"
     }
   ]
