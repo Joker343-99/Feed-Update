@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:22:18Z",
+  "updatedAt": "2026-12-30T01:43:32Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -34,6 +34,40 @@
       "sourceUrl": "https://www.worldmonitor.app/"
     },
     {
+      "id": "news-746df84895",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "category": "Geopolitics",
+      "region": "Cuba",
+      "date": "2026-12-30",
+      "lat": 21.5218,
+      "lon": -77.7812,
+      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "body": "UN Secretary General António Guterres accused the US of breaching international law with the strike.\n\nSource: BBC World (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: BBC World (2026-12-30)",
+        "Theater / Location: Cuba (21.5218, -77.7812)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "news-80ea990d5f",
+      "title": "Trump Administration Increasingly Invokes Shipping Security to Justify Cuba Strikes, but Where Was the Threat?",
+      "category": "Maritime",
+      "region": "Cuba",
+      "date": "2026-12-29",
+      "lat": 21.5218,
+      "lon": -77.7812,
+      "summary": "The Trump administration is increasingly invoking the security of commercial shipping and U.S. energy exports to justify Monday’s military strikes against Cuba, raising questions about what threat the island actually...",
+      "body": "The Trump administration is increasingly invoking the security of commercial shipping and U.S. energy exports to justify Monday’s military strikes against Cuba, raising questions about what threat the island actually...\n\nSource: gCaptain (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: gCaptain (2026-12-29)",
+        "Theater / Location: Cuba (21.5218, -77.7812)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://gcaptain.com/trump-administration-increasingly-invokes-shipping-security-to-justify-cuba-strikes-but-where-was-the-threat/"
+    },
+    {
       "id": "news-e9fe970d28",
       "title": "Two LNG Tankers Divert Away From Florida Straits After U.S. Strikes on Cuba",
       "category": "Maritime",
@@ -66,23 +100,6 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://gcaptain.com/drone-attack-kills-indian-seafarer-in-strait-of-hormuz/"
-    },
-    {
-      "id": "news-e70e6cd099",
-      "title": "Qatar’s LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens",
-      "category": "Maritime",
-      "region": "Strait of Hormuz",
-      "date": "2026-12-29",
-      "lat": 26.5667,
-      "lon": 56.25,
-      "summary": "Qatar’s liquefied natural gas shipping fleet is coming under increasingly frequent attack as Iran’s campaign against commercial shipping intensifies in the final days of 2026, with another Nakilat LNG carrier...",
-      "body": "Qatar’s liquefied natural gas shipping fleet is coming under increasingly frequent attack as Iran’s campaign against commercial shipping intensifies in the final days of 2026, with another Nakilat LNG carrier...\n\nSource: gCaptain (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: gCaptain (2026-12-29)",
-        "Theater / Location: Strait of Hormuz (26.5667, 56.25)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/"
     },
     {
       "id": "news-772388f967",
@@ -236,23 +253,6 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://www.defenseone.com/threats/2026/12/can-trump-bomb-away-cubas-drone-ambitions/418009/"
-    },
-    {
-      "id": "news-746df84895",
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "category": "Geopolitics",
-      "region": "Cuba",
-      "date": "2026-12-29",
-      "lat": 21.5218,
-      "lon": -77.7812,
-      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-      "body": "UN Secretary General António Guterres accused the US of breaching international law with the strike.\n\nSource: BBC World (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: BBC World (2026-12-29)",
-        "Theater / Location: Cuba (21.5218, -77.7812)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "news-6a03d94584",
