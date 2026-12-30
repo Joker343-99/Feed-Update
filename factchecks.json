@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T02:35:24Z",
-  "count": 37,
-  "apiItems": 29,
-  "rssItems": 8,
+  "updatedAt": "2026-12-30T02:46:47Z",
+  "count": 28,
+  "apiItems": 28,
+  "rssItems": 0,
   "checks": [
     {
       "id": "fc-isnotrealfootagehtml",
@@ -14,17 +14,6 @@
       "title": "Fact Check: FAKE Video Shows Cubans In Havana Asking Trump To 'Free' Country From Communist Dictatorship -- Detectors Flag AI",
       "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-of-cubans-in-havana-asking-trump-to-free-country-from-communist-dictatorship-is-not-real-footage.html",
       "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "rss-militarystrikeoncuba",
-      "claim": "Did Trump Need Congressional Authorization for Military Strike on Cuba?",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-28",
-      "title": "The U.S. military strike on Cuba on Dec. 28 has once again raised questions about whether the president could take such action without congressional authorization. Experts have told us that under an o…",
-      "url": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/",
-      "sourceType": "RSS Feed"
     },
     {
       "id": "fc-officeofseafoodusda",
@@ -49,17 +38,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-pchristmasypostjesus",
-      "claim": "A screenshot shows an authentic Truth Social post from December in which U.S. President Donald Trump says, \"Nobody has ever sacrificed more for Christianity than I have.\"",
-      "claimant": "Unspecified",
-      "rating": "Fake",
-      "publisher": "Snopes",
-      "date": "2026-12-24",
-      "title": "Did Trump post that no one has sacrificed more for Christianity than him?",
-      "url": "https://www.snopes.com/fact-check/trump-christmasy-post-jesus/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-comdocafpcomE34U9CT",
       "claim": "CNN’s Kaitlan Collins asks: Can Trump trust Modi?",
       "claimant": "Multiple Authors",
@@ -68,6 +46,17 @@
       "date": "2026-12-24",
       "title": "AI video fabricates CNN anchor's remarks about Trump and Modi",
       "url": "https://factcheck.afp.com/doc.afp.com.E34U9CT",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-pchristmasypostjesus",
+      "claim": "A screenshot shows an authentic Truth Social post from December in which U.S. President Donald Trump says, \"Nobody has ever sacrificed more for Christianity than I have.\"",
+      "claimant": "Unspecified",
+      "rating": "Fake",
+      "publisher": "Snopes",
+      "date": "2026-12-24",
+      "title": "Did Trump post that no one has sacrificed more for Christianity than him?",
+      "url": "https://www.snopes.com/fact-check/trump-christmasy-post-jesus/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -115,36 +104,14 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "rss-militaryinsouthkorea",
-      "claim": "Trump Twists Shared Cost of American Military in South Korea",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-23",
-      "title": "In a meeting at his Mar-a-Lago estate with South Korean President Lee Jae Myung, President Donald Trump reiterated some of his false claims about military cost-sharing, saying that South Korea needed …",
-      "url": "https://www.factcheck.org/2026/12/trump-twists-shared-cost-of-american-military-in-south-korea/",
-      "sourceType": "RSS Feed"
-    },
-    {
-      "id": "rss-seclimatechangevideo",
-      "claim": "Lutnick’s ‘Wildly False’ Climate Change Video",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-23",
-      "title": "Invoking a pandemic meme, Commerce Secretary Howard Lutnick posted a video on social media falsely suggesting that climate models are incorrect and that humans aren’t significantly changing the climat…",
-      "url": "https://www.factcheck.org/2026/12/lutnicks-wildly-false-climate-change-video/",
-      "sourceType": "RSS Feed"
-    },
-    {
-      "id": "fc-ghtlogtrumpobamafbi",
-      "claim": "The FBI released flight logs containing a list of names of the people who flew to late sex offender Jeffrey Epstein's island, which includes former U.S. President Barack Obama but not President Donald Trump.",
-      "claimant": "Unspecified",
+      "id": "fc-comdocafpcomE37U6WE",
+      "claim": "Video of Trump saying 'no respect' for Macron?",
+      "claimant": "Multiple Sources",
       "rating": "False",
-      "publisher": "Snopes",
+      "publisher": "AFP Fact Check",
       "date": "2026-12-22",
-      "title": "Did FBI release Epstein flight log that includes Obama but not Trump? Here's the truth",
-      "url": "https://www.snopes.com/fact-check/epstein-flight-log-trump-obama-fbi/",
+      "title": "Video of Trump bashing Macron at G20 is deepfake",
+      "url": "https://factcheck.afp.com/doc.afp.com.E37U6WE",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -203,28 +170,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "rss-trolsinsenatehearing",
-      "claim": "Lutnick Misleads on Chip Export Controls in Senate Hearing",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-18",
-      "title": "Asked to justify why the Commerce Department had not acted sooner to add Megaspeed — an Nvidia customer suspected of smuggling advanced computer chips into China — to a list of companies barred from r…",
-      "url": "https://www.factcheck.org/2026/12/lutnick-misleads-on-chip-export-controls-in-senate-hearing/",
-      "sourceType": "RSS Feed"
-    },
-    {
-      "id": "rss-12thewhoppersof2026",
-      "claim": "The Whoppers of 2026",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-18",
-      "title": "Our annual list of the worst falsehoods of the year. The post The Whoppers of 2026 appeared first on FactCheck.org .",
-      "url": "https://www.factcheck.org/2026/12/the-whoppers-of-2026/",
-      "sourceType": "RSS Feed"
-    },
-    {
       "id": "fc-rryingmissilematerials",
       "claim": "U.S. forces seizing an Iranian cargo ship.",
       "claimant": "Unspecified",
@@ -234,17 +179,6 @@
       "title": "Does the Video Show U.S. Forces Seizing an Iranian Ship Carrying Missile Materials?",
       "url": "https://www.misbar.com/en/factcheck/2026/12/16/does-video-show-us-forces-seizing-iranian-ship-carrying-missile-materials",
       "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "rss-orultraprocessedfoods",
-      "claim": "Q&A on the New Federal Definition for Ultraprocessed Foods",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-16",
-      "title": "The federal government has proposed its first-ever definition of ultraprocessed foods. But for now, the definition is only for research. Here, we explain what this latest action means and what researc…",
-      "url": "https://www.factcheck.org/2026/12/qa-on-the-new-federal-definition-for-ultraprocessed-foods/",
-      "sourceType": "RSS Feed"
     },
     {
       "id": "fc-sonoathcongressbible",
@@ -258,39 +192,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "rss-isfallinglacksupport",
-      "claim": "Rollins’ Claims About Why SNAP Enrollment Is Falling Lack Support",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-15",
-      "title": "Since the start of the second Trump administration, the number of people receiving food assistance benefits through the Supplemental Nutrition Assistance Program has dropped by nearly 6.6 million. Agr…",
-      "url": "https://www.factcheck.org/2026/12/rollins-claims-about-why-snap-enrollment-is-falling-lack-support/",
-      "sourceType": "RSS Feed"
-    },
-    {
-      "id": "fc-msaboutinterestrates",
-      "claim": "Lowering interest rates \"alone would allow us to develop a major surplus, which would be used to rapidly pay down our 40 Trillion Dollars in Debt.\"",
-      "claimant": "Donald Trump",
-      "rating": "False",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-14",
-      "title": "Trump's False, Unsupported Claims About Interest Rates",
-      "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "rss-romotionwebsiteupdate",
-      "claim": "CDC Director Wrongly Suggests Lawsuit Prevents Vaccine Promotion, Website Update",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-11",
-      "title": "Centers for Disease Control and Prevention Director Dr. Erica Schwartz has indicated that a lawsuit brought by the American Academy of Pediatrics and other medical groups prevents her from promoting v…",
-      "url": "https://www.factcheck.org/2026/12/cdc-director-wrongly-suggests-lawsuit-prevents-vaccine-promotion-website-update/",
-      "sourceType": "RSS Feed"
-    },
-    {
       "id": "fc-mentvideojordanfalse",
       "claim": "Video shows Muslims praying inside the US Parliament.",
       "claimant": "Social Media Users",
@@ -302,17 +203,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-midtermelectionvictory",
-      "claim": "Australians celebrating the Democrats victory in the U.S. midterm elections and the defeat of President Donald Trumps party in congressional elections.",
-      "claimant": "Unspecified",
-      "rating": "misleading",
-      "publisher": "misbar.com",
-      "date": "2026-11-05",
-      "title": "Old Video Does Not Show Australians Celebrating Democrats’ U.S. Midterm Election Victory",
-      "url": "https://www.misbar.com/en/factcheck/2026/11/05/old-video-does-not-show-australians-celebrating-democrats%E2%80%99-us-midterm-election-victory",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-siehegsethimpeachment",
       "claim": "After Democrats won a majority in both congressional chambers in 2026, U.S. Rep. Thomas Massie, R-Ky., said he would try to impeach Defense Secretary Pete Hegseth.",
       "claimant": "Unspecified",
@@ -321,6 +211,17 @@
       "date": "2026-11-05",
       "title": "Massie said he'll bring back impeachment articles against Hegseth. Here's what would happen next",
       "url": "https://www.snopes.com/fact-check/massie-hegseth-impeachment/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-midtermelectionvictory",
+      "claim": "Australians celebrating the Democrats victory in the U.S. midterm elections and the defeat of President Donald Trumps party in congressional elections.",
+      "claimant": "Unspecified",
+      "rating": "misleading",
+      "publisher": "misbar.com",
+      "date": "2026-11-05",
+      "title": "Old Video Does Not Show Australians Celebrating Democrats’ U.S. Midterm Election Victory",
+      "url": "https://www.misbar.com/en/factcheck/2026/11/05/old-video-does-not-show-australians-celebrating-democrats%E2%80%99-us-midterm-election-victory",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -368,17 +269,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-rumpnewrulescongress",
-      "claim": "In 2026, U.S. President Donald Trump promoted a proposal called \"The TRUMP Rules\" that would restrict legislative lawmakers' privileges and actions.",
-      "claimant": "Unspecified",
-      "rating": "False",
-      "publisher": "Snopes.com",
-      "date": "2026-07-06",
-      "title": "Posts falsely claim Trump proposed new rules restricting Congress ...",
-      "url": "https://www.snopes.com/fact-check/trump-new-rules-congress/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-entuseconomicgrowth",
       "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
       "claimant": "Donald Trump",
@@ -390,22 +280,33 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-tariffsboycottthreat",
-      "claim": "Mexico's president threatened a global boycott of US goods in an open letter to US voters.",
-      "claimant": "Facebook user",
-      "rating": "False. There's no evidence Claudia Sheinbaum made the statement, which has been circulating online without attribution since before she became president.",
-      "publisher": "AAP",
-      "date": "2025-04-15",
-      "title": "Mexican president didn't say US economy will 'crumble' in tariffs ...",
-      "url": "https://aap.com.au/factcheck/mexican-president-didnt-say-us-economy-will-crumble-in-tariffs-boycott-threat/",
+      "id": "fc-governmentshutdownbu",
+      "claim": "“If the government shuts down, members of Congress still get paid. The janitors never get paid.”",
+      "claimant": "Dan Koh",
+      "rating": "Mostly True",
+      "publisher": "PolitiFact",
+      "date": "2025-09-30",
+      "title": "Congress gets paid during a government shutdown. What about the ...",
+      "url": "https://politifact.com/factchecks/2025/sep/30/dan-koh/congress-gets-paid-during-a-government-shutdown-bu/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-adetheusitsrichest",
+      "claim": "\"[W]e were richest, the richest, relatively, from, think of this, from 1870 to 1913 ... because we collected tariffs from foreign countries.\"",
+      "claimant": "Donald Trump",
+      "rating": "False",
+      "publisher": "FactCheck.org",
+      "date": "2025-03-11",
+      "title": "Trump's Flawed Claim that Tariffs Made the U.S. Its 'Richest'",
+      "url": "https://www.factcheck.org/2025/03/trumps-flawed-claim-that-tariffs-made-the-u-s-its-richest/",
       "sourceType": "Google Fact Check API"
     },
     {
       "id": "fc-heuseconomya68755181",
-      "claim": "\"In the last four years, reckless spending has driven the national debt past $34 trillion.\"",
-      "claimant": "Americans for Prosperity",
-      "rating": "Misleading",
-      "publisher": "DW News",
+      "claim": "\"This is the Trump stock market because my polls against Biden are so good that investors are projecting that I will win, and that will drive the market up.\"",
+      "claimant": "Donald Trump",
+      "rating": "False",
+      "publisher": "DW.com",
       "date": "2024-04-06",
       "title": "Fact check: Is Biden or Trump better for the US economy?",
       "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
