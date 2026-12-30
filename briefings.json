@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T07:47:01Z",
+  "updatedAt": "2026-12-30T08:40:09Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -41,8 +41,8 @@
       "date": "2026-12-30",
       "lat": 21.5218,
       "lon": -77.7812,
-      "summary": "Trump says Marco Rubio is having \"extremely good talks\" with Cuban figures, but warns Washington's patience is not unlimited.",
-      "body": "Trump says Marco Rubio is having \"extremely good talks\" with Cuban figures, but warns Washington's patience is not unlimited.\n\nSource: BBC World (Auto-ingested breaking security/OSINT RSS feed).",
+      "summary": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
+      "body": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".\n\nSource: BBC World (Auto-ingested breaking security/OSINT RSS feed).",
       "watchpoints": [
         "Source: BBC World (2026-12-30)",
         "Theater / Location: Cuba (21.5218, -77.7812)",
@@ -445,8 +445,8 @@
       "category": "Natural Hazards",
       "region": "Central African Republic",
       "date": "2026-12-30",
-      "lat": 8.6159,
-      "lon": 21.2639,
+      "lat": 8.619,
+      "lon": 21.2655,
       "summary": "On 28/12/2026, a forest fire started in Central African Republic, until 29/12/2026.",
       "body": "On 28/12/2026, a forest fire started in Central African Republic, until 29/12/2026.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
       "watchpoints": [

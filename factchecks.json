@@ -1,9 +1,20 @@
 {
-  "updatedAt": "2026-12-30T07:47:06Z",
+  "updatedAt": "2026-12-30T08:40:13Z",
   "count": 38,
-  "apiItems": 28,
-  "rssItems": 10,
+  "apiItems": 29,
+  "rssItems": 9,
   "checks": [
+    {
+      "id": "fc-congressallianceclaim",
+      "claim": "Akhilesh Yadav recently said that Congress does not want the Samajwadi Party as its alliance partner ahead of the 2027 Uttar Pradesh Assembly elections.",
+      "claimant": "Dinesh Mishra",
+      "rating": "False",
+      "publisher": "News Mobile",
+      "date": "2026-12-30",
+      "title": "Verified: Old Video Of Akhilesh Yadav Resurfaces With Misleading Congress Alliance Claim",
+      "url": "https://www.newsmobile.in/nm-fact-checker/verified-old-video-of-akhilesh-yadav-resurfaces-with-misleading-congress-alliance-claim/",
+      "sourceType": "Google Fact Check API"
+    },
     {
       "id": "fc-frieswarncubastrikes",
       "claim": "The FBI and director of national intelligence are investigating whether House Speaker nominee Hakeem Jeffries, D-N.Y., forewarned Cuban leaders about the Trump administration's December military strikes on Havana.",
@@ -302,17 +313,6 @@
       "sourceType": "RSS Feed"
     },
     {
-      "id": "fc-gandhiofmisbehaviour",
-      "claim": "The viral video shows a woman accusing Congress leader Rahul Gandhi of assaulting her.",
-      "claimant": "Social Media User",
-      "rating": "FALSE",
-      "publisher": "FACTLY",
-      "date": "2026-12-16",
-      "title": "Viral video shows Ritu Barala accusing Delhi Police of assault, not Rahul Gandhi of misbehaviour",
-      "url": "https://factly.in/viral-video-shows-ritu-barala-accusing-delhi-police-of-assault-not-rahul-gandhi-of-misbehaviour/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-rryingmissilematerials",
       "claim": "U.S. forces seizing an Iranian cargo ship.",
       "claimant": "Unspecified",
@@ -346,15 +346,15 @@
       "sourceType": "RSS Feed"
     },
     {
-      "id": "rss-msaboutinterestrates",
-      "claim": "Trump’s False, Unsupported Claims About Interest Rates",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
+      "id": "fc-msaboutinterestrates",
+      "claim": "Lowering interest rates \"alone would allow us to develop a major surplus, which would be used to rapidly pay down our 40 Trillion Dollars in Debt.\"",
+      "claimant": "Donald Trump",
+      "rating": "False",
       "publisher": "FactCheck.org",
       "date": "2026-12-14",
-      "title": "Prior to the Federal Reserve announcing an increase in its benchmark interest rate on Dec. 9, President Donald Trump said that rates should be cut while making unsubstantiated claims that a rate decre…",
+      "title": "Trump's False, Unsupported Claims About Interest Rates",
       "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/",
-      "sourceType": "RSS Feed"
+      "sourceType": "Google Fact Check API"
     },
     {
       "id": "rss-romotionwebsiteupdate",
@@ -391,7 +391,7 @@
     },
     {
       "id": "fc-entuseconomicgrowth",
-      "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
+      "claim": "\"Under the Biden administration, America was plagued by the nightmare of stagflation, meaning low growth and high inflation, a recipe for misery, failure and decline.\"",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
@@ -401,25 +401,25 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "fc-tariffsboycottthreat",
+      "claim": "Mexico's president threatened a global boycott of US goods in an open letter to US voters.",
+      "claimant": "Facebook user",
+      "rating": "False. There's no evidence Claudia Sheinbaum made the statement, which has been circulating online without attribution since before she became president.",
+      "publisher": "AAP",
+      "date": "2025-04-15",
+      "title": "Mexican president didn't say US economy will 'crumble' in tariffs ...",
+      "url": "https://aap.com.au/factcheck/mexican-president-didnt-say-us-economy-will-crumble-in-tariffs-boycott-threat/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
       "id": "fc-heuseconomya68755181",
-      "claim": "\"Joe Biden unleashed inflation on America, at record levels, and it doesn't go away.\"",
-      "claimant": "Glenn Allen Youngkin",
-      "rating": "False",
+      "claim": "\"Biden is destroying law and order, and our economy is in a free fall.\"",
+      "claimant": "Tim Scott",
+      "rating": "Misleading",
       "publisher": "DW News",
       "date": "2024-04-06",
       "title": "Fact check: Is Biden or Trump better for the US economy?",
       "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-kbiden15millionjobs",
-      "claim": "The U.S. economy added 15 million jobs between the time U.S. President Joe Biden took office and February 2024.",
-      "claimant": "Unspecified",
-      "rating": "Mixture",
-      "publisher": "Snopes.com",
-      "date": "2024-03-21",
-      "title": "US Economy Added 15M Jobs During Biden Administration?",
-      "url": "https://www.snopes.com/fact-check/biden-15-million-jobs/",
       "sourceType": "Google Fact Check API"
     }
   ]

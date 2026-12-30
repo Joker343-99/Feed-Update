@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T07:47:02Z",
-  "liveCount": 18,
+  "updatedAt": "2026-12-30T08:40:10Z",
+  "liveCount": 19,
   "streams": [
     {
       "id": "slot-1",
@@ -148,10 +148,10 @@
     {
       "key": "arirang",
       "label": "Arirang News",
-      "status": "offline",
-      "isLive": false,
-      "videoId": "",
-      "liveTitle": "",
+      "status": "live",
+      "isLive": true,
+      "videoId": "KNk5uMG_PGc",
+      "liveTitle": "[LIVE] THE DAILY REPORT (2026-12-30)",
       "lastSearchTs": 1798616821
     },
     {
