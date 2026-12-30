@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T09:36:57Z",
-  "count": 36,
+  "updatedAt": "2026-12-30T10:27:21Z",
+  "count": 38,
   "apiItems": 28,
-  "rssItems": 8,
+  "rssItems": 10,
   "checks": [
     {
       "id": "fc-congressallianceclaim",
@@ -335,26 +335,26 @@
       "sourceType": "RSS Feed"
     },
     {
-      "id": "fc-isfallinglacksupport",
-      "claim": "The \"biggest driver\" of falling SNAP enrollment \"is the fact that more Americans are working today than ever before.”",
-      "claimant": "Brooke Rollins",
-      "rating": "Unsupported",
+      "id": "rss-isfallinglacksupport",
+      "claim": "Rollins’ Claims About Why SNAP Enrollment Is Falling Lack Support",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
       "publisher": "FactCheck.org",
       "date": "2026-12-15",
-      "title": "Rollins' Claims About Why SNAP Enrollment Is Falling Lack Support",
+      "title": "Since the start of the second Trump administration, the number of people receiving food assistance benefits through the Supplemental Nutrition Assistance Program has dropped by nearly 6.6 million. Agr…",
       "url": "https://www.factcheck.org/2026/12/rollins-claims-about-why-snap-enrollment-is-falling-lack-support/",
-      "sourceType": "Google Fact Check API"
+      "sourceType": "RSS Feed"
     },
     {
-      "id": "fc-msaboutinterestrates",
-      "claim": "\"There is no Inflation.\"",
-      "claimant": "Donald Trump",
-      "rating": "False",
+      "id": "rss-msaboutinterestrates",
+      "claim": "Trump’s False, Unsupported Claims About Interest Rates",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
       "publisher": "FactCheck.org",
       "date": "2026-12-14",
-      "title": "Trump's False, Unsupported Claims About Interest Rates",
+      "title": "Prior to the Federal Reserve announcing an increase in its benchmark interest rate on Dec. 9, President Donald Trump said that rates should be cut while making unsubstantiated claims that a rate decre…",
       "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/",
-      "sourceType": "Google Fact Check API"
+      "sourceType": "RSS Feed"
     },
     {
       "id": "rss-romotionwebsiteupdate",
@@ -391,13 +391,35 @@
     },
     {
       "id": "fc-entuseconomicgrowth",
-      "claim": "\"Under the Biden administration, America was plagued by the nightmare of stagflation, meaning low growth and high inflation, a recipe for misery, failure and decline.\"",
+      "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
       "date": "2026-02-11",
       "title": "Trump Oversells Recent U.S. Economic Growth",
       "url": "https://www.factcheck.org/2026/02/trump-oversells-recent-u-s-economic-growth/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-heuseconomya68755181",
+      "claim": "\"This is the Trump stock market because my polls against Biden are so good that investors are projecting that I will win, and that will drive the market up.\"",
+      "claimant": "Donald Trump",
+      "rating": "False",
+      "publisher": "DW News",
+      "date": "2024-04-06",
+      "title": "Fact check: Is Biden or Trump better for the US economy?",
+      "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-tradingandinvestment",
+      "claim": "The UK is the largest investor in the US economy.",
+      "claimant": "Unspecified",
+      "rating": "Correct. UK-based companies invested around $541 billion in the USA in 2017, based on official US figures. That made it the top investor in the country.",
+      "publisher": "Full Fact",
+      "date": "2019-06-06",
+      "title": "UK-US trading and investment: a special relationship – Full Fact",
+      "url": "https://fullfact.org/economy/uk-us-trading-and-investment/",
       "sourceType": "Google Fact Check API"
     }
   ]
