@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T02:46:47Z",
-  "count": 28,
-  "apiItems": 28,
-  "rssItems": 0,
+  "updatedAt": "2026-12-30T03:31:33Z",
+  "count": 37,
+  "apiItems": 29,
+  "rssItems": 8,
   "checks": [
     {
       "id": "fc-isnotrealfootagehtml",
@@ -14,6 +14,17 @@
       "title": "Fact Check: FAKE Video Shows Cubans In Havana Asking Trump To 'Free' Country From Communist Dictatorship -- Detectors Flag AI",
       "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-of-cubans-in-havana-asking-trump-to-free-country-from-communist-dictatorship-is-not-real-footage.html",
       "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "rss-militarystrikeoncuba",
+      "claim": "Did Trump Need Congressional Authorization for Military Strike on Cuba?",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-28",
+      "title": "The U.S. military strike on Cuba on Dec. 28 has once again raised questions about whether the president could take such action without congressional authorization. Experts have told us that under an o…",
+      "url": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/",
+      "sourceType": "RSS Feed"
     },
     {
       "id": "fc-officeofseafoodusda",
@@ -104,6 +115,28 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "rss-militaryinsouthkorea",
+      "claim": "Trump Twists Shared Cost of American Military in South Korea",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-23",
+      "title": "In a meeting at his Mar-a-Lago estate with South Korean President Lee Jae Myung, President Donald Trump reiterated some of his false claims about military cost-sharing, saying that South Korea needed …",
+      "url": "https://www.factcheck.org/2026/12/trump-twists-shared-cost-of-american-military-in-south-korea/",
+      "sourceType": "RSS Feed"
+    },
+    {
+      "id": "rss-seclimatechangevideo",
+      "claim": "Lutnick’s ‘Wildly False’ Climate Change Video",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-23",
+      "title": "Invoking a pandemic meme, Commerce Secretary Howard Lutnick posted a video on social media falsely suggesting that climate models are incorrect and that humans aren’t significantly changing the climat…",
+      "url": "https://www.factcheck.org/2026/12/lutnicks-wildly-false-climate-change-video/",
+      "sourceType": "RSS Feed"
+    },
+    {
       "id": "fc-comdocafpcomE37U6WE",
       "claim": "Video of Trump saying 'no respect' for Macron?",
       "claimant": "Multiple Sources",
@@ -170,6 +203,28 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "rss-trolsinsenatehearing",
+      "claim": "Lutnick Misleads on Chip Export Controls in Senate Hearing",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-18",
+      "title": "Asked to justify why the Commerce Department had not acted sooner to add Megaspeed — an Nvidia customer suspected of smuggling advanced computer chips into China — to a list of companies barred from r…",
+      "url": "https://www.factcheck.org/2026/12/lutnick-misleads-on-chip-export-controls-in-senate-hearing/",
+      "sourceType": "RSS Feed"
+    },
+    {
+      "id": "rss-12thewhoppersof2026",
+      "claim": "The Whoppers of 2026",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-18",
+      "title": "Our annual list of the worst falsehoods of the year. The post The Whoppers of 2026 appeared first on FactCheck.org .",
+      "url": "https://www.factcheck.org/2026/12/the-whoppers-of-2026/",
+      "sourceType": "RSS Feed"
+    },
+    {
       "id": "fc-rryingmissilematerials",
       "claim": "U.S. forces seizing an Iranian cargo ship.",
       "claimant": "Unspecified",
@@ -181,6 +236,17 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "rss-orultraprocessedfoods",
+      "claim": "Q&A on the New Federal Definition for Ultraprocessed Foods",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-16",
+      "title": "The federal government has proposed its first-ever definition of ultraprocessed foods. But for now, the definition is only for research. Here, we explain what this latest action means and what researc…",
+      "url": "https://www.factcheck.org/2026/12/qa-on-the-new-federal-definition-for-ultraprocessed-foods/",
+      "sourceType": "RSS Feed"
+    },
+    {
       "id": "fc-sonoathcongressbible",
       "claim": "Outgoing Republican House Speaker Mike Johnson said in December he would refuse to administer the oath of office to incoming Congress members who would not swear on the Bible.",
       "claimant": "Unspecified",
@@ -189,6 +255,50 @@
       "date": "2026-12-15",
       "title": "Did Mike Johnson say he wouldn't swear in Congress members who ...",
       "url": "https://www.snopes.com/fact-check/mike-johnson-oath-congress-bible/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "rss-isfallinglacksupport",
+      "claim": "Rollins’ Claims About Why SNAP Enrollment Is Falling Lack Support",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-15",
+      "title": "Since the start of the second Trump administration, the number of people receiving food assistance benefits through the Supplemental Nutrition Assistance Program has dropped by nearly 6.6 million. Agr…",
+      "url": "https://www.factcheck.org/2026/12/rollins-claims-about-why-snap-enrollment-is-falling-lack-support/",
+      "sourceType": "RSS Feed"
+    },
+    {
+      "id": "fc-msaboutinterestrates",
+      "claim": "\"There is no Inflation.\"",
+      "claimant": "Donald Trump",
+      "rating": "False",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-14",
+      "title": "Trump's False, Unsupported Claims About Interest Rates",
+      "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "rss-romotionwebsiteupdate",
+      "claim": "CDC Director Wrongly Suggests Lawsuit Prevents Vaccine Promotion, Website Update",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-11",
+      "title": "Centers for Disease Control and Prevention Director Dr. Erica Schwartz has indicated that a lawsuit brought by the American Academy of Pediatrics and other medical groups prevents her from promoting v…",
+      "url": "https://www.factcheck.org/2026/12/cdc-director-wrongly-suggests-lawsuit-prevents-vaccine-promotion-website-update/",
+      "sourceType": "RSS Feed"
+    },
+    {
+      "id": "fc-imsoffakegdpfigures",
+      "claim": "The U.S. Bureau of Economic Analysis' late October estimate of 3.4% GDP growth in the third quarter of 2026 was “fake” and a “massive, and purposeful, error.”",
+      "claimant": "Donald Trump",
+      "rating": "No evidence",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-02",
+      "title": "Trump Offers No Evidence to Support His Claims of 'Fake' GDP ...",
+      "url": "https://www.factcheck.org/2026/12/trump-offers-no-evidence-to-support-his-claims-of-fake-gdp-figures/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -236,17 +346,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-anceuseconomytitanic",
-      "claim": "U.S. Vice President J.D. Vance once said, “You don't turn the Titanic around overnight. It takes time to fix what was broken,” describing the state of the U.S. economy.",
-      "claimant": "Unspecified",
-      "rating": "Correct Attribution",
-      "publisher": "Snopes.com",
-      "date": "2026-10-21",
-      "title": "Did JD Vance compare US economy to Titanic?",
-      "url": "https://www.snopes.com/fact-check/vance-us-economy-titanic/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-sonproductivecongress",
       "claim": "The 119th Congress, which has been active between 2025 and 2026, is the most productive Congress in 80 years, as Republican House Speaker Mike Johnson claimed in September 2026.",
       "claimant": "Unspecified",
@@ -269,47 +368,47 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "fc-pickedinflationboast",
+      "claim": "\"We inherited the worst inflation in the history of America from the Biden administration. And as you know, last week, it was announced that inflation is way down. It’s down more than it’s been in over six years.\"",
+      "claimant": "Donald Trump",
+      "rating": "Misleading",
+      "publisher": "FactCheck.org",
+      "date": "2026-08-05",
+      "title": "Trump's Cherry-Picked Inflation Boast",
+      "url": "https://www.factcheck.org/2026/08/trumps-cherry-picked-inflation-boast/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-rumpnewrulescongress",
+      "claim": "In 2026, U.S. President Donald Trump promoted a proposal called \"The TRUMP Rules\" that would restrict legislative lawmakers' privileges and actions.",
+      "claimant": "Unspecified",
+      "rating": "False",
+      "publisher": "Snopes.com",
+      "date": "2026-07-06",
+      "title": "Posts falsely claim Trump proposed new rules restricting Congress ...",
+      "url": "https://www.snopes.com/fact-check/trump-new-rules-congress/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-ntspendingsecondterm",
+      "claim": "“Consumer confidence is way up.\"",
+      "claimant": "Donald Trump",
+      "rating": "False",
+      "publisher": "PolitiFact",
+      "date": "2026-05-06",
+      "title": "President Donald Trump said U.S. consumer confidence is 'way up ...",
+      "url": "https://politifact.com/factchecks/2026/may/06/donald-trump/consumer-confidence-sentiment-spending-second-term/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
       "id": "fc-entuseconomicgrowth",
-      "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
+      "claim": "\"Under the Biden administration, America was plagued by the nightmare of stagflation, meaning low growth and high inflation, a recipe for misery, failure and decline.\"",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
       "date": "2026-02-11",
       "title": "Trump Oversells Recent U.S. Economic Growth",
       "url": "https://www.factcheck.org/2026/02/trump-oversells-recent-u-s-economic-growth/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-governmentshutdownbu",
-      "claim": "“If the government shuts down, members of Congress still get paid. The janitors never get paid.”",
-      "claimant": "Dan Koh",
-      "rating": "Mostly True",
-      "publisher": "PolitiFact",
-      "date": "2025-09-30",
-      "title": "Congress gets paid during a government shutdown. What about the ...",
-      "url": "https://politifact.com/factchecks/2025/sep/30/dan-koh/congress-gets-paid-during-a-government-shutdown-bu/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-adetheusitsrichest",
-      "claim": "\"[W]e were richest, the richest, relatively, from, think of this, from 1870 to 1913 ... because we collected tariffs from foreign countries.\"",
-      "claimant": "Donald Trump",
-      "rating": "False",
-      "publisher": "FactCheck.org",
-      "date": "2025-03-11",
-      "title": "Trump's Flawed Claim that Tariffs Made the U.S. Its 'Richest'",
-      "url": "https://www.factcheck.org/2025/03/trumps-flawed-claim-that-tariffs-made-the-u-s-its-richest/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-heuseconomya68755181",
-      "claim": "\"This is the Trump stock market because my polls against Biden are so good that investors are projecting that I will win, and that will drive the market up.\"",
-      "claimant": "Donald Trump",
-      "rating": "False",
-      "publisher": "DW.com",
-      "date": "2024-04-06",
-      "title": "Fact check: Is Biden or Trump better for the US economy?",
-      "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
       "sourceType": "Google Fact Check API"
     }
   ]

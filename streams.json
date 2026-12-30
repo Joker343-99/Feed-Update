@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T02:46:45Z",
+  "updatedAt": "2026-12-30T03:31:30Z",
   "liveCount": 18,
   "streams": [
     {
@@ -14,7 +14,7 @@
       "id": "slot-2",
       "presetKey": "cbsnews",
       "label": "LiveNOW from FOX",
-      "hint": "LIVE: Trump hosts 'Shield of the Americas' leaders, Cuba strike updates, Winter weather latest, more",
+      "hint": "LIVE: Trump hosts 'Shield of the Americas' meeting, Cuba strike updates, Winter weather latest, more",
       "searchUrl": "https://www.youtube.com/@livenowfox/streams",
       "url": "YbWyC2BHti0"
     },
@@ -88,7 +88,7 @@
       "status": "live",
       "isLive": true,
       "videoId": "gmSty9uJ7o4",
-      "liveTitle": "LIVE: NBC News NOW - Dec. 29",
+      "liveTitle": "LIVE: NBC News NOW",
       "lastSearchTs": 1798512709
     },
     {
@@ -97,7 +97,7 @@
       "status": "live",
       "isLive": true,
       "videoId": "YbWyC2BHti0",
-      "liveTitle": "LIVE: Trump hosts 'Shield of the Americas' leaders, Cuba strike updates, Winter weather latest, more",
+      "liveTitle": "LIVE: Trump hosts 'Shield of the Americas' meeting, Cuba strike updates, Winter weather latest, more",
       "lastSearchTs": 1798551713
     },
     {
@@ -152,7 +152,7 @@
       "isLive": false,
       "videoId": "",
       "liveTitle": "",
-      "lastSearchTs": 1798590138
+      "lastSearchTs": 1798601486
     },
     {
       "key": "euronews",
