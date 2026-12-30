@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T18:15:39Z",
+  "updatedAt": "2026-12-30T19:17:46Z",
   "briefings": [
     {
       "id": "b-1",
@@ -79,6 +79,82 @@
       "sourceUrl": "https://www.worldmonitor.app/"
     },
     {
+      "id": "news-4fd213e3de",
+      "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
+      "category": "Maritime",
+      "region": "Iran",
+      "date": "2026-12-30",
+      "lat": 32.4279,
+      "lon": 53.688,
+      "bluf": "A satellite image of side-by-side ships at sea, off the coast of Sohar, Oman, June 9, 2026. SPOT © CNES 2026, Distribution Airbus DS/Handout via REUTERS",
+      "summary": "Covert cargo transfers for Middle Eastern oil are finding homes further across the region, as the crucial operation to keep barrels moving expands despite some of the heaviest Iranian attacks on tankers this month.",
+      "body": "A satellite image of side-by-side ships at sea, off the coast of Sohar, Oman, June 9, 2026. SPOT © CNES 2026, Distribution Airbus DS/Handout via REUTERS\n\nBy Shariq Khan, Weilun Soon, Prejula Prem and Jack Wittels (Bloomberg) — Covert cargo transfers for Middle Eastern oil are finding homes further across the region, as the crucial operation to keep barrels moving expands despite some of the heaviest Iranian attacks on tankers this month.\n\nOver December, Iran stepped up hits on vessels at offshore hubs in the United Arab Emirates and Oman where oil shuttled on ships through the Strait of Hormuz is offloaded to other tankers that take it to global markets. Since then, more of these vital maneuvers have shifted further south to waters off Muscat and even across the Arabian Sea to India’s Gulf of Kutch.\n\nSource: gCaptain — Read full article at the source link below.",
+      "established": [
+        "Reported by gCaptain on 2026-12-30: A satellite image of side-by-side ships at sea, off the coast of Sohar, Oman, June 9, 2026. SPOT © CNES 2026, Distribution Airbus DS/Handout via REUTERS",
+        "Reported by gCaptain on 2026-12-30: By Shariq Khan, Weilun Soon, Prejula Prem and Jack Wittels (Bloomberg) — Covert cargo transfers for Middle Eastern oil are finding homes further across the region, as the crucial operation to keep barrels moving expands despite some of the heaviest Iranian attacks on tankers this month."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "gCaptain",
+          "date": "2026-12-30",
+          "url": "https://gcaptain.com/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 19:17 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: gCaptain (2026-12-30)",
+        "Location: Iran (32.4279, 53.688)",
+        "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
+      ],
+      "sourceUrl": "https://gcaptain.com/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks/"
+    },
+    {
+      "id": "news-3d1e13d441",
+      "title": "U.S. Navy Assesses Threat to Merchant Shipping Near Cuba as ‘Low’",
+      "category": "Maritime",
+      "region": "Cuba",
+      "date": "2026-12-30",
+      "lat": 21.5218,
+      "lon": -77.7812,
+      "bluf": "The U.S. Navy is assessing the threat to commercial shipping near Cuba as “low” following Monday’s U.S. military strikes in Havana, even as the Trump administration continues to invoke maritime security concerns in its justification for the operation.",
+      "summary": "The U.S. Navy is assessing the threat to commercial shipping near Cuba as “low” following Monday’s U.S. military strikes in Havana, even as the Trump administration continues to invoke maritime...",
+      "body": "The U.S. Navy is assessing the threat to commercial shipping near Cuba as “low” following Monday’s U.S. military strikes in Havana, even as the Trump administration continues to invoke maritime security concerns in its justification for the operation.\n\nIn a December 29 message distributed to maritime industry stakeholders and obtained by gCaptain, U.S. Naval Forces Southern Command’s Naval Cooperation and Guidance for Shipping (NCAGS) said it had identified no specific threats to merchant vessels arising from the escalation in U.S.–Cuba tensions.\n\n“The Naval Cooperation and Guidance for Shipping (NCAGS) assesses the current threat to merchant shipping from U.S.–Cuba tensions as LOW,” the message said. “No specific threats to merchant vessels have been identified in connection with this escalation.”\n\nSource: gCaptain — Read full article at the source link below.",
+      "established": [
+        "Reported by gCaptain on 2026-12-30: The U.S. Navy is assessing the threat to commercial shipping near Cuba as “low” following Monday’s U.S. military strikes in Havana, even as the Trump administration continues to invoke maritime security concerns in its justification for the operation.",
+        "Reported by gCaptain on 2026-12-30: In a December 29 message distributed to maritime industry stakeholders and obtained by gCaptain, U.S. Naval Forces Southern Command’s Naval Cooperation and Guidance for Shipping (NCAGS) said it had identified no specific threats to merchant vessels arising from the escalation in U.S.–Cuba tensions."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "gCaptain",
+          "date": "2026-12-30",
+          "url": "https://gcaptain.com/u-s-navy-assesses-threat-to-merchant-shipping-near-cuba-as-low/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 19:17 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: gCaptain (2026-12-30)",
+        "Location: Cuba (21.5218, -77.7812)",
+        "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
+      ],
+      "sourceUrl": "https://gcaptain.com/u-s-navy-assesses-threat-to-merchant-shipping-near-cuba-as-low/"
+    },
+    {
       "id": "news-ae1e3c909a",
       "title": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow’s Arctic Gas Exports",
       "category": "Maritime",
@@ -107,7 +183,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 18:15 UTC",
+      "lastUpdated": "2026-12-30 19:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -115,44 +191,6 @@
         "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
       ],
       "sourceUrl": "https://gcaptain.com/russian-lng-tankers-pile-up-off-norway-as-sanctions-threaten-moscows-arctic-gas-exports/"
-    },
-    {
-      "id": "news-48e230e7f3",
-      "title": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria",
-      "category": "Maritime",
-      "region": "Syria",
-      "date": "2026-12-30",
-      "lat": 34.8021,
-      "lon": 38.9968,
-      "bluf": "Dec 29, 2026 (Bloomberg) –Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.",
-      "summary": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.",
-      "body": "Dec 29, 2026 (Bloomberg) –Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.\n\nThe Minerva Pelagia sailed from Tartous port in mid-December fully laden with Basrah Heavy crude, brought in by truck from locations across Iraq, according to data from Kpler and Signal Ocean.\n\nThe Aframax tanker, which can carry about 700,000 barrels, initially signaled the US as its destination but is now in the Atlantic Ocean awaiting further instructions. The same vessel also ferried a cargo of Iraqi oil from the Syrian port to a Greek refiner in late November.\n\nSource: gCaptain — Read full article at the source link below.",
-      "established": [
-        "Reported by gCaptain on 2026-12-30: Dec 29, 2026 (Bloomberg) –Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.",
-        "Reported by gCaptain on 2026-12-30: The Minerva Pelagia sailed from Tartous port in mid-December fully laden with Basrah Heavy crude, brought in by truck from locations across Iraq, according to data from Kpler and Signal Ocean."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "gCaptain",
-          "date": "2026-12-30",
-          "url": "https://gcaptain.com/iraq-tests-hormuz-bypass-with-second-oil-cargo-through-syria/"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 18:15 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: gCaptain (2026-12-30)",
-        "Location: Syria (34.8021, 38.9968)",
-        "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
-      ],
-      "sourceUrl": "https://gcaptain.com/iraq-tests-hormuz-bypass-with-second-oil-cargo-through-syria/"
     },
     {
       "id": "news-ab02ab538f",
@@ -183,7 +221,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 18:15 UTC",
+      "lastUpdated": "2026-12-30 19:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-30)",
@@ -221,7 +259,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 18:15 UTC",
+      "lastUpdated": "2026-12-30 19:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -259,7 +297,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 18:15 UTC",
+      "lastUpdated": "2026-12-30 19:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -297,7 +335,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 18:15 UTC",
+      "lastUpdated": "2026-12-30 19:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -335,7 +373,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 18:15 UTC",
+      "lastUpdated": "2026-12-30 19:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -373,7 +411,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 18:15 UTC",
+      "lastUpdated": "2026-12-30 19:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -411,7 +449,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 18:15 UTC",
+      "lastUpdated": "2026-12-30 19:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-30)",
@@ -421,19 +459,19 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "news-80ea990d5f",
-      "title": "Trump Administration Increasingly Invokes Shipping Security to Justify Cuba Strikes, but Where Was the Threat?",
-      "category": "Maritime",
+      "id": "news-31746aecbc",
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "category": "Geopolitics",
       "region": "Cuba",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "lat": 21.5218,
       "lon": -77.7812,
-      "bluf": "The Trump administration is increasingly invoking the security of commercial shipping and U.S. energy exports to justify Monday’s military strikes against Cuba, raising questions about what threat the island actually posed to merchant vessels before the attacks.",
-      "summary": "The Trump administration is increasingly invoking the security of commercial shipping and U.S. energy exports to justify Monday’s military strikes against Cuba, raising questions about what threat the island actually...",
-      "body": "The Trump administration is increasingly invoking the security of commercial shipping and U.S. energy exports to justify Monday’s military strikes against Cuba, raising questions about what threat the island actually posed to merchant vessels before the attacks.\n\nSpeaking Tuesday during an emergency meeting of the United Nations Security Council, U.S. Ambassador Mike Waltz held up a White House graphic reading “90 Miles. Minutes Away,” highlighting the proximity of Cuba’s alleged drone capabilities to major shipping routes.\n\n“These major shipping lanes—which are emanating from major ports in the Gulf of America through the Florida Straits, through the Yucatán Channel—run within just miles of where this drone capability existed. Thousands of ships take these routes every single month,” Waltz said.\n\nSource: gCaptain — Read full article at the source link below.",
+      "bluf": "Speaking to reporters on Monday morning in the hours after the military strike, Rubio echoed Trump's justification, saying it was intolerable for a \"dangerous regime\" 90 miles from Florida to possess weapons he said were capable of threatening American interests and security.",
+      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "body": "Speaking to reporters on Monday morning in the hours after the military strike, Rubio echoed Trump's justification, saying it was intolerable for a \"dangerous regime\" 90 miles from Florida to possess weapons he said were capable of threatening American interests and security.\n\nTrump also was flanked by Defence Secretary Pete Hegseth and two intelligence chiefs at the Mar-a-Lago press conference, but his vice-president was noticeably absent.\n\nDays later, JD Vance has yet to signal publicly whether he supported the strike on Havana.\n\nSource: BBC World — Read full article at the source link below.",
       "established": [
-        "Reported by gCaptain on 2026-12-29: The Trump administration is increasingly invoking the security of commercial shipping and U.S. energy exports to justify Monday’s military strikes against Cuba, raising questions about what threat the island actually posed to merchant vessels before the attacks.",
-        "Reported by gCaptain on 2026-12-29: Speaking Tuesday during an emergency meeting of the United Nations Security Council, U.S. Ambassador Mike Waltz held up a White House graphic reading “90 Miles. Minutes Away,” highlighting the proximity of Cuba’s alleged drone capabilities to major shipping routes."
+        "Reported by BBC World on 2026-12-30: Speaking to reporters on Monday morning in the hours after the military strike, Rubio echoed Trump's justification, saying it was intolerable for a \"dangerous regime\" 90 miles from Florida to possess weapons he said were capable of threatening American interests and security.",
+        "Reported by BBC World on 2026-12-30: Trump also was flanked by Defence Secretary Pete Hegseth and two intelligence chiefs at the Mar-a-Lago press conference, but his vice-president was noticeably absent."
       ],
       "notEstablished": [
         "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
@@ -443,20 +481,20 @@
       "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
       "sources": [
         {
-          "publisher": "gCaptain",
-          "date": "2026-12-29",
-          "url": "https://gcaptain.com/trump-administration-increasingly-invokes-shipping-security-to-justify-cuba-strikes-but-where-was-the-threat/"
+          "publisher": "BBC World",
+          "date": "2026-12-30",
+          "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 18:15 UTC",
+      "lastUpdated": "2026-12-30 19:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
-        "Source: gCaptain (2026-12-29)",
+        "Source: BBC World (2026-12-30)",
         "Location: Cuba (21.5218, -77.7812)",
-        "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
+        "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
       ],
-      "sourceUrl": "https://gcaptain.com/trump-administration-increasingly-invokes-shipping-security-to-justify-cuba-strikes-but-where-was-the-threat/"
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "news-772388f967",
@@ -487,7 +525,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 18:15 UTC",
+      "lastUpdated": "2026-12-30 19:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-29)",
@@ -495,44 +533,6 @@
         "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
       ],
       "sourceUrl": "https://www.twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it"
-    },
-    {
-      "id": "news-4997722b5f",
-      "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
-      "category": "Cyber & Privacy",
-      "region": "Global / Cyber",
-      "date": "2026-12-29",
-      "lat": 34.0,
-      "lon": -40.0,
-      "bluf": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
-      "summary": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
-      "body": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.\n\nGeorg Felber and Johannes Berndorfer of the Vienna University of Technology (TU Wien) presented their research at the Chaos Communication Congress in Hamburg on Sunday.\n\nThey reported the unauthenticated remote code execution flaw to SpaceX last March and the company patched it within hours, they told Recorded Future News.\n\nSource: The Record — Read full article at the source link below.",
-      "established": [
-        "Reported by The Record on 2026-12-29: Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
-        "Reported by The Record on 2026-12-29: Georg Felber and Johannes Berndorfer of the Vienna University of Technology (TU Wien) presented their research at the Chaos Communication Congress in Hamburg on Sunday."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "The Record",
-          "date": "2026-12-29",
-          "url": "https://therecord.media/starlink-hack-vienna-students"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 18:15 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: The Record (2026-12-29)",
-        "Location: Global / Cyber (34.0, -40.0)",
-        "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
-      ],
-      "sourceUrl": "https://therecord.media/starlink-hack-vienna-students"
     },
     {
       "id": "news-c667a5d665",
@@ -563,7 +563,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 18:15 UTC",
+      "lastUpdated": "2026-12-30 19:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-29)",
@@ -601,7 +601,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 18:15 UTC",
+      "lastUpdated": "2026-12-30 19:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-29)",
@@ -639,7 +639,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 18:15 UTC",
+      "lastUpdated": "2026-12-30 19:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -677,7 +677,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 18:15 UTC",
+      "lastUpdated": "2026-12-30 19:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-28)",
@@ -687,19 +687,19 @@
       "sourceUrl": "https://www.twz.com/news-features/were-cubas-drones-really-a-threat"
     },
     {
-      "id": "news-e5bee00d2c",
-      "title": "U.S. Executes Unprecedented Strikes On Cuba (Updated)",
+      "id": "news-867d4aff7b",
+      "title": "Everything We Know About The U.S. Strikes On Cuba",
       "category": "Aviation & OSINT",
       "region": "Cuba",
       "date": "2026-12-28",
       "lat": 21.5218,
       "lon": -77.7812,
-      "bluf": "The United States has launched a limited set of strikes on Cuba, ostensibly targeting uncrewed aerial and maritime capabilities. This follows a recent build-up of U.S. military air and other forces in the region, and weeks of escalating rhetoric from American officials.",
-      "summary": "U.S. F-35s spearheaded the strikes which, according to President Trump, were limited to Cuba's \"offensive drone and missile program.\" The post U.S. Executes Unprecedented Strikes On Cuba (Updated) appeared first on TWZ .",
-      "body": "The United States has launched a limited set of strikes on Cuba, ostensibly targeting uncrewed aerial and maritime capabilities. This follows a recent build-up of U.S. military air and other forces in the region, and weeks of escalating rhetoric from American officials.\n\nRooftop footage of the US strikes on Cuba tonight. Locals reported a short series of explosions and smoke rising in Havana. pic.twitter.com/qUlMHUNbbG\n\nU.S. President Donald Trump has put out the following statement :\n\nSource: The War Zone — Read full article at the source link below.",
+      "bluf": "The U.S. could attack Cuba again if negotiations don’t go President Donald Trump’s way, he and top administration officials said Monday, hours after F-35A Lightning fighters bombed what they described as a drone and missile weapons facility in Havana. Regime change also remains an option, according to Trump....",
+      "summary": "U.S. officials offered new details and did not rule out additional strikes, while questions grow over the operation's justification. The post Everything We Know About The U.S. Strikes On Cuba appeared first on TWZ .",
+      "body": "The U.S. could attack Cuba again if negotiations don’t go President Donald Trump’s way, he and top administration officials said Monday, hours after F-35A Lightning fighters bombed what they described as a drone and missile weapons facility in Havana. Regime change also remains an option, according to Trump. Meanwhile, Cuba ordered U.S. diplomats off the island in the wake of the strikes and denied allegations about the weapons targeted.\n\n“… the evolving nature of modern warfare has created a new and deadly threat that the United States could not allow to continue, and we would not be subject to,” Trump said Monday morning at his Mar-a-Lago estate in Palm Beach, Florida. “Cuba has been covertly building, developing, and testing a weapons program that involved aerial drones, menacing missiles, and unmanned underwater attack systems, including systems that were unbelievably sophisticated. We were surprised to learn torpedoes. They had torpedoes, highly sophisticated. Where they got them, we will find out.”\n\nSource: The War Zone — Read full article at the source link below.",
       "established": [
-        "Reported by The War Zone on 2026-12-28: The United States has launched a limited set of strikes on Cuba, ostensibly targeting uncrewed aerial and maritime capabilities. This follows a recent build-up of U.S. military air and other forces in the region, and weeks of escalating rhetoric from American officials.",
-        "Reported by The War Zone on 2026-12-28: Rooftop footage of the US strikes on Cuba tonight. Locals reported a short series of explosions and smoke rising in Havana. pic.twitter.com/qUlMHUNbbG"
+        "Reported by The War Zone on 2026-12-28: The U.S. could attack Cuba again if negotiations don’t go President Donald Trump’s way, he and top administration officials said Monday, hours after F-35A Lightning fighters bombed what they described as a drone and missile weapons facility in Havana. Regime change also remains an option, according to Trump. Meanwhile, Cuba ordered U.S. diplomats off the island in the wake of the strikes and denied allegations about the weapons targeted.",
+        "Reported by The War Zone on 2026-12-28: “… the evolving nature of modern warfare has created a new and deadly threat that the United States could not allow to continue, and we would not be subject to,” Trump said Monday morning at his Mar-a-Lago estate in Palm Beach, Florida. “Cuba has been covertly building, developing, and testing a weapons program that involved aerial drones, menacing missiles, and unmanned underwater attack systems, including systems that were unbelievably sophisticated. We were surprised to learn torpedoes. They had torpedoes, highly sophisticated. Where they got them, we will find out.”"
       ],
       "notEstablished": [
         "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
@@ -711,18 +711,18 @@
         {
           "publisher": "The War Zone",
           "date": "2026-12-28",
-          "url": "https://www.twz.com/news-features/u-s-executes-unprecedented-strikes-on-cuba"
+          "url": "https://www.twz.com/news-features/everything-we-know-about-the-u-s-strikes-on-cuba"
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 18:15 UTC",
+      "lastUpdated": "2026-12-30 19:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-28)",
         "Location: Cuba (21.5218, -77.7812)",
         "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
       ],
-      "sourceUrl": "https://www.twz.com/news-features/u-s-executes-unprecedented-strikes-on-cuba"
+      "sourceUrl": "https://www.twz.com/news-features/everything-we-know-about-the-u-s-strikes-on-cuba"
     },
     {
       "id": "news-cacaf599d4",
@@ -753,7 +753,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 18:15 UTC",
+      "lastUpdated": "2026-12-30 19:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-28)",
@@ -791,7 +791,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 18:15 UTC",
+      "lastUpdated": "2026-12-30 19:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-28)",
@@ -829,7 +829,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 18:15 UTC",
+      "lastUpdated": "2026-12-30 19:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-28)",
@@ -867,7 +867,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 18:15 UTC",
+      "lastUpdated": "2026-12-30 19:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -905,7 +905,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 18:15 UTC",
+      "lastUpdated": "2026-12-30 19:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
