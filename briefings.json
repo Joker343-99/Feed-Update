@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:59:51Z",
+  "updatedAt": "2026-12-30T12:56:42Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -66,6 +66,23 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://gcaptain.com/iraq-tests-hormuz-bypass-with-second-oil-cargo-through-syria/"
+    },
+    {
+      "id": "news-53c5af8ae2",
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "category": "Cyber & Privacy",
+      "region": "Global / Cyber",
+      "date": "2026-12-30",
+      "lat": 34.0,
+      "lon": -40.0,
+      "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+      "body": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: BleepingComputer (2026-12-30)",
+        "Theater / Location: Global / Cyber (34.0, -40.0)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
     },
     {
       "id": "news-0f57543750",
@@ -185,23 +202,6 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
-    },
-    {
-      "id": "news-9fd5dfb961",
-      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "category": "Cyber & Privacy",
-      "region": "Global / Cyber",
-      "date": "2026-12-29",
-      "lat": 34.0,
-      "lon": -40.0,
-      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
-      "body": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: BleepingComputer (2026-12-29)",
-        "Theater / Location: Global / Cyber (34.0, -40.0)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
     },
     {
       "id": "news-c667a5d665",
@@ -408,6 +408,22 @@
       "sourceUrl": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/"
     },
     {
+      "id": "gdacs-1034796",
+      "title": "Green forest fire notification in Australia",
+      "category": "Natural Hazards",
+      "region": "Australia",
+      "date": "2026-12-30",
+      "lat": -17.2476,
+      "lon": 134.1699,
+      "summary": "On 29/12/2026, a forest fire started in Australia, until 30/12/2026.",
+      "body": "On 29/12/2026, a forest fire started in Australia, until 30/12/2026.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "watchpoints": [
+        "GDACS Alert Level: Green",
+        "Cross-check local emergency notices and satellite imagery for evolving impact."
+      ],
+      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034796"
+    },
+    {
       "id": "gdacs-1584752",
       "title": "Green earthquake (Magnitude 5.6M, Depth:618.708km) in Fiji 28/12/2026 07:08 UTC, 2 thousand in 100km.",
       "category": "Natural Hazards",
@@ -447,8 +463,8 @@
       "date": "2026-12-30",
       "lat": 8.619,
       "lon": 21.2655,
-      "summary": "On 28/12/2026, a forest fire started in Central African Republic, until 29/12/2026.",
-      "body": "On 28/12/2026, a forest fire started in Central African Republic, until 29/12/2026.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "summary": "On 28/12/2026, a forest fire started in Central African Republic, until 30/12/2026.",
+      "body": "On 28/12/2026, a forest fire started in Central African Republic, until 30/12/2026.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
       "watchpoints": [
         "GDACS Alert Level: Green",
         "Cross-check local emergency notices and satellite imagery for evolving impact."
@@ -486,22 +502,6 @@
         "Cross-check local emergency notices and satellite imagery for evolving impact."
       ],
       "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584676"
-    },
-    {
-      "id": "gdacs-1104332",
-      "title": "Green flood alert in Brazil",
-      "category": "Natural Hazards",
-      "region": "Brazil",
-      "date": "2026-12-30",
-      "lat": -23.5507,
-      "lon": -46.6334,
-      "summary": "On 27/12/2026, a flood started in Brazil, lasting until 29/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-      "body": "On 27/12/2026, a flood started in Brazil, lasting until 29/12/2026 (last update). The flood caused 0 deaths and 0 displaced .\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
-      "watchpoints": [
-        "GDACS Alert Level: Green",
-        "Cross-check local emergency notices and satellite imagery for evolving impact."
-      ],
-      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104332"
     },
     {
       "id": "eonet-EONET_27376",

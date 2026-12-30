@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:59:54Z",
+  "updatedAt": "2026-12-30T12:56:44Z",
   "liveCount": 18,
   "streams": [
     {
@@ -14,9 +14,9 @@
       "id": "slot-2",
       "presetKey": "cbsnews",
       "label": "LiveNOW from FOX",
-      "hint": "LIVE: Trump hosts 'Shield of the Americas' meeting, Cuba strike updates, Winter weather latest, more",
+      "hint": "TOP STORIES: Cuba latest, Lindsay Clancy hearing, New Year’s Eve preps",
       "searchUrl": "https://www.youtube.com/@livenowfox/streams",
-      "url": "YbWyC2BHti0"
+      "url": "gn1axDJtUvM"
     },
     {
       "id": "slot-3",
@@ -96,9 +96,9 @@
       "label": "LiveNOW from FOX",
       "status": "live",
       "isLive": true,
-      "videoId": "YbWyC2BHti0",
-      "liveTitle": "LIVE: Trump hosts 'Shield of the Americas' meeting, Cuba strike updates, Winter weather latest, more",
-      "lastSearchTs": 1798551713
+      "videoId": "gn1axDJtUvM",
+      "liveTitle": "TOP STORIES: Cuba latest, Lindsay Clancy hearing, New Year’s Eve preps",
+      "lastSearchTs": 1798635402
     },
     {
       "key": "bloomberg",
