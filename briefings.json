@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:54:58Z",
+  "updatedAt": "2026-12-30T15:52:08Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -85,6 +85,23 @@
       "sourceUrl": "https://therecord.media/slovakia-cyberattack-government-office"
     },
     {
+      "id": "news-66200dcd00",
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "category": "Cyber & Privacy",
+      "region": "Global / Cyber",
+      "date": "2026-12-30",
+      "lat": 34.0,
+      "lon": -40.0,
+      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+      "body": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: BleepingComputer (2026-12-30)",
+        "Theater / Location: Global / Cyber (34.0, -40.0)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+    },
+    {
       "id": "news-7060717701",
       "title": "Apache Software Foundation discloses breach, resets credentials",
       "category": "Cyber & Privacy",
@@ -119,21 +136,21 @@
       "sourceUrl": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/"
     },
     {
-      "id": "news-53c5af8ae2",
-      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-      "category": "Cyber & Privacy",
-      "region": "Global / Cyber",
+      "id": "news-09147fdfc4",
+      "title": "Turkey says Russian S-400s have left the country, paving the way for F-35?",
+      "category": "Aviation & OSINT",
+      "region": "Russia",
       "date": "2026-12-30",
-      "lat": 34.0,
-      "lon": -40.0,
-      "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
-      "body": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
+      "lat": 55.7558,
+      "lon": 37.6173,
+      "summary": "US President Donald Trump previously told reporters that Ankara had “agreed to do what is necessary to get [the F-35], which is the S-400.”",
+      "body": "US President Donald Trump previously told reporters that Ankara had “agreed to do what is necessary to get [the F-35], which is the S-400.”\n\nSource: Breaking Defense (Auto-ingested breaking security/OSINT RSS feed).",
       "watchpoints": [
-        "Source: BleepingComputer (2026-12-30)",
-        "Theater / Location: Global / Cyber (34.0, -40.0)",
+        "Source: Breaking Defense (2026-12-30)",
+        "Theater / Location: Russia (55.7558, 37.6173)",
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
-      "sourceUrl": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+      "sourceUrl": "https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/"
     },
     {
       "id": "news-0f57543750",
@@ -357,23 +374,6 @@
       "sourceUrl": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/"
     },
     {
-      "id": "news-86c1642523",
-      "title": "US launches military attack on Cuba, in what Trump calls ‘precision strikes’",
-      "category": "Aviation & OSINT",
-      "region": "Cuba",
-      "date": "2026-12-28",
-      "lat": 21.5218,
-      "lon": -77.7812,
-      "summary": "Defense Secretary Pete Hegseth said F-35 fighter jets were used in the attack.",
-      "body": "Defense Secretary Pete Hegseth said F-35 fighter jets were used in the attack.\n\nSource: Breaking Defense (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: Breaking Defense (2026-12-28)",
-        "Theater / Location: Cuba (21.5218, -77.7812)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://breakingdefense.com/2026/12/us-launches-military-strikes-on-cuba-in-what-trump-calls-precision-strikes/"
-    },
-    {
       "id": "news-e033e3e120",
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
       "category": "Cyber & Privacy",
@@ -504,22 +504,6 @@
       "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584679"
     },
     {
-      "id": "eonet-EONET_27376",
-      "title": "Tropical Cyclone 08P",
-      "category": "Natural Hazards",
-      "region": "Severe Storms",
-      "date": "2026-12-22",
-      "lat": -10.3,
-      "lon": -147.0,
-      "summary": "Active severe storms tracked via NASA Earth Observatory Natural Event Tracker (EONET v3).",
-      "body": "Event: Tropical Cyclone 08P\nClassification: Severe Storms\nCoordinates: -10.3, -147.0\n\nAuto-ingested from NASA EONET v3 open-event telemetry.",
-      "watchpoints": [
-        "Hazard Type: Severe Storms",
-        "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor."
-      ],
-      "sourceUrl": "https://www.metoc.navy.mil/jtwc/products/sh0827.tcw"
-    },
-    {
       "id": "eonet-EONET_27375",
       "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
       "category": "Natural Hazards",
@@ -566,6 +550,22 @@
         "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor."
       ],
       "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000011"
+    },
+    {
+      "id": "eonet-EONET_27299",
+      "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+      "category": "Natural Hazards",
+      "region": "Wildfires",
+      "date": "2026-12-15",
+      "lat": 28.7612,
+      "lon": -95.8228,
+      "summary": "Active wildfires tracked via NASA Earth Observatory Natural Event Tracker (EONET v3).",
+      "body": "Event: Prescribed Fire BRR Brood Pond RX, Matagorda, Texas\nClassification: Wildfires\nCoordinates: 28.7612, -95.8228\n\nAuto-ingested from NASA EONET v3 open-event telemetry.",
+      "watchpoints": [
+        "Hazard Type: Wildfires",
+        "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor."
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000020"
     },
     {
       "id": "usgs-us7000u9d2",

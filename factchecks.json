@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:55:04Z",
+  "updatedAt": "2026-12-30T15:52:17Z",
   "count": 38,
   "apiItems": 29,
   "rssItems": 9,
@@ -347,9 +347,9 @@
     },
     {
       "id": "fc-msaboutinterestrates",
-      "claim": "\"We should have a GDP of 20, and even 25%, and low Interest Rates will let us do that.\"",
+      "claim": "Lowering interest rates \"alone would allow us to develop a major surplus, which would be used to rapidly pay down our 40 Trillion Dollars in Debt.\"",
       "claimant": "Donald Trump",
-      "rating": "Unsupported",
+      "rating": "False",
       "publisher": "FactCheck.org",
       "date": "2026-12-14",
       "title": "Trump's False, Unsupported Claims About Interest Rates",
@@ -413,10 +413,10 @@
     },
     {
       "id": "fc-heuseconomya68755181",
-      "claim": "\"This is the Trump stock market because my polls against Biden are so good that investors are projecting that I will win, and that will drive the market up.\"",
-      "claimant": "Donald Trump",
-      "rating": "False",
-      "publisher": "DW.com",
+      "claim": "\"In the last four years, reckless spending has driven the national debt past $34 trillion.\"",
+      "claimant": "Americans for Prosperity",
+      "rating": "Misleading",
+      "publisher": "DW News",
       "date": "2024-04-06",
       "title": "Fact check: Is Biden or Trump better for the US economy?",
       "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
