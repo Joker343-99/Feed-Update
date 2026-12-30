@@ -19,6 +19,58 @@ from datetime import datetime, timezone
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MANUAL_FILE = os.path.join(ROOT, "my_notes.json")
 OUTPUT_FILE = os.path.join(ROOT, "briefings.json")
+FLEET_OUTPUT_FILE = os.path.join(ROOT, "fleet_tracker.json")
+FLEET_OVERRIDES_FILE = os.path.join(ROOT, "fleet_overrides.json")
+
+USNI_FLEET_FEED = "https://news.usni.org/category/fleet-tracker/feed/"
+NAVAL_OSINT_FEEDS = [
+    ("USNI News", "https://news.usni.org/feed/"),
+    ("Naval News", "https://www.navalnews.com/feed/"),
+    ("The War Zone", "https://www.twz.com/feed"),
+    ("gCaptain", "https://gcaptain.com/feed/"),
+    ("Barents Observer", "https://www.thebarentsobserver.com/rss"),
+]
+
+NATION_OSINT_RULES = {
+    "USA": re.compile(
+        r"\b(u\.s\.\s*navy|usn|carrier strike group|amphibious ready group|"
+        r"cvn-\d+|lhd-\d+|lha-\d+|uss\s+[a-z]+|southcom|centcom|7th fleet|5th fleet)\b",
+        re.IGNORECASE,
+    ),
+    "China": re.compile(
+        r"\b(fujian|cv-18|shandong|cv-17|liaoning|cv-16|type\s*00[34]|"
+        r"pla\s*navy|plan\s+(?:carrier|warship|destroyer|fleet|frigate)|"
+        r"chinese\s+(?:carrier|navy|warship|destroyer|submarine)|miyako strait|taiwan strait)\b",
+        re.IGNORECASE,
+    ),
+    "Russia": re.compile(
+        r"\b(kuznetsov|nakhimov|pyotr velikiy|yasen|borei|gorshkov|"
+        r"russian\s+(?:navy|warship|submarine|fleet|corvette|frigate)|"
+        r"black sea fleet|northern fleet|pacific fleet|baltic fleet|novorossiysk|severodvinsk)\b",
+        re.IGNORECASE,
+    ),
+    "Iran": re.compile(
+        r"\b(strait of hormuz|iranian\s+(?:navy|warship|drone|mine|vessel|forces)|"
+        r"irgc\s*navy|irin|ukmto|persian gulf|gulf of oman|red sea|houthi|bandar abbas)\b",
+        re.IGNORECASE,
+    ),
+    "Cuba": re.compile(
+        r"\b(cuba|cuban\s+(?:navy|military|coast|airspace)|havana|guantanamo|"
+        r"caribbean\s+(?:deployment|strike|patrol|navy))\b",
+        re.IGNORECASE,
+    ),
+}
+
+KNOWN_SEA_REGIONS = [
+    "Arabian Sea", "South China Sea", "East China Sea", "Philippine Sea",
+    "Western Pacific", "Eastern Pacific", "Pacific Ocean", "Atlantic Ocean",
+    "Mediterranean Sea", "Eastern Mediterranean", "Red Sea", "Persian Gulf",
+    "Gulf of Oman", "Gulf of Aden", "Caribbean Sea", "Black Sea", "Baltic Sea",
+    "Barents Sea", "North Sea", "Indian Ocean", "Andaman Sea", "Strait of Hormuz",
+    "Yokosuka, Japan", "Sasebo, Japan", "Norfolk, Va.", "Norfolk, VA",
+    "San Diego, Calif.", "San Diego, CA", "Bremerton, Wash.", "Pearl Harbor, Hawaii",
+    "Guam", "Bahrain", "Rota, Spain", "Souda Bay", "Guantanamo Bay", "Cuba",
+]
 
 USER_AGENT = "ThomasTraderBriefingsBot/2.0 (+https://thomastrader.com)"
 TIMEOUT = 15
@@ -596,6 +648,198 @@ def fetch_usgs_quakes(min_mag: float = 5.0, limit: int = 4) -> list:
     return items
 
 
+
+
+def _clean_xml_text(raw: str) -> str:
+    if not raw:
+        return ""
+    txt = html.unescape(raw)
+    txt = re.sub(r"<[^>]+>", " ", txt)
+    return re.sub(r"\s+", " ", txt).strip()
+
+
+def _parse_rss_date(raw_date: str) -> str:
+    if not raw_date:
+        return datetime.now(timezone.utc).strftime("%b %d, %Y")
+    try:
+        dt = email.utils.parsedate_to_datetime(raw_date)
+        return dt.strftime("%b %d, %Y")
+    except Exception:
+        return raw_date[:16]
+
+
+def _fetch_url_bytes(url: str) -> bytes:
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+        return resp.read()
+
+
+def parse_usni_tracker_text(text: str, pub_date: str, article_url: str) -> list:
+    """Extract U.S. Navy capital ships (CVN/LHD/LHA/ESB) and reported locations from USNI tracker prose."""
+    assets = []
+    seen = set()
+    ship_pat = re.compile(
+        r"\b(USS\s+[A-Z][A-Za-z.\-\s]{2,30}?\s*\((?:CVN|LHD|LHA|LCC|ESB|WAGB)-\d+\))"
+    )
+    for sent in re.split(r"(?<=[.!?])\s+", text):
+        matches = ship_pat.findall(sent)
+        if not matches:
+            continue
+        loc = None
+        for region in KNOWN_SEA_REGIONS:
+            if re.search(r"\b" + re.escape(region) + r"\b", sent, re.IGNORECASE):
+                loc = region
+                break
+        if not loc:
+            m_in = re.search(r"\bin\s+(?:the\s+)?([A-Z][A-Za-z\s,.-]{3,35})", sent)
+            if m_in:
+                loc = m_in.group(1).strip(" .,;:")
+        is_port = bool(re.search(r"\b(in port|homeport|pier|shipyard|dry\s*dock|maintenance)\b", sent, re.IGNORECASE))
+        status = "In Port" if is_port else "Active"
+        tone = "sky" if is_port else "emerald"
+        for ship in matches:
+            ship_clean = re.sub(r"\s+", " ", ship).strip()
+            key = ship_clean.lower()
+            if key in seen:
+                continue
+            seen.add(key)
+            hull_m = re.search(r"\(([A-Z]+-\d+)\)", ship_clean)
+            hull = hull_m.group(1) if hull_m else ""
+            if hull.startswith("CVN"):
+                spec = "U.S. Navy aircraft carrier (USNI Fleet Tracker)"
+            elif hull.startswith(("LHD", "LHA")):
+                spec = "Amphibious assault ship / ARG capital ship"
+            elif hull.startswith("ESB"):
+                spec = "Expeditionary Sea Base"
+            else:
+                spec = "Deployed U.S. naval vessel (USNI)"
+            assets.append({
+                "c": "USA",
+                "name": ship_clean,
+                "status": status,
+                "tone": tone,
+                "loc": loc or "See USNI Tracker",
+                "spec": spec,
+                "date": pub_date,
+                "src": article_url,
+                "srcName": "USNI",
+            })
+            if len(assets) >= 10:
+                return assets
+    return assets
+
+
+def fetch_usni_fleet_tracker() -> dict:
+    """Fetch latest weekly USNI News Fleet & Marine Tracker post via RSS."""
+    result = {"title": "", "date": "", "url": "https://news.usni.org/category/fleet-tracker", "assets": []}
+    try:
+        raw = _fetch_url_bytes(USNI_FLEET_FEED)
+        root = ET.fromstring(raw)
+        item = root.find(".//item")
+        if item is None:
+            return result
+        title = _clean_xml_text(item.findtext("title") or "")
+        link = (item.findtext("link") or result["url"]).strip()
+        pub_date = _parse_rss_date(item.findtext("pubDate") or "")
+        content_el = item.find("{http://purl.org/rss/1.0/modules/content/}encoded")
+        body = _clean_xml_text((content_el.text if content_el is not None and content_el.text else "") or (item.findtext("description") or ""))
+        result["title"] = title
+        result["date"] = pub_date
+        result["url"] = link
+        result["assets"] = parse_usni_tracker_text(body, pub_date, link)
+        print(f"[ok] USNI Fleet Tracker ({pub_date}): parsed {len(result['assets'])} U.S. ships")
+    except Exception as exc:
+        print(f"[warn] USNI Fleet Tracker fetch skipped: {exc}")
+    return result
+
+
+def fetch_naval_osint_sightings(max_per_nation: int = 3) -> dict:
+    """Pull latest naval/force-posture sightings per nation from public OSINT RSS feeds."""
+    sightings = {k: [] for k in NATION_OSINT_RULES}
+    seen_titles = set()
+    for src_name, feed_url in NAVAL_OSINT_FEEDS:
+        try:
+            raw = _fetch_url_bytes(feed_url)
+            root = ET.fromstring(raw)
+            for item in root.findall(".//item")[:20]:
+                title = _clean_xml_text(item.findtext("title") or "")
+                link = (item.findtext("link") or "").strip()
+                desc = _clean_xml_text(item.findtext("description") or "")
+                pub_date = _parse_rss_date(item.findtext("pubDate") or "")
+                if not title or not link:
+                    continue
+                tkey = title.lower()
+                if tkey in seen_titles:
+                    continue
+                blob = f"{title} {desc[:280]}"
+                if NOISE_KEYWORDS.search(blob):
+                    continue
+                matched_any = False
+                for nation, rx in NATION_OSINT_RULES.items():
+                    if len(sightings[nation]) >= max_per_nation:
+                        continue
+                    if rx.search(blob):
+                        sightings[nation].append({
+                            "nation": nation,
+                            "title": title[:140],
+                            "date": pub_date,
+                            "source": src_name,
+                            "url": link,
+                        })
+                        matched_any = True
+                if matched_any:
+                    seen_titles.add(tkey)
+        except Exception as exc:
+            print(f"[warn] Naval OSINT feed {src_name} skipped: {exc}")
+    total_s = sum(len(v) for v in sightings.values())
+    print(f"[ok] Naval OSINT sightings: {total_s} items across {len(sightings)} nations")
+    return sightings
+
+
+def build_fleet_tracker():
+    """Write fleet_tracker.json combining USNI weekly tracker, OSINT sightings & optional overrides."""
+    prev = {}
+    if os.path.exists(FLEET_OUTPUT_FILE):
+        try:
+            with open(FLEET_OUTPUT_FILE, "r", encoding="utf-8") as f:
+                prev = json.load(f)
+        except Exception:
+            prev = {}
+
+    overrides = []
+    if os.path.exists(FLEET_OVERRIDES_FILE):
+        try:
+            with open(FLEET_OVERRIDES_FILE, "r", encoding="utf-8") as f:
+                ov = json.load(f)
+                overrides = ov if isinstance(ov, list) else ov.get("assets", [])
+        except Exception as exc:
+            print(f"[warn] fleet_overrides.json skipped: {exc}")
+
+    usni = fetch_usni_fleet_tracker()
+    if not usni["assets"] and prev.get("usniAssets"):
+        usni["assets"] = prev["usniAssets"]
+        usni["title"] = prev.get("usniTitle", "")
+        usni["date"] = prev.get("usniDate", "")
+        usni["url"] = prev.get("usniUrl", usni["url"])
+
+    sightings = fetch_naval_osint_sightings(max_per_nation=3)
+    if sum(len(v) for v in sightings.values()) == 0 and prev.get("sightings"):
+        sightings = prev["sightings"]
+
+    out = {
+        "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "usniTitle": usni["title"],
+        "usniDate": usni["date"],
+        "usniUrl": usni["url"],
+        "usniAssets": usni["assets"],
+        "overrides": overrides,
+        "sightings": sightings,
+    }
+    with open(FLEET_OUTPUT_FILE, "w", encoding="utf-8") as f:
+        json.dump(out, f, indent=2, ensure_ascii=False)
+    print(f"[done] Wrote {FLEET_OUTPUT_FILE} ({len(usni['assets'])} USNI assets, {sum(len(v) for v in sightings.values())} OSINT sightings)")
+
+
 def main():
     manual = load_manual_notes()
     auto_items = []
@@ -622,6 +866,10 @@ def main():
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(payload, f, indent=2, ensure_ascii=False)
     print(f"[done] Wrote {len(merged)} briefings ({len(manual)} manual + {len(merged) - len(manual)} auto) to {OUTPUT_FILE}")
+    try:
+        build_fleet_tracker()
+    except Exception as exc:
+        print(f"[warn] Fleet tracker step skipped: {exc}")
 
 
 if __name__ == "__main__":
