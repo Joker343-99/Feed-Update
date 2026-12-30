@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:25:52Z",
+  "updatedAt": "2026-12-30T18:15:44Z",
   "count": 38,
   "apiItems": 29,
   "rssItems": 9,
@@ -49,17 +49,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-ongtoiumlparty782237",
-      "claim": "Video shows Pakistan flags being waved in Kerala after Congress’ victory.",
-      "claimant": "Social media users",
-      "rating": "False",
-      "publisher": "NewsMeter",
-      "date": "2026-12-28",
-      "title": "Fact Check: Kerala Congress supporters wave Pakistan flags? No, flags belong to IUML party",
-      "url": "https://newsmeter.in/fact-check/fact-check-kerala-congress-supporters-wave-pakistan-flags-no-flags-belong-to-iuml-party-782237",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-hirchowdhuryfactcheck",
       "claim": "The video shows INC members assaulting the former leader of the Congress in the Lok Sabha, Adhir Ranjan Chowdhury.",
       "claimant": "Facebook,Instagram",
@@ -68,6 +57,17 @@
       "date": "2026-12-28",
       "title": "Does This Video Show Congress Workers Assaulting Adhir Ranjan Chowdhury? No!",
       "url": "https://www.thequint.com/news/webqoof/this-video-doesnt-show-congress-workers-assaulting-adhir-chowdhury-fact-check",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-ongtoiumlparty782237",
+      "claim": "Video shows Pakistan flags being waved in Kerala after Congress’ victory.",
+      "claimant": "Social media users",
+      "rating": "False",
+      "publisher": "NewsMeter",
+      "date": "2026-12-28",
+      "title": "Fact Check: Kerala Congress supporters wave Pakistan flags? No, flags belong to IUML party",
+      "url": "https://newsmeter.in/fact-check/fact-check-kerala-congress-supporters-wave-pakistan-flags-no-flags-belong-to-iuml-party-782237",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -104,6 +104,17 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "fc-officeofseafoodusda",
+      "claim": "In December, U.S. President Donald Trump announced that his administration created an \"Office of Seafood\" as part of the Department of Agriculture.",
+      "claimant": "Unspecified",
+      "rating": "True",
+      "publisher": "Snopes",
+      "date": "2026-12-24",
+      "title": "Did Trump announce 'Office of Seafood' within USDA? Tracing the timeline",
+      "url": "https://www.snopes.com/fact-check/trump-office-of-seafood-usda/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
       "id": "fc-comdocafpcomE34U9CT",
       "claim": "CNN’s Kaitlan Collins asks: Can Trump trust Modi?",
       "claimant": "Multiple Authors",
@@ -123,17 +134,6 @@
       "date": "2026-12-24",
       "title": "Did Trump post that no one has sacrificed more for Christianity than him?",
       "url": "https://www.snopes.com/fact-check/trump-christmasy-post-jesus/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-officeofseafoodusda",
-      "claim": "In December, U.S. President Donald Trump announced that his administration created an \"Office of Seafood\" as part of the Department of Agriculture.",
-      "claimant": "Unspecified",
-      "rating": "True",
-      "publisher": "Snopes",
-      "date": "2026-12-24",
-      "title": "Did Trump announce 'Office of Seafood' within USDA? Tracing the timeline",
-      "url": "https://www.snopes.com/fact-check/trump-office-of-seafood-usda/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -159,14 +159,14 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-quoterepublicanvoters",
-      "claim": "Donald Trump once called Republicans the “dumbest group of voters”.",
+      "id": "fc-mothercalledsonidiot",
+      "claim": "Donald Trump’s mother once said her son was “an idiot with zero common sense and no social skills”.",
       "claimant": "Unspecified",
-      "rating": "False. There’s no record of Donald Trump saying this.",
+      "rating": "There’s no evidence Mary Anne Trump ever said this about her son, Donald.",
       "publisher": "Full Fact",
       "date": "2026-12-23",
-      "title": "Fake Trump quote about Republican voters reshared online – Full Fact",
-      "url": "https://fullfact.org/us/fake-trump-quote-republican-voters/",
+      "title": "Still no evidence for viral ‘idiot’ quote attributed to Donald Trump’s mum – Full Fact",
+      "url": "https://fullfact.org/us/no-evidence-donald-trump-mother-called-son-idiot/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -391,7 +391,7 @@
     },
     {
       "id": "fc-entuseconomicgrowth",
-      "claim": "\"Under the Biden administration, America was plagued by the nightmare of stagflation, meaning low growth and high inflation, a recipe for misery, failure and decline.\"",
+      "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
@@ -412,14 +412,14 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-atesbudgetgapsanders",
-      "claim": "The budget hole in Bernie Sanders’ plans “is bigger than the size of the entire economy of the United States.\"",
-      "claimant": "Pete Buttigieg",
-      "rating": "Half True",
-      "publisher": "PolitiFact",
-      "date": "2020-02-19",
-      "title": "Buttigieg’s bad math exaggerates money gap in Sanders’ plans",
-      "url": "https://politifact.com/factchecks/2020/feb/20/pete-buttigieg/buttigiegs-bad-math-exaggerates-budget-gap-sanders/",
+      "id": "fc-heuseconomya68755181",
+      "claim": "\"In the last four years, reckless spending has driven the national debt past $34 trillion.\"",
+      "claimant": "Americans for Prosperity",
+      "rating": "Misleading",
+      "publisher": "DW News",
+      "date": "2024-04-06",
+      "title": "Fact check: Is Biden or Trump better for the US economy?",
+      "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
       "sourceType": "Google Fact Check API"
     }
   ]
