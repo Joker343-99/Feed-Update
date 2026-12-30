@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:35:38Z",
+  "updatedAt": "2026-12-30T17:25:43Z",
   "briefings": [
     {
       "id": "b-1",
@@ -107,7 +107,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:35 UTC",
+      "lastUpdated": "2026-12-30 17:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -145,7 +145,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:35 UTC",
+      "lastUpdated": "2026-12-30 17:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -183,7 +183,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:35 UTC",
+      "lastUpdated": "2026-12-30 17:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-30)",
@@ -221,7 +221,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:35 UTC",
+      "lastUpdated": "2026-12-30 17:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -259,7 +259,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:35 UTC",
+      "lastUpdated": "2026-12-30 17:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -297,7 +297,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:35 UTC",
+      "lastUpdated": "2026-12-30 17:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -305,6 +305,44 @@
         "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
       ],
       "sourceUrl": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/"
+    },
+    {
+      "id": "news-b86ff726af",
+      "title": "China’s military muscle, Japan’s currency crunch and Russia’s Asian outreach: 2027 preview",
+      "category": "Maritime",
+      "region": "Russia",
+      "date": "2026-12-30",
+      "lat": 55.7558,
+      "lon": 37.6173,
+      "bluf": "MELBOURNE — We were pretty much on the money at the end of last year when it came to predicting some of the things that would happen in the Indo-Pacific in 2026 , except the fact that we did get a respite of sorts in the region’s flashpoints amidst open conflicts elsewhere in the world.",
+      "summary": "Next year we could see China announce its fourth aircraft carrier, while Russia is likely to continue to seek to influence regional affairs.",
+      "body": "MELBOURNE — We were pretty much on the money at the end of last year when it came to predicting some of the things that would happen in the Indo-Pacific in 2026 , except the fact that we did get a respite of sorts in the region’s flashpoints amidst open conflicts elsewhere in the world.\n\nInstead the region was mainly limited to verbal sparring and, in China’s case, continued flexing of its military muscle, p articularly in the waters around the East and South China Sea as well as the western Pacific, including with its carrier groups.\n\nWe can again expect China to dominate the headlines over the coming year in defense circles once again, as it continues to scale up its military and other regional countries scramble to keep up — and as we enter the closing year of the Davidson Window .\n\nSource: Breaking Defense — Read full article at the source link below.",
+      "established": [
+        "Reported by Breaking Defense on 2026-12-30: MELBOURNE — We were pretty much on the money at the end of last year when it came to predicting some of the things that would happen in the Indo-Pacific in 2026 , except the fact that we did get a respite of sorts in the region’s flashpoints amidst open conflicts elsewhere in the world.",
+        "Reported by Breaking Defense on 2026-12-30: Instead the region was mainly limited to verbal sparring and, in China’s case, continued flexing of its military muscle, p articularly in the waters around the East and South China Sea as well as the western Pacific, including with its carrier groups."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "Breaking Defense",
+          "date": "2026-12-30",
+          "url": "https://breakingdefense.com/2026/12/chinas-military-muscle-japans-currency-crunch-and-russias-asian-outreach-2027-preview/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 17:25 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: Breaking Defense (2026-12-30)",
+        "Location: Russia (55.7558, 37.6173)",
+        "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
+      ],
+      "sourceUrl": "https://breakingdefense.com/2026/12/chinas-military-muscle-japans-currency-crunch-and-russias-asian-outreach-2027-preview/"
     },
     {
       "id": "news-09147fdfc4",
@@ -335,7 +373,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:35 UTC",
+      "lastUpdated": "2026-12-30 17:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -373,7 +411,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:35 UTC",
+      "lastUpdated": "2026-12-30 17:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-30)",
@@ -411,7 +449,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:35 UTC",
+      "lastUpdated": "2026-12-30 17:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-29)",
@@ -449,7 +487,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:35 UTC",
+      "lastUpdated": "2026-12-30 17:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-29)",
@@ -487,7 +525,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:35 UTC",
+      "lastUpdated": "2026-12-30 17:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-29)",
@@ -525,7 +563,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:35 UTC",
+      "lastUpdated": "2026-12-30 17:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-29)",
@@ -563,7 +601,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:35 UTC",
+      "lastUpdated": "2026-12-30 17:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-29)",
@@ -601,7 +639,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:35 UTC",
+      "lastUpdated": "2026-12-30 17:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -639,7 +677,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:35 UTC",
+      "lastUpdated": "2026-12-30 17:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-28)",
@@ -677,7 +715,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:35 UTC",
+      "lastUpdated": "2026-12-30 17:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-28)",
@@ -715,7 +753,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:35 UTC",
+      "lastUpdated": "2026-12-30 17:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-28)",
@@ -753,7 +791,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:35 UTC",
+      "lastUpdated": "2026-12-30 17:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-28)",
@@ -791,7 +829,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:35 UTC",
+      "lastUpdated": "2026-12-30 17:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-28)",
@@ -799,44 +837,6 @@
         "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
       ],
       "sourceUrl": "https://www.defenseone.com/threats/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/418000/"
-    },
-    {
-      "id": "news-faa3f5c720",
-      "title": "F-35 fighters and small diameter bombs: Here’s how the US says it struck a weapons facility in Cuba",
-      "category": "Aviation & OSINT",
-      "region": "Cuba",
-      "date": "2026-12-28",
-      "lat": 21.5218,
-      "lon": -77.7812,
-      "bluf": "WASHINGTON — The US military used four F-35A Lightning II fighter jets armed with small-diameter bombs to strike a weapons facility at the port of Havana, targeting what the Pentagon described as part of Cuba’s unmanned weapons program, according to a senior military official.",
-      "summary": "The administration defended the strike as necessary to counter a weapons threat near US shores, while Havana and lawmakers in both parties questioned its justification and congressional oversight.",
-      "body": "WASHINGTON — The US military used four F-35A Lightning II fighter jets armed with small-diameter bombs to strike a weapons facility at the port of Havana, targeting what the Pentagon described as part of Cuba’s unmanned weapons program, according to a senior military official.\n\nHours after the strike, Chairman of the Joint Chiefs of Staff Gen. Dan Caine told reporters the operation began taking shape Sunday afternoon, when US military leaders repositioned ships, aircraft, weapons and personnel. The joint force also spent days gathering intelligence on the target, using airborne assets and other classified platforms to refine its understanding of the facility’s role in producing unmanned weapons.\n\n“The first launch was intelligence and refueling aircraft — including KC-135s, KC-46 tankers — along with other various capabilities and platforms, gathering final information on the target to enable the SOUTHCOM [US Southern Command] strike to execute and proceed as planned,” Caine said today during a press conference at Mar-a-Lago in Florida. He was joined on stage by President Donald Trump, Secretary of State Marco Rubio and Defense Secretary Pete Hegseth.\n\nSource: Breaking Defense — Read full article at the source link below.",
-      "established": [
-        "Reported by Breaking Defense on 2026-12-28: WASHINGTON — The US military used four F-35A Lightning II fighter jets armed with small-diameter bombs to strike a weapons facility at the port of Havana, targeting what the Pentagon described as part of Cuba’s unmanned weapons program, according to a senior military official.",
-        "Reported by Breaking Defense on 2026-12-28: Hours after the strike, Chairman of the Joint Chiefs of Staff Gen. Dan Caine told reporters the operation began taking shape Sunday afternoon, when US military leaders repositioned ships, aircraft, weapons and personnel. The joint force also spent days gathering intelligence on the target, using airborne assets and other classified platforms to refine its understanding of the facility’s role in producing unmanned weapons."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "Breaking Defense",
-          "date": "2026-12-28",
-          "url": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:35 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: Breaking Defense (2026-12-28)",
-        "Location: Cuba (21.5218, -77.7812)",
-        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
-      ],
-      "sourceUrl": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/"
     },
     {
       "id": "news-e033e3e120",
@@ -867,7 +867,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:35 UTC",
+      "lastUpdated": "2026-12-30 17:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -905,7 +905,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:35 UTC",
+      "lastUpdated": "2026-12-30 17:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
