@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T12:56:47Z",
-  "count": 37,
-  "apiItems": 28,
+  "updatedAt": "2026-12-30T14:00:24Z",
+  "count": 38,
+  "apiItems": 29,
   "rssItems": 9,
   "checks": [
     {
@@ -347,7 +347,7 @@
     },
     {
       "id": "fc-msaboutinterestrates",
-      "claim": "\"There is no Inflation.\"",
+      "claim": "Lowering interest rates \"alone would allow us to develop a major surplus, which would be used to rapidly pay down our 40 Trillion Dollars in Debt.\"",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
@@ -368,6 +368,17 @@
       "sourceType": "RSS Feed"
     },
     {
+      "id": "fc-anceuseconomytitanic",
+      "claim": "U.S. Vice President J.D. Vance once said, “You don't turn the Titanic around overnight. It takes time to fix what was broken,” describing the state of the U.S. economy.",
+      "claimant": "Unspecified",
+      "rating": "Correct Attribution",
+      "publisher": "Snopes.com",
+      "date": "2026-10-21",
+      "title": "Did JD Vance compare US economy to Titanic?",
+      "url": "https://www.snopes.com/fact-check/vance-us-economy-titanic/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
       "id": "fc-usmilitarybaseskuwait",
       "claim": "An Iranian attack on U.S. military bases in Kuwait.",
       "claimant": "Unspecified",
@@ -380,7 +391,7 @@
     },
     {
       "id": "fc-entuseconomicgrowth",
-      "claim": "\"Under the Biden administration, America was plagued by the nightmare of stagflation, meaning low growth and high inflation, a recipe for misery, failure and decline.\"",
+      "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
@@ -402,8 +413,8 @@
     },
     {
       "id": "fc-heuseconomya68755181",
-      "claim": "\"Joe Biden unleashed inflation on America, at record levels, and it doesn't go away.\"",
-      "claimant": "Glenn Allen Youngkin",
+      "claim": "\"This is the Trump stock market because my polls against Biden are so good that investors are projecting that I will win, and that will drive the market up.\"",
+      "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "DW.com",
       "date": "2024-04-06",

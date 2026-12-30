@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:56:42Z",
+  "updatedAt": "2026-12-30T14:00:19Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -66,6 +66,57 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://gcaptain.com/iraq-tests-hormuz-bypass-with-second-oil-cargo-through-syria/"
+    },
+    {
+      "id": "news-ab02ab538f",
+      "title": "Slovakia confirms cyberattack on government systems",
+      "category": "Cyber & Privacy",
+      "region": "Global / Cyber",
+      "date": "2026-12-30",
+      "lat": 34.0,
+      "lon": -40.0,
+      "summary": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
+      "body": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.\n\nSource: The Record (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: The Record (2026-12-30)",
+        "Theater / Location: Global / Cyber (34.0, -40.0)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://therecord.media/slovakia-cyberattack-government-office"
+    },
+    {
+      "id": "news-7060717701",
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "category": "Cyber & Privacy",
+      "region": "Global / Cyber",
+      "date": "2026-12-30",
+      "lat": 34.0,
+      "lon": -40.0,
+      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "body": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: BleepingComputer (2026-12-30)",
+        "Theater / Location: Global / Cyber (34.0, -40.0)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+    },
+    {
+      "id": "news-f7af1850ba",
+      "title": "Webinar: Why protecting passwords is no longer enough",
+      "category": "Cyber & Privacy",
+      "region": "Global / Cyber",
+      "date": "2026-12-30",
+      "lat": 34.0,
+      "lon": -40.0,
+      "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+      "body": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: BleepingComputer (2026-12-30)",
+        "Theater / Location: Global / Cyber (34.0, -40.0)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/"
     },
     {
       "id": "news-53c5af8ae2",
@@ -151,57 +202,6 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://therecord.media/starlink-hack-vienna-students"
-    },
-    {
-      "id": "news-10d34171e7",
-      "title": "Citrix says breach exposed customers’ device management credentials",
-      "category": "Cyber & Privacy",
-      "region": "Global / Cyber",
-      "date": "2026-12-29",
-      "lat": 34.0,
-      "lon": -40.0,
-      "summary": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops.",
-      "body": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops.\n\nSource: The Record (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: The Record (2026-12-29)",
-        "Theater / Location: Global / Cyber (34.0, -40.0)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://therecord.media/citrix-cyberattack-breach-cloud"
-    },
-    {
-      "id": "news-1cab48b121",
-      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "category": "Cyber & Privacy",
-      "region": "Global / Cyber",
-      "date": "2026-12-29",
-      "lat": 34.0,
-      "lon": -40.0,
-      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
-      "body": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: BleepingComputer (2026-12-29)",
-        "Theater / Location: Global / Cyber (34.0, -40.0)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
-    },
-    {
-      "id": "news-e50cb44868",
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "category": "Cyber & Privacy",
-      "region": "Global / Cyber",
-      "date": "2026-12-29",
-      "lat": 34.0,
-      "lon": -40.0,
-      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-      "body": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: BleepingComputer (2026-12-29)",
-        "Theater / Location: Global / Cyber (34.0, -40.0)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
     },
     {
       "id": "news-c667a5d665",
@@ -408,6 +408,22 @@
       "sourceUrl": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/"
     },
     {
+      "id": "gdacs-1585181",
+      "title": "Green earthquake (Magnitude 6M, Depth:186.875km) in Argentina 30/12/2026 13:08 UTC, Few people affected in MMI",
+      "category": "Natural Hazards",
+      "region": "Argentina",
+      "date": "2026-12-30",
+      "lat": -23.9806,
+      "lon": -66.7402,
+      "summary": "On 12/30/2026 1:08:41 PM, an earthquake occurred in Argentina potentially affecting Few people affected in MMI IV. The earthquake had Magnitude 6M, Depth:186.875km.",
+      "body": "On 12/30/2026 1:08:41 PM, an earthquake occurred in Argentina potentially affecting Few people affected in MMI IV. The earthquake had Magnitude 6M, Depth:186.875km.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "watchpoints": [
+        "GDACS Alert Level: Green",
+        "Cross-check local emergency notices and satellite imagery for evolving impact."
+      ],
+      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1585181"
+    },
+    {
       "id": "gdacs-1034796",
       "title": "Green forest fire notification in Australia",
       "category": "Natural Hazards",
@@ -488,22 +504,6 @@
       "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584679"
     },
     {
-      "id": "gdacs-1584676",
-      "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in Bismarck Sea 27/12/2026 21:29 UTC, [unknown].",
-      "category": "Natural Hazards",
-      "region": "Bismarck Sea",
-      "date": "2026-12-30",
-      "lat": -3.3174,
-      "lon": 148.6842,
-      "summary": "On 12/27/2026 9:29:19 PM, an earthquake occurred in Bismarck Sea potentially affecting [unknown]. The earthquake had Magnitude 5.8M, Depth:10km.",
-      "body": "On 12/27/2026 9:29:19 PM, an earthquake occurred in Bismarck Sea potentially affecting [unknown]. The earthquake had Magnitude 5.8M, Depth:10km.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
-      "watchpoints": [
-        "GDACS Alert Level: Green",
-        "Cross-check local emergency notices and satellite imagery for evolving impact."
-      ],
-      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584676"
-    },
-    {
       "id": "eonet-EONET_27376",
       "title": "Tropical Cyclone 08P",
       "category": "Natural Hazards",
@@ -568,20 +568,20 @@
       "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000011"
     },
     {
-      "id": "usgs-us7000u97g",
-      "title": "M5.3 Earthquake — 48 km E of ‘Ohonua, Tonga",
+      "id": "usgs-us7000u9d2",
+      "title": "M6.0 Earthquake — 50 km WNW of San Antonio de los Cobres, Argentina",
       "category": "Natural Hazards",
-      "region": "48 km E of ‘Ohonua, Tonga",
-      "date": "2026-12-29",
-      "lat": -21.3759,
-      "lon": -174.4942,
-      "summary": "USGS confirmed M5.3 seismic event near 48 km E of ‘Ohonua, Tonga at 10.0 km depth.",
-      "body": "Magnitude: M5.3\nLocation: 48 km E of ‘Ohonua, Tonga\nDepth: 10.0 km\nCoordinates: -21.3759, -174.4942\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
+      "region": "50 km WNW of San Antonio de los Cobres, Argentina",
+      "date": "2026-12-30",
+      "lat": -23.9806,
+      "lon": -66.7402,
+      "summary": "USGS confirmed M6.0 seismic event near 50 km WNW of San Antonio de los Cobres, Argentina at 186.9 km depth.",
+      "body": "Magnitude: M6.0\nLocation: 50 km WNW of San Antonio de los Cobres, Argentina\nDepth: 186.9 km\nCoordinates: -23.9806, -66.7402\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
       "watchpoints": [
         "Check USGS PAGER impact estimate and aftershock forecast.",
         "Monitor tsunami advisories if epicenter is shallow and offshore."
       ],
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97g"
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2"
     },
     {
       "id": "usgs-us7000u9ay",
