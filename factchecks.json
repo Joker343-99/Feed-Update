@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T20:07:06Z",
+  "updatedAt": "2026-12-30T20:50:25Z",
   "count": 37,
   "apiItems": 28,
   "rssItems": 9,
@@ -115,17 +115,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-comdocafpcomE34U9CT",
-      "claim": "CNN’s Kaitlan Collins asks: Can Trump trust Modi?",
-      "claimant": "Multiple Authors",
-      "rating": "False",
-      "publisher": "AFP Fact Check",
-      "date": "2026-12-24",
-      "title": "AI video fabricates CNN anchor's remarks about Trump and Modi",
-      "url": "https://factcheck.afp.com/doc.afp.com.E34U9CT",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-pchristmasypostjesus",
       "claim": "A screenshot shows an authentic Truth Social post from December in which U.S. President Donald Trump says, \"Nobody has ever sacrificed more for Christianity than I have.\"",
       "claimant": "Unspecified",
@@ -145,6 +134,17 @@
       "date": "2026-12-24",
       "title": "Fact Check: Trump Did NOT Post On Truth Social Saying, 'Jesus Died Once. I Have Been Persecuted Every Single Day For Years'",
       "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-trump-did-not-post-on-truth-social-saying-jesus-died-once-i-have-been-persecuted-every-single-day-for-years.html",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-comdocafpcomE34U9CT",
+      "claim": "CNN’s Kaitlan Collins asks: Can Trump trust Modi?",
+      "claimant": "Multiple Authors",
+      "rating": "False",
+      "publisher": "AFP Fact Check",
+      "date": "2026-12-24",
+      "title": "AI video fabricates CNN anchor's remarks about Trump and Modi",
+      "url": "https://factcheck.afp.com/doc.afp.com.E34U9CT",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -391,9 +391,9 @@
     },
     {
       "id": "fc-whatistruea76117703",
-      "claim": "\"Inflation is plummeting,\" Trump said, adding, \"the Biden administration and its allies in Congress gave us the worst inflation in the history of our country.\"",
+      "claim": "\"In my first 10 months, I ended eight wars,\" Trump said. \"Cambodia and Thailand, Pakistan and India — would have been a nuclear war, 35 million people said the prime minister of Pakistan would have died if it were not for my involvement — Kosovo and Serbia, Israel and Iran, Egypt and Ethiopia, Armenia and Azerbaijan, the Congo and Rwanda. And, of course, the war in Gaza, which proceeds at a very low level.\"",
       "claimant": "Donald Trump",
-      "rating": "False",
+      "rating": "false",
       "publisher": "DW News",
       "date": "2026-02-25",
       "title": "Fact check: Trump's State of the Union address debunked",
