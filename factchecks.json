@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T06:26:13Z",
+  "updatedAt": "2026-12-30T07:47:06Z",
   "count": 38,
-  "apiItems": 29,
-  "rssItems": 9,
+  "apiItems": 28,
+  "rssItems": 10,
   "checks": [
     {
       "id": "fc-frieswarncubastrikes",
@@ -346,15 +346,15 @@
       "sourceType": "RSS Feed"
     },
     {
-      "id": "fc-msaboutinterestrates",
-      "claim": "\"There is no Inflation.\"",
-      "claimant": "Donald Trump",
-      "rating": "False",
+      "id": "rss-msaboutinterestrates",
+      "claim": "Trump’s False, Unsupported Claims About Interest Rates",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
       "publisher": "FactCheck.org",
       "date": "2026-12-14",
-      "title": "Trump's False, Unsupported Claims About Interest Rates",
+      "title": "Prior to the Federal Reserve announcing an increase in its benchmark interest rate on Dec. 9, President Donald Trump said that rates should be cut while making unsubstantiated claims that a rate decre…",
       "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/",
-      "sourceType": "Google Fact Check API"
+      "sourceType": "RSS Feed"
     },
     {
       "id": "rss-romotionwebsiteupdate",
@@ -391,7 +391,7 @@
     },
     {
       "id": "fc-entuseconomicgrowth",
-      "claim": "\"Under the Biden administration, America was plagued by the nightmare of stagflation, meaning low growth and high inflation, a recipe for misery, failure and decline.\"",
+      "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
@@ -401,25 +401,25 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-tariffsboycottthreat",
-      "claim": "Mexico's president threatened a global boycott of US goods in an open letter to US voters.",
-      "claimant": "Facebook user",
-      "rating": "False. There's no evidence Claudia Sheinbaum made the statement, which has been circulating online without attribution since before she became president.",
-      "publisher": "AAP",
-      "date": "2025-04-15",
-      "title": "Mexican president didn't say US economy will 'crumble' in tariffs ...",
-      "url": "https://aap.com.au/factcheck/mexican-president-didnt-say-us-economy-will-crumble-in-tariffs-boycott-threat/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-heuseconomya68755181",
-      "claim": "\"Biden is destroying law and order, and our economy is in a free fall.\"",
-      "claimant": "Tim Scott",
-      "rating": "Misleading",
+      "claim": "\"Joe Biden unleashed inflation on America, at record levels, and it doesn't go away.\"",
+      "claimant": "Glenn Allen Youngkin",
+      "rating": "False",
       "publisher": "DW News",
       "date": "2024-04-06",
       "title": "Fact check: Is Biden or Trump better for the US economy?",
       "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-kbiden15millionjobs",
+      "claim": "The U.S. economy added 15 million jobs between the time U.S. President Joe Biden took office and February 2024.",
+      "claimant": "Unspecified",
+      "rating": "Mixture",
+      "publisher": "Snopes.com",
+      "date": "2024-03-21",
+      "title": "US Economy Added 15M Jobs During Biden Administration?",
+      "url": "https://www.snopes.com/fact-check/biden-15-million-jobs/",
       "sourceType": "Google Fact Check API"
     }
   ]

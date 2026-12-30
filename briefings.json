@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T06:26:07Z",
+  "updatedAt": "2026-12-30T07:47:01Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -34,15 +34,15 @@
       "sourceUrl": "https://www.worldmonitor.app/"
     },
     {
-      "id": "news-f1d0640dd7",
-      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+      "id": "news-0f57543750",
+      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
       "category": "Geopolitics",
       "region": "Cuba",
       "date": "2026-12-30",
       "lat": 21.5218,
       "lon": -77.7812,
-      "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
-      "body": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.\n\nSource: BBC World (Auto-ingested breaking security/OSINT RSS feed).",
+      "summary": "Trump says Marco Rubio is having \"extremely good talks\" with Cuban figures, but warns Washington's patience is not unlimited.",
+      "body": "Trump says Marco Rubio is having \"extremely good talks\" with Cuban figures, but warns Washington's patience is not unlimited.\n\nSource: BBC World (Auto-ingested breaking security/OSINT RSS feed).",
       "watchpoints": [
         "Source: BBC World (2026-12-30)",
         "Theater / Location: Cuba (21.5218, -77.7812)",
@@ -424,6 +424,22 @@
       "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584752"
     },
     {
+      "id": "gdacs-1104341",
+      "title": "Green flood alert in Seychelles",
+      "category": "Natural Hazards",
+      "region": "Seychelles",
+      "date": "2026-12-30",
+      "lat": -4.6838,
+      "lon": 55.4926,
+      "summary": "On 28/12/2026, a flood started in Seychelles, lasting until 30/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+      "body": "On 28/12/2026, a flood started in Seychelles, lasting until 30/12/2026 (last update). The flood caused 0 deaths and 0 displaced .\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "watchpoints": [
+        "GDACS Alert Level: Green",
+        "Cross-check local emergency notices and satellite imagery for evolving impact."
+      ],
+      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104341"
+    },
+    {
       "id": "gdacs-1034794",
       "title": "Green forest fire notification in Central African Republic",
       "category": "Natural Hazards",
@@ -486,22 +502,6 @@
         "Cross-check local emergency notices and satellite imagery for evolving impact."
       ],
       "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104332"
-    },
-    {
-      "id": "gdacs-1104340",
-      "title": "Green flood alert in Türkiye",
-      "category": "Natural Hazards",
-      "region": "Türkiye",
-      "date": "2026-12-30",
-      "lat": 36.928,
-      "lon": 30.7277,
-      "summary": "On 27/12/2026, a flood started in Türkiye, lasting until 29/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-      "body": "On 27/12/2026, a flood started in Türkiye, lasting until 29/12/2026 (last update). The flood caused 0 deaths and 0 displaced .\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
-      "watchpoints": [
-        "GDACS Alert Level: Green",
-        "Cross-check local emergency notices and satellite imagery for evolving impact."
-      ],
-      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104340"
     },
     {
       "id": "eonet-EONET_27376",
