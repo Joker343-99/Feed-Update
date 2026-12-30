@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T04:32:00Z",
-  "count": 37,
-  "apiItems": 29,
-  "rssItems": 8,
+  "updatedAt": "2026-12-30T05:30:13Z",
+  "count": 28,
+  "apiItems": 28,
+  "rssItems": 0,
   "checks": [
     {
       "id": "fc-isnotrealfootagehtml",
@@ -16,15 +16,48 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "rss-militarystrikeoncuba",
-      "claim": "Did Trump Need Congressional Authorization for Military Strike on Cuba?",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
-      "publisher": "FactCheck.org",
+      "id": "fc-ongtoiumlparty782237",
+      "claim": "Video shows Pakistan flags being waved in Kerala after Congress’ victory.",
+      "claimant": "Social media users",
+      "rating": "False",
+      "publisher": "NewsMeter",
       "date": "2026-12-28",
-      "title": "The U.S. military strike on Cuba on Dec. 28 has once again raised questions about whether the president could take such action without congressional authorization. Experts have told us that under an o…",
-      "url": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/",
-      "sourceType": "RSS Feed"
+      "title": "Fact Check: Kerala Congress supporters wave Pakistan flags? No, flags belong to IUML party",
+      "url": "https://newsmeter.in/fact-check/fact-check-kerala-congress-supporters-wave-pakistan-flags-no-flags-belong-to-iuml-party-782237",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-hirchowdhuryfactcheck",
+      "claim": "The video shows INC members assaulting the former leader of the Congress in the Lok Sabha, Adhir Ranjan Chowdhury.",
+      "claimant": "Facebook,Instagram",
+      "rating": "False",
+      "publisher": "The Quint",
+      "date": "2026-12-28",
+      "title": "Does This Video Show Congress Workers Assaulting Adhir Ranjan Chowdhury? No!",
+      "url": "https://www.thequint.com/news/webqoof/this-video-doesnt-show-congress-workers-assaulting-adhir-chowdhury-fact-check",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-videogoesviral782040",
+      "claim": "Video shows Akhilesh Yadav saying Congress does not want an alliance ahead of the 2027 UP Assembly elections.",
+      "claimant": "Social media users",
+      "rating": "False",
+      "publisher": "NewsMeter",
+      "date": "2026-12-25",
+      "title": "Fact Check: 2027 UP elections: Akhilesh Yadav says Congress doesn’t want alliance? No, 2023 video goes viral",
+      "url": "https://newsmeter.in/fact-check/fact-check-2027-up-elections-akhilesh-yadav-says-congress-doesnt-want-alliance-no-2023-video-goes-viral-782040",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-soldvideo20231628451",
+      "claim": "The video shows Samajwadi Party leader Akhilesh Yadav speaking against the SP-Congress alliance in Uttar Pradesh in 2026.",
+      "claimant": "Unspecified",
+      "rating": "False",
+      "publisher": "Telugu Post",
+      "date": "2026-12-25",
+      "title": "Fact Check: 2023 Video of Akhilesh Yadav Speaking Against Congress Shared As Recent",
+      "url": "https://www.telugupost.com/english-factcheck/fact-check-akhilesh-yadav-congress-old-video-2023-1628451",
+      "sourceType": "Google Fact Check API"
     },
     {
       "id": "fc-officeofseafoodusda",
@@ -71,6 +104,17 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "fc-dvideofalsefactcheck",
+      "claim": "Congress leader Rahul Gandhi openly blamed Hindus for communal tensions, claiming that they attack Sikhs, Muslims, and Christians wherever they go.",
+      "claimant": "Twitter,Facebook,Instagram",
+      "rating": "False",
+      "publisher": "The Quint",
+      "date": "2026-12-24",
+      "title": "Did Rahul Gandhi Blame Hindus for Communal Attacks? No, Video Is Clipped!",
+      "url": "https://www.thequint.com/news/webqoof/rahul-gandhi-blaming-hindus-for-communal-attacks-clipped-video-false-fact-check",
+      "sourceType": "Google Fact Check API"
+    },
+    {
       "id": "fc-mothercalledsonidiot",
       "claim": "Donald Trump’s mother once said her son was “an idiot with zero common sense and no social skills”.",
       "claimant": "Unspecified",
@@ -90,6 +134,17 @@
       "date": "2026-12-23",
       "title": "Fake Trump quote about Republican voters reshared online – Full Fact",
       "url": "https://fullfact.org/us/fake-trump-quote-republican-voters/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-thercommunities4387903",
+      "claim": "Video claims to show Congress leader Rahul Gandhi blaming Hindus for communal tensions and attacks on other religious communities.",
+      "claimant": "PTI Fact Check",
+      "rating": "Misleading",
+      "publisher": "PTI",
+      "date": "2026-12-23",
+      "title": "PTI Fact Check: Clipped video falsely claims Rahul Gandhi blamed Hindus for attacks on other communities",
+      "url": "https://www.ptinews.com/fact-detail/clipped-video-falsely-claims-rahul-gandhi-blamed-hindus-for-attacks-on-other-communities/4387903",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -113,28 +168,6 @@
       "title": "Old Video Does Not Show U.S. Apache Helicopter Strike on Iranian Revolutionary Guard Base",
       "url": "https://www.misbar.com/en/factcheck/2026/12/23/old-video-does-not-show-us-apache-helicopter-strike-iranian-revolutionary-guard-base",
       "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "rss-militaryinsouthkorea",
-      "claim": "Trump Twists Shared Cost of American Military in South Korea",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-23",
-      "title": "In a meeting at his Mar-a-Lago estate with South Korean President Lee Jae Myung, President Donald Trump reiterated some of his false claims about military cost-sharing, saying that South Korea needed …",
-      "url": "https://www.factcheck.org/2026/12/trump-twists-shared-cost-of-american-military-in-south-korea/",
-      "sourceType": "RSS Feed"
-    },
-    {
-      "id": "rss-seclimatechangevideo",
-      "claim": "Lutnick’s ‘Wildly False’ Climate Change Video",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-23",
-      "title": "Invoking a pandemic meme, Commerce Secretary Howard Lutnick posted a video on social media falsely suggesting that climate models are incorrect and that humans aren’t significantly changing the climat…",
-      "url": "https://www.factcheck.org/2026/12/lutnicks-wildly-false-climate-change-video/",
-      "sourceType": "RSS Feed"
     },
     {
       "id": "fc-comdocafpcomE37U6WE",
@@ -170,14 +203,14 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-hevergeoflosingsnap",
-      "claim": "Nearly 30 million Americans were “on the verge of losing” SNAP benefits due to the One Big Beautiful Bill Act, before Congress voted to delay certain provisions of the law.",
-      "claimant": "Hakeem Jeffries",
-      "rating": "Exaggerated",
-      "publisher": "FactCheck.org",
+      "id": "fc-linkedtorahulgandhi",
+      "claim": "a woman accusing Congress leader Rahul Gandhi of misbehaving with her",
+      "claimant": "Social Media",
+      "rating": "False",
+      "publisher": "News Mobile",
       "date": "2026-12-21",
-      "title": "In Touting Farm Bill, Jeffries Exaggerates How Many Were 'On the Verge of Losing' SNAP",
-      "url": "https://www.factcheck.org/2026/12/in-touting-farm-bill-jeffries-exaggerates-how-many-were-on-the-verge-of-losing-snap/",
+      "title": "Verified: Video Of NSUI Leader Accusing Delhi Police Of Misconduct Falsely Linked To Rahul Gandhi",
+      "url": "https://www.newsmobile.in/nm-fact-checker/verified-video-of-nsui-leader-accusing-delhi-police-of-misconduct-falsely-linked-to-rahul-gandhi/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -203,26 +236,15 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "rss-trolsinsenatehearing",
-      "claim": "Lutnick Misleads on Chip Export Controls in Senate Hearing",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-18",
-      "title": "Asked to justify why the Commerce Department had not acted sooner to add Megaspeed — an Nvidia customer suspected of smuggling advanced computer chips into China — to a list of companies barred from r…",
-      "url": "https://www.factcheck.org/2026/12/lutnick-misleads-on-chip-export-controls-in-senate-hearing/",
-      "sourceType": "RSS Feed"
-    },
-    {
-      "id": "rss-12thewhoppersof2026",
-      "claim": "The Whoppers of 2026",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-18",
-      "title": "Our annual list of the worst falsehoods of the year. The post The Whoppers of 2026 appeared first on FactCheck.org .",
-      "url": "https://www.factcheck.org/2026/12/the-whoppers-of-2026/",
-      "sourceType": "RSS Feed"
+      "id": "fc-hchanpraisingcongress",
+      "claim": "Bollywood actor Amitabh Bachchan praising the Congress government for its efforts to tackle the drug menace in Punjab during an episode of KBC",
+      "claimant": "Social Media",
+      "rating": "False",
+      "publisher": "News Mobile",
+      "date": "2026-12-16",
+      "title": "Verified: AI-Edited KBC Video Falsely Shows Amitabh Bachchan Praising Congress",
+      "url": "https://www.newsmobile.in/uncategorized/verified-ai-edited-kbc-video-falsely-shows-amitabh-bachchan-praising-congress/",
+      "sourceType": "Google Fact Check API"
     },
     {
       "id": "fc-rryingmissilematerials",
@@ -233,105 +255,6 @@
       "date": "2026-12-16",
       "title": "Does the Video Show U.S. Forces Seizing an Iranian Ship Carrying Missile Materials?",
       "url": "https://www.misbar.com/en/factcheck/2026/12/16/does-video-show-us-forces-seizing-iranian-ship-carrying-missile-materials",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "rss-orultraprocessedfoods",
-      "claim": "Q&A on the New Federal Definition for Ultraprocessed Foods",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-16",
-      "title": "The federal government has proposed its first-ever definition of ultraprocessed foods. But for now, the definition is only for research. Here, we explain what this latest action means and what researc…",
-      "url": "https://www.factcheck.org/2026/12/qa-on-the-new-federal-definition-for-ultraprocessed-foods/",
-      "sourceType": "RSS Feed"
-    },
-    {
-      "id": "fc-sonoathcongressbible",
-      "claim": "Outgoing Republican House Speaker Mike Johnson said in December he would refuse to administer the oath of office to incoming Congress members who would not swear on the Bible.",
-      "claimant": "Unspecified",
-      "rating": "False",
-      "publisher": "Snopes",
-      "date": "2026-12-15",
-      "title": "Did Mike Johnson say he wouldn't swear in Congress members who ...",
-      "url": "https://www.snopes.com/fact-check/mike-johnson-oath-congress-bible/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "rss-isfallinglacksupport",
-      "claim": "Rollins’ Claims About Why SNAP Enrollment Is Falling Lack Support",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-15",
-      "title": "Since the start of the second Trump administration, the number of people receiving food assistance benefits through the Supplemental Nutrition Assistance Program has dropped by nearly 6.6 million. Agr…",
-      "url": "https://www.factcheck.org/2026/12/rollins-claims-about-why-snap-enrollment-is-falling-lack-support/",
-      "sourceType": "RSS Feed"
-    },
-    {
-      "id": "fc-msaboutinterestrates",
-      "claim": "Lowering interest rates \"alone would allow us to develop a major surplus, which would be used to rapidly pay down our 40 Trillion Dollars in Debt.\"",
-      "claimant": "Donald Trump",
-      "rating": "False",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-14",
-      "title": "Trump's False, Unsupported Claims About Interest Rates",
-      "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "rss-romotionwebsiteupdate",
-      "claim": "CDC Director Wrongly Suggests Lawsuit Prevents Vaccine Promotion, Website Update",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-11",
-      "title": "Centers for Disease Control and Prevention Director Dr. Erica Schwartz has indicated that a lawsuit brought by the American Academy of Pediatrics and other medical groups prevents her from promoting v…",
-      "url": "https://www.factcheck.org/2026/12/cdc-director-wrongly-suggests-lawsuit-prevents-vaccine-promotion-website-update/",
-      "sourceType": "RSS Feed"
-    },
-    {
-      "id": "fc-mentvideojordanfalse",
-      "claim": "Video shows Muslims praying inside the US Parliament.",
-      "claimant": "Social Media Users",
-      "rating": "False",
-      "publisher": "Fact Crescendo Sri Lanka",
-      "date": "2026-11-16",
-      "title": "Muslims Praying Inside the US Parliament? No, the Video Shows Jordanian MPs in Amman | Fact Crescendo SL",
-      "url": "https://srilanka.factcrescendo.com/english/muslims-praying-us-parliament-video-jordan-false/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-siehegsethimpeachment",
-      "claim": "After Democrats won a majority in both congressional chambers in 2026, U.S. Rep. Thomas Massie, R-Ky., said he would try to impeach Defense Secretary Pete Hegseth.",
-      "claimant": "Unspecified",
-      "rating": "True",
-      "publisher": "Snopes",
-      "date": "2026-11-05",
-      "title": "Massie said he'll bring back impeachment articles against Hegseth. Here's what would happen next",
-      "url": "https://www.snopes.com/fact-check/massie-hegseth-impeachment/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-midtermelectionvictory",
-      "claim": "Australians celebrating the Democrats victory in the U.S. midterm elections and the defeat of President Donald Trumps party in congressional elections.",
-      "claimant": "Unspecified",
-      "rating": "misleading",
-      "publisher": "misbar.com",
-      "date": "2026-11-05",
-      "title": "Old Video Does Not Show Australians Celebrating Democrats’ U.S. Midterm Election Victory",
-      "url": "https://www.misbar.com/en/factcheck/2026/11/05/old-video-does-not-show-australians-celebrating-democrats%E2%80%99-us-midterm-election-victory",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-encongresscarcrashes",
-      "claim": "Three Democratic women running for Congress were in car accidents in October, days ahead of the midterm elections.",
-      "claimant": "Unspecified",
-      "rating": "Mostly True",
-      "publisher": "Snopes",
-      "date": "2026-10-30",
-      "title": "Were 3 Democratic women running for Congress in car crashes ahead of the midterms?",
-      "url": "https://www.snopes.com/fact-check/democrat-women-congress-car-crashes/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -346,17 +269,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-sonproductivecongress",
-      "claim": "The 119th Congress, which has been active between 2025 and 2026, is the most productive Congress in 80 years, as Republican House Speaker Mike Johnson claimed in September 2026.",
-      "claimant": "Unspecified",
-      "rating": "False",
-      "publisher": "Snopes",
-      "date": "2026-09-16",
-      "title": "Is current Congress most productive in 80 years, as Mike Johnson claimed? We checked the numbers",
-      "url": "https://www.snopes.com/fact-check/mike-johnson-productive-congress/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-usmilitarybaseskuwait",
       "claim": "An Iranian attack on U.S. military bases in Kuwait.",
       "claimant": "Unspecified",
@@ -365,17 +277,6 @@
       "date": "2026-09-02",
       "title": "Does the Video Show Iranian Strikes on U.S. Military Bases in Kuwait?",
       "url": "https://www.misbar.com/en/factcheck/2026/09/02/does-video-show-iranian-strikes-us-military-bases-kuwait",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-rumpnewrulescongress",
-      "claim": "In 2026, U.S. President Donald Trump promoted a proposal called \"The TRUMP Rules\" that would restrict legislative lawmakers' privileges and actions.",
-      "claimant": "Unspecified",
-      "rating": "False",
-      "publisher": "Snopes.com",
-      "date": "2026-07-06",
-      "title": "Posts falsely claim Trump proposed new rules restricting Congress ...",
-      "url": "https://www.snopes.com/fact-check/trump-new-rules-congress/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -390,25 +291,25 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-tariffsboycottthreat",
-      "claim": "Mexico's president threatened a global boycott of US goods in an open letter to US voters.",
-      "claimant": "Facebook user",
-      "rating": "False. There's no evidence Claudia Sheinbaum made the statement, which has been circulating online without attribution since before she became president.",
-      "publisher": "AAP",
-      "date": "2025-04-15",
-      "title": "Mexican president didn't say US economy will 'crumble' in tariffs ...",
-      "url": "https://aap.com.au/factcheck/mexican-president-didnt-say-us-economy-will-crumble-in-tariffs-boycott-threat/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-heuseconomya68755181",
-      "claim": "\"This is the Trump stock market because my polls against Biden are so good that investors are projecting that I will win, and that will drive the market up.\"",
-      "claimant": "Donald Trump",
-      "rating": "False",
+      "claim": "\"In the last four years, reckless spending has driven the national debt past $34 trillion.\"",
+      "claimant": "Americans for Prosperity",
+      "rating": "Misleading",
       "publisher": "DW News",
       "date": "2024-04-06",
       "title": "Fact check: Is Biden or Trump better for the US economy?",
       "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-kbiden15millionjobs",
+      "claim": "The U.S. economy added 15 million jobs between the time U.S. President Joe Biden took office and February 2024.",
+      "claimant": "Unspecified",
+      "rating": "Mixture",
+      "publisher": "Snopes",
+      "date": "2024-03-21",
+      "title": "US Economy Added 15M Jobs During Biden Administration?",
+      "url": "https://www.snopes.com/fact-check/biden-15-million-jobs/",
       "sourceType": "Google Fact Check API"
     }
   ]
