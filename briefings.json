@@ -1,32 +1,77 @@
 {
-  "updatedAt": "2026-12-30T16:01:17Z",
+  "updatedAt": "2026-12-30T16:17:50Z",
   "briefings": [
     {
-      "id": "manual-1",
+      "id": "b-1",
       "title": "Eastern Europe Air Defense & Infrastructure Watch",
       "category": "Geopolitics",
       "region": "Kyiv, Ukraine",
       "date": "2026-12-27",
       "lat": 50.4547,
       "lon": 30.5238,
-      "summary": "Pinned analyst briefing demonstrating how to combine your own written notes with automated global feeds.",
-      "body": "Edit my_notes.json directly on GitHub (or export JSON from thomastrader.com) to publish your own briefings. The automated GitHub Actions workflow always keeps your entries in my_notes.json pinned at the top of briefings.json.",
+      "bluf": "Open-source alert streams continue to show recurring air-defense and energy-grid pressure across Ukraine, requiring multi-source corroboration before drawing operational conclusions. Use regional map telemetry alongside primary satellite and aviation advisories rather than raw feed volume alone.",
+      "summary": "Open-source alert streams continue to show recurring air-defense and energy-grid pressure across Ukraine, requiring multi-source corroboration before drawing operational conclusions.",
+      "established": [
+        "Geolocated alert aggregators provide timestamped, regional event clustering suitable for baseline tracking.",
+        "NASA FIRMS thermal anomaly data and regional NOTAMs offer independent physical and airspace corroboration."
+      ],
+      "notEstablished": [
+        "Real-time intercept percentages or munition expenditures from unverified social-media posts.",
+        "Damage assessments for critical grid substations prior to utility or satellite confirmation."
+      ],
+      "confidence": "Moderate confidence",
+      "confidenceDef": "credible open-source reporting, not independently corroborated on the ground",
+      "sources": [
+        {
+          "publisher": "Liveuamap",
+          "date": "2026-12-27",
+          "url": "https://liveuamap.com/"
+        },
+        {
+          "publisher": "NASA FIRMS",
+          "date": "2026-12-27",
+          "url": "https://firms.modaps.eosdis.nasa.gov/"
+        }
+      ],
+      "inference": "My assessment: pairing event maps with thermal and airspace trackers reduces noise and prevents single-source reporting spikes from being misread as strategic shifts.",
+      "lastUpdated": "2026-12-30 11:15 EST",
+      "changeLog": "Updated pinned briefing in my_notes.json to fixed BLUF/Established/Confidence editorial template.",
       "watchpoints": [
         "Cross-check geolocated alerts against regional air-defense notices and NASA FIRMS thermal anomalies.",
         "Track spillover airspace advisories across neighboring NATO border corridors."
       ],
-      "sourceUrl": "https://world.liveuamap.com/"
+      "sourceUrl": "https://liveuamap.com/"
     },
     {
-      "id": "manual-2",
+      "id": "b-2",
       "title": "Maritime Chokepoints: Strait of Hormuz AIS Baseline",
       "category": "Maritime",
       "region": "Strait of Hormuz",
       "date": "2026-12-26",
       "lat": 26.6,
       "lon": 56.5,
-      "summary": "Monitoring commercial shipping density, AIS spoofing anomalies, and energy-transit risk indicators across a critical 21-nautical-mile chokepoint.",
-      "body": "Strategic maritime chokepoints provide early signal before headlines catch up. Tracking vessel queueing, insurance reroutes, and AIS transponder gaps through World Monitor gives a grounded picture of global supply-chain stress.",
+      "bluf": "Commercial shipping density and AIS transponder integrity in the Strait of Hormuz serve as leading indicators of maritime risk before headline coverage catches up. Baseline tracking distinguishes routine seasonal queueing from sustained rerouting or spoofing anomalies.",
+      "summary": "Commercial shipping density and AIS transponder integrity in the Strait of Hormuz serve as leading indicators of maritime risk before headline coverage catches up.",
+      "established": [
+        "The Strait of Hormuz is a narrow 21-nautical-mile chokepoint carrying a major share of global seaborne energy flows.",
+        "AIS transponder gaps and GPS spoofing events occur intermittently in contested maritime corridors."
+      ],
+      "notEstablished": [
+        "Whether any individual vessel dark-transit gap reflects deliberate evasion, jamming, or benign equipment loss without corroborating imagery.",
+        "Short-term tanker charter-rate shifts solely from free AIS feeds."
+      ],
+      "confidence": "Moderate confidence",
+      "confidenceDef": "grounded geographic baseline; live transit anomalies require independent maritime advisories",
+      "sources": [
+        {
+          "publisher": "World Monitor",
+          "date": "2026-12-26",
+          "url": "https://www.worldmonitor.app/"
+        }
+      ],
+      "inference": "My assessment: monitoring prolonged holding patterns outside the Gulf of Oman provides a cleaner early-warning signal than isolated social-media vessel screenshots.",
+      "lastUpdated": "2026-12-30 11:15 EST",
+      "changeLog": "Updated pinned briefing in my_notes.json to fixed BLUF/Established/Confidence editorial template.",
       "watchpoints": [
         "Monitor tanker anchorage buildup outside Fujairah and Strait approaches.",
         "Watch for regional maritime advisories (UKMTO / MARAD)."
@@ -62,7 +107,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:00 UTC",
+      "lastUpdated": "2026-12-30 16:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -100,7 +145,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:00 UTC",
+      "lastUpdated": "2026-12-30 16:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -138,7 +183,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:00 UTC",
+      "lastUpdated": "2026-12-30 16:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-30)",
@@ -176,7 +221,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:00 UTC",
+      "lastUpdated": "2026-12-30 16:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -214,7 +259,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:00 UTC",
+      "lastUpdated": "2026-12-30 16:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -252,7 +297,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:00 UTC",
+      "lastUpdated": "2026-12-30 16:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -290,7 +335,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:00 UTC",
+      "lastUpdated": "2026-12-30 16:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -328,7 +373,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:01 UTC",
+      "lastUpdated": "2026-12-30 16:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-30)",
@@ -366,7 +411,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:00 UTC",
+      "lastUpdated": "2026-12-30 16:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-29)",
@@ -404,7 +449,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:00 UTC",
+      "lastUpdated": "2026-12-30 16:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-29)",
@@ -442,7 +487,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:00 UTC",
+      "lastUpdated": "2026-12-30 16:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-29)",
@@ -480,7 +525,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:00 UTC",
+      "lastUpdated": "2026-12-30 16:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-29)",
@@ -518,7 +563,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:00 UTC",
+      "lastUpdated": "2026-12-30 16:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-29)",
@@ -556,7 +601,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:00 UTC",
+      "lastUpdated": "2026-12-30 16:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -594,7 +639,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:00 UTC",
+      "lastUpdated": "2026-12-30 16:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-28)",
@@ -632,7 +677,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:00 UTC",
+      "lastUpdated": "2026-12-30 16:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-28)",
@@ -670,7 +715,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:00 UTC",
+      "lastUpdated": "2026-12-30 16:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-28)",
@@ -708,7 +753,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:00 UTC",
+      "lastUpdated": "2026-12-30 16:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-28)",
@@ -746,7 +791,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:00 UTC",
+      "lastUpdated": "2026-12-30 16:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-28)",
@@ -784,7 +829,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:00 UTC",
+      "lastUpdated": "2026-12-30 16:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-28)",
@@ -822,7 +867,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:00 UTC",
+      "lastUpdated": "2026-12-30 16:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -860,7 +905,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 16:00 UTC",
+      "lastUpdated": "2026-12-30 16:17 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
@@ -934,13 +979,29 @@
       "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104341"
     },
     {
+      "id": "gdacs-1034798",
+      "title": "Green forest fire notification in Central African Republic",
+      "category": "Natural Hazards",
+      "region": "Central African Republic",
+      "date": "2026-12-30",
+      "lat": 6.781,
+      "lon": 25.4816,
+      "summary": "On 28/12/2026, a forest fire started in Central African Republic, until 30/12/2026.",
+      "body": "On 28/12/2026, a forest fire started in Central African Republic, until 30/12/2026.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "watchpoints": [
+        "GDACS Alert Level: Green",
+        "Cross-check local emergency notices and satellite imagery for evolving impact."
+      ],
+      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034798"
+    },
+    {
       "id": "gdacs-1034794",
       "title": "Green forest fire notification in Central African Republic",
       "category": "Natural Hazards",
       "region": "Central African Republic",
       "date": "2026-12-30",
-      "lat": 8.619,
-      "lon": 21.2655,
+      "lat": 8.6187,
+      "lon": 21.2666,
       "summary": "On 28/12/2026, a forest fire started in Central African Republic, until 30/12/2026.",
       "body": "On 28/12/2026, a forest fire started in Central African Republic, until 30/12/2026.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
       "watchpoints": [
@@ -950,20 +1011,68 @@
       "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034794"
     },
     {
-      "id": "gdacs-1584679",
-      "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Papua New Guinea 27/12/2026 21:43 UTC, Few people affected in",
+      "id": "eonet-EONET_27375",
+      "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
       "category": "Natural Hazards",
-      "region": "Papua New Guinea",
-      "date": "2026-12-30",
-      "lat": -3.5039,
-      "lon": 148.8987,
-      "summary": "On 12/27/2026 9:43:33 PM, an earthquake occurred in Papua New Guinea potentially affecting Few people affected in MMI III. The earthquake had Magnitude 5.7M, Depth:10km.",
-      "body": "On 12/27/2026 9:43:33 PM, an earthquake occurred in Papua New Guinea potentially affecting Few people affected in MMI III. The earthquake had Magnitude 5.7M, Depth:10km.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "region": "Wildfires",
+      "date": "2026-12-19",
+      "lat": 31.1242,
+      "lon": -93.7917,
+      "summary": "Active wildfires tracked via NASA Earth Observatory Natural Event Tracker (EONET v3).",
+      "body": "Event: Prescribed Fire Rx Newton 0510, Newton, Texas\nClassification: Wildfires\nCoordinates: 31.1242, -93.7917\n\nAuto-ingested from NASA EONET v3 open-event telemetry.",
       "watchpoints": [
-        "GDACS Alert Level: Green",
-        "Cross-check local emergency notices and satellite imagery for evolving impact."
+        "Hazard Type: Wildfires",
+        "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor."
       ],
-      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584679"
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXTXS-2610510"
+    },
+    {
+      "id": "eonet-EONET_27297",
+      "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+      "category": "Natural Hazards",
+      "region": "Wildfires",
+      "date": "2026-12-15",
+      "lat": 29.6921,
+      "lon": -93.9398,
+      "summary": "Active wildfires tracked via NASA Earth Observatory Natural Event Tracker (EONET v3).",
+      "body": "Event: Prescribed Fire TPR Texas Point RX, Jefferson, Texas\nClassification: Wildfires\nCoordinates: 29.6921, -93.9398\n\nAuto-ingested from NASA EONET v3 open-event telemetry.",
+      "watchpoints": [
+        "Hazard Type: Wildfires",
+        "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor."
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXTPR-000061"
+    },
+    {
+      "id": "eonet-EONET_27298",
+      "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+      "category": "Natural Hazards",
+      "region": "Wildfires",
+      "date": "2026-12-15",
+      "lat": 28.9141,
+      "lon": -95.5661,
+      "summary": "Active wildfires tracked via NASA Earth Observatory Natural Event Tracker (EONET v3).",
+      "body": "Event: Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas\nClassification: Wildfires\nCoordinates: 28.9141, -95.5661\n\nAuto-ingested from NASA EONET v3 open-event telemetry.",
+      "watchpoints": [
+        "Hazard Type: Wildfires",
+        "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor."
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000011"
+    },
+    {
+      "id": "eonet-EONET_27299",
+      "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+      "category": "Natural Hazards",
+      "region": "Wildfires",
+      "date": "2026-12-15",
+      "lat": 28.7612,
+      "lon": -95.8228,
+      "summary": "Active wildfires tracked via NASA Earth Observatory Natural Event Tracker (EONET v3).",
+      "body": "Event: Prescribed Fire BRR Brood Pond RX, Matagorda, Texas\nClassification: Wildfires\nCoordinates: 28.7612, -95.8228\n\nAuto-ingested from NASA EONET v3 open-event telemetry.",
+      "watchpoints": [
+        "Hazard Type: Wildfires",
+        "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor."
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000020"
     },
     {
       "id": "usgs-us7000u9d2",
