@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:31:26Z",
+  "updatedAt": "2026-12-30T04:31:53Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -600,6 +600,22 @@
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ah"
     },
     {
+      "id": "usgs-us7000u9an",
+      "title": "M5.0 Earthquake — West Chile Rise",
+      "category": "Natural Hazards",
+      "region": "West Chile Rise",
+      "date": "2026-12-30",
+      "lat": -40.9735,
+      "lon": -86.1878,
+      "summary": "USGS confirmed M5.0 seismic event near West Chile Rise at 10.0 km depth.",
+      "body": "Magnitude: M5.0\nLocation: West Chile Rise\nDepth: 10.0 km\nCoordinates: -40.9735, -86.1878\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
+      "watchpoints": [
+        "Check USGS PAGER impact estimate and aftershock forecast.",
+        "Monitor tsunami advisories if epicenter is shallow and offshore."
+      ],
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9an"
+    },
+    {
       "id": "usgs-us7000u983",
       "title": "M5.0 Earthquake — 103 km W of Lata, Solomon Islands",
       "category": "Natural Hazards",
@@ -614,22 +630,6 @@
         "Monitor tsunami advisories if epicenter is shallow and offshore."
       ],
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u983"
-    },
-    {
-      "id": "usgs-us7000u94w",
-      "title": "M5.0 Earthquake — southern Mid-Atlantic Ridge",
-      "category": "Natural Hazards",
-      "region": "southern Mid-Atlantic Ridge",
-      "date": "2026-12-29",
-      "lat": -14.2084,
-      "lon": -13.7961,
-      "summary": "USGS confirmed M5.0 seismic event near southern Mid-Atlantic Ridge at 10.0 km depth.",
-      "body": "Magnitude: M5.0\nLocation: southern Mid-Atlantic Ridge\nDepth: 10.0 km\nCoordinates: -14.2084, -13.7961\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
-      "watchpoints": [
-        "Check USGS PAGER impact estimate and aftershock forecast.",
-        "Monitor tsunami advisories if epicenter is shallow and offshore."
-      ],
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u94w"
     }
   ]
 }
