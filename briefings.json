@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:56:56Z",
+  "updatedAt": "2026-12-30T16:01:17Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -37,16 +37,37 @@
       "id": "news-ae1e3c909a",
       "title": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow’s Arctic Gas Exports",
       "category": "Maritime",
-      "region": "London, UK",
+      "region": "Moscow, Russia",
       "date": "2026-12-30",
-      "lat": 51.5074,
-      "lon": -0.1278,
-      "summary": "Russia's largest Arctic LNG project is showing early signs of disruption as a growing number of its specialized icebreaking tankers gather off Norway, just days before sweeping European Union and British restrictions tak...",
-      "body": "Russia's largest Arctic LNG project is showing early signs of disruption as a growing number of its specialized icebreaking tankers gather off Norway, just days before sweeping European Union and British restrictions take effect.\n\nSource: gCaptain (Auto-ingested breaking security/OSINT RSS feed).",
+      "lat": 55.7558,
+      "lon": 37.6173,
+      "bluf": "LNG carrier Vladimir Voronin off the coast of Honningsvåg on 15 April 2023. (Source: Courtesy of Kjell-Bendik Pedersen)",
+      "summary": "Russia's largest Arctic LNG project is showing early signs of disruption as a growing number of its specialized icebreaking tankers gather off Norway, just days before sweeping European Union and British restrictions take effect.",
+      "body": "LNG carrier Vladimir Voronin off the coast of Honningsvåg on 15 April 2023. (Source: Courtesy of Kjell-Bendik Pedersen)\n\nRussia’s largest Arctic LNG project is showing early signs of disruption as a growing number of its specialized icebreaking tankers idle off Norway, just days before sweeping European Union and British restrictions take effect.\n\nSix of Yamal LNG’s 14 Arc7 icebreaking tankers were positioned off northern Norway and in the Barents Sea on December 29, with additional vessels approaching the area, according to German environmental organization Urgewald.\n\nSource: gCaptain — Read full article at the source link below.",
+      "established": [
+        "Reported by gCaptain on 2026-12-30: LNG carrier Vladimir Voronin off the coast of Honningsvåg on 15 April 2023. (Source: Courtesy of Kjell-Bendik Pedersen)",
+        "Reported by gCaptain on 2026-12-30: Russia’s largest Arctic LNG project is showing early signs of disruption as a growing number of its specialized icebreaking tankers idle off Norway, just days before sweeping European Union and British restrictions take effect."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "gCaptain",
+          "date": "2026-12-30",
+          "url": "https://gcaptain.com/russian-lng-tankers-pile-up-off-norway-as-sanctions-threaten-moscows-arctic-gas-exports/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 16:00 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
-        "Theater / Location: London, UK (51.5074, -0.1278)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+        "Location: Moscow, Russia (55.7558, 37.6173)",
+        "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
       ],
       "sourceUrl": "https://gcaptain.com/russian-lng-tankers-pile-up-off-norway-as-sanctions-threaten-moscows-arctic-gas-exports/"
     },
@@ -58,12 +79,33 @@
       "date": "2026-12-30",
       "lat": 34.8021,
       "lon": 38.9968,
-      "summary": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from th...",
-      "body": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.\n\nSource: gCaptain (Auto-ingested breaking security/OSINT RSS feed).",
+      "bluf": "Dec 29, 2026 (Bloomberg) –Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.",
+      "summary": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.",
+      "body": "Dec 29, 2026 (Bloomberg) –Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.\n\nThe Minerva Pelagia sailed from Tartous port in mid-December fully laden with Basrah Heavy crude, brought in by truck from locations across Iraq, according to data from Kpler and Signal Ocean.\n\nThe Aframax tanker, which can carry about 700,000 barrels, initially signaled the US as its destination but is now in the Atlantic Ocean awaiting further instructions. The same vessel also ferried a cargo of Iraqi oil from the Syrian port to a Greek refiner in late November.\n\nSource: gCaptain — Read full article at the source link below.",
+      "established": [
+        "Reported by gCaptain on 2026-12-30: Dec 29, 2026 (Bloomberg) –Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.",
+        "Reported by gCaptain on 2026-12-30: The Minerva Pelagia sailed from Tartous port in mid-December fully laden with Basrah Heavy crude, brought in by truck from locations across Iraq, according to data from Kpler and Signal Ocean."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "gCaptain",
+          "date": "2026-12-30",
+          "url": "https://gcaptain.com/iraq-tests-hormuz-bypass-with-second-oil-cargo-through-syria/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 16:00 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
-        "Theater / Location: Syria (34.8021, 38.9968)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+        "Location: Syria (34.8021, 38.9968)",
+        "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
       ],
       "sourceUrl": "https://gcaptain.com/iraq-tests-hormuz-bypass-with-second-oil-cargo-through-syria/"
     },
@@ -75,12 +117,33 @@
       "date": "2026-12-30",
       "lat": 34.0,
       "lon": -40.0,
+      "bluf": "Slovakia’s Government Office has taken some services offline as a precaution following a cyberattack, it said late Tuesday.",
       "summary": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
-      "body": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.\n\nSource: The Record (Auto-ingested breaking security/OSINT RSS feed).",
+      "body": "Slovakia’s Government Office has taken some services offline as a precaution following a cyberattack, it said late Tuesday.\n\nIt did not identify the affected systems or say who was behind the attack. At the time of publication, the office’s website remained unavailable, displaying a maintenance notice.\n\nEssential public services have not been affected and continue to operate normally, the office said.\n\nSource: The Record — Read full article at the source link below.",
+      "established": [
+        "Reported by The Record on 2026-12-30: Slovakia’s Government Office has taken some services offline as a precaution following a cyberattack, it said late Tuesday.",
+        "Reported by The Record on 2026-12-30: It did not identify the affected systems or say who was behind the attack. At the time of publication, the office’s website remained unavailable, displaying a maintenance notice."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The Record",
+          "date": "2026-12-30",
+          "url": "https://therecord.media/slovakia-cyberattack-government-office"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 16:00 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-30)",
-        "Theater / Location: Global / Cyber (34.0, -40.0)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+        "Location: Global / Cyber (34.0, -40.0)",
+        "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
       ],
       "sourceUrl": "https://therecord.media/slovakia-cyberattack-government-office"
     },
@@ -92,12 +155,33 @@
       "date": "2026-12-30",
       "lat": 34.0,
       "lon": -40.0,
+      "bluf": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes.",
       "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
-      "body": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
+      "body": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes.\n\n​The threat actor targeted employees through external chats and voice calls, and tricked them into running remote support tools, various malicious payloads, and shell commands.\n\nResearchers at Unit 42, Palo Alto Networks' threat intelligence and incident response division, observed the activity between November 20 and December 10.\n\nSource: BleepingComputer — Read full article at the source link below.",
+      "established": [
+        "Reported by BleepingComputer on 2026-12-30: An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes.",
+        "Reported by BleepingComputer on 2026-12-30: ​The threat actor targeted employees through external chats and voice calls, and tricked them into running remote support tools, various malicious payloads, and shell commands."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "BleepingComputer",
+          "date": "2026-12-30",
+          "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 16:00 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
-        "Theater / Location: Global / Cyber (34.0, -40.0)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+        "Location: Global / Cyber (34.0, -40.0)",
+        "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
       ],
       "sourceUrl": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
     },
@@ -109,12 +193,33 @@
       "date": "2026-12-30",
       "lat": 34.0,
       "lon": -40.0,
+      "bluf": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.",
       "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
-      "body": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
+      "body": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.\n\nFounded in 1999 as a US-based 501(c)(3) non-profit organization to support the Apache HTTP Server, the ASF is now an influential organization that provides financial and legal backing for hundreds of open-source software projects.\n\nWhile it didn't say when the attackers gained access to its systems, the ASF said they exploited a high-severity flaw (tracked as CVE-2026-149407 ) affecting an online demo of Apache Syncope, an open-source Identity and Access Management (IAM) system maintained by the ASF.\n\nSource: BleepingComputer — Read full article at the source link below.",
+      "established": [
+        "Reported by BleepingComputer on 2026-12-30: The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.",
+        "Reported by BleepingComputer on 2026-12-30: Founded in 1999 as a US-based 501(c)(3) non-profit organization to support the Apache HTTP Server, the ASF is now an influential organization that provides financial and legal backing for hundreds of open-source software projects."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "BleepingComputer",
+          "date": "2026-12-30",
+          "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 16:00 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
-        "Theater / Location: Global / Cyber (34.0, -40.0)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+        "Location: Global / Cyber (34.0, -40.0)",
+        "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
       ],
       "sourceUrl": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
     },
@@ -126,12 +231,33 @@
       "date": "2026-12-30",
       "lat": 34.0,
       "lon": -40.0,
+      "bluf": "Threat actors are increasingly targeting web browsers and legitimate authentication workflows to gain access to corporate accounts, sometimes without ever stealing a password.",
       "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
-      "body": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]\n\nSource: BleepingComputer (Auto-ingested breaking security/OSINT RSS feed).",
+      "body": "Threat actors are increasingly targeting web browsers and legitimate authentication workflows to gain access to corporate accounts, sometimes without ever stealing a password.\n\nOn January 14 at 12 PM ET, BleepingComputer will host a live webinar titled “ The browser security blind spot: What EDR and SSE are missing ” with Nord Security.\n\nThe webinar will feature Artūras Bubokas, Senior Product Manager at Nord Security B2B, and Karolis Arbačiauskas, Head of Products at Nord Security, examining how browser-based attacks succeed and where traditional security defenses fall short.\n\nSource: BleepingComputer — Read full article at the source link below.",
+      "established": [
+        "Reported by BleepingComputer on 2026-12-30: Threat actors are increasingly targeting web browsers and legitimate authentication workflows to gain access to corporate accounts, sometimes without ever stealing a password.",
+        "Reported by BleepingComputer on 2026-12-30: On January 14 at 12 PM ET, BleepingComputer will host a live webinar titled “ The browser security blind spot: What EDR and SSE are missing ” with Nord Security."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "BleepingComputer",
+          "date": "2026-12-30",
+          "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 16:00 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
-        "Theater / Location: Global / Cyber (34.0, -40.0)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+        "Location: Global / Cyber (34.0, -40.0)",
+        "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
       ],
       "sourceUrl": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/"
     },
@@ -143,12 +269,33 @@
       "date": "2026-12-30",
       "lat": 55.7558,
       "lon": 37.6173,
+      "bluf": "WASHINGTON — The Turkish government said today that its Russian-made S-400 air defense systems have been sent out of the country, in a development that would remove a major, if initial, obstacle to Ankara finally getting back under the F-35 umbrella.",
       "summary": "US President Donald Trump previously told reporters that Ankara had “agreed to do what is necessary to get [the F-35], which is the S-400.”",
-      "body": "US President Donald Trump previously told reporters that Ankara had “agreed to do what is necessary to get [the F-35], which is the S-400.”\n\nSource: Breaking Defense (Auto-ingested breaking security/OSINT RSS feed).",
+      "body": "WASHINGTON — The Turkish government said today that its Russian-made S-400 air defense systems have been sent out of the country, in a development that would remove a major, if initial, obstacle to Ankara finally getting back under the F-35 umbrella.\n\n“The S-400 Long-Range Air and Missile Defense Systems have departed our country. A letter concerning the matter has been sent to the US Secretary of Defense by our Minister,” Turkey’s National Defense Ministry said in a statement, according to Turkey’s state-run Anadolu Agency .\n\nThe report did not say where the S-400 had gone. A spokesperson for the Pentagon did not immediately respond to a request for comment about the transfer. A Russian government spokesperson acknowledged Turkey’s move, according to Russia’s TASS news agency , and said the issue had “been discussed in bilateral contacts with our Turkish counterparts.”\n\nSource: Breaking Defense — Read full article at the source link below.",
+      "established": [
+        "Reported by Breaking Defense on 2026-12-30: WASHINGTON — The Turkish government said today that its Russian-made S-400 air defense systems have been sent out of the country, in a development that would remove a major, if initial, obstacle to Ankara finally getting back under the F-35 umbrella.",
+        "Reported by Breaking Defense on 2026-12-30: “The S-400 Long-Range Air and Missile Defense Systems have departed our country. A letter concerning the matter has been sent to the US Secretary of Defense by our Minister,” Turkey’s National Defense Ministry said in a statement, according to Turkey’s state-run Anadolu Agency ."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "Breaking Defense",
+          "date": "2026-12-30",
+          "url": "https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 16:00 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
-        "Theater / Location: Russia (55.7558, 37.6173)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+        "Location: Russia (55.7558, 37.6173)",
+        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
       ],
       "sourceUrl": "https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/"
     },
@@ -160,12 +307,33 @@
       "date": "2026-12-30",
       "lat": 21.5218,
       "lon": -77.7812,
+      "bluf": "Watch: Trump says Secretary of State Marco Rubio having 'extremely good talks' with Cuba",
       "summary": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
-      "body": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".\n\nSource: BBC World (Auto-ingested breaking security/OSINT RSS feed).",
+      "body": "Watch: Trump says Secretary of State Marco Rubio having 'extremely good talks' with Cuba\n\nPresident Donald Trump has said the US is communicating regularly with Cuban officials, two days after American strikes on the island which have drawn fierce international criticism.\n\nTrump said Secretary of State Marco Rubio was holding \"extremely good talks\" with Cuban figures on a \"daily basis, an hourly basis\". He said Rubio would discuss US terms, without giving further details.\n\nSource: BBC World — Read full article at the source link below.",
+      "established": [
+        "Reported by BBC World on 2026-12-30: Watch: Trump says Secretary of State Marco Rubio having 'extremely good talks' with Cuba",
+        "Reported by BBC World on 2026-12-30: President Donald Trump has said the US is communicating regularly with Cuban officials, two days after American strikes on the island which have drawn fierce international criticism."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "BBC World",
+          "date": "2026-12-30",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 16:01 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-30)",
-        "Theater / Location: Cuba (21.5218, -77.7812)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+        "Location: Cuba (21.5218, -77.7812)",
+        "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
       ],
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
     },
@@ -177,12 +345,33 @@
       "date": "2026-12-29",
       "lat": 21.5218,
       "lon": -77.7812,
+      "bluf": "The Trump administration is increasingly invoking the security of commercial shipping and U.S. energy exports to justify Monday’s military strikes against Cuba, raising questions about what threat the island actually posed to merchant vessels before the attacks.",
       "summary": "The Trump administration is increasingly invoking the security of commercial shipping and U.S. energy exports to justify Monday’s military strikes against Cuba, raising questions about what threat the island actually...",
-      "body": "The Trump administration is increasingly invoking the security of commercial shipping and U.S. energy exports to justify Monday’s military strikes against Cuba, raising questions about what threat the island actually...\n\nSource: gCaptain (Auto-ingested breaking security/OSINT RSS feed).",
+      "body": "The Trump administration is increasingly invoking the security of commercial shipping and U.S. energy exports to justify Monday’s military strikes against Cuba, raising questions about what threat the island actually posed to merchant vessels before the attacks.\n\nSpeaking Tuesday during an emergency meeting of the United Nations Security Council, U.S. Ambassador Mike Waltz held up a White House graphic reading “90 Miles. Minutes Away,” highlighting the proximity of Cuba’s alleged drone capabilities to major shipping routes.\n\n“These major shipping lanes—which are emanating from major ports in the Gulf of America through the Florida Straits, through the Yucatán Channel—run within just miles of where this drone capability existed. Thousands of ships take these routes every single month,” Waltz said.\n\nSource: gCaptain — Read full article at the source link below.",
+      "established": [
+        "Reported by gCaptain on 2026-12-29: The Trump administration is increasingly invoking the security of commercial shipping and U.S. energy exports to justify Monday’s military strikes against Cuba, raising questions about what threat the island actually posed to merchant vessels before the attacks.",
+        "Reported by gCaptain on 2026-12-29: Speaking Tuesday during an emergency meeting of the United Nations Security Council, U.S. Ambassador Mike Waltz held up a White House graphic reading “90 Miles. Minutes Away,” highlighting the proximity of Cuba’s alleged drone capabilities to major shipping routes."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "gCaptain",
+          "date": "2026-12-29",
+          "url": "https://gcaptain.com/trump-administration-increasingly-invokes-shipping-security-to-justify-cuba-strikes-but-where-was-the-threat/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 16:00 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-29)",
-        "Theater / Location: Cuba (21.5218, -77.7812)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+        "Location: Cuba (21.5218, -77.7812)",
+        "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
       ],
       "sourceUrl": "https://gcaptain.com/trump-administration-increasingly-invokes-shipping-security-to-justify-cuba-strikes-but-where-was-the-threat/"
     },
@@ -194,12 +383,33 @@
       "date": "2026-12-29",
       "lat": 23.1136,
       "lon": -82.3666,
-      "summary": "Satellite images show what the F-35s attacked during their raid on a Cuban shipyard that the White House claimed to house \"advanced\" drone capabilities. The post Cuban Shipyard Before And After 32 Small Diameter Bombs Hi...",
-      "body": "Satellite images show what the F-35s attacked during their raid on a Cuban shipyard that the White House claimed to house \"advanced\" drone capabilities. The post Cuban Shipyard Before And After 32 Small Diameter Bombs Hit It appeared first on TWZ .\n\nSource: The War Zone (Auto-ingested breaking security/OSINT RSS feed).",
+      "bluf": "The day after the U.S. executed an unprecedented strike on Cuba that the White House says was aimed at taking out the country’s weaponized drone capabilities , we are seeing what was actually targeted and the damage inflicted on those targets. The satellite images come to us courtesy of Vantor and were shot through...",
+      "summary": "Satellite images show what the F-35s attacked during their raid on a Cuban shipyard that the White House claimed to house \"advanced\" drone capabilities. The post Cuban Shipyard Before And After 32 Small Diameter Bombs Hit It appeared first ...",
+      "body": "The day after the U.S. executed an unprecedented strike on Cuba that the White House says was aimed at taking out the country’s weaponized drone capabilities , we are seeing what was actually targeted and the damage inflicted on those targets. The satellite images come to us courtesy of Vantor and were shot through partial cloud cover earlier today.\n\nThe facility that F-35s attacked, launching 32 Small Diameter Bombs at standoff range from the target (up to around 50 miles away), was the Granma Military Industrial Company, which sits opposite Old Havana, across the harbor in the Casablanca district. Presumably this is the same location that the images the Trump administration has shown as proof of advanced drone capabilities were taken. The facility helps sustain the Cuban navy and also does some development work.\n\nThe damage shown is consistent with GBU-39/B Small Diameter Bomb damage that we have seen repeatedly over the weapon’s two decades of service. The bomb, which has pop-out wings so it can glide to its target under GPS/INS autopilot, is a 250lb-class weapon (although it weighs closer to 300lbs) and contains a relatively small warhead that punches above its weight class. Capable of penetrating even fortified surface structures, SDBs are well proven for their pinpoint precision and low collateral damage, with localized yet powerful effects.\n\nSource: The War Zone — Read full article at the source link below.",
+      "established": [
+        "Reported by The War Zone on 2026-12-29: The day after the U.S. executed an unprecedented strike on Cuba that the White House says was aimed at taking out the country’s weaponized drone capabilities , we are seeing what was actually targeted and the damage inflicted on those targets. The satellite images come to us courtesy of Vantor and were shot through partial cloud cover earlier today.",
+        "Reported by The War Zone on 2026-12-29: The facility that F-35s attacked, launching 32 Small Diameter Bombs at standoff range from the target (up to around 50 miles away), was the Granma Military Industrial Company, which sits opposite Old Havana, across the harbor in the Casablanca district. Presumably this is the same location that the images the Trump administration has shown as proof of advanced drone capabilities were taken. The facility helps sustain the Cuban navy and also does some development work."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The War Zone",
+          "date": "2026-12-29",
+          "url": "https://www.twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 16:00 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-29)",
-        "Theater / Location: Havana, Cuba (23.1136, -82.3666)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+        "Location: Havana, Cuba (23.1136, -82.3666)",
+        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
       ],
       "sourceUrl": "https://www.twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it"
     },
@@ -211,12 +421,33 @@
       "date": "2026-12-29",
       "lat": 34.0,
       "lon": -40.0,
+      "bluf": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
       "summary": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
-      "body": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.\n\nSource: The Record (Auto-ingested breaking security/OSINT RSS feed).",
+      "body": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.\n\nGeorg Felber and Johannes Berndorfer of the Vienna University of Technology (TU Wien) presented their research at the Chaos Communication Congress in Hamburg on Sunday.\n\nThey reported the unauthenticated remote code execution flaw to SpaceX last March and the company patched it within hours, they told Recorded Future News.\n\nSource: The Record — Read full article at the source link below.",
+      "established": [
+        "Reported by The Record on 2026-12-29: Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
+        "Reported by The Record on 2026-12-29: Georg Felber and Johannes Berndorfer of the Vienna University of Technology (TU Wien) presented their research at the Chaos Communication Congress in Hamburg on Sunday."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The Record",
+          "date": "2026-12-29",
+          "url": "https://therecord.media/starlink-hack-vienna-students"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 16:00 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-29)",
-        "Theater / Location: Global / Cyber (34.0, -40.0)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+        "Location: Global / Cyber (34.0, -40.0)",
+        "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
       ],
       "sourceUrl": "https://therecord.media/starlink-hack-vienna-students"
     },
@@ -224,16 +455,37 @@
       "id": "news-c667a5d665",
       "title": "Why China’s Aircraft Carrier Sailed Through the Philippines – Twice",
       "category": "Maritime",
-      "region": "Beijing, China",
+      "region": "China",
       "date": "2026-12-29",
-      "lat": 39.9042,
-      "lon": 116.4074,
+      "lat": 35.8617,
+      "lon": 104.1954,
+      "bluf": "Between October and December 2026, the Chinese People’s Liberation Army Navy (PLAN) aircraft carrier Liaoning conducted more than two months of combat-oriented training in distant waters. Its operations spanned the East China Sea, the Western Pacific, the South China Sea, the Sulu Sea, and the Celebes Sea.",
       "summary": "The Liaoning’s repeated passage through Basilan Strait highlights an emerging southern route through the First Island Chain and Beijing’s growing capacity to sustain prolonged operations at sea.",
-      "body": "The Liaoning’s repeated passage through Basilan Strait highlights an emerging southern route through the First Island Chain and Beijing’s growing capacity to sustain prolonged operations at sea.\n\nSource: The Diplomat (Auto-ingested breaking security/OSINT RSS feed).",
+      "body": "Between October and December 2026, the Chinese People’s Liberation Army Navy (PLAN) aircraft carrier Liaoning conducted more than two months of combat-oriented training in distant waters. Its operations spanned the East China Sea, the Western Pacific, the South China Sea, the Sulu Sea, and the Celebes Sea.\n\nThe deployment set a new endurance record for the Liaoning. Its most strategically significant feature, however, was the carrier’s decision to transit the internal waterways of the Philippine archipelago twice during a single deployment, moving between the South China Sea and the Western Pacific.\n\nThese movements offer important insights into the PLAN’s evolving approach to long-range maneuver, maritime route selection, and logistical sustainment. They also raise questions about how regional militaries should assess China’s growing ability to operate beyond the First Island Chain.\n\nSource: The Diplomat — Read full article at the source link below.",
+      "established": [
+        "Reported by The Diplomat on 2026-12-29: Between October and December 2026, the Chinese People’s Liberation Army Navy (PLAN) aircraft carrier Liaoning conducted more than two months of combat-oriented training in distant waters. Its operations spanned the East China Sea, the Western Pacific, the South China Sea, the Sulu Sea, and the Celebes Sea.",
+        "Reported by The Diplomat on 2026-12-29: The deployment set a new endurance record for the Liaoning. Its most strategically significant feature, however, was the carrier’s decision to transit the internal waterways of the Philippine archipelago twice during a single deployment, moving between the South China Sea and the Western Pacific."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The Diplomat",
+          "date": "2026-12-29",
+          "url": "https://thediplomat.com/2026/12/why-chinas-aircraft-carrier-sailed-through-the-philippines-twice/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 16:00 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-29)",
-        "Theater / Location: Beijing, China (39.9042, 116.4074)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+        "Location: China (35.8617, 104.1954)",
+        "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
       ],
       "sourceUrl": "https://thediplomat.com/2026/12/why-chinas-aircraft-carrier-sailed-through-the-philippines-twice/"
     },
@@ -245,12 +497,33 @@
       "date": "2026-12-29",
       "lat": 28.6139,
       "lon": 77.209,
+      "bluf": "A Mk1A lifts off at Aero India 2025, Air Force Station Yelahanka, Bengaluru, India, Feb. 10, 2025.",
       "summary": "As deliveries, development, and acquisition of combat jets take off, India appears to be on a shopping spree. It is actually a belated catch-up.",
-      "body": "As deliveries, development, and acquisition of combat jets take off, India appears to be on a shopping spree. It is actually a belated catch-up.\n\nSource: The Diplomat (Auto-ingested breaking security/OSINT RSS feed).",
+      "body": "A Mk1A lifts off at Aero India 2025, Air Force Station Yelahanka, Bengaluru, India, Feb. 10, 2025.\n\nThere has been a flurry of reports about India’s fighter aircraft development programs and procurements — imminent deliveries of the Light Combat Aircraft (LCA) Mk1A, clarity on development of the Mk2, movement on the design and development of the Advanced Medium Combat Aircraft (AMCA), and the acquisition of 114 Rafale jets from France. Cumulatively, the reports paint a picture of unending delays in both development and procurement, and desperate attempts to catch up and avoid further erosion of operational capabilities.\n\nChips now seem to be falling into place, albeit after much delay. So many fighter aircraft projects at the same time may look like a splurge or a shopping spree, but it’s a rather belated catch-up.\n\nSource: The Diplomat — Read full article at the source link below.",
+      "established": [
+        "Reported by The Diplomat on 2026-12-29: A Mk1A lifts off at Aero India 2025, Air Force Station Yelahanka, Bengaluru, India, Feb. 10, 2025.",
+        "Reported by The Diplomat on 2026-12-29: There has been a flurry of reports about India’s fighter aircraft development programs and procurements — imminent deliveries of the Light Combat Aircraft (LCA) Mk1A, clarity on development of the Mk2, movement on the design and development of the Advanced Medium Combat Aircraft (AMCA), and the acquisition of 114 Rafale jets from France. Cumulatively, the reports paint a picture of unending delays in both development and procurement, and desperate attempts to catch up and avoid further erosion of operational capabilities."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The Diplomat",
+          "date": "2026-12-29",
+          "url": "https://thediplomat.com/2026/12/indias-fighter-aircraft-redux/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 16:00 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-29)",
-        "Theater / Location: New Delhi, India (28.6139, 77.209)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+        "Location: New Delhi, India (28.6139, 77.209)",
+        "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
       ],
       "sourceUrl": "https://thediplomat.com/2026/12/indias-fighter-aircraft-redux/"
     },
@@ -262,12 +535,33 @@
       "date": "2026-12-29",
       "lat": 21.5218,
       "lon": -77.7812,
+      "bluf": "President Donald Trump sent F-35s to bomb Cuba on Monday over a drone threat his administration has yet to substantiate publicly .",
       "summary": "Or were Monday’s strikes the first step toward a long, difficult occupation?",
-      "body": "Or were Monday’s strikes the first step toward a long, difficult occupation?\n\nSource: Defense One (Auto-ingested breaking security/OSINT RSS feed).",
+      "body": "President Donald Trump sent F-35s to bomb Cuba on Monday over a drone threat his administration has yet to substantiate publicly .\n\nCuba’s drone program is real. The public record shows that its military is expanding its drone training, assembly, and weaponization experiments. But nothing indicates that it has weapons that can reach the United States.\n\nOn Monday, Trump said Cuba had been \"developing and testing a weapons program that involved aerial drones, menacing missiles, and unmanned underwater attack systems, including systems that were unbelievably sophisticated, we were surprised to learn.\" He offered no evidence of such sophistication—nor to support other assertions, such as that Havana had spent “A lot of money on Black Lives Matter.”\n\nSource: Defense One — Read full article at the source link below.",
+      "established": [
+        "Reported by Defense One on 2026-12-29: President Donald Trump sent F-35s to bomb Cuba on Monday over a drone threat his administration has yet to substantiate publicly .",
+        "Reported by Defense One on 2026-12-29: Cuba’s drone program is real. The public record shows that its military is expanding its drone training, assembly, and weaponization experiments. But nothing indicates that it has weapons that can reach the United States."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "Defense One",
+          "date": "2026-12-29",
+          "url": "https://www.defenseone.com/threats/2026/12/can-trump-bomb-away-cubas-drone-ambitions/418009/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 16:00 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
-        "Theater / Location: Cuba (21.5218, -77.7812)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+        "Location: Cuba (21.5218, -77.7812)",
+        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
       ],
       "sourceUrl": "https://www.defenseone.com/threats/2026/12/can-trump-bomb-away-cubas-drone-ambitions/418009/"
     },
@@ -279,12 +573,33 @@
       "date": "2026-12-28",
       "lat": 21.5218,
       "lon": -77.7812,
+      "bluf": "U.S. President Donald Trump and other senior American officials have now briefed the public on the strikes on Cuba earlier this morning. Many questions remain about the scale and scope of Cuba’s drone (and missile) arsenal, the expansion of which is said to have precipitated the operation. TWZ has now had a chance...",
       "summary": "The arsenal we were shown wasn't impressive even compared to some non-state actors, but that doesn't mean it was harmless. The post Were Cuba’s Drones Really A Threat? appeared first on TWZ .",
-      "body": "The arsenal we were shown wasn't impressive even compared to some non-state actors, but that doesn't mean it was harmless. The post Were Cuba’s Drones Really A Threat? appeared first on TWZ .\n\nSource: The War Zone (Auto-ingested breaking security/OSINT RSS feed).",
+      "body": "U.S. President Donald Trump and other senior American officials have now briefed the public on the strikes on Cuba earlier this morning. Many questions remain about the scale and scope of Cuba’s drone (and missile) arsenal, the expansion of which is said to have precipitated the operation. TWZ has now had a chance to more closely examine the pictures of Cuban uncrewed systems that U.S. authorities have released so far as well as evaluate the U.S. claims surrounding Cuba’s drone programs.\n\nReaders can get up to speed first on what is known about the strikes on Cuba more broadly with our earlier coverage .\n\n“At my direction last night, the United States military and Southern Command carried out precision strikes against the communist regime in Cuba to eliminate attack drones, of which there were many and powerful,” Trump said in his opening remarks at a press conference this morning at his Mar-a-Lago estate in Palm Beach, Florida. “Cuba has been covertly building, developing, and testing a weapons program that involved aerial drones, menacing missiles, and unmanned underwater attack systems, including systems that were unbelievably sophisticated, we were surprised to learn.”\n\nSource: The War Zone — Read full article at the source link below.",
+      "established": [
+        "Reported by The War Zone on 2026-12-28: U.S. President Donald Trump and other senior American officials have now briefed the public on the strikes on Cuba earlier this morning. Many questions remain about the scale and scope of Cuba’s drone (and missile) arsenal, the expansion of which is said to have precipitated the operation. TWZ has now had a chance to more closely examine the pictures of Cuban uncrewed systems that U.S. authorities have released so far as well as evaluate the U.S. claims surrounding Cuba’s drone programs.",
+        "Reported by The War Zone on 2026-12-28: Readers can get up to speed first on what is known about the strikes on Cuba more broadly with our earlier coverage ."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The War Zone",
+          "date": "2026-12-28",
+          "url": "https://www.twz.com/news-features/were-cubas-drones-really-a-threat"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 16:00 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-28)",
-        "Theater / Location: Cuba (21.5218, -77.7812)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+        "Location: Cuba (21.5218, -77.7812)",
+        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
       ],
       "sourceUrl": "https://www.twz.com/news-features/were-cubas-drones-really-a-threat"
     },
@@ -296,12 +611,33 @@
       "date": "2026-12-28",
       "lat": 21.5218,
       "lon": -77.7812,
+      "bluf": "The United States has launched a limited set of strikes on Cuba, ostensibly targeting uncrewed aerial and maritime capabilities. This follows a recent build-up of U.S. military air and other forces in the region, and weeks of escalating rhetoric from American officials.",
       "summary": "U.S. F-35s spearheaded the strikes which, according to President Trump, were limited to Cuba's \"offensive drone and missile program.\" The post U.S. Executes Unprecedented Strikes On Cuba (Updated) appeared first on TWZ .",
-      "body": "U.S. F-35s spearheaded the strikes which, according to President Trump, were limited to Cuba's \"offensive drone and missile program.\" The post U.S. Executes Unprecedented Strikes On Cuba (Updated) appeared first on TWZ .\n\nSource: The War Zone (Auto-ingested breaking security/OSINT RSS feed).",
+      "body": "The United States has launched a limited set of strikes on Cuba, ostensibly targeting uncrewed aerial and maritime capabilities. This follows a recent build-up of U.S. military air and other forces in the region, and weeks of escalating rhetoric from American officials.\n\nRooftop footage of the US strikes on Cuba tonight. Locals reported a short series of explosions and smoke rising in Havana. pic.twitter.com/qUlMHUNbbG\n\nU.S. President Donald Trump has put out the following statement :\n\nSource: The War Zone — Read full article at the source link below.",
+      "established": [
+        "Reported by The War Zone on 2026-12-28: The United States has launched a limited set of strikes on Cuba, ostensibly targeting uncrewed aerial and maritime capabilities. This follows a recent build-up of U.S. military air and other forces in the region, and weeks of escalating rhetoric from American officials.",
+        "Reported by The War Zone on 2026-12-28: Rooftop footage of the US strikes on Cuba tonight. Locals reported a short series of explosions and smoke rising in Havana. pic.twitter.com/qUlMHUNbbG"
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The War Zone",
+          "date": "2026-12-28",
+          "url": "https://www.twz.com/news-features/u-s-executes-unprecedented-strikes-on-cuba"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 16:00 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-28)",
-        "Theater / Location: Cuba (21.5218, -77.7812)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+        "Location: Cuba (21.5218, -77.7812)",
+        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
       ],
       "sourceUrl": "https://www.twz.com/news-features/u-s-executes-unprecedented-strikes-on-cuba"
     },
@@ -309,16 +645,37 @@
       "id": "news-cacaf599d4",
       "title": "Additional Details Emerge About U.S. Strike Against Cuba",
       "category": "Aviation & OSINT",
-      "region": "Havana, Cuba",
+      "region": "Cuba",
       "date": "2026-12-28",
-      "lat": 23.1136,
-      "lon": -82.3666,
-      "summary": "The U.S. released new details on the strike against Cuba, which saw four F-35s launching 32 Small Diameter Bombs against targets related to the drone program in Havana. As we reported earlier, on Dec. 28, 2026, U.S. Pres...",
-      "body": "The U.S. released new details on the strike against Cuba, which saw four F-35s launching 32 Small Diameter Bombs against targets related to the drone program in Havana. As we reported earlier, on Dec. 28, 2026, U.S. President Donald Trump has announced that U.S. military conducted “a precision strike against Cuba to eliminate its offensive […]\n\nSource: The Aviationist (Auto-ingested breaking security/OSINT RSS feed).",
+      "lat": 21.5218,
+      "lon": -77.7812,
+      "bluf": "The President said “the Cuban Regime has been building, assembling and testing various attack drones, both amphibious and aerial, that could directly threaten the United States.” The statement concluded saying that no further strikes are planned, unless Cuba makes “any offensive moves against the U.S.”",
+      "summary": "The U.S. released new details on the strike against Cuba, which saw four F-35s launching 32 Small Diameter Bombs against targets related to the drone program in Havana. As we reported earlier, on Dec. 28, 2026, U.S. President Donald Trump h...",
+      "body": "The President said “the Cuban Regime has been building, assembling and testing various attack drones, both amphibious and aerial, that could directly threaten the United States.” The statement concluded saying that no further strikes are planned, unless Cuba makes “any offensive moves against the U.S.”\n\nHours later, the Trump held a press conference in Mar-a-Lago, Florida. Notably, Vice-President JD Vance was not present, and media also reported he was not present in the operations room during the strike.\n\nPresident Trump Hosts a Press Conference on Cuba, Dec. 28, 2026 https://t.co/Jb1dVe12Hj\n\nSource: The Aviationist — Read full article at the source link below.",
+      "established": [
+        "Reported by The Aviationist on 2026-12-28: The President said “the Cuban Regime has been building, assembling and testing various attack drones, both amphibious and aerial, that could directly threaten the United States.” The statement concluded saying that no further strikes are planned, unless Cuba makes “any offensive moves against the U.S.”",
+        "Reported by The Aviationist on 2026-12-28: Hours later, the Trump held a press conference in Mar-a-Lago, Florida. Notably, Vice-President JD Vance was not present, and media also reported he was not present in the operations room during the strike."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The Aviationist",
+          "date": "2026-12-28",
+          "url": "https://theaviationist.com/2026/12/28/additional-details-emerge-about-u-s-strike-against-cuba/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 16:00 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-28)",
-        "Theater / Location: Havana, Cuba (23.1136, -82.3666)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+        "Location: Cuba (21.5218, -77.7812)",
+        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
       ],
       "sourceUrl": "https://theaviationist.com/2026/12/28/additional-details-emerge-about-u-s-strike-against-cuba/"
     },
@@ -326,16 +683,37 @@
       "id": "news-1d7ce9a5a4",
       "title": "U.S. Forces Launch ‘Precision Strike’ Against Cuba",
       "category": "Aviation & OSINT",
-      "region": "Havana, Cuba",
+      "region": "Cuba",
       "date": "2026-12-28",
-      "lat": 23.1136,
-      "lon": -82.3666,
-      "summary": "U.S. President Donald Trump confirmed on social media that he had directed military action against Cuba’s alleged offensive drone and missile programs, with the Port of Havana being the primary target. Shortly after 07:0...",
-      "body": "U.S. President Donald Trump confirmed on social media that he had directed military action against Cuba’s alleged offensive drone and missile programs, with the Port of Havana being the primary target. Shortly after 07:00 UTC, on Dec. 28, 2026, the U.S. President announced via Truth Social that U.S. forces had launched military action against the […]\n\nSource: The Aviationist (Auto-ingested breaking security/OSINT RSS feed).",
+      "lat": 21.5218,
+      "lon": -77.7812,
+      "bluf": "Main: File image of a U.S. Air Force F-35A. Insets: Images released by the U.S. Government showing Cuban military equipment. (Image credit: U.S. Department of Defense) SHARE U.S. President Donald Trump confirmed on social media that he had directed military action against Cuba’s alleged offensive drone and missile...",
+      "summary": "U.S. President Donald Trump confirmed on social media that he had directed military action against Cuba’s alleged offensive drone and missile programs, with the Port of Havana being the primary target. Shortly after 07:00 UTC, on Dec. 28, 2...",
+      "body": "Main: File image of a U.S. Air Force F-35A. Insets: Images released by the U.S. Government showing Cuban military equipment. (Image credit: U.S. Department of Defense) SHARE U.S. President Donald Trump confirmed on social media that he had directed military action against Cuba’s alleged offensive drone and missile programs, with the Port of Havana being the primary target. Shortly after 07:00 UTC, on Dec. 28, 2026, the U.S. President announced via Truth Social that U.S. forces had launched military action against the Republic of Cuba, targeting “its offensive drone and missile program”.\n\n“We have destroyed the Military Facility and Naval Shipyard in the Port of Havana, which is where the Cuban Regime has been building, assembling, and testing various attack drones, both amphibious and aerial, that could directly threaten the United States,” President Trump added.\n\nA surge of military assets towards Cuba has been noted widely in recent days, coinciding with an increased amount of talk from U.S. Government figures about the perceived threat.\n\nSource: The Aviationist — Read full article at the source link below.",
+      "established": [
+        "Reported by The Aviationist on 2026-12-28: Main: File image of a U.S. Air Force F-35A. Insets: Images released by the U.S. Government showing Cuban military equipment. (Image credit: U.S. Department of Defense) SHARE U.S. President Donald Trump confirmed on social media that he had directed military action against Cuba’s alleged offensive drone and missile programs, with the Port of Havana being the primary target. Shortly after 07:00 UTC, on Dec. 28, 2026, the U.S. President announced via Truth Social that U.S. forces had launched military action against the Republic of Cuba, targeting “its offensive drone and missile program”.",
+        "Reported by The Aviationist on 2026-12-28: “We have destroyed the Military Facility and Naval Shipyard in the Port of Havana, which is where the Cuban Regime has been building, assembling, and testing various attack drones, both amphibious and aerial, that could directly threaten the United States,” President Trump added."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The Aviationist",
+          "date": "2026-12-28",
+          "url": "https://theaviationist.com/2026/12/28/us-forces-attack-cuba/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 16:00 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-28)",
-        "Theater / Location: Havana, Cuba (23.1136, -82.3666)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+        "Location: Cuba (21.5218, -77.7812)",
+        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
       ],
       "sourceUrl": "https://theaviationist.com/2026/12/28/us-forces-attack-cuba/"
     },
@@ -347,12 +725,33 @@
       "date": "2026-12-28",
       "lat": 23.1136,
       "lon": -82.3666,
+      "bluf": "U.S. spy agencies alerted the Trump administration to overseas purchases tied to Cuba’s drone program before U.S. forces bombed a naval shipyard in Havana on Monday, Director of National Intelligence Jay Clayton said, though President Donald Trump said after Clayton’s remarks that the U.S. had no intelligence of an...",
       "summary": "A Monday press conference left open whether U.S. Cyber Command played a role in early-morning operation.",
-      "body": "A Monday press conference left open whether U.S. Cyber Command played a role in early-morning operation.\n\nSource: Defense One (Auto-ingested breaking security/OSINT RSS feed).",
+      "body": "U.S. spy agencies alerted the Trump administration to overseas purchases tied to Cuba’s drone program before U.S. forces bombed a naval shipyard in Havana on Monday, Director of National Intelligence Jay Clayton said, though President Donald Trump said after Clayton’s remarks that the U.S. had no intelligence of an imminent Cuban attack.\n\nSpeaking at a Mar-a-Lago news conference, Clayton said drones had become considerably more lethal over the past year or two, changing how intelligence officials viewed Cuba’s efforts to acquire them. “We had activity on the ground, 90 miles from the homeland,” he said, citing “procurement from around the globe.”\n\nTrump told reporters he believed “something would have happened at some point.”\n\nSource: Defense One — Read full article at the source link below.",
+      "established": [
+        "Reported by Defense One on 2026-12-28: U.S. spy agencies alerted the Trump administration to overseas purchases tied to Cuba’s drone program before U.S. forces bombed a naval shipyard in Havana on Monday, Director of National Intelligence Jay Clayton said, though President Donald Trump said after Clayton’s remarks that the U.S. had no intelligence of an imminent Cuban attack.",
+        "Reported by Defense One on 2026-12-28: Speaking at a Mar-a-Lago news conference, Clayton said drones had become considerably more lethal over the past year or two, changing how intelligence officials viewed Cuba’s efforts to acquire them. “We had activity on the ground, 90 miles from the homeland,” he said, citing “procurement from around the globe.”"
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "Defense One",
+          "date": "2026-12-28",
+          "url": "https://www.defenseone.com/threats/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/418000/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 16:00 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-28)",
-        "Theater / Location: Havana, Cuba (23.1136, -82.3666)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+        "Location: Havana, Cuba (23.1136, -82.3666)",
+        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
       ],
       "sourceUrl": "https://www.defenseone.com/threats/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/418000/"
     },
@@ -360,16 +759,37 @@
       "id": "news-faa3f5c720",
       "title": "F-35 fighters and small diameter bombs: Here’s how the US says it struck a weapons facility in Cuba",
       "category": "Aviation & OSINT",
-      "region": "Havana, Cuba",
+      "region": "Cuba",
       "date": "2026-12-28",
-      "lat": 23.1136,
-      "lon": -82.3666,
+      "lat": 21.5218,
+      "lon": -77.7812,
+      "bluf": "WASHINGTON — The US military used four F-35A Lightning II fighter jets armed with small-diameter bombs to strike a weapons facility at the port of Havana, targeting what the Pentagon described as part of Cuba’s unmanned weapons program, according to a senior military official.",
       "summary": "The administration defended the strike as necessary to counter a weapons threat near US shores, while Havana and lawmakers in both parties questioned its justification and congressional oversight.",
-      "body": "The administration defended the strike as necessary to counter a weapons threat near US shores, while Havana and lawmakers in both parties questioned its justification and congressional oversight.\n\nSource: Breaking Defense (Auto-ingested breaking security/OSINT RSS feed).",
+      "body": "WASHINGTON — The US military used four F-35A Lightning II fighter jets armed with small-diameter bombs to strike a weapons facility at the port of Havana, targeting what the Pentagon described as part of Cuba’s unmanned weapons program, according to a senior military official.\n\nHours after the strike, Chairman of the Joint Chiefs of Staff Gen. Dan Caine told reporters the operation began taking shape Sunday afternoon, when US military leaders repositioned ships, aircraft, weapons and personnel. The joint force also spent days gathering intelligence on the target, using airborne assets and other classified platforms to refine its understanding of the facility’s role in producing unmanned weapons.\n\n“The first launch was intelligence and refueling aircraft — including KC-135s, KC-46 tankers — along with other various capabilities and platforms, gathering final information on the target to enable the SOUTHCOM [US Southern Command] strike to execute and proceed as planned,” Caine said today during a press conference at Mar-a-Lago in Florida. He was joined on stage by President Donald Trump, Secretary of State Marco Rubio and Defense Secretary Pete Hegseth.\n\nSource: Breaking Defense — Read full article at the source link below.",
+      "established": [
+        "Reported by Breaking Defense on 2026-12-28: WASHINGTON — The US military used four F-35A Lightning II fighter jets armed with small-diameter bombs to strike a weapons facility at the port of Havana, targeting what the Pentagon described as part of Cuba’s unmanned weapons program, according to a senior military official.",
+        "Reported by Breaking Defense on 2026-12-28: Hours after the strike, Chairman of the Joint Chiefs of Staff Gen. Dan Caine told reporters the operation began taking shape Sunday afternoon, when US military leaders repositioned ships, aircraft, weapons and personnel. The joint force also spent days gathering intelligence on the target, using airborne assets and other classified platforms to refine its understanding of the facility’s role in producing unmanned weapons."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "Breaking Defense",
+          "date": "2026-12-28",
+          "url": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 16:00 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-28)",
-        "Theater / Location: Havana, Cuba (23.1136, -82.3666)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+        "Location: Cuba (21.5218, -77.7812)",
+        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
       ],
       "sourceUrl": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/"
     },
@@ -381,12 +801,33 @@
       "date": "2026-12-16",
       "lat": 34.0,
       "lon": -40.0,
-      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn the...",
-      "body": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.\n\nSource: Krebs on Security (Auto-ingested breaking security/OSINT RSS feed).",
+      "bluf": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are...",
+      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms ...",
+      "body": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.\n\nThe FBI recently joined many security firms in warning about a spike in automated attacks from ARTEX , an AI-based autonomous penetration testing tool first released on GitHub in July 2026. ARTEX’s developer pulled the code offline in October after media reports identified its use in a growing number of cyber intrusions, but by that time the code had already been incorporated or “forked” into several dozen open-source copycat variants, with names like CyberStrikeAI and Cairn .\n\nSource: Krebs on Security — Read full article at the source link below.",
+      "established": [
+        "Reported by Krebs on Security on 2026-12-16: The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.",
+        "Reported by Krebs on Security on 2026-12-16: The FBI recently joined many security firms in warning about a spike in automated attacks from ARTEX , an AI-based autonomous penetration testing tool first released on GitHub in July 2026. ARTEX’s developer pulled the code offline in October after media reports identified its use in a growing number of cyber intrusions, but by that time the code had already been incorporated or “forked” into several dozen open-source copycat variants, with names like CyberStrikeAI and Cairn ."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "Krebs on Security",
+          "date": "2026-12-16",
+          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 16:00 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
-        "Theater / Location: Global / Cyber (34.0, -40.0)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+        "Location: Global / Cyber (34.0, -40.0)",
+        "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
       ],
       "sourceUrl": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
     },
@@ -398,12 +839,33 @@
       "date": "2026-12-11",
       "lat": 55.7558,
       "lon": 37.6173,
-      "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. ...",
-      "body": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name \"Enigmoss\" -- has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange's domains are seized or sanctioned.\n\nSource: Krebs on Security (Auto-ingested breaking security/OSINT RSS feed).",
+      "bluf": "Cryptomus , a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus — currently transitioning to a new brand name...",
+      "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since t...",
+      "body": "Cryptomus , a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus — currently transitioning to a new brand name “ Enigmoss ” — has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange’s domains are seized or sanctioned.\n\nOn October 8, the U.K. issued sanctions (PDF) against Cryptomus — previously known as Xeltox Enterprises and Certa Payments — for processing payments that benefit the Russian government and its financial institutions. The sanctions froze Cryptomus assets at U.K. banks, and barred British companies from offering it any business, virtual or otherwise.\n\nAs noted in our 2024 investigation How Cryptocurrency Turns to Cash in Russian Banks , Cryptomus has long been a key payment processor for dozens of cryptocurrency exchanges and websites hawking services advertised on cybercrime forums. The company has changed its name several times since emerging in 2022, most recently to “ Heleket ” last year after the Canadian government levied a record CAD $176 million fine against the platform for anti-money laundering (AML) violations.\n\nSource: Krebs on Security — Read full article at the source link below.",
+      "established": [
+        "Reported by Krebs on Security on 2026-12-11: Cryptomus , a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus — currently transitioning to a new brand name “ Enigmoss ” — has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange’s domains are seized or sanctioned.",
+        "Reported by Krebs on Security on 2026-12-11: On October 8, the U.K. issued sanctions (PDF) against Cryptomus — previously known as Xeltox Enterprises and Certa Payments — for processing payments that benefit the Russian government and its financial institutions. The sanctions froze Cryptomus assets at U.K. banks, and barred British companies from offering it any business, virtual or otherwise."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "Krebs on Security",
+          "date": "2026-12-11",
+          "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 16:00 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
-        "Theater / Location: Russia (55.7558, 37.6173)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+        "Location: Russia (55.7558, 37.6173)",
+        "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
       ],
       "sourceUrl": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/"
     },
@@ -502,70 +964,6 @@
         "Cross-check local emergency notices and satellite imagery for evolving impact."
       ],
       "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584679"
-    },
-    {
-      "id": "eonet-EONET_27375",
-      "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
-      "category": "Natural Hazards",
-      "region": "Wildfires",
-      "date": "2026-12-19",
-      "lat": 31.1242,
-      "lon": -93.7917,
-      "summary": "Active wildfires tracked via NASA Earth Observatory Natural Event Tracker (EONET v3).",
-      "body": "Event: Prescribed Fire Rx Newton 0510, Newton, Texas\nClassification: Wildfires\nCoordinates: 31.1242, -93.7917\n\nAuto-ingested from NASA EONET v3 open-event telemetry.",
-      "watchpoints": [
-        "Hazard Type: Wildfires",
-        "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor."
-      ],
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXTXS-2610510"
-    },
-    {
-      "id": "eonet-EONET_27297",
-      "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
-      "category": "Natural Hazards",
-      "region": "Wildfires",
-      "date": "2026-12-15",
-      "lat": 29.6921,
-      "lon": -93.9398,
-      "summary": "Active wildfires tracked via NASA Earth Observatory Natural Event Tracker (EONET v3).",
-      "body": "Event: Prescribed Fire TPR Texas Point RX, Jefferson, Texas\nClassification: Wildfires\nCoordinates: 29.6921, -93.9398\n\nAuto-ingested from NASA EONET v3 open-event telemetry.",
-      "watchpoints": [
-        "Hazard Type: Wildfires",
-        "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor."
-      ],
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXTPR-000061"
-    },
-    {
-      "id": "eonet-EONET_27298",
-      "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
-      "category": "Natural Hazards",
-      "region": "Wildfires",
-      "date": "2026-12-15",
-      "lat": 28.9141,
-      "lon": -95.5661,
-      "summary": "Active wildfires tracked via NASA Earth Observatory Natural Event Tracker (EONET v3).",
-      "body": "Event: Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas\nClassification: Wildfires\nCoordinates: 28.9141, -95.5661\n\nAuto-ingested from NASA EONET v3 open-event telemetry.",
-      "watchpoints": [
-        "Hazard Type: Wildfires",
-        "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor."
-      ],
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000011"
-    },
-    {
-      "id": "eonet-EONET_27299",
-      "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
-      "category": "Natural Hazards",
-      "region": "Wildfires",
-      "date": "2026-12-15",
-      "lat": 28.7612,
-      "lon": -95.8228,
-      "summary": "Active wildfires tracked via NASA Earth Observatory Natural Event Tracker (EONET v3).",
-      "body": "Event: Prescribed Fire BRR Brood Pond RX, Matagorda, Texas\nClassification: Wildfires\nCoordinates: 28.7612, -95.8228\n\nAuto-ingested from NASA EONET v3 open-event telemetry.",
-      "watchpoints": [
-        "Hazard Type: Wildfires",
-        "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor."
-      ],
-      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000020"
     },
     {
       "id": "usgs-us7000u9d2",
