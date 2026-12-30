@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T08:40:13Z",
-  "count": 38,
-  "apiItems": 29,
-  "rssItems": 9,
+  "updatedAt": "2026-12-30T09:36:57Z",
+  "count": 36,
+  "apiItems": 28,
+  "rssItems": 8,
   "checks": [
     {
       "id": "fc-congressallianceclaim",
@@ -335,19 +335,19 @@
       "sourceType": "RSS Feed"
     },
     {
-      "id": "rss-isfallinglacksupport",
-      "claim": "Rollins’ Claims About Why SNAP Enrollment Is Falling Lack Support",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
+      "id": "fc-isfallinglacksupport",
+      "claim": "The \"biggest driver\" of falling SNAP enrollment \"is the fact that more Americans are working today than ever before.”",
+      "claimant": "Brooke Rollins",
+      "rating": "Unsupported",
       "publisher": "FactCheck.org",
       "date": "2026-12-15",
-      "title": "Since the start of the second Trump administration, the number of people receiving food assistance benefits through the Supplemental Nutrition Assistance Program has dropped by nearly 6.6 million. Agr…",
+      "title": "Rollins' Claims About Why SNAP Enrollment Is Falling Lack Support",
       "url": "https://www.factcheck.org/2026/12/rollins-claims-about-why-snap-enrollment-is-falling-lack-support/",
-      "sourceType": "RSS Feed"
+      "sourceType": "Google Fact Check API"
     },
     {
       "id": "fc-msaboutinterestrates",
-      "claim": "Lowering interest rates \"alone would allow us to develop a major surplus, which would be used to rapidly pay down our 40 Trillion Dollars in Debt.\"",
+      "claim": "\"There is no Inflation.\"",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
@@ -398,28 +398,6 @@
       "date": "2026-02-11",
       "title": "Trump Oversells Recent U.S. Economic Growth",
       "url": "https://www.factcheck.org/2026/02/trump-oversells-recent-u-s-economic-growth/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-tariffsboycottthreat",
-      "claim": "Mexico's president threatened a global boycott of US goods in an open letter to US voters.",
-      "claimant": "Facebook user",
-      "rating": "False. There's no evidence Claudia Sheinbaum made the statement, which has been circulating online without attribution since before she became president.",
-      "publisher": "AAP",
-      "date": "2025-04-15",
-      "title": "Mexican president didn't say US economy will 'crumble' in tariffs ...",
-      "url": "https://aap.com.au/factcheck/mexican-president-didnt-say-us-economy-will-crumble-in-tariffs-boycott-threat/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-heuseconomya68755181",
-      "claim": "\"Biden is destroying law and order, and our economy is in a free fall.\"",
-      "claimant": "Tim Scott",
-      "rating": "Misleading",
-      "publisher": "DW News",
-      "date": "2024-04-06",
-      "title": "Fact check: Is Biden or Trump better for the US economy?",
-      "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
       "sourceType": "Google Fact Check API"
     }
   ]
