@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T10:27:16Z",
+  "updatedAt": "2026-12-30T11:19:23Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -34,6 +34,40 @@
       "sourceUrl": "https://www.worldmonitor.app/"
     },
     {
+      "id": "news-ae1e3c909a",
+      "title": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow’s Arctic Gas Exports",
+      "category": "Maritime",
+      "region": "London, UK",
+      "date": "2026-12-30",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "summary": "Russia's largest Arctic LNG project is showing early signs of disruption as a growing number of its specialized icebreaking tankers gather off Norway, just days before sweeping European Union and British restrictions tak...",
+      "body": "Russia's largest Arctic LNG project is showing early signs of disruption as a growing number of its specialized icebreaking tankers gather off Norway, just days before sweeping European Union and British restrictions take effect.\n\nSource: gCaptain (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: gCaptain (2026-12-30)",
+        "Theater / Location: London, UK (51.5074, -0.1278)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://gcaptain.com/russian-lng-tankers-pile-up-off-norway-as-sanctions-threaten-moscows-arctic-gas-exports/"
+    },
+    {
+      "id": "news-48e230e7f3",
+      "title": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria",
+      "category": "Maritime",
+      "region": "Syria",
+      "date": "2026-12-30",
+      "lat": 34.8021,
+      "lon": 38.9968,
+      "summary": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from th...",
+      "body": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.\n\nSource: gCaptain (Auto-ingested breaking security/OSINT RSS feed).",
+      "watchpoints": [
+        "Source: gCaptain (2026-12-30)",
+        "Theater / Location: Syria (34.8021, 38.9968)",
+        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
+      ],
+      "sourceUrl": "https://gcaptain.com/iraq-tests-hormuz-bypass-with-second-oil-cargo-through-syria/"
+    },
+    {
       "id": "news-0f57543750",
       "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
       "category": "Geopolitics",
@@ -41,8 +75,8 @@
       "date": "2026-12-30",
       "lat": 21.5218,
       "lon": -77.7812,
-      "summary": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
-      "body": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".\n\nSource: BBC World (Auto-ingested breaking security/OSINT RSS feed).",
+      "summary": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
+      "body": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".\n\nSource: BBC World (Auto-ingested breaking security/OSINT RSS feed).",
       "watchpoints": [
         "Source: BBC World (2026-12-30)",
         "Theater / Location: Cuba (21.5218, -77.7812)",
@@ -66,40 +100,6 @@
         "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
       ],
       "sourceUrl": "https://gcaptain.com/trump-administration-increasingly-invokes-shipping-security-to-justify-cuba-strikes-but-where-was-the-threat/"
-    },
-    {
-      "id": "news-e9fe970d28",
-      "title": "Two LNG Tankers Divert Away From Florida Straits After U.S. Strikes on Cuba",
-      "category": "Maritime",
-      "region": "Cuba",
-      "date": "2026-12-29",
-      "lat": 21.5218,
-      "lon": -77.7812,
-      "summary": "Two LNG tankers have changed course away from the Florida Straits and towards the Yucatan Channel, ship tracking data showed on Tuesday, in a possible sign of rising concerns about maritime security in the region after U...",
-      "body": "Two LNG tankers have changed course away from the Florida Straits and towards the Yucatan Channel, ship tracking data showed on Tuesday, in a possible sign of rising concerns about maritime security in the region after US forces struck military facilities in Cuba early on Monday.\n\nSource: gCaptain (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: gCaptain (2026-12-29)",
-        "Theater / Location: Cuba (21.5218, -77.7812)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://gcaptain.com/two-lng-tankers-divert-away-from-florida-straits-after-u-s-strikes-on-cuba/"
-    },
-    {
-      "id": "news-2d77d795fa",
-      "title": "Drone Attack Kills Indian Seafarer in Strait of Hormuz",
-      "category": "Aviation & OSINT",
-      "region": "Strait of Hormuz",
-      "date": "2026-12-29",
-      "lat": 26.5667,
-      "lon": 56.25,
-      "summary": "A drone attack on an Antigua and Barbuda-flagged commercial vessel in the Strait of Hormuz killed an Indian seafarer, India said on Tuesday, as tensions continue to escalate in the Middle East.",
-      "body": "A drone attack on an Antigua and Barbuda-flagged commercial vessel in the Strait of Hormuz killed an Indian seafarer, India said on Tuesday, as tensions continue to escalate in the Middle East.\n\nSource: gCaptain (Auto-ingested breaking security/OSINT RSS feed).",
-      "watchpoints": [
-        "Source: gCaptain (2026-12-29)",
-        "Theater / Location: Strait of Hormuz (26.5667, 56.25)",
-        "Cross-check ADS-B Exchange, MarineTraffic AIS, and Liveuamap on Live Desk for live telemetry."
-      ],
-      "sourceUrl": "https://gcaptain.com/drone-attack-kills-indian-seafarer-in-strait-of-hormuz/"
     },
     {
       "id": "news-772388f967",

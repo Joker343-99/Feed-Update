@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T10:27:21Z",
+  "updatedAt": "2026-12-30T11:19:29Z",
   "count": 38,
-  "apiItems": 28,
-  "rssItems": 10,
+  "apiItems": 29,
+  "rssItems": 9,
   "checks": [
     {
       "id": "fc-congressallianceclaim",
@@ -346,15 +346,15 @@
       "sourceType": "RSS Feed"
     },
     {
-      "id": "rss-msaboutinterestrates",
-      "claim": "Trump’s False, Unsupported Claims About Interest Rates",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
+      "id": "fc-msaboutinterestrates",
+      "claim": "\"There is no Inflation.\"",
+      "claimant": "Donald Trump",
+      "rating": "False",
       "publisher": "FactCheck.org",
       "date": "2026-12-14",
-      "title": "Prior to the Federal Reserve announcing an increase in its benchmark interest rate on Dec. 9, President Donald Trump said that rates should be cut while making unsubstantiated claims that a rate decre…",
+      "title": "Trump's False, Unsupported Claims About Interest Rates",
       "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/",
-      "sourceType": "RSS Feed"
+      "sourceType": "Google Fact Check API"
     },
     {
       "id": "rss-romotionwebsiteupdate",
@@ -401,25 +401,25 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "fc-tariffsboycottthreat",
+      "claim": "Mexico's president threatened a global boycott of US goods in an open letter to US voters.",
+      "claimant": "Facebook user",
+      "rating": "False. There's no evidence Claudia Sheinbaum made the statement, which has been circulating online without attribution since before she became president.",
+      "publisher": "AAP",
+      "date": "2025-04-15",
+      "title": "Mexican president didn't say US economy will 'crumble' in tariffs ...",
+      "url": "https://aap.com.au/factcheck/mexican-president-didnt-say-us-economy-will-crumble-in-tariffs-boycott-threat/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
       "id": "fc-heuseconomya68755181",
-      "claim": "\"This is the Trump stock market because my polls against Biden are so good that investors are projecting that I will win, and that will drive the market up.\"",
-      "claimant": "Donald Trump",
+      "claim": "\"Joe Biden unleashed inflation on America, at record levels, and it doesn't go away.\"",
+      "claimant": "Glenn Allen Youngkin",
       "rating": "False",
       "publisher": "DW News",
       "date": "2024-04-06",
       "title": "Fact check: Is Biden or Trump better for the US economy?",
       "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-tradingandinvestment",
-      "claim": "The UK is the largest investor in the US economy.",
-      "claimant": "Unspecified",
-      "rating": "Correct. UK-based companies invested around $541 billion in the USA in 2017, based on official US figures. That made it the top investor in the country.",
-      "publisher": "Full Fact",
-      "date": "2019-06-06",
-      "title": "UK-US trading and investment: a special relationship – Full Fact",
-      "url": "https://fullfact.org/economy/uk-us-trading-and-investment/",
       "sourceType": "Google Fact Check API"
     }
   ]
