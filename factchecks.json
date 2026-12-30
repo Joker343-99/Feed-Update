@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T19:17:52Z",
-  "count": 38,
-  "apiItems": 29,
+  "updatedAt": "2026-12-30T20:07:06Z",
+  "count": 37,
+  "apiItems": 28,
   "rssItems": 9,
   "checks": [
     {
@@ -347,9 +347,9 @@
     },
     {
       "id": "fc-msaboutinterestrates",
-      "claim": "Lowering interest rates \"alone would allow us to develop a major surplus, which would be used to rapidly pay down our 40 Trillion Dollars in Debt.\"",
+      "claim": "\"We should have a GDP of 20, and even 25%, and low Interest Rates will let us do that.\"",
       "claimant": "Donald Trump",
-      "rating": "False",
+      "rating": "Unsupported",
       "publisher": "FactCheck.org",
       "date": "2026-12-14",
       "title": "Trump's False, Unsupported Claims About Interest Rates",
@@ -390,6 +390,17 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "fc-whatistruea76117703",
+      "claim": "\"Inflation is plummeting,\" Trump said, adding, \"the Biden administration and its allies in Congress gave us the worst inflation in the history of our country.\"",
+      "claimant": "Donald Trump",
+      "rating": "False",
+      "publisher": "DW News",
+      "date": "2026-02-25",
+      "title": "Fact check: Trump's State of the Union address debunked",
+      "url": "https://www.dw.com/en/fact-check-donald-trump-claims-biden-inflation-ending-wars-migration-what-is-true/a-76117703",
+      "sourceType": "Google Fact Check API"
+    },
+    {
       "id": "fc-entuseconomicgrowth",
       "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
       "claimant": "Donald Trump",
@@ -398,28 +409,6 @@
       "date": "2026-02-11",
       "title": "Trump Oversells Recent U.S. Economic Growth",
       "url": "https://www.factcheck.org/2026/02/trump-oversells-recent-u-s-economic-growth/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-tariffsboycottthreat",
-      "claim": "Mexico's president threatened a global boycott of US goods in an open letter to US voters.",
-      "claimant": "Facebook user",
-      "rating": "False. There's no evidence Claudia Sheinbaum made the statement, which has been circulating online without attribution since before she became president.",
-      "publisher": "AAP",
-      "date": "2025-04-15",
-      "title": "Mexican president didn't say US economy will 'crumble' in tariffs ...",
-      "url": "https://aap.com.au/factcheck/mexican-president-didnt-say-us-economy-will-crumble-in-tariffs-boycott-threat/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-heuseconomya68755181",
-      "claim": "\"In the last four years, reckless spending has driven the national debt past $34 trillion.\"",
-      "claimant": "Americans for Prosperity",
-      "rating": "Misleading",
-      "publisher": "DW News",
-      "date": "2024-04-06",
-      "title": "Fact check: Is Biden or Trump better for the US economy?",
-      "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
       "sourceType": "Google Fact Check API"
     }
   ]

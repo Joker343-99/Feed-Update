@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T19:17:46Z",
+  "updatedAt": "2026-12-30T20:06:59Z",
   "briefings": [
     {
       "id": "b-1",
@@ -107,7 +107,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 19:17 UTC",
+      "lastUpdated": "2026-12-30 20:06 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -145,7 +145,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 19:17 UTC",
+      "lastUpdated": "2026-12-30 20:06 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -183,7 +183,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 19:17 UTC",
+      "lastUpdated": "2026-12-30 20:06 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -191,6 +191,120 @@
         "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
       ],
       "sourceUrl": "https://gcaptain.com/russian-lng-tankers-pile-up-off-norway-as-sanctions-threaten-moscows-arctic-gas-exports/"
+    },
+    {
+      "id": "news-7498317769",
+      "title": "U.S. Navy Expeditionary Sea Base Near Cuba Gives Pentagon Options",
+      "category": "Maritime",
+      "region": "Cuba",
+      "date": "2026-12-30",
+      "lat": 21.5218,
+      "lon": -77.7812,
+      "bluf": "The U.S. State Department told us on Tuesday that Cuba has yet to set a deadline for American diplomats to leave Havana, but that Washington is prepared to get them out if needed. Cuba ordered the diplomats to depart the country in the wake of Monday’s airstrikes on facilities President Donald Trump said were being...",
+      "summary": "USS Hershel \"Woody\" Williams is one of the Navy's most versatile assets, giving commanders a ton of flexibility for a slew of Cuba contingency operations. The post U.S. Navy Expeditionary Sea Base Near Cuba Gives Pentagon Options appeared f...",
+      "body": "The U.S. State Department told us on Tuesday that Cuba has yet to set a deadline for American diplomats to leave Havana, but that Washington is prepared to get them out if needed. Cuba ordered the diplomats to depart the country in the wake of Monday’s airstrikes on facilities President Donald Trump said were being used for weaponized drone production. If the situation deteriorates, the U.S. Navy has one of its most flexible assets sitting off Cuban shores that could come in extremely handy — an Expeditionary Sea Base (ESB).\n\nHours after the U.S. said four F-35A Lightning II fighters dropped Small Diameter Bombs on warehouse buildings, Cuban Minister of Foreign Affairs Bruno Rodríguez severed diplomatic relations and said a firm deadline would be set for when U.S. diplomatic personnel have to leave the country. Fox News reported late Monday that staff could have 72 to 96 hours to leave. As previously reported by NBC News , the Trump administration did not draw down U.S. diplomatic personnel ahead of the Cuba attack.\n\nSource: The War Zone — Read full article at the source link below.",
+      "established": [
+        "Reported by The War Zone on 2026-12-30: The U.S. State Department told us on Tuesday that Cuba has yet to set a deadline for American diplomats to leave Havana, but that Washington is prepared to get them out if needed. Cuba ordered the diplomats to depart the country in the wake of Monday’s airstrikes on facilities President Donald Trump said were being used for weaponized drone production. If the situation deteriorates, the U.S. Navy has one of its most flexible assets sitting off Cuban shores that could come in extremely handy — an Expeditionary Sea Base (ESB).",
+        "Reported by The War Zone on 2026-12-30: Hours after the U.S. said four F-35A Lightning II fighters dropped Small Diameter Bombs on warehouse buildings, Cuban Minister of Foreign Affairs Bruno Rodríguez severed diplomatic relations and said a firm deadline would be set for when U.S. diplomatic personnel have to leave the country. Fox News reported late Monday that staff could have 72 to 96 hours to leave. As previously reported by NBC News , the Trump administration did not draw down U.S. diplomatic personnel ahead of the Cuba attack."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The War Zone",
+          "date": "2026-12-30",
+          "url": "https://www.twz.com/news-features/u-s-navy-expeditionary-sea-base-near-cuba-gives-pentagon-lots-of-options"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 20:06 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: The War Zone (2026-12-30)",
+        "Location: Cuba (21.5218, -77.7812)",
+        "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
+      ],
+      "sourceUrl": "https://www.twz.com/news-features/u-s-navy-expeditionary-sea-base-near-cuba-gives-pentagon-lots-of-options"
+    },
+    {
+      "id": "news-f87fa82a6d",
+      "title": "China Eying Sixth-Generation Naval Fighter: Pentagon Report",
+      "category": "Maritime",
+      "region": "Washington, D.C.",
+      "date": "2026-12-30",
+      "lat": 38.8719,
+      "lon": -77.0563,
+      "bluf": "The Chinese People’s Liberation Army Navy (PLAN) is exploring the feasibility of a naval sixth-generation fighter based on an existing design , according to a new Pentagon report. China also continues to make significant progress on the construction of its fourth aircraft carrier , which by nearly every indication...",
+      "summary": "China is also making major progress in the construction of its newest, largest, and likely first nuclear-powered aircraft carrier. The post China Eying Sixth-Generation Naval Fighter: Pentagon Report appeared first on TWZ .",
+      "body": "The Chinese People’s Liberation Army Navy (PLAN) is exploring the feasibility of a naval sixth-generation fighter based on an existing design , according to a new Pentagon report. China also continues to make significant progress on the construction of its fourth aircraft carrier , which by nearly every indication will be its first nuclear-powered type. All of this underscores broader PLAN efforts to rapidly evolve its naval power projection capabilities.\n\nThe Pentagon released its latest unclassified China Military Power report yesterday. As is typical, the annual review covers Chinese military and security developments in the preceding year, or 2025 in this case.\n\n“Throughout 2025, in the air domain, the PLA [People’s Liberation Army] continued to develop a sixth-generation fighter. The PLA conducted additional flight tests using multiple prototypes, and the PLA Navy (PLAN) is studying the feasibility of a naval variant,” per the report. “At least one prototype sixth-generation fighter is equipped with three engines, enabling greater range, higher speeds, or both for air intercept missions. The next generation fighter is also expected to improve stealth and maneuverability compared to current PLA fighter aircraft.”\n\nSource: The War Zone — Read full article at the source link below.",
+      "established": [
+        "Reported by The War Zone on 2026-12-30: The Chinese People’s Liberation Army Navy (PLAN) is exploring the feasibility of a naval sixth-generation fighter based on an existing design , according to a new Pentagon report. China also continues to make significant progress on the construction of its fourth aircraft carrier , which by nearly every indication will be its first nuclear-powered type. All of this underscores broader PLAN efforts to rapidly evolve its naval power projection capabilities.",
+        "Reported by The War Zone on 2026-12-30: The Pentagon released its latest unclassified China Military Power report yesterday. As is typical, the annual review covers Chinese military and security developments in the preceding year, or 2025 in this case."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The War Zone",
+          "date": "2026-12-30",
+          "url": "https://www.twz.com/sea/china-eying-sixth-generation-naval-fighter-pentagon-report"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 20:06 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: The War Zone (2026-12-30)",
+        "Location: Washington, D.C. (38.8719, -77.0563)",
+        "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
+      ],
+      "sourceUrl": "https://www.twz.com/sea/china-eying-sixth-generation-naval-fighter-pentagon-report"
+    },
+    {
+      "id": "news-afc3765af8",
+      "title": "Rhode Island cancels New Year court dates after cyberattack",
+      "category": "Cyber & Privacy",
+      "region": "Global / Cyber",
+      "date": "2026-12-30",
+      "lat": 34.0,
+      "lon": -40.0,
+      "bluf": "The government of Rhode Island has been forced to cancel court dates next week after a cyberattack took down the state judiciary’s website, email platforms and e-filing systems.",
+      "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
+      "body": "The government of Rhode Island has been forced to cancel court dates next week after a cyberattack took down the state judiciary’s website, email platforms and e-filing systems.\n\nThe Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6. The suspension extends to the state’s Supreme Court, Superior Court, Family Court, District Court and Workers' Compensation Court but not the Rhode Island Traffic Tribunal.\n\nIn addition to the court date suspensions, the public portal showing court documents is also inaccessible and the juror communication platform is down .\n\nSource: The Record — Read full article at the source link below.",
+      "established": [
+        "Reported by The Record on 2026-12-30: The government of Rhode Island has been forced to cancel court dates next week after a cyberattack took down the state judiciary’s website, email platforms and e-filing systems.",
+        "Reported by The Record on 2026-12-30: The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6. The suspension extends to the state’s Supreme Court, Superior Court, Family Court, District Court and Workers' Compensation Court but not the Rhode Island Traffic Tribunal."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The Record",
+          "date": "2026-12-30",
+          "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 20:06 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: The Record (2026-12-30)",
+        "Location: Global / Cyber (34.0, -40.0)",
+        "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
+      ],
+      "sourceUrl": "https://therecord.media/rhode-island-cancels-court-dates-after-incident"
     },
     {
       "id": "news-ab02ab538f",
@@ -221,7 +335,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 19:17 UTC",
+      "lastUpdated": "2026-12-30 20:06 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-30)",
@@ -259,7 +373,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 19:17 UTC",
+      "lastUpdated": "2026-12-30 20:06 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -297,7 +411,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 19:17 UTC",
+      "lastUpdated": "2026-12-30 20:06 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -335,7 +449,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 19:17 UTC",
+      "lastUpdated": "2026-12-30 20:06 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -373,7 +487,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 19:17 UTC",
+      "lastUpdated": "2026-12-30 20:06 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -411,7 +525,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 19:17 UTC",
+      "lastUpdated": "2026-12-30 20:06 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -449,7 +563,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 19:17 UTC",
+      "lastUpdated": "2026-12-30 20:06 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-30)",
@@ -457,44 +571,6 @@
         "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
       ],
       "sourceUrl": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "news-31746aecbc",
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "category": "Geopolitics",
-      "region": "Cuba",
-      "date": "2026-12-30",
-      "lat": 21.5218,
-      "lon": -77.7812,
-      "bluf": "Speaking to reporters on Monday morning in the hours after the military strike, Rubio echoed Trump's justification, saying it was intolerable for a \"dangerous regime\" 90 miles from Florida to possess weapons he said were capable of threatening American interests and security.",
-      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-      "body": "Speaking to reporters on Monday morning in the hours after the military strike, Rubio echoed Trump's justification, saying it was intolerable for a \"dangerous regime\" 90 miles from Florida to possess weapons he said were capable of threatening American interests and security.\n\nTrump also was flanked by Defence Secretary Pete Hegseth and two intelligence chiefs at the Mar-a-Lago press conference, but his vice-president was noticeably absent.\n\nDays later, JD Vance has yet to signal publicly whether he supported the strike on Havana.\n\nSource: BBC World — Read full article at the source link below.",
-      "established": [
-        "Reported by BBC World on 2026-12-30: Speaking to reporters on Monday morning in the hours after the military strike, Rubio echoed Trump's justification, saying it was intolerable for a \"dangerous regime\" 90 miles from Florida to possess weapons he said were capable of threatening American interests and security.",
-        "Reported by BBC World on 2026-12-30: Trump also was flanked by Defence Secretary Pete Hegseth and two intelligence chiefs at the Mar-a-Lago press conference, but his vice-president was noticeably absent."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "BBC World",
-          "date": "2026-12-30",
-          "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 19:17 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: BBC World (2026-12-30)",
-        "Location: Cuba (21.5218, -77.7812)",
-        "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
-      ],
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "news-772388f967",
@@ -525,7 +601,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 19:17 UTC",
+      "lastUpdated": "2026-12-30 20:06 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-29)",
@@ -533,6 +609,81 @@
         "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
       ],
       "sourceUrl": "https://www.twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it"
+    },
+    {
+      "id": "news-292ffe4262",
+      "title": "Another Chinese AEW&C Aircraft Emerges in New Images",
+      "category": "Aviation & OSINT",
+      "region": "China",
+      "date": "2026-12-29",
+      "lat": 35.8617,
+      "lon": 104.1954,
+      "bluf": "The aircraft previously appeared in an image of a relatively poor quality on June 5 , 2026, which showed it from below in flight. The KJ-900 is the latest in a series of previously unseen Chinese AEW&C designs to emerge in imagery over the last two years.",
+      "summary": "Provisionally identified as the KJ-900, the aircraft features a dorsal radar array and multiple external antenna fairings that could point to additional Signal Intelligence and Electronic Warfare capabilities. A new Airborne Early Warning a...",
+      "body": "The aircraft previously appeared in an image of a relatively poor quality on June 5 , 2026, which showed it from below in flight. The KJ-900 is the latest in a series of previously unseen Chinese AEW&C designs to emerge in imagery over the last two years.\n\nThe KJ-500 is currently the mainstay of China’s AEW&C fleet, followed by the KJ-700 , another Y-9-based design, that first appeared in June 2024. China also operates the KJ-500H variant with its naval aviation units , providing the PLA Navy with a land-based AEW&C capability.\n\nCarrier-based AEW is provided by Z-18J helicopters aboard the Liaoning and Shandong, while the fixed-wing KJ-600 is designed to operate from the newer CNS Fujian .\n\nSource: The Aviationist — Read full article at the source link below.",
+      "established": [
+        "Reported by The Aviationist on 2026-12-29: The aircraft previously appeared in an image of a relatively poor quality on June 5 , 2026, which showed it from below in flight. The KJ-900 is the latest in a series of previously unseen Chinese AEW&C designs to emerge in imagery over the last two years.",
+        "Reported by The Aviationist on 2026-12-29: The KJ-500 is currently the mainstay of China’s AEW&C fleet, followed by the KJ-700 , another Y-9-based design, that first appeared in June 2024. China also operates the KJ-500H variant with its naval aviation units , providing the PLA Navy with a land-based AEW&C capability."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The Aviationist",
+          "date": "2026-12-29",
+          "url": "https://theaviationist.com/2026/12/29/another-chinese-aewc-aircraft-emerges/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 20:06 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: The Aviationist (2026-12-29)",
+        "Location: China (35.8617, 104.1954)",
+        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
+      ],
+      "sourceUrl": "https://theaviationist.com/2026/12/29/another-chinese-aewc-aircraft-emerges/"
+    },
+    {
+      "id": "news-844ef810f2",
+      "title": "China Reportedly Orders Russian Il-78MK-90A Tankers",
+      "category": "Maritime",
+      "region": "Russia",
+      "date": "2026-12-29",
+      "lat": 55.7558,
+      "lon": 37.6173,
+      "bluf": "An image apparently showing two Ilyushin Il-78MK-90A tankers prepared for a handover ceremony has added to reports that China has ordered the Russian aircraft for the PLAAF. An image that emerged on Russian social media on Dec. 24, 2026, appears to show two Il-78MK-90A tanker aircraft in a hangar in preparation for...",
+      "summary": "An image apparently showing two Ilyushin Il-78MK-90A tankers prepared for a handover ceremony has added to reports that China has ordered the Russian aircraft for the PLAAF. An image that emerged on Russian social media on Dec. 24, 2026, ap...",
+      "body": "An image apparently showing two Ilyushin Il-78MK-90A tankers prepared for a handover ceremony has added to reports that China has ordered the Russian aircraft for the PLAAF. An image that emerged on Russian social media on Dec. 24, 2026, appears to show two Il-78MK-90A tanker aircraft in a hangar in preparation for what has been […]\n\nSource: The Aviationist — Read full article at the source link below.",
+      "established": [
+        "Reported by The Aviationist on 2026-12-29: An image apparently showing two Ilyushin Il-78MK-90A tankers prepared for a handover ceremony has added to reports that China has ordered the Russian aircraft for the PLAAF. An image that emerged on Russian social media on Dec. 24, 2026, appears to show two Il-78MK-90A tanker aircraft in a hangar in preparation for what has been […]"
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The Aviationist",
+          "date": "2026-12-29",
+          "url": "https://theaviationist.com/2026/12/29/china-reportedly-orders-russian-il-78mk-90a-tankers/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-30 20:06 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: The Aviationist (2026-12-29)",
+        "Location: Russia (55.7558, 37.6173)",
+        "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
+      ],
+      "sourceUrl": "https://theaviationist.com/2026/12/29/china-reportedly-orders-russian-il-78mk-90a-tankers/"
     },
     {
       "id": "news-c667a5d665",
@@ -563,7 +714,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 19:17 UTC",
+      "lastUpdated": "2026-12-30 20:06 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-29)",
@@ -601,7 +752,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 19:17 UTC",
+      "lastUpdated": "2026-12-30 20:06 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-29)",
@@ -639,7 +790,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 19:17 UTC",
+      "lastUpdated": "2026-12-30 20:06 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -647,158 +798,6 @@
         "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
       ],
       "sourceUrl": "https://www.defenseone.com/threats/2026/12/can-trump-bomb-away-cubas-drone-ambitions/418009/"
-    },
-    {
-      "id": "news-6a03d94584",
-      "title": "Were Cuba’s Drones Really A Threat?",
-      "category": "Aviation & OSINT",
-      "region": "Cuba",
-      "date": "2026-12-28",
-      "lat": 21.5218,
-      "lon": -77.7812,
-      "bluf": "U.S. President Donald Trump and other senior American officials have now briefed the public on the strikes on Cuba earlier this morning. Many questions remain about the scale and scope of Cuba’s drone (and missile) arsenal, the expansion of which is said to have precipitated the operation. TWZ has now had a chance...",
-      "summary": "The arsenal we were shown wasn't impressive even compared to some non-state actors, but that doesn't mean it was harmless. The post Were Cuba’s Drones Really A Threat? appeared first on TWZ .",
-      "body": "U.S. President Donald Trump and other senior American officials have now briefed the public on the strikes on Cuba earlier this morning. Many questions remain about the scale and scope of Cuba’s drone (and missile) arsenal, the expansion of which is said to have precipitated the operation. TWZ has now had a chance to more closely examine the pictures of Cuban uncrewed systems that U.S. authorities have released so far as well as evaluate the U.S. claims surrounding Cuba’s drone programs.\n\nReaders can get up to speed first on what is known about the strikes on Cuba more broadly with our earlier coverage .\n\n“At my direction last night, the United States military and Southern Command carried out precision strikes against the communist regime in Cuba to eliminate attack drones, of which there were many and powerful,” Trump said in his opening remarks at a press conference this morning at his Mar-a-Lago estate in Palm Beach, Florida. “Cuba has been covertly building, developing, and testing a weapons program that involved aerial drones, menacing missiles, and unmanned underwater attack systems, including systems that were unbelievably sophisticated, we were surprised to learn.”\n\nSource: The War Zone — Read full article at the source link below.",
-      "established": [
-        "Reported by The War Zone on 2026-12-28: U.S. President Donald Trump and other senior American officials have now briefed the public on the strikes on Cuba earlier this morning. Many questions remain about the scale and scope of Cuba’s drone (and missile) arsenal, the expansion of which is said to have precipitated the operation. TWZ has now had a chance to more closely examine the pictures of Cuban uncrewed systems that U.S. authorities have released so far as well as evaluate the U.S. claims surrounding Cuba’s drone programs.",
-        "Reported by The War Zone on 2026-12-28: Readers can get up to speed first on what is known about the strikes on Cuba more broadly with our earlier coverage ."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "The War Zone",
-          "date": "2026-12-28",
-          "url": "https://www.twz.com/news-features/were-cubas-drones-really-a-threat"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 19:17 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: The War Zone (2026-12-28)",
-        "Location: Cuba (21.5218, -77.7812)",
-        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
-      ],
-      "sourceUrl": "https://www.twz.com/news-features/were-cubas-drones-really-a-threat"
-    },
-    {
-      "id": "news-867d4aff7b",
-      "title": "Everything We Know About The U.S. Strikes On Cuba",
-      "category": "Aviation & OSINT",
-      "region": "Cuba",
-      "date": "2026-12-28",
-      "lat": 21.5218,
-      "lon": -77.7812,
-      "bluf": "The U.S. could attack Cuba again if negotiations don’t go President Donald Trump’s way, he and top administration officials said Monday, hours after F-35A Lightning fighters bombed what they described as a drone and missile weapons facility in Havana. Regime change also remains an option, according to Trump....",
-      "summary": "U.S. officials offered new details and did not rule out additional strikes, while questions grow over the operation's justification. The post Everything We Know About The U.S. Strikes On Cuba appeared first on TWZ .",
-      "body": "The U.S. could attack Cuba again if negotiations don’t go President Donald Trump’s way, he and top administration officials said Monday, hours after F-35A Lightning fighters bombed what they described as a drone and missile weapons facility in Havana. Regime change also remains an option, according to Trump. Meanwhile, Cuba ordered U.S. diplomats off the island in the wake of the strikes and denied allegations about the weapons targeted.\n\n“… the evolving nature of modern warfare has created a new and deadly threat that the United States could not allow to continue, and we would not be subject to,” Trump said Monday morning at his Mar-a-Lago estate in Palm Beach, Florida. “Cuba has been covertly building, developing, and testing a weapons program that involved aerial drones, menacing missiles, and unmanned underwater attack systems, including systems that were unbelievably sophisticated. We were surprised to learn torpedoes. They had torpedoes, highly sophisticated. Where they got them, we will find out.”\n\nSource: The War Zone — Read full article at the source link below.",
-      "established": [
-        "Reported by The War Zone on 2026-12-28: The U.S. could attack Cuba again if negotiations don’t go President Donald Trump’s way, he and top administration officials said Monday, hours after F-35A Lightning fighters bombed what they described as a drone and missile weapons facility in Havana. Regime change also remains an option, according to Trump. Meanwhile, Cuba ordered U.S. diplomats off the island in the wake of the strikes and denied allegations about the weapons targeted.",
-        "Reported by The War Zone on 2026-12-28: “… the evolving nature of modern warfare has created a new and deadly threat that the United States could not allow to continue, and we would not be subject to,” Trump said Monday morning at his Mar-a-Lago estate in Palm Beach, Florida. “Cuba has been covertly building, developing, and testing a weapons program that involved aerial drones, menacing missiles, and unmanned underwater attack systems, including systems that were unbelievably sophisticated. We were surprised to learn torpedoes. They had torpedoes, highly sophisticated. Where they got them, we will find out.”"
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "The War Zone",
-          "date": "2026-12-28",
-          "url": "https://www.twz.com/news-features/everything-we-know-about-the-u-s-strikes-on-cuba"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 19:17 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: The War Zone (2026-12-28)",
-        "Location: Cuba (21.5218, -77.7812)",
-        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
-      ],
-      "sourceUrl": "https://www.twz.com/news-features/everything-we-know-about-the-u-s-strikes-on-cuba"
-    },
-    {
-      "id": "news-cacaf599d4",
-      "title": "Additional Details Emerge About U.S. Strike Against Cuba",
-      "category": "Aviation & OSINT",
-      "region": "Cuba",
-      "date": "2026-12-28",
-      "lat": 21.5218,
-      "lon": -77.7812,
-      "bluf": "The President said “the Cuban Regime has been building, assembling and testing various attack drones, both amphibious and aerial, that could directly threaten the United States.” The statement concluded saying that no further strikes are planned, unless Cuba makes “any offensive moves against the U.S.”",
-      "summary": "The U.S. released new details on the strike against Cuba, which saw four F-35s launching 32 Small Diameter Bombs against targets related to the drone program in Havana. As we reported earlier, on Dec. 28, 2026, U.S. President Donald Trump h...",
-      "body": "The President said “the Cuban Regime has been building, assembling and testing various attack drones, both amphibious and aerial, that could directly threaten the United States.” The statement concluded saying that no further strikes are planned, unless Cuba makes “any offensive moves against the U.S.”\n\nHours later, the Trump held a press conference in Mar-a-Lago, Florida. Notably, Vice-President JD Vance was not present, and media also reported he was not present in the operations room during the strike.\n\nPresident Trump Hosts a Press Conference on Cuba, Dec. 28, 2026 https://t.co/Jb1dVe12Hj\n\nSource: The Aviationist — Read full article at the source link below.",
-      "established": [
-        "Reported by The Aviationist on 2026-12-28: The President said “the Cuban Regime has been building, assembling and testing various attack drones, both amphibious and aerial, that could directly threaten the United States.” The statement concluded saying that no further strikes are planned, unless Cuba makes “any offensive moves against the U.S.”",
-        "Reported by The Aviationist on 2026-12-28: Hours later, the Trump held a press conference in Mar-a-Lago, Florida. Notably, Vice-President JD Vance was not present, and media also reported he was not present in the operations room during the strike."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "The Aviationist",
-          "date": "2026-12-28",
-          "url": "https://theaviationist.com/2026/12/28/additional-details-emerge-about-u-s-strike-against-cuba/"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 19:17 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: The Aviationist (2026-12-28)",
-        "Location: Cuba (21.5218, -77.7812)",
-        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
-      ],
-      "sourceUrl": "https://theaviationist.com/2026/12/28/additional-details-emerge-about-u-s-strike-against-cuba/"
-    },
-    {
-      "id": "news-1d7ce9a5a4",
-      "title": "U.S. Forces Launch ‘Precision Strike’ Against Cuba",
-      "category": "Aviation & OSINT",
-      "region": "Cuba",
-      "date": "2026-12-28",
-      "lat": 21.5218,
-      "lon": -77.7812,
-      "bluf": "Main: File image of a U.S. Air Force F-35A. Insets: Images released by the U.S. Government showing Cuban military equipment. (Image credit: U.S. Department of Defense) SHARE U.S. President Donald Trump confirmed on social media that he had directed military action against Cuba’s alleged offensive drone and missile...",
-      "summary": "U.S. President Donald Trump confirmed on social media that he had directed military action against Cuba’s alleged offensive drone and missile programs, with the Port of Havana being the primary target. Shortly after 07:00 UTC, on Dec. 28, 2...",
-      "body": "Main: File image of a U.S. Air Force F-35A. Insets: Images released by the U.S. Government showing Cuban military equipment. (Image credit: U.S. Department of Defense) SHARE U.S. President Donald Trump confirmed on social media that he had directed military action against Cuba’s alleged offensive drone and missile programs, with the Port of Havana being the primary target. Shortly after 07:00 UTC, on Dec. 28, 2026, the U.S. President announced via Truth Social that U.S. forces had launched military action against the Republic of Cuba, targeting “its offensive drone and missile program”.\n\n“We have destroyed the Military Facility and Naval Shipyard in the Port of Havana, which is where the Cuban Regime has been building, assembling, and testing various attack drones, both amphibious and aerial, that could directly threaten the United States,” President Trump added.\n\nA surge of military assets towards Cuba has been noted widely in recent days, coinciding with an increased amount of talk from U.S. Government figures about the perceived threat.\n\nSource: The Aviationist — Read full article at the source link below.",
-      "established": [
-        "Reported by The Aviationist on 2026-12-28: Main: File image of a U.S. Air Force F-35A. Insets: Images released by the U.S. Government showing Cuban military equipment. (Image credit: U.S. Department of Defense) SHARE U.S. President Donald Trump confirmed on social media that he had directed military action against Cuba’s alleged offensive drone and missile programs, with the Port of Havana being the primary target. Shortly after 07:00 UTC, on Dec. 28, 2026, the U.S. President announced via Truth Social that U.S. forces had launched military action against the Republic of Cuba, targeting “its offensive drone and missile program”.",
-        "Reported by The Aviationist on 2026-12-28: “We have destroyed the Military Facility and Naval Shipyard in the Port of Havana, which is where the Cuban Regime has been building, assembling, and testing various attack drones, both amphibious and aerial, that could directly threaten the United States,” President Trump added."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "The Aviationist",
-          "date": "2026-12-28",
-          "url": "https://theaviationist.com/2026/12/28/us-forces-attack-cuba/"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 19:17 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: The Aviationist (2026-12-28)",
-        "Location: Cuba (21.5218, -77.7812)",
-        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
-      ],
-      "sourceUrl": "https://theaviationist.com/2026/12/28/us-forces-attack-cuba/"
     },
     {
       "id": "news-da8189ba91",
@@ -829,7 +828,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 19:17 UTC",
+      "lastUpdated": "2026-12-30 20:06 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-28)",
@@ -867,7 +866,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 19:17 UTC",
+      "lastUpdated": "2026-12-30 20:06 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -905,7 +904,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-30 19:17 UTC",
+      "lastUpdated": "2026-12-30 20:06 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
