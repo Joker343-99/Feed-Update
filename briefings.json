@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T01:43:32Z",
+  "updatedAt": "2026-12-30T02:35:18Z",
   "briefings": [
     {
       "id": "manual-1",
@@ -582,6 +582,22 @@
         "Monitor tsunami advisories if epicenter is shallow and offshore."
       ],
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97g"
+    },
+    {
+      "id": "usgs-us7000u9ah",
+      "title": "M5.1 Earthquake — 13 km SSE of Aomori, Japan",
+      "category": "Natural Hazards",
+      "region": "13 km SSE of Aomori, Japan",
+      "date": "2026-12-30",
+      "lat": 40.7188,
+      "lon": 140.8193,
+      "summary": "USGS confirmed M5.1 seismic event near 13 km SSE of Aomori, Japan at 10.3 km depth.",
+      "body": "Magnitude: M5.1\nLocation: 13 km SSE of Aomori, Japan\nDepth: 10.3 km\nCoordinates: 40.7188, 140.8193\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
+      "watchpoints": [
+        "Check USGS PAGER impact estimate and aftershock forecast.",
+        "Monitor tsunami advisories if epicenter is shallow and offshore."
+      ],
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ah"
     },
     {
       "id": "usgs-us7000u983",
