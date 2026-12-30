@@ -1,9 +1,20 @@
 {
-  "updatedAt": "2026-12-30T11:19:29Z",
+  "updatedAt": "2026-12-30T11:59:57Z",
   "count": 38,
   "apiItems": 29,
   "rssItems": 9,
   "checks": [
+    {
+      "id": "fc-trumpaccountsscamhtml",
+      "claim": "An email about Trump Accounts from irs@service.govdelivery.com is a phishing scam.",
+      "claimant": "facebook.com",
+      "rating": "Legit Address",
+      "publisher": "Lead Stories",
+      "date": "2026-12-30",
+      "title": "Fact Check: Email from irs@service.govdelivery.com Is REAL IRS Address -- Not a 'Trump Accounts' Scam",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-email-from-irsservicegovdeliverycom-is-real-irs-address-not-a-trump-accounts-scam.html",
+      "sourceType": "Google Fact Check API"
+    },
     {
       "id": "fc-congressallianceclaim",
       "claim": "Akhilesh Yadav recently said that Congress does not want the Samajwadi Party as its alliance partner ahead of the 2027 Uttar Pradesh Assembly elections.",
@@ -104,6 +115,17 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "fc-comdocafpcomE34U9CT",
+      "claim": "CNN’s Kaitlan Collins asks: Can Trump trust Modi?",
+      "claimant": "Multiple Authors",
+      "rating": "False",
+      "publisher": "AFP Fact Check",
+      "date": "2026-12-24",
+      "title": "AI video fabricates CNN anchor's remarks about Trump and Modi",
+      "url": "https://factcheck.afp.com/doc.afp.com.E34U9CT",
+      "sourceType": "Google Fact Check API"
+    },
+    {
       "id": "fc-pchristmasypostjesus",
       "claim": "A screenshot shows an authentic Truth Social post from December in which U.S. President Donald Trump says, \"Nobody has ever sacrificed more for Christianity than I have.\"",
       "claimant": "Unspecified",
@@ -126,17 +148,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-comdocafpcomE34U9CT",
-      "claim": "CNN’s Kaitlan Collins asks: Can Trump trust Modi?",
-      "claimant": "Multiple Authors",
-      "rating": "False",
-      "publisher": "AFP Fact Check",
-      "date": "2026-12-24",
-      "title": "AI video fabricates CNN anchor's remarks about Trump and Modi",
-      "url": "https://factcheck.afp.com/doc.afp.com.E34U9CT",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-dvideofalsefactcheck",
       "claim": "Congress leader Rahul Gandhi openly blamed Hindus for communal tensions, claiming that they attack Sikhs, Muslims, and Christians wherever they go.",
       "claimant": "Twitter,Facebook,Instagram",
@@ -156,17 +167,6 @@
       "date": "2026-12-23",
       "title": "Still no evidence for viral ‘idiot’ quote attributed to Donald Trump’s mum – Full Fact",
       "url": "https://fullfact.org/us/no-evidence-donald-trump-mother-called-son-idiot/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-quoterepublicanvoters",
-      "claim": "Donald Trump once called Republicans the “dumbest group of voters”.",
-      "claimant": "Unspecified",
-      "rating": "False. There’s no record of Donald Trump saying this.",
-      "publisher": "Full Fact",
-      "date": "2026-12-23",
-      "title": "Fake Trump quote about Republican voters reshared online – Full Fact",
-      "url": "https://fullfact.org/us/fake-trump-quote-republican-voters/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -347,9 +347,9 @@
     },
     {
       "id": "fc-msaboutinterestrates",
-      "claim": "\"There is no Inflation.\"",
+      "claim": "\"We should have a GDP of 20, and even 25%, and low Interest Rates will let us do that.\"",
       "claimant": "Donald Trump",
-      "rating": "False",
+      "rating": "Unsupported",
       "publisher": "FactCheck.org",
       "date": "2026-12-14",
       "title": "Trump's False, Unsupported Claims About Interest Rates",
@@ -413,10 +413,10 @@
     },
     {
       "id": "fc-heuseconomya68755181",
-      "claim": "\"Joe Biden unleashed inflation on America, at record levels, and it doesn't go away.\"",
-      "claimant": "Glenn Allen Youngkin",
+      "claim": "\"This is the Trump stock market because my polls against Biden are so good that investors are projecting that I will win, and that will drive the market up.\"",
+      "claimant": "Donald Trump",
       "rating": "False",
-      "publisher": "DW News",
+      "publisher": "DW.com",
       "date": "2024-04-06",
       "title": "Fact check: Is Biden or Trump better for the US economy?",
       "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
