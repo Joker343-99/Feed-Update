@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T00:23:13Z",
-  "liveCount": 17,
+  "updatedAt": "2026-12-31T01:40:35Z",
+  "liveCount": 19,
   "streams": [
     {
       "id": "slot-1",
@@ -14,7 +14,7 @@
       "id": "slot-2",
       "presetKey": "cbsnews",
       "label": "LiveNOW from FOX",
-      "hint": "TOP STORIES: Cuba latest, Lindsay Clancy hearing, New Year’s Eve preps",
+      "hint": "LIVE NEWS: Hazardous materials fire in Texas, Cuba latest, & Rose Parade postponed",
       "searchUrl": "https://www.youtube.com/@livenowfox/streams",
       "url": "gn1axDJtUvM"
     },
@@ -97,7 +97,7 @@
       "status": "live",
       "isLive": true,
       "videoId": "gn1axDJtUvM",
-      "liveTitle": "TOP STORIES: Cuba latest, Lindsay Clancy hearing, New Year’s Eve preps",
+      "liveTitle": "LIVE NEWS: Hazardous materials fire in Texas, Cuba latest, & Rose Parade postponed",
       "lastSearchTs": 1798635402
     },
     {
@@ -148,10 +148,10 @@
     {
       "key": "arirang",
       "label": "Arirang News",
-      "status": "offline",
-      "isLive": false,
-      "videoId": "",
-      "liveTitle": "",
+      "status": "live",
+      "isLive": true,
+      "videoId": "c1SHEWhrw_c",
+      "liveTitle": "[LIVE] NEW DAY at arirang (2026-12-31)",
       "lastSearchTs": 1798671473
     },
     {
@@ -175,10 +175,10 @@
     {
       "key": "kilauea",
       "label": "Kilauea Volcano Live (USGS Cams)",
-      "status": "offline",
-      "isLive": false,
-      "videoId": "",
-      "liveTitle": "",
+      "status": "live",
+      "isLive": true,
+      "videoId": "bjbML-CsUD8",
+      "liveTitle": "Kilauea Volcano Eruption Live, 24/7 Live USGS Cams and Data",
       "lastSearchTs": 1798675234
     },
     {
