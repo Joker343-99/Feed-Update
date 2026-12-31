@@ -1,20 +1,9 @@
 {
-  "updatedAt": "2026-12-31T12:19:50Z",
-  "count": 40,
-  "apiItems": 30,
-  "rssItems": 10,
+  "updatedAt": "2026-12-31T13:26:23Z",
+  "count": 38,
+  "apiItems": 29,
+  "rssItems": 9,
   "checks": [
-    {
-      "id": "fc-outhisowncountryhtml",
-      "claim": "Real screenshot shows Trump post saying \"Governor Carney\" should worry less about Cuba's sovereignty and more about his own country",
-      "claimant": "x.com",
-      "rating": "Parody Account",
-      "publisher": "Lead Stories",
-      "date": "2026-12-30",
-      "title": "Fact Check: Trump Did NOT Post On Truth Social That 'Governor Carney' Should 'Worry Less About Cuba's Sovereignty' -- It Came From Comedy Account",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-trump-did-not-post-on-truth-social-saying-governor-carney-should-worry-less-about-cubas-sovereignty-and-more-about-his-own-country.html",
-      "sourceType": "Google Fact Check API"
-    },
     {
       "id": "fc-acerussiasarsenalhtml",
       "claim": "Putin issued an official statement giving Trump a 24-hour ultimatum to withdraw U.S. troops from Cuba or face Russia's arsenal",
@@ -24,6 +13,17 @@
       "date": "2026-12-30",
       "title": "Fact Check: Putin Did NOT Issue Official Statement Giving Trump 24-Hour Ultimatum to Withdraw U.S. Troops from Cuba or Face Russia's Arsenal",
       "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-putin-did-not-issue-official-statement-giving-trump-24-hour-ultimatum-to-withdraw-us-troops-from-cuba-or-face-russias-arsenal.html",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-outhisowncountryhtml",
+      "claim": "Real screenshot shows Trump post saying \"Governor Carney\" should worry less about Cuba's sovereignty and more about his own country",
+      "claimant": "x.com",
+      "rating": "Parody Account",
+      "publisher": "Lead Stories",
+      "date": "2026-12-30",
+      "title": "Fact Check: Trump Did NOT Post On Truth Social That 'Governor Carney' Should 'Worry Less About Cuba's Sovereignty' -- It Came From Comedy Account",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-trump-did-not-post-on-truth-social-saying-governor-carney-should-worry-less-about-cubas-sovereignty-and-more-about-his-own-country.html",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -346,15 +346,15 @@
       "sourceType": "RSS Feed"
     },
     {
-      "id": "rss-msaboutinterestrates",
-      "claim": "Trump’s False, Unsupported Claims About Interest Rates",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
+      "id": "fc-msaboutinterestrates",
+      "claim": "\"There is no Inflation.\"",
+      "claimant": "Donald Trump",
+      "rating": "False",
       "publisher": "FactCheck.org",
       "date": "2026-12-14",
-      "title": "Prior to the Federal Reserve announcing an increase in its benchmark interest rate on Dec. 9, President Donald Trump said that rates should be cut while making unsubstantiated claims that a rate decre…",
+      "title": "Trump's False, Unsupported Claims About Interest Rates",
       "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/",
-      "sourceType": "RSS Feed"
+      "sourceType": "Google Fact Check API"
     },
     {
       "id": "rss-romotionwebsiteupdate",
@@ -401,17 +401,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-trumpseconomicspeech",
-      "claim": "“More Americans are working today than at any time in the history of our country.”",
-      "claimant": "Donald Trump",
-      "rating": "Not the Whole Story",
-      "publisher": "FactCheck.org",
-      "date": "2025-12-11",
-      "title": "FactChecking Trump's Economic Speech",
-      "url": "https://www.factcheck.org/2025/12/factchecking-trumps-economic-speech/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-tariffsboycottthreat",
       "claim": "Mexico's president threatened a global boycott of US goods in an open letter to US voters.",
       "claimant": "Facebook user",
@@ -420,17 +409,6 @@
       "date": "2025-04-15",
       "title": "Mexican president didn't say US economy will 'crumble' in tariffs ...",
       "url": "https://aap.com.au/factcheck/mexican-president-didnt-say-us-economy-will-crumble-in-tariffs-boycott-threat/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-adetheusitsrichest",
-      "claim": "\"[W]e were richest, the richest, relatively, from, think of this, from 1870 to 1913 ... because we collected tariffs from foreign countries.\"",
-      "claimant": "Donald Trump",
-      "rating": "False",
-      "publisher": "FactCheck.org",
-      "date": "2025-03-11",
-      "title": "Trump's Flawed Claim that Tariffs Made the U.S. Its 'Richest'",
-      "url": "https://www.factcheck.org/2025/03/trumps-flawed-claim-that-tariffs-made-the-u-s-its-richest/",
       "sourceType": "Google Fact Check API"
     },
     {

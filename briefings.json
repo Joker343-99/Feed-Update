@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:19:44Z",
+  "updatedAt": "2026-12-31T13:26:15Z",
   "briefings": [
     {
       "id": "b-1",
@@ -79,6 +79,82 @@
       "sourceUrl": "https://www.worldmonitor.app/"
     },
     {
+      "id": "news-564468ad6a",
+      "title": "Iran Warns It Is Ready for Return to War as Trump Said to Mull Resuming Strikes",
+      "category": "Maritime",
+      "region": "Iran",
+      "date": "2026-12-31",
+      "lat": 32.4279,
+      "lon": 53.688,
+      "bluf": "A screen grab from U.S. Central Command footage shows an Iranian unmanned surface vessel that U.S. forces say was attempting to lay naval mines in the Strait of Hormuz on November 29, 2026. Image courtesy of CENTCOM",
+      "summary": "Iran said on Thursday that it was ready for a return to open warfare after US President Donald Trump reportedly met top security officials to discuss next steps in the conflict including a possible resumption of military action.",
+      "body": "A screen grab from U.S. Central Command footage shows an Iranian unmanned surface vessel that U.S. forces say was attempting to lay naval mines in the Strait of Hormuz on November 29, 2026. Image courtesy of CENTCOM\n\nDUBAI, Dec 31 (Reuters) – Iran said on Thursday that it was ready for a return to open warfare after US President Donald Trump reportedly met top security officials to discuss next steps in the conflict including a possible resumption of military action.\n\n“Do not threaten us. We are ready for war, more ready than any time before,” said Foreign Minister Abbas Araqchi, 10 months after the war began with US and Israeli strikes on Iran.\n\nSource: gCaptain — Read full article at the source link below.",
+      "established": [
+        "Reported by gCaptain on 2026-12-31: A screen grab from U.S. Central Command footage shows an Iranian unmanned surface vessel that U.S. forces say was attempting to lay naval mines in the Strait of Hormuz on November 29, 2026. Image courtesy of CENTCOM",
+        "Reported by gCaptain on 2026-12-31: DUBAI, Dec 31 (Reuters) – Iran said on Thursday that it was ready for a return to open warfare after US President Donald Trump reportedly met top security officials to discuss next steps in the conflict including a possible resumption of military action."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "gCaptain",
+          "date": "2026-12-31",
+          "url": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-31 13:25 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: gCaptain (2026-12-31)",
+        "Location: Iran (32.4279, 53.688)",
+        "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
+      ],
+      "sourceUrl": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/"
+    },
+    {
+      "id": "news-4754dda08c",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "category": "Geopolitics",
+      "region": "Iran",
+      "date": "2026-12-31",
+      "lat": 32.4279,
+      "lon": 53.688,
+      "bluf": "Image source, EPA Image caption, Iran's foreign minister held a news conference at a school in Minab where local authorities say at least 156 people were killed in a US missile strike in February",
+      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "body": "Image source, EPA Image caption, Iran's foreign minister held a news conference at a school in Minab where local authorities say at least 156 people were killed in a US missile strike in February\n\nIran is ready for any new attacks, Foreign Minister Abbas Araghchi has said, after US media reported that President Donald Trump was considering a fresh round of strikes.\n\nAccording to the New York Times and Axios, Trump met top advisers on Wednesday to discuss whether to resume major combat operations against Iran, amid frustration over the lack of progress on talks to end the war and escalating Iranian attacks on shipping in and around the Strait of Hormuz.\n\nSource: BBC World — Read full article at the source link below.",
+      "established": [
+        "Reported by BBC World on 2026-12-31: Image source, EPA Image caption, Iran's foreign minister held a news conference at a school in Minab where local authorities say at least 156 people were killed in a US missile strike in February",
+        "Reported by BBC World on 2026-12-31: Iran is ready for any new attacks, Foreign Minister Abbas Araghchi has said, after US media reported that President Donald Trump was considering a fresh round of strikes."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "BBC World",
+          "date": "2026-12-31",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-31 13:25 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: BBC World (2026-12-31)",
+        "Location: Iran (32.4279, 53.688)",
+        "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
+      ],
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "id": "news-67444cfc0c",
       "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
       "category": "Geopolitics",
@@ -107,7 +183,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 12:19 UTC",
+      "lastUpdated": "2026-12-31 13:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-31)",
@@ -115,44 +191,6 @@
         "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
       ],
       "sourceUrl": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "news-5ba31d0a3c",
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "category": "Geopolitics",
-      "region": "Havana, Cuba",
-      "date": "2026-12-31",
-      "lat": 23.1136,
-      "lon": -82.3666,
-      "bluf": "Watch: Cuba 'in limbo' - BBC reports from island after US strikes",
-      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-      "body": "Watch: Cuba 'in limbo' - BBC reports from island after US strikes\n\nSitting on the quayside in the Port of Havana, fishing with homemade rods and lines, Miguel Ramírez and his friend, Alexis Otero, are exhausted from what 2026 has brought to Cuba.\n\nIt has been a year which began with the island's socialist ally – and main energy partner – Venezuelan leader Nicolás Maduro being forced from power by elite US troops, sparking a year-long US oil embargo.\n\nSource: BBC World — Read full article at the source link below.",
-      "established": [
-        "Reported by BBC World on 2026-12-31: Watch: Cuba 'in limbo' - BBC reports from island after US strikes",
-        "Reported by BBC World on 2026-12-31: Sitting on the quayside in the Port of Havana, fishing with homemade rods and lines, Miguel Ramírez and his friend, Alexis Otero, are exhausted from what 2026 has brought to Cuba."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "BBC World",
-          "date": "2026-12-31",
-          "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 12:19 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: BBC World (2026-12-31)",
-        "Location: Havana, Cuba (23.1136, -82.3666)",
-        "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
-      ],
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "news-a662b46c50",
@@ -183,7 +221,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 12:19 UTC",
+      "lastUpdated": "2026-12-31 13:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -221,7 +259,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 12:19 UTC",
+      "lastUpdated": "2026-12-31 13:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -229,44 +267,6 @@
         "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
       ],
       "sourceUrl": "https://gcaptain.com/china-deploys-worlds-first-methanol-dual-fuel-car-carrier-equipped-with-wind-sails/"
-    },
-    {
-      "id": "news-4fd213e3de",
-      "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
-      "category": "Maritime",
-      "region": "Iran",
-      "date": "2026-12-30",
-      "lat": 32.4279,
-      "lon": 53.688,
-      "bluf": "A satellite image of side-by-side ships at sea, off the coast of Sohar, Oman, June 9, 2026. SPOT © CNES 2026, Distribution Airbus DS/Handout via REUTERS",
-      "summary": "Covert cargo transfers for Middle Eastern oil are finding homes further across the region, as the crucial operation to keep barrels moving expands despite some of the heaviest Iranian attacks on tankers this month.",
-      "body": "A satellite image of side-by-side ships at sea, off the coast of Sohar, Oman, June 9, 2026. SPOT © CNES 2026, Distribution Airbus DS/Handout via REUTERS\n\nBy Shariq Khan, Weilun Soon, Prejula Prem and Jack Wittels (Bloomberg) — Covert cargo transfers for Middle Eastern oil are finding homes further across the region, as the crucial operation to keep barrels moving expands despite some of the heaviest Iranian attacks on tankers this month.\n\nOver December, Iran stepped up hits on vessels at offshore hubs in the United Arab Emirates and Oman where oil shuttled on ships through the Strait of Hormuz is offloaded to other tankers that take it to global markets. Since then, more of these vital maneuvers have shifted further south to waters off Muscat and even across the Arabian Sea to India’s Gulf of Kutch.\n\nSource: gCaptain — Read full article at the source link below.",
-      "established": [
-        "Reported by gCaptain on 2026-12-30: A satellite image of side-by-side ships at sea, off the coast of Sohar, Oman, June 9, 2026. SPOT © CNES 2026, Distribution Airbus DS/Handout via REUTERS",
-        "Reported by gCaptain on 2026-12-30: By Shariq Khan, Weilun Soon, Prejula Prem and Jack Wittels (Bloomberg) — Covert cargo transfers for Middle Eastern oil are finding homes further across the region, as the crucial operation to keep barrels moving expands despite some of the heaviest Iranian attacks on tankers this month."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "gCaptain",
-          "date": "2026-12-30",
-          "url": "https://gcaptain.com/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks/"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 12:19 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: gCaptain (2026-12-30)",
-        "Location: Iran (32.4279, 53.688)",
-        "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
-      ],
-      "sourceUrl": "https://gcaptain.com/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks/"
     },
     {
       "id": "news-7498317769",
@@ -297,7 +297,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 12:19 UTC",
+      "lastUpdated": "2026-12-31 13:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -335,7 +335,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 12:19 UTC",
+      "lastUpdated": "2026-12-31 13:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -352,12 +352,11 @@
       "date": "2026-12-30",
       "lat": 35.6762,
       "lon": 139.6503,
-      "bluf": "Images of the exercise, shared on the DVIDS network , show Marines from VMFA-533 loading and inspecting the AGM-158C on Dec. 30. Notably, the weapon appears to be live, as shown by the yellow band visible around the missile’s forward section, rather than an inert training round.",
+      "bluf": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing...",
       "summary": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance i...",
-      "body": "Images of the exercise, shared on the DVIDS network , show Marines from VMFA-533 loading and inspecting the AGM-158C on Dec. 30. Notably, the weapon appears to be live, as shown by the yellow band visible around the missile’s forward section, rather than an inert training round.\n\nThe U.S. Marine Corps said in the captions that the personnel of VMFA-533 and Marine Aviation Logistics Squadron 12 “maintained operational readiness through routine, safe and rapid loading of munitions.” The service also described the AGM-158C LRASM as “a stealthy, precision-guided anti-ship missile employed by the Joint Force in support of Combatant Commanders’ objectives.”\n\n🇺🇲🇯🇵 U.S. Marines inspect an AGM-158C LRASM under the starboard wing of a F-35B Lightning II STOVL stealth multirole fighter, assigned to VMFA-533, at MCAS Iwakuni, Yamaguchi, Japan, Dec. 30, 2026.\n\nSource: The Aviationist — Read full article at the source link below.",
+      "body": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing (STOVL) variant of the Lighting II, photographed carrying […]\n\nSource: The Aviationist — Read full article at the source link below.",
       "established": [
-        "Reported by The Aviationist on 2026-12-30: Images of the exercise, shared on the DVIDS network , show Marines from VMFA-533 loading and inspecting the AGM-158C on Dec. 30. Notably, the weapon appears to be live, as shown by the yellow band visible around the missile’s forward section, rather than an inert training round.",
-        "Reported by The Aviationist on 2026-12-30: The U.S. Marine Corps said in the captions that the personnel of VMFA-533 and Marine Aviation Logistics Squadron 12 “maintained operational readiness through routine, safe and rapid loading of munitions.” The service also described the AGM-158C LRASM as “a stealthy, precision-guided anti-ship missile employed by the Joint Force in support of Combatant Commanders’ objectives.”"
+        "Reported by The Aviationist on 2026-12-30: A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing (STOVL) variant of the Lighting II, photographed carrying […]"
       ],
       "notEstablished": [
         "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
@@ -373,7 +372,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 12:19 UTC",
+      "lastUpdated": "2026-12-31 13:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-30)",
@@ -411,7 +410,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 12:19 UTC",
+      "lastUpdated": "2026-12-31 13:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-30)",
@@ -449,7 +448,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 12:19 UTC",
+      "lastUpdated": "2026-12-31 13:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -487,7 +486,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 12:19 UTC",
+      "lastUpdated": "2026-12-31 13:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -525,7 +524,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 12:19 UTC",
+      "lastUpdated": "2026-12-31 13:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -563,7 +562,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 12:19 UTC",
+      "lastUpdated": "2026-12-31 13:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-30)",
@@ -601,7 +600,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 12:19 UTC",
+      "lastUpdated": "2026-12-31 13:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-30)",
@@ -639,7 +638,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 12:19 UTC",
+      "lastUpdated": "2026-12-31 13:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -677,7 +676,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 12:19 UTC",
+      "lastUpdated": "2026-12-31 13:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -715,7 +714,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 12:19 UTC",
+      "lastUpdated": "2026-12-31 13:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-29)",
@@ -753,7 +752,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 12:19 UTC",
+      "lastUpdated": "2026-12-31 13:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-29)",
@@ -791,7 +790,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 12:19 UTC",
+      "lastUpdated": "2026-12-31 13:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-29)",
@@ -829,7 +828,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 12:19 UTC",
+      "lastUpdated": "2026-12-31 13:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -867,7 +866,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 12:19 UTC",
+      "lastUpdated": "2026-12-31 13:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -905,7 +904,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 12:19 UTC",
+      "lastUpdated": "2026-12-31 13:25 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
@@ -1027,22 +1026,6 @@
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv"
     },
     {
-      "id": "usgs-us7000u9d2",
-      "title": "M6.0 Earthquake — 50 km WNW of San Antonio de los Cobres, Argentina",
-      "category": "Natural Hazards",
-      "region": "50 km WNW of San Antonio de los Cobres, Argentina",
-      "date": "2026-12-30",
-      "lat": -23.9806,
-      "lon": -66.7402,
-      "summary": "USGS confirmed M6.0 seismic event near 50 km WNW of San Antonio de los Cobres, Argentina at 186.9 km depth.",
-      "body": "Magnitude: M6.0\nLocation: 50 km WNW of San Antonio de los Cobres, Argentina\nDepth: 186.9 km\nCoordinates: -23.9806, -66.7402\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
-      "watchpoints": [
-        "Check USGS PAGER impact estimate and aftershock forecast.",
-        "Monitor tsunami advisories if epicenter is shallow and offshore."
-      ],
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2"
-    },
-    {
       "id": "usgs-us7000u9f6",
       "title": "M5.4 Earthquake — 62 km NNE of Hihifo, Tonga",
       "category": "Natural Hazards",
@@ -1073,6 +1056,22 @@
         "Monitor tsunami advisories if epicenter is shallow and offshore."
       ],
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9kz"
+    },
+    {
+      "id": "usgs-us7000u9ey",
+      "title": "M5.1 Earthquake — South Indian Ocean",
+      "category": "Natural Hazards",
+      "region": "South Indian Ocean",
+      "date": "2026-12-30",
+      "lat": -12.6749,
+      "lon": 88.2862,
+      "summary": "USGS confirmed M5.1 seismic event near South Indian Ocean at 10.0 km depth.",
+      "body": "Magnitude: M5.1\nLocation: South Indian Ocean\nDepth: 10.0 km\nCoordinates: -12.6749, 88.2862\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
+      "watchpoints": [
+        "Check USGS PAGER impact estimate and aftershock forecast.",
+        "Monitor tsunami advisories if epicenter is shallow and offshore."
+      ],
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ey"
     }
   ]
 }

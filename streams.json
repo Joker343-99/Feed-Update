@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:19:47Z",
+  "updatedAt": "2026-12-31T13:26:20Z",
   "liveCount": 18,
   "streams": [
     {
@@ -14,9 +14,9 @@
       "id": "slot-2",
       "presetKey": "cbsnews",
       "label": "LiveNOW from FOX",
-      "hint": "LIVE NEWS: Hazardous materials fire in Texas, Cuba latest, & Rose Parade postponed",
+      "hint": "WATCH LIVE: New Year Eve fireworks & celebrations from across the world",
       "searchUrl": "https://www.youtube.com/@livenowfox/streams",
-      "url": "gn1axDJtUvM"
+      "url": "hLJcoWuwiXo"
     },
     {
       "id": "slot-3",
@@ -96,8 +96,8 @@
       "label": "LiveNOW from FOX",
       "status": "live",
       "isLive": true,
-      "videoId": "gn1axDJtUvM",
-      "liveTitle": "LIVE NEWS: Hazardous materials fire in Texas, Cuba latest, & Rose Parade postponed",
+      "videoId": "hLJcoWuwiXo",
+      "liveTitle": "WATCH LIVE: New Year Eve fireworks & celebrations from across the world",
       "lastSearchTs": 1798635402
     },
     {
@@ -152,7 +152,7 @@
       "isLive": false,
       "videoId": "",
       "liveTitle": "",
-      "lastSearchTs": 1798709902
+      "lastSearchTs": 1798723577
     },
     {
       "key": "euronews",
