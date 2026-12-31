@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T14:28:02Z",
-  "liveCount": 19,
+  "updatedAt": "2026-12-31T15:24:44Z",
+  "liveCount": 18,
   "streams": [
     {
       "id": "slot-1",
@@ -148,10 +148,10 @@
     {
       "key": "arirang",
       "label": "Arirang News",
-      "status": "live",
-      "isLive": true,
-      "videoId": "hRAKP_WAC_U",
-      "liveTitle": "[LIVE] KOREA COUNTDOWN 2027",
+      "status": "offline",
+      "isLive": false,
+      "videoId": "",
+      "liveTitle": "",
       "lastSearchTs": 1798723577
     },
     {

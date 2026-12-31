@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T14:27:58Z",
+  "updatedAt": "2026-12-31T15:24:40Z",
   "briefings": [
     {
       "id": "b-1",
@@ -79,6 +79,44 @@
       "sourceUrl": "https://www.worldmonitor.app/"
     },
     {
+      "id": "news-46fcb74a55",
+      "title": "Arctic LNG Tanker Heads to Africa for Unprecedented Cargo Transfer Hours Before EU Ban",
+      "category": "Maritime",
+      "region": "Arctic Circle",
+      "date": "2026-12-31",
+      "lat": 71.0,
+      "lon": 15.0,
+      "bluf": "Pskov receiving LNG from icebreaking carrier Vladimir Rusanov during a ship-to-ship transfer of liquified natural gas produced at the Yamal LNG project at the port of Honningsvåg, Norway, in November 2018. Photo: SCF Group",
+      "summary": "A Russian Arctic icebreaking LNG tanker is preparing for an apparent ship-to-ship cargo transfer off the coast of Morocco, opening a potential new chapter in Moscow’s global liquefied natural gas trade just hours before a European Union imp...",
+      "body": "Pskov receiving LNG from icebreaking carrier Vladimir Rusanov during a ship-to-ship transfer of liquified natural gas produced at the Yamal LNG project at the port of Honningsvåg, Norway, in November 2018. Photo: SCF Group\n\nA Russian Arctic icebreaking LNG tanker is preparing for an apparent ship-to-ship cargo transfer off the coast of Morocco, opening a potential new chapter in Moscow’s global liquefied natural gas trade just hours before a European Union import ban takes full effect.\n\nThe Arc7 icebreaking LNG carrier Georgiy Brusilov was approaching the Clean Horizon off Morocco’s Atlantic coast on Thursday, according to ship-tracking data reviewed by gCaptain.\n\nSource: gCaptain — Read full article at the source link below.",
+      "established": [
+        "Reported by gCaptain on 2026-12-31: Pskov receiving LNG from icebreaking carrier Vladimir Rusanov during a ship-to-ship transfer of liquified natural gas produced at the Yamal LNG project at the port of Honningsvåg, Norway, in November 2018. Photo: SCF Group",
+        "Reported by gCaptain on 2026-12-31: A Russian Arctic icebreaking LNG tanker is preparing for an apparent ship-to-ship cargo transfer off the coast of Morocco, opening a potential new chapter in Moscow’s global liquefied natural gas trade just hours before a European Union import ban takes full effect."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "gCaptain",
+          "date": "2026-12-31",
+          "url": "https://gcaptain.com/arctic-lng-tanker-heads-to-africa-for-unprecedented-cargo-transfer-hours-before-eu-ban/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-31 15:24 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: gCaptain (2026-12-31)",
+        "Location: Arctic Circle (71.0, 15.0)",
+        "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
+      ],
+      "sourceUrl": "https://gcaptain.com/arctic-lng-tanker-heads-to-africa-for-unprecedented-cargo-transfer-hours-before-eu-ban/"
+    },
+    {
       "id": "news-564468ad6a",
       "title": "Iran Warns It Is Ready for Return to War as Trump Said to Mull Resuming Strikes",
       "category": "Maritime",
@@ -107,7 +145,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 14:27 UTC",
+      "lastUpdated": "2026-12-31 15:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -115,6 +153,82 @@
         "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
       ],
       "sourceUrl": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/"
+    },
+    {
+      "id": "news-47942d0f52",
+      "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+      "category": "Cyber & Privacy",
+      "region": "Global / Cyber",
+      "date": "2026-12-31",
+      "lat": 34.0,
+      "lon": -40.0,
+      "bluf": "Italian luxury fashion house Brunello Cucinelli said Thursday that hackers had stolen corporate data from its systems and demanded a ransom in exchange for not publishing the information.",
+      "summary": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Italian luxury brands.",
+      "body": "Italian luxury fashion house Brunello Cucinelli said Thursday that hackers had stolen corporate data from its systems and demanded a ransom in exchange for not publishing the information.\n\nThe company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month , when a ransomware group claimed to have stolen data from four major Italian luxury brands, including Gucci, Prada and Loro Piana.\n\nBrunello Cucinelli said it had detected additional security incidents and attempted intrusions in recent days that it suspects involved the use of artificial intelligence tools.\n\nSource: The Record — Read full article at the source link below.",
+      "established": [
+        "Reported by The Record on 2026-12-31: Italian luxury fashion house Brunello Cucinelli said Thursday that hackers had stolen corporate data from its systems and demanded a ransom in exchange for not publishing the information.",
+        "Reported by The Record on 2026-12-31: The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month , when a ransomware group claimed to have stolen data from four major Italian luxury brands, including Gucci, Prada and Loro Piana."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The Record",
+          "date": "2026-12-31",
+          "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-31 15:24 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: The Record (2026-12-31)",
+        "Location: Global / Cyber (34.0, -40.0)",
+        "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
+      ],
+      "sourceUrl": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom"
+    },
+    {
+      "id": "news-9152eaedfc",
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "category": "Cyber & Privacy",
+      "region": "Global / Cyber",
+      "date": "2026-12-31",
+      "lat": 34.0,
+      "lon": -40.0,
+      "bluf": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack.",
+      "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+      "body": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack.\n\nThe attacker leveraged their access to one of the accounts to reach an internal system hosting Zoho's records of customer interactions.\n\nThe enterprise software vendor said it blocked access to the attackers upon detecting the compromise; however, the following details may have been exposed:\n\nSource: BleepingComputer — Read full article at the source link below.",
+      "established": [
+        "Reported by BleepingComputer on 2026-12-31: Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack.",
+        "Reported by BleepingComputer on 2026-12-31: The attacker leveraged their access to one of the accounts to reach an internal system hosting Zoho's records of customer interactions."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "BleepingComputer",
+          "date": "2026-12-31",
+          "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-31 15:24 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: BleepingComputer (2026-12-31)",
+        "Location: Global / Cyber (34.0, -40.0)",
+        "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
+      ],
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
     },
     {
       "id": "news-4754dda08c",
@@ -145,7 +259,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 14:27 UTC",
+      "lastUpdated": "2026-12-31 15:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-31)",
@@ -155,19 +269,19 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "news-67444cfc0c",
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-      "category": "Geopolitics",
+      "id": "news-0f1846e202",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "category": "Aviation & OSINT",
       "region": "Ukraine",
       "date": "2026-12-31",
       "lat": 48.3794,
       "lon": 31.1656,
-      "bluf": "The latest ceasefire between Russia and Ukraine appears to be holding after a peaceful night in Kyiv and across Ukraine, with no air raid sirens or reports of frontline confrontation.",
-      "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "body": "The latest ceasefire between Russia and Ukraine appears to be holding after a peaceful night in Kyiv and across Ukraine, with no air raid sirens or reports of frontline confrontation.\n\nThe truce – which took effect at 23:00 on Wednesday (21:00 GMT) – is due to last until the evening of 1 January. It is the second of three 48-hour ceasefires agreed over the Christmas and new year holidays. The last is set for 6 and 7 January to mark Orthodox Christmas.\n\nIt comes as another 700 prisoners of war were released on Thursday, completing the largest exchange so far.\n\nSource: BBC World — Read full article at the source link below.",
+      "bluf": "A teenager was killed by a Russian drone in Ukraine's north-eastern city of Kharkiv on the first day of a 48-hour ceasefire between Russia and Ukraine, Mayor Igor Terekhov said.",
+      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "body": "A teenager was killed by a Russian drone in Ukraine's north-eastern city of Kharkiv on the first day of a 48-hour ceasefire between Russia and Ukraine, Mayor Igor Terekhov said.\n\nThe 16-year-old died when Russian drones struck the car he was travelling in, Terekhov said. Two other people in the same vehicle were injured.\n\nThe latest ceasefire between Russia and Ukraine took effect at 23:00 on Wednesday (21:00 GMT) and is due to last until the evening of 1 January.\n\nSource: BBC World — Read full article at the source link below.",
       "established": [
-        "Reported by BBC World on 2026-12-31: The latest ceasefire between Russia and Ukraine appears to be holding after a peaceful night in Kyiv and across Ukraine, with no air raid sirens or reports of frontline confrontation.",
-        "Reported by BBC World on 2026-12-31: The truce – which took effect at 23:00 on Wednesday (21:00 GMT) – is due to last until the evening of 1 January. It is the second of three 48-hour ceasefires agreed over the Christmas and new year holidays. The last is set for 6 and 7 January to mark Orthodox Christmas."
+        "Reported by BBC World on 2026-12-31: A teenager was killed by a Russian drone in Ukraine's north-eastern city of Kharkiv on the first day of a 48-hour ceasefire between Russia and Ukraine, Mayor Igor Terekhov said.",
+        "Reported by BBC World on 2026-12-31: The 16-year-old died when Russian drones struck the car he was travelling in, Terekhov said. Two other people in the same vehicle were injured."
       ],
       "notEstablished": [
         "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
@@ -183,12 +297,12 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 14:27 UTC",
+      "lastUpdated": "2026-12-31 15:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-31)",
         "Location: Ukraine (48.3794, 31.1656)",
-        "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
+        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
       ],
       "sourceUrl": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
     },
@@ -221,7 +335,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 14:27 UTC",
+      "lastUpdated": "2026-12-31 15:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -229,44 +343,6 @@
         "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
       ],
       "sourceUrl": "https://gcaptain.com/10-things-were-watching-in-maritime-heading-into-2027/"
-    },
-    {
-      "id": "news-68a7c420e4",
-      "title": "China Deploys World’s First Methanol Dual-Fuel Car Carrier Equipped With Wind Sails",
-      "category": "Maritime",
-      "region": "China",
-      "date": "2026-12-30",
-      "lat": 35.8617,
-      "lon": 104.1954,
-      "bluf": "China Merchants Energy Shipping’s CM Shang Hai, a 7,800-CEU methanol dual-fuel car carrier equipped with two rigid wing sails. Photo credit: China Merchants.",
-      "summary": "China Merchants Energy Shipping (CMES) has deployed what it describes as the world’s first car carrier combining methanol dual-fuel propulsion with wind-assisted technology, marking another milestone in China’s rapidly expanding...",
-      "body": "China Merchants Energy Shipping’s CM Shang Hai, a 7,800-CEU methanol dual-fuel car carrier equipped with two rigid wing sails. Photo credit: China Merchants.\n\nChina Merchants Energy Shipping (CMES) has deployed what it describes as the world’s first car carrier combining methanol dual-fuel propulsion with wind-assisted technology, marking another milestone in China’s rapidly expanding automotive shipping sector.\n\nThe 7,800-car capacity CM Shang Hai is on its maiden voyage to Brazil carrying nearly 6,000 Chinese export vehicles following its delivery on December 8 at China Merchants Shipbuilding Industry Group’s Haimen shipyard in Nantong.\n\nSource: gCaptain — Read full article at the source link below.",
-      "established": [
-        "Reported by gCaptain on 2026-12-30: China Merchants Energy Shipping’s CM Shang Hai, a 7,800-CEU methanol dual-fuel car carrier equipped with two rigid wing sails. Photo credit: China Merchants.",
-        "Reported by gCaptain on 2026-12-30: China Merchants Energy Shipping (CMES) has deployed what it describes as the world’s first car carrier combining methanol dual-fuel propulsion with wind-assisted technology, marking another milestone in China’s rapidly expanding automotive shipping sector."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "gCaptain",
-          "date": "2026-12-30",
-          "url": "https://gcaptain.com/china-deploys-worlds-first-methanol-dual-fuel-car-carrier-equipped-with-wind-sails/"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 14:27 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: gCaptain (2026-12-30)",
-        "Location: China (35.8617, 104.1954)",
-        "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
-      ],
-      "sourceUrl": "https://gcaptain.com/china-deploys-worlds-first-methanol-dual-fuel-car-carrier-equipped-with-wind-sails/"
     },
     {
       "id": "news-7498317769",
@@ -297,7 +373,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 14:27 UTC",
+      "lastUpdated": "2026-12-31 15:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -335,7 +411,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 14:27 UTC",
+      "lastUpdated": "2026-12-31 15:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -372,7 +448,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 14:27 UTC",
+      "lastUpdated": "2026-12-31 15:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-30)",
@@ -380,44 +456,6 @@
         "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
       ],
       "sourceUrl": "https://theaviationist.com/2026/12/30/usmc-f-35b-japan-live-agm-158c-lrasm/"
-    },
-    {
-      "id": "news-afc3765af8",
-      "title": "Rhode Island cancels New Year court dates after cyberattack",
-      "category": "Cyber & Privacy",
-      "region": "Global / Cyber",
-      "date": "2026-12-30",
-      "lat": 34.0,
-      "lon": -40.0,
-      "bluf": "The government of Rhode Island has been forced to cancel court dates next week after a cyberattack took down the state judiciary’s website, email platforms and e-filing systems.",
-      "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
-      "body": "The government of Rhode Island has been forced to cancel court dates next week after a cyberattack took down the state judiciary’s website, email platforms and e-filing systems.\n\nThe Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6. The suspension extends to the state’s Supreme Court, Superior Court, Family Court, District Court and Workers' Compensation Court but not the Rhode Island Traffic Tribunal.\n\nIn addition to the court date suspensions, the public portal showing court documents is also inaccessible and the juror communication platform is down .\n\nSource: The Record — Read full article at the source link below.",
-      "established": [
-        "Reported by The Record on 2026-12-30: The government of Rhode Island has been forced to cancel court dates next week after a cyberattack took down the state judiciary’s website, email platforms and e-filing systems.",
-        "Reported by The Record on 2026-12-30: The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6. The suspension extends to the state’s Supreme Court, Superior Court, Family Court, District Court and Workers' Compensation Court but not the Rhode Island Traffic Tribunal."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "The Record",
-          "date": "2026-12-30",
-          "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 14:27 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: The Record (2026-12-30)",
-        "Location: Global / Cyber (34.0, -40.0)",
-        "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
-      ],
-      "sourceUrl": "https://therecord.media/rhode-island-cancels-court-dates-after-incident"
     },
     {
       "id": "news-66200dcd00",
@@ -448,7 +486,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 14:27 UTC",
+      "lastUpdated": "2026-12-31 15:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -486,7 +524,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 14:27 UTC",
+      "lastUpdated": "2026-12-31 15:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -494,44 +532,6 @@
         "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
       ],
       "sourceUrl": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
-    },
-    {
-      "id": "news-f7af1850ba",
-      "title": "Webinar: Why protecting passwords is no longer enough",
-      "category": "Cyber & Privacy",
-      "region": "Global / Cyber",
-      "date": "2026-12-30",
-      "lat": 34.0,
-      "lon": -40.0,
-      "bluf": "Threat actors are increasingly targeting web browsers and legitimate authentication workflows to gain access to corporate accounts, sometimes without ever stealing a password.",
-      "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
-      "body": "Threat actors are increasingly targeting web browsers and legitimate authentication workflows to gain access to corporate accounts, sometimes without ever stealing a password.\n\nOn January 14 at 12 PM ET, BleepingComputer will host a live webinar titled “ The browser security blind spot: What EDR and SSE are missing ” with Nord Security.\n\nThe webinar will feature Artūras Bubokas, Senior Product Manager at Nord Security B2B, and Karolis Arbačiauskas, Head of Products at Nord Security, examining how browser-based attacks succeed and where traditional security defenses fall short.\n\nSource: BleepingComputer — Read full article at the source link below.",
-      "established": [
-        "Reported by BleepingComputer on 2026-12-30: Threat actors are increasingly targeting web browsers and legitimate authentication workflows to gain access to corporate accounts, sometimes without ever stealing a password.",
-        "Reported by BleepingComputer on 2026-12-30: On January 14 at 12 PM ET, BleepingComputer will host a live webinar titled “ The browser security blind spot: What EDR and SSE are missing ” with Nord Security."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "BleepingComputer",
-          "date": "2026-12-30",
-          "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 14:27 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: BleepingComputer (2026-12-30)",
-        "Location: Global / Cyber (34.0, -40.0)",
-        "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
-      ],
-      "sourceUrl": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/"
     },
     {
       "id": "news-b900f183bd",
@@ -562,7 +562,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 14:27 UTC",
+      "lastUpdated": "2026-12-31 15:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-30)",
@@ -600,7 +600,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 14:27 UTC",
+      "lastUpdated": "2026-12-31 15:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-30)",
@@ -638,7 +638,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 14:27 UTC",
+      "lastUpdated": "2026-12-31 15:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -676,7 +676,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 14:27 UTC",
+      "lastUpdated": "2026-12-31 15:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -714,7 +714,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 14:27 UTC",
+      "lastUpdated": "2026-12-31 15:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-29)",
@@ -751,7 +751,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 14:27 UTC",
+      "lastUpdated": "2026-12-31 15:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-29)",
@@ -789,7 +789,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 14:27 UTC",
+      "lastUpdated": "2026-12-31 15:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-29)",
@@ -827,7 +827,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 14:27 UTC",
+      "lastUpdated": "2026-12-31 15:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -865,7 +865,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 14:27 UTC",
+      "lastUpdated": "2026-12-31 15:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -903,7 +903,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 14:27 UTC",
+      "lastUpdated": "2026-12-31 15:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
