@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T21:24:06Z",
+  "updatedAt": "2026-12-31T22:14:11Z",
   "briefings": [
     {
       "id": "b-1",
@@ -107,7 +107,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 21:24 UTC",
+      "lastUpdated": "2026-12-31 22:14 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -145,7 +145,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 21:24 UTC",
+      "lastUpdated": "2026-12-31 22:14 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -183,7 +183,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 21:24 UTC",
+      "lastUpdated": "2026-12-31 22:14 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-31)",
@@ -221,7 +221,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 21:24 UTC",
+      "lastUpdated": "2026-12-31 22:14 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-31)",
@@ -259,7 +259,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 21:24 UTC",
+      "lastUpdated": "2026-12-31 22:14 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-31)",
@@ -297,7 +297,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 21:24 UTC",
+      "lastUpdated": "2026-12-31 22:14 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -335,7 +335,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 21:24 UTC",
+      "lastUpdated": "2026-12-31 22:14 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -373,7 +373,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 21:24 UTC",
+      "lastUpdated": "2026-12-31 22:14 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -411,7 +411,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 21:24 UTC",
+      "lastUpdated": "2026-12-31 22:14 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-31)",
@@ -419,6 +419,43 @@
         "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
       ],
       "sourceUrl": "https://thediplomat.com/2027/01/what-the-us-strike-on-cuba-means-for-taiwan/"
+    },
+    {
+      "id": "news-b79d887abd",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "category": "Geopolitics",
+      "region": "Havana, Cuba",
+      "date": "2026-12-31",
+      "lat": 23.1136,
+      "lon": -82.3666,
+      "bluf": "The BBC's Will Grant explains how it feels in the streets of Havana, Cuba, just days after the US launched strikes on a military facility and naval shipyard. US President Donald Trump says the strikes targeted weapons that threatened the US, a claim Cuba denies.",
+      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "body": "The BBC's Will Grant explains how it feels in the streets of Havana, Cuba, just days after the US launched strikes on a military facility and naval shipyard. US President Donald Trump says the strikes targeted weapons that threatened the US, a claim Cuba denies.\n\nSource: BBC World — Read full article at the source link below.",
+      "established": [
+        "Reported by BBC World on 2026-12-31: The BBC's Will Grant explains how it feels in the streets of Havana, Cuba, just days after the US launched strikes on a military facility and naval shipyard. US President Donald Trump says the strikes targeted weapons that threatened the US, a claim Cuba denies."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "BBC World",
+          "date": "2026-12-31",
+          "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-31 22:14 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: BBC World (2026-12-31)",
+        "Location: Havana, Cuba (23.1136, -82.3666)",
+        "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
+      ],
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "news-4754dda08c",
@@ -449,7 +486,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 21:24 UTC",
+      "lastUpdated": "2026-12-31 22:14 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-31)",
@@ -457,44 +494,6 @@
         "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
       ],
       "sourceUrl": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "news-0f1846e202",
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "category": "Aviation & OSINT",
-      "region": "Ukraine",
-      "date": "2026-12-31",
-      "lat": 48.3794,
-      "lon": 31.1656,
-      "bluf": "Russia and Ukraine have exchanged hundreds more prisoners on the first day of a New Year ceasefire that appears to be largely holding despite claims of violations from both sides.",
-      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy an...",
-      "body": "Russia and Ukraine have exchanged hundreds more prisoners on the first day of a New Year ceasefire that appears to be largely holding despite claims of violations from both sides.\n\nThe mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect.\n\nMoscow accused Kyiv of hundreds of violations along the front line but said that \"overall, a decrease in the intensity of fire has been observed\".\n\nSource: BBC World — Read full article at the source link below.",
-      "established": [
-        "Reported by BBC World on 2026-12-31: Russia and Ukraine have exchanged hundreds more prisoners on the first day of a New Year ceasefire that appears to be largely holding despite claims of violations from both sides.",
-        "Reported by BBC World on 2026-12-31: The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "BBC World",
-          "date": "2026-12-31",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 21:24 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: BBC World (2026-12-31)",
-        "Location: Ukraine (48.3794, 31.1656)",
-        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
-      ],
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "news-a662b46c50",
@@ -525,7 +524,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 21:24 UTC",
+      "lastUpdated": "2026-12-31 22:14 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -563,7 +562,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 21:24 UTC",
+      "lastUpdated": "2026-12-31 22:14 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -601,7 +600,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 21:24 UTC",
+      "lastUpdated": "2026-12-31 22:14 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-30)",
@@ -639,7 +638,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 21:24 UTC",
+      "lastUpdated": "2026-12-31 22:14 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-30)",
@@ -677,7 +676,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 21:24 UTC",
+      "lastUpdated": "2026-12-31 22:14 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-30)",
@@ -715,7 +714,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 21:24 UTC",
+      "lastUpdated": "2026-12-31 22:14 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -753,7 +752,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 21:24 UTC",
+      "lastUpdated": "2026-12-31 22:14 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -790,7 +789,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 21:24 UTC",
+      "lastUpdated": "2026-12-31 22:14 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-29)",
@@ -828,7 +827,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 21:24 UTC",
+      "lastUpdated": "2026-12-31 22:14 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -847,9 +846,10 @@
       "lon": -40.0,
       "bluf": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are...",
       "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms ...",
-      "body": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.\n\nSource: Krebs on Security — Read full article at the source link below.",
+      "body": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.\n\nThe FBI recently joined many security firms in warning about a spike in automated attacks from ARTEX , an AI-based autonomous penetration testing tool first released on GitHub in July 2026. ARTEX’s developer pulled the code offline in October after media reports identified its use in a growing number of cyber intrusions, but by that time the code had already been incorporated or “forked” into several dozen open-source copycat variants, with names like CyberStrikeAI and Cairn .\n\nSource: Krebs on Security — Read full article at the source link below.",
       "established": [
-        "Reported by Krebs on Security on 2026-12-16: The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons."
+        "Reported by Krebs on Security on 2026-12-16: The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.",
+        "Reported by Krebs on Security on 2026-12-16: The FBI recently joined many security firms in warning about a spike in automated attacks from ARTEX , an AI-based autonomous penetration testing tool first released on GitHub in July 2026. ARTEX’s developer pulled the code offline in October after media reports identified its use in a growing number of cyber intrusions, but by that time the code had already been incorporated or “forked” into several dozen open-source copycat variants, with names like CyberStrikeAI and Cairn ."
       ],
       "notEstablished": [
         "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
@@ -865,7 +865,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 21:24 UTC",
+      "lastUpdated": "2026-12-31 22:14 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -903,7 +903,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 21:24 UTC",
+      "lastUpdated": "2026-12-31 22:14 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
