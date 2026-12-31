@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:38:20Z",
+  "updatedAt": "2026-12-31T10:36:30Z",
   "briefings": [
     {
       "id": "b-1",
@@ -107,7 +107,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 09:38 UTC",
+      "lastUpdated": "2026-12-31 10:36 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-31)",
@@ -115,6 +115,44 @@
         "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
       ],
       "sourceUrl": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "news-5ba31d0a3c",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "category": "Geopolitics",
+      "region": "Havana, Cuba",
+      "date": "2026-12-31",
+      "lat": 23.1136,
+      "lon": -82.3666,
+      "bluf": "Watch: Cuba 'in limbo' - BBC reports from island after US strikes",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "body": "Watch: Cuba 'in limbo' - BBC reports from island after US strikes\n\nSitting on the quayside in the Port of Havana, fishing with homemade rods and lines, Miguel Ramírez and his friend, Alexis Otero, are exhausted from what 2026 has brought to Cuba.\n\nIt has been a year which began with the island's socialist ally – and main energy partner – Venezuelan leader Nicolás Maduro being forced from power by elite US troops, sparking a year-long US oil embargo.\n\nSource: BBC World — Read full article at the source link below.",
+      "established": [
+        "Reported by BBC World on 2026-12-31: Watch: Cuba 'in limbo' - BBC reports from island after US strikes",
+        "Reported by BBC World on 2026-12-31: Sitting on the quayside in the Port of Havana, fishing with homemade rods and lines, Miguel Ramírez and his friend, Alexis Otero, are exhausted from what 2026 has brought to Cuba."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "BBC World",
+          "date": "2026-12-31",
+          "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-31 10:36 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: BBC World (2026-12-31)",
+        "Location: Havana, Cuba (23.1136, -82.3666)",
+        "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
+      ],
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "news-a662b46c50",
@@ -145,7 +183,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 09:38 UTC",
+      "lastUpdated": "2026-12-31 10:36 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -183,7 +221,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 09:38 UTC",
+      "lastUpdated": "2026-12-31 10:36 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -221,7 +259,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 09:38 UTC",
+      "lastUpdated": "2026-12-31 10:36 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -259,7 +297,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 09:38 UTC",
+      "lastUpdated": "2026-12-31 10:36 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -297,7 +335,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 09:38 UTC",
+      "lastUpdated": "2026-12-31 10:36 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -305,6 +343,43 @@
         "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
       ],
       "sourceUrl": "https://www.twz.com/sea/china-eying-sixth-generation-naval-fighter-pentagon-report"
+    },
+    {
+      "id": "news-4b8918f19b",
+      "title": "USMC F-35B in Japan Seen Carrying Live AGM-158C LRASM",
+      "category": "Aviation & OSINT",
+      "region": "Tokyo, Japan",
+      "date": "2026-12-30",
+      "lat": 35.6762,
+      "lon": 139.6503,
+      "bluf": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing...",
+      "summary": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance i...",
+      "body": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing (STOVL) variant of the Lighting II, photographed carrying […]\n\nSource: The Aviationist — Read full article at the source link below.",
+      "established": [
+        "Reported by The Aviationist on 2026-12-30: A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing (STOVL) variant of the Lighting II, photographed carrying […]"
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The Aviationist",
+          "date": "2026-12-30",
+          "url": "https://theaviationist.com/2026/12/30/usmc-f-35b-japan-live-agm-158c-lrasm/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-31 10:36 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: The Aviationist (2026-12-30)",
+        "Location: Tokyo, Japan (35.6762, 139.6503)",
+        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
+      ],
+      "sourceUrl": "https://theaviationist.com/2026/12/30/usmc-f-35b-japan-live-agm-158c-lrasm/"
     },
     {
       "id": "news-afc3765af8",
@@ -335,7 +410,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 09:38 UTC",
+      "lastUpdated": "2026-12-31 10:36 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-30)",
@@ -343,44 +418,6 @@
         "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
       ],
       "sourceUrl": "https://therecord.media/rhode-island-cancels-court-dates-after-incident"
-    },
-    {
-      "id": "news-ab02ab538f",
-      "title": "Slovakia confirms cyberattack on government systems",
-      "category": "Cyber & Privacy",
-      "region": "Global / Cyber",
-      "date": "2026-12-30",
-      "lat": 34.0,
-      "lon": -40.0,
-      "bluf": "Slovakia’s Government Office has taken some services offline as a precaution following a cyberattack, it said late Tuesday.",
-      "summary": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
-      "body": "Slovakia’s Government Office has taken some services offline as a precaution following a cyberattack, it said late Tuesday.\n\nIt did not identify the affected systems or say who was behind the attack. At the time of publication, the office’s website remained unavailable, displaying a maintenance notice.\n\nEssential public services have not been affected and continue to operate normally, the office said.\n\nSource: The Record — Read full article at the source link below.",
-      "established": [
-        "Reported by The Record on 2026-12-30: Slovakia’s Government Office has taken some services offline as a precaution following a cyberattack, it said late Tuesday.",
-        "Reported by The Record on 2026-12-30: It did not identify the affected systems or say who was behind the attack. At the time of publication, the office’s website remained unavailable, displaying a maintenance notice."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "The Record",
-          "date": "2026-12-30",
-          "url": "https://therecord.media/slovakia-cyberattack-government-office"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 09:38 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: The Record (2026-12-30)",
-        "Location: Global / Cyber (34.0, -40.0)",
-        "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
-      ],
-      "sourceUrl": "https://therecord.media/slovakia-cyberattack-government-office"
     },
     {
       "id": "news-66200dcd00",
@@ -411,7 +448,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 09:38 UTC",
+      "lastUpdated": "2026-12-31 10:36 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -449,7 +486,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 09:38 UTC",
+      "lastUpdated": "2026-12-31 10:36 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -487,7 +524,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 09:38 UTC",
+      "lastUpdated": "2026-12-31 10:36 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -525,7 +562,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 09:38 UTC",
+      "lastUpdated": "2026-12-31 10:36 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-30)",
@@ -563,7 +600,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 09:38 UTC",
+      "lastUpdated": "2026-12-31 10:36 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-30)",
@@ -601,7 +638,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 09:38 UTC",
+      "lastUpdated": "2026-12-31 10:36 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -639,7 +676,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 09:38 UTC",
+      "lastUpdated": "2026-12-31 10:36 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -677,7 +714,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 09:38 UTC",
+      "lastUpdated": "2026-12-31 10:36 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-29)",
@@ -685,6 +722,44 @@
         "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
       ],
       "sourceUrl": "https://www.twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it"
+    },
+    {
+      "id": "news-292ffe4262",
+      "title": "Another Chinese AEW&C Aircraft Emerges in New Images",
+      "category": "Aviation & OSINT",
+      "region": "China",
+      "date": "2026-12-29",
+      "lat": 35.8617,
+      "lon": 104.1954,
+      "bluf": "The aircraft previously appeared in an image of a relatively poor quality on June 5 , 2026, which showed it from below in flight. The KJ-900 is the latest in a series of previously unseen Chinese AEW&C designs to emerge in imagery over the last two years.",
+      "summary": "Provisionally identified as the KJ-900, the aircraft features a dorsal radar array and multiple external antenna fairings that could point to additional Signal Intelligence and Electronic Warfare capabilities. A new Airborne Early Warning a...",
+      "body": "The aircraft previously appeared in an image of a relatively poor quality on June 5 , 2026, which showed it from below in flight. The KJ-900 is the latest in a series of previously unseen Chinese AEW&C designs to emerge in imagery over the last two years.\n\nThe KJ-500 is currently the mainstay of China’s AEW&C fleet, followed by the KJ-700 , another Y-9-based design, that first appeared in June 2024. China also operates the KJ-500H variant with its naval aviation units , providing the PLA Navy with a land-based AEW&C capability.\n\nCarrier-based AEW is provided by Z-18J helicopters aboard the Liaoning and Shandong, while the fixed-wing KJ-600 is designed to operate from the newer CNS Fujian .\n\nSource: The Aviationist — Read full article at the source link below.",
+      "established": [
+        "Reported by The Aviationist on 2026-12-29: The aircraft previously appeared in an image of a relatively poor quality on June 5 , 2026, which showed it from below in flight. The KJ-900 is the latest in a series of previously unseen Chinese AEW&C designs to emerge in imagery over the last two years.",
+        "Reported by The Aviationist on 2026-12-29: The KJ-500 is currently the mainstay of China’s AEW&C fleet, followed by the KJ-700 , another Y-9-based design, that first appeared in June 2024. China also operates the KJ-500H variant with its naval aviation units , providing the PLA Navy with a land-based AEW&C capability."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The Aviationist",
+          "date": "2026-12-29",
+          "url": "https://theaviationist.com/2026/12/29/another-chinese-aewc-aircraft-emerges/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-31 10:36 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: The Aviationist (2026-12-29)",
+        "Location: China (35.8617, 104.1954)",
+        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
+      ],
+      "sourceUrl": "https://theaviationist.com/2026/12/29/another-chinese-aewc-aircraft-emerges/"
     },
     {
       "id": "news-c667a5d665",
@@ -715,7 +790,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 09:38 UTC",
+      "lastUpdated": "2026-12-31 10:36 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-29)",
@@ -753,7 +828,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 09:38 UTC",
+      "lastUpdated": "2026-12-31 10:36 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -761,82 +836,6 @@
         "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
       ],
       "sourceUrl": "https://www.defenseone.com/threats/2026/12/can-trump-bomb-away-cubas-drone-ambitions/418009/"
-    },
-    {
-      "id": "news-cacaf599d4",
-      "title": "Additional Details Emerge About U.S. Strike Against Cuba",
-      "category": "Aviation & OSINT",
-      "region": "Cuba",
-      "date": "2026-12-28",
-      "lat": 21.5218,
-      "lon": -77.7812,
-      "bluf": "The President said “the Cuban Regime has been building, assembling and testing various attack drones, both amphibious and aerial, that could directly threaten the United States.” The statement concluded saying that no further strikes are planned, unless Cuba makes “any offensive moves against the U.S.”",
-      "summary": "The U.S. released new details on the strike against Cuba, which saw four F-35s launching 32 Small Diameter Bombs against targets related to the drone program in Havana. As we reported earlier, on Dec. 28, 2026, U.S. President Donald Trump h...",
-      "body": "The President said “the Cuban Regime has been building, assembling and testing various attack drones, both amphibious and aerial, that could directly threaten the United States.” The statement concluded saying that no further strikes are planned, unless Cuba makes “any offensive moves against the U.S.”\n\nHours later, the Trump held a press conference in Mar-a-Lago, Florida. Notably, Vice-President JD Vance was not present, and media also reported he was not present in the operations room during the strike.\n\nPresident Trump Hosts a Press Conference on Cuba, Dec. 28, 2026 https://t.co/Jb1dVe12Hj\n\nSource: The Aviationist — Read full article at the source link below.",
-      "established": [
-        "Reported by The Aviationist on 2026-12-28: The President said “the Cuban Regime has been building, assembling and testing various attack drones, both amphibious and aerial, that could directly threaten the United States.” The statement concluded saying that no further strikes are planned, unless Cuba makes “any offensive moves against the U.S.”",
-        "Reported by The Aviationist on 2026-12-28: Hours later, the Trump held a press conference in Mar-a-Lago, Florida. Notably, Vice-President JD Vance was not present, and media also reported he was not present in the operations room during the strike."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "The Aviationist",
-          "date": "2026-12-28",
-          "url": "https://theaviationist.com/2026/12/28/additional-details-emerge-about-u-s-strike-against-cuba/"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 09:38 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: The Aviationist (2026-12-28)",
-        "Location: Cuba (21.5218, -77.7812)",
-        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
-      ],
-      "sourceUrl": "https://theaviationist.com/2026/12/28/additional-details-emerge-about-u-s-strike-against-cuba/"
-    },
-    {
-      "id": "news-1d7ce9a5a4",
-      "title": "U.S. Forces Launch ‘Precision Strike’ Against Cuba",
-      "category": "Aviation & OSINT",
-      "region": "Cuba",
-      "date": "2026-12-28",
-      "lat": 21.5218,
-      "lon": -77.7812,
-      "bluf": "Main: File image of a U.S. Air Force F-35A. Insets: Images released by the U.S. Government showing Cuban military equipment. (Image credit: U.S. Department of Defense) SHARE U.S. President Donald Trump confirmed on social media that he had directed military action against Cuba’s alleged offensive drone and missile...",
-      "summary": "U.S. President Donald Trump confirmed on social media that he had directed military action against Cuba’s alleged offensive drone and missile programs, with the Port of Havana being the primary target. Shortly after 07:00 UTC, on Dec. 28, 2...",
-      "body": "Main: File image of a U.S. Air Force F-35A. Insets: Images released by the U.S. Government showing Cuban military equipment. (Image credit: U.S. Department of Defense) SHARE U.S. President Donald Trump confirmed on social media that he had directed military action against Cuba’s alleged offensive drone and missile programs, with the Port of Havana being the primary target. Shortly after 07:00 UTC, on Dec. 28, 2026, the U.S. President announced via Truth Social that U.S. forces had launched military action against the Republic of Cuba, targeting “its offensive drone and missile program”.\n\n“We have destroyed the Military Facility and Naval Shipyard in the Port of Havana, which is where the Cuban Regime has been building, assembling, and testing various attack drones, both amphibious and aerial, that could directly threaten the United States,” President Trump added.\n\nA surge of military assets towards Cuba has been noted widely in recent days, coinciding with an increased amount of talk from U.S. Government figures about the perceived threat.\n\nSource: The Aviationist — Read full article at the source link below.",
-      "established": [
-        "Reported by The Aviationist on 2026-12-28: Main: File image of a U.S. Air Force F-35A. Insets: Images released by the U.S. Government showing Cuban military equipment. (Image credit: U.S. Department of Defense) SHARE U.S. President Donald Trump confirmed on social media that he had directed military action against Cuba’s alleged offensive drone and missile programs, with the Port of Havana being the primary target. Shortly after 07:00 UTC, on Dec. 28, 2026, the U.S. President announced via Truth Social that U.S. forces had launched military action against the Republic of Cuba, targeting “its offensive drone and missile program”.",
-        "Reported by The Aviationist on 2026-12-28: “We have destroyed the Military Facility and Naval Shipyard in the Port of Havana, which is where the Cuban Regime has been building, assembling, and testing various attack drones, both amphibious and aerial, that could directly threaten the United States,” President Trump added."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "The Aviationist",
-          "date": "2026-12-28",
-          "url": "https://theaviationist.com/2026/12/28/us-forces-attack-cuba/"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 09:38 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: The Aviationist (2026-12-28)",
-        "Location: Cuba (21.5218, -77.7812)",
-        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
-      ],
-      "sourceUrl": "https://theaviationist.com/2026/12/28/us-forces-attack-cuba/"
     },
     {
       "id": "news-e033e3e120",
@@ -867,7 +866,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 09:38 UTC",
+      "lastUpdated": "2026-12-31 10:36 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -905,7 +904,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 09:38 UTC",
+      "lastUpdated": "2026-12-31 10:36 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
