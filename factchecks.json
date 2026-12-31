@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:30:17Z",
+  "updatedAt": "2026-12-31T04:32:38Z",
   "count": 38,
   "apiItems": 29,
   "rssItems": 9,
@@ -347,9 +347,9 @@
     },
     {
       "id": "fc-msaboutinterestrates",
-      "claim": "\"We should have a GDP of 20, and even 25%, and low Interest Rates will let us do that.\"",
+      "claim": "\"There is no Inflation.\"",
       "claimant": "Donald Trump",
-      "rating": "Unsupported",
+      "rating": "False",
       "publisher": "FactCheck.org",
       "date": "2026-12-14",
       "title": "Trump's False, Unsupported Claims About Interest Rates",
@@ -413,10 +413,10 @@
     },
     {
       "id": "fc-heuseconomya68755181",
-      "claim": "\"Biden is destroying law and order, and our economy is in a free fall.\"",
-      "claimant": "Tim Scott",
+      "claim": "\"In the last four years, reckless spending has driven the national debt past $34 trillion.\"",
+      "claimant": "Americans for Prosperity",
       "rating": "Misleading",
-      "publisher": "DW News",
+      "publisher": "DW.com",
       "date": "2024-04-06",
       "title": "Fact check: Is Biden or Trump better for the US economy?",
       "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
