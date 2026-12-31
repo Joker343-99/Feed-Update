@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T10:36:30Z",
+  "updatedAt": "2026-12-31T11:26:25Z",
   "briefings": [
     {
       "id": "b-1",
@@ -79,8 +79,8 @@
       "sourceUrl": "https://www.worldmonitor.app/"
     },
     {
-      "id": "news-83075a8e87",
-      "title": "New year ceasefire between Russia and Ukraine appears to be holding",
+      "id": "news-67444cfc0c",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
       "category": "Geopolitics",
       "region": "Ukraine",
       "date": "2026-12-31",
@@ -88,10 +88,10 @@
       "lon": 31.1656,
       "bluf": "The latest ceasefire between Russia and Ukraine appears to be holding after a peaceful night in Kyiv and across Ukraine, with no air raid sirens or reports of frontline confrontation.",
       "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "body": "The latest ceasefire between Russia and Ukraine appears to be holding after a peaceful night in Kyiv and across Ukraine, with no air raid sirens or reports of frontline confrontation.\n\nThe truce – which took effect at 23:00 on Wednesday (21:00 GMT) – is due to last until the evening of 1 January. It is the second of three 48-hour truces agreed over the Christmas and new year holidays.\n\nAnother 700 prisoners of war are due to be released later, completing the largest exchange so far. A further two-day ceasefire is due to take place next week.\n\nSource: BBC World — Read full article at the source link below.",
+      "body": "The latest ceasefire between Russia and Ukraine appears to be holding after a peaceful night in Kyiv and across Ukraine, with no air raid sirens or reports of frontline confrontation.\n\nThe truce – which took effect at 23:00 on Wednesday (21:00 GMT) – is due to last until the evening of 1 January. It is the second of three 48-hour ceasefires agreed over the Christmas and new year holidays.\n\nIt comes as another 700 prisoners of war were released on Thursday, completing the largest exchange so far. The third two-day ceasefire is due to take place next week.\n\nSource: BBC World — Read full article at the source link below.",
       "established": [
         "Reported by BBC World on 2026-12-31: The latest ceasefire between Russia and Ukraine appears to be holding after a peaceful night in Kyiv and across Ukraine, with no air raid sirens or reports of frontline confrontation.",
-        "Reported by BBC World on 2026-12-31: The truce – which took effect at 23:00 on Wednesday (21:00 GMT) – is due to last until the evening of 1 January. It is the second of three 48-hour truces agreed over the Christmas and new year holidays."
+        "Reported by BBC World on 2026-12-31: The truce – which took effect at 23:00 on Wednesday (21:00 GMT) – is due to last until the evening of 1 January. It is the second of three 48-hour ceasefires agreed over the Christmas and new year holidays."
       ],
       "notEstablished": [
         "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
@@ -107,7 +107,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 10:36 UTC",
+      "lastUpdated": "2026-12-31 11:26 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-31)",
@@ -145,7 +145,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 10:36 UTC",
+      "lastUpdated": "2026-12-31 11:26 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-31)",
@@ -183,7 +183,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 10:36 UTC",
+      "lastUpdated": "2026-12-31 11:26 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -221,7 +221,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 10:36 UTC",
+      "lastUpdated": "2026-12-31 11:26 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -259,7 +259,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 10:36 UTC",
+      "lastUpdated": "2026-12-31 11:26 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -297,7 +297,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 10:36 UTC",
+      "lastUpdated": "2026-12-31 11:26 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -335,7 +335,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 10:36 UTC",
+      "lastUpdated": "2026-12-31 11:26 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -372,7 +372,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 10:36 UTC",
+      "lastUpdated": "2026-12-31 11:26 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-30)",
@@ -410,7 +410,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 10:36 UTC",
+      "lastUpdated": "2026-12-31 11:26 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-30)",
@@ -448,7 +448,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 10:36 UTC",
+      "lastUpdated": "2026-12-31 11:26 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -486,7 +486,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 10:36 UTC",
+      "lastUpdated": "2026-12-31 11:26 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -524,7 +524,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 10:36 UTC",
+      "lastUpdated": "2026-12-31 11:26 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -562,7 +562,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 10:36 UTC",
+      "lastUpdated": "2026-12-31 11:26 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-30)",
@@ -600,7 +600,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 10:36 UTC",
+      "lastUpdated": "2026-12-31 11:26 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-30)",
@@ -638,7 +638,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 10:36 UTC",
+      "lastUpdated": "2026-12-31 11:26 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -676,7 +676,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 10:36 UTC",
+      "lastUpdated": "2026-12-31 11:26 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -714,7 +714,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 10:36 UTC",
+      "lastUpdated": "2026-12-31 11:26 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-29)",
@@ -752,7 +752,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 10:36 UTC",
+      "lastUpdated": "2026-12-31 11:26 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-29)",
@@ -790,7 +790,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 10:36 UTC",
+      "lastUpdated": "2026-12-31 11:26 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-29)",
@@ -828,7 +828,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 10:36 UTC",
+      "lastUpdated": "2026-12-31 11:26 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -866,7 +866,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 10:36 UTC",
+      "lastUpdated": "2026-12-31 11:26 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -904,7 +904,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 10:36 UTC",
+      "lastUpdated": "2026-12-31 11:26 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
