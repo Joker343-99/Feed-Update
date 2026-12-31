@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:24:40Z",
+  "updatedAt": "2026-12-31T16:24:52Z",
   "briefings": [
     {
       "id": "b-1",
@@ -107,7 +107,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 15:24 UTC",
+      "lastUpdated": "2026-12-31 16:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -145,7 +145,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 15:24 UTC",
+      "lastUpdated": "2026-12-31 16:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -183,7 +183,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 15:24 UTC",
+      "lastUpdated": "2026-12-31 16:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-31)",
@@ -191,6 +191,82 @@
         "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
       ],
       "sourceUrl": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom"
+    },
+    {
+      "id": "news-4cb75473c4",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "category": "Cyber & Privacy",
+      "region": "Global / Cyber",
+      "date": "2026-12-31",
+      "lat": 34.0,
+      "lon": -40.0,
+      "bluf": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models.",
+      "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "body": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models.\n\nThe attempted breach was first reported by Reuters , citing a person familiar with the incident who said there was no evidence of theft or impact to Anthropic's source code, customer or employee data, AI models, or model weights.\n\nFollowing the report, Anthropic CEO Dario Amodei confirmed the attacks, warning that the AI industry needs to significantly increase its cybersecurity defenses, even if it comes at the expense of model development.\n\nSource: BleepingComputer — Read full article at the source link below.",
+      "established": [
+        "Reported by BleepingComputer on 2026-12-31: Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models.",
+        "Reported by BleepingComputer on 2026-12-31: The attempted breach was first reported by Reuters , citing a person familiar with the incident who said there was no evidence of theft or impact to Anthropic's source code, customer or employee data, AI models, or model weights."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "BleepingComputer",
+          "date": "2026-12-31",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-31 16:24 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: BleepingComputer (2026-12-31)",
+        "Location: Global / Cyber (34.0, -40.0)",
+        "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
+      ],
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+    },
+    {
+      "id": "news-49865f0d03",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "category": "Cyber & Privacy",
+      "region": "Global / Cyber",
+      "date": "2026-12-31",
+      "lat": 34.0,
+      "lon": -40.0,
+      "bluf": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data.",
+      "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "body": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data.\n\nData breach alert and lookup service Have I Been Pwned (HIBP) analyzed the published data and found 8.9 million unique email addresses along with combinations of names, contact details, dates of birth, survey responses, Epic Pass purchases, and partial credit card details.\n\nAccording to the service, some guest records also contained estimated income ranges, while employee records included job titles and pay rates.\n\nSource: BleepingComputer — Read full article at the source link below.",
+      "established": [
+        "Reported by BleepingComputer on 2026-12-31: Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data.",
+        "Reported by BleepingComputer on 2026-12-31: Data breach alert and lookup service Have I Been Pwned (HIBP) analyzed the published data and found 8.9 million unique email addresses along with combinations of names, contact details, dates of birth, survey responses, Epic Pass purchases, and partial credit card details."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "BleepingComputer",
+          "date": "2026-12-31",
+          "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-31 16:24 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: BleepingComputer (2026-12-31)",
+        "Location: Global / Cyber (34.0, -40.0)",
+        "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
+      ],
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
     },
     {
       "id": "news-9152eaedfc",
@@ -221,7 +297,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 15:24 UTC",
+      "lastUpdated": "2026-12-31 16:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -259,7 +335,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 15:24 UTC",
+      "lastUpdated": "2026-12-31 16:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-31)",
@@ -276,12 +352,12 @@
       "date": "2026-12-31",
       "lat": 48.3794,
       "lon": 31.1656,
-      "bluf": "A teenager was killed by a Russian drone in Ukraine's north-eastern city of Kharkiv on the first day of a 48-hour ceasefire between Russia and Ukraine, Mayor Igor Terekhov said.",
+      "bluf": "Russia and Ukraine have exchanged hundreds more prisoners on the first day of a New Year ceasefire that appears to be largely holding despite claims of numerous violations from both sides.",
       "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-      "body": "A teenager was killed by a Russian drone in Ukraine's north-eastern city of Kharkiv on the first day of a 48-hour ceasefire between Russia and Ukraine, Mayor Igor Terekhov said.\n\nThe 16-year-old died when Russian drones struck the car he was travelling in, Terekhov said. Two other people in the same vehicle were injured.\n\nThe latest ceasefire between Russia and Ukraine took effect at 23:00 on Wednesday (21:00 GMT) and is due to last until the evening of 1 January.\n\nSource: BBC World — Read full article at the source link below.",
+      "body": "Russia and Ukraine have exchanged hundreds more prisoners on the first day of a New Year ceasefire that appears to be largely holding despite claims of numerous violations from both sides.\n\nUkraine said that in one such incident a drone attack on its second largest city, Kharkiv, had killed a 16-year-old boy and injured two other people.\n\nMoscow accused Kyiv of hundreds of violations along the front line but said that \"overall, a decrease in the intensity of fire has been observed\".\n\nSource: BBC World — Read full article at the source link below.",
       "established": [
-        "Reported by BBC World on 2026-12-31: A teenager was killed by a Russian drone in Ukraine's north-eastern city of Kharkiv on the first day of a 48-hour ceasefire between Russia and Ukraine, Mayor Igor Terekhov said.",
-        "Reported by BBC World on 2026-12-31: The 16-year-old died when Russian drones struck the car he was travelling in, Terekhov said. Two other people in the same vehicle were injured."
+        "Reported by BBC World on 2026-12-31: Russia and Ukraine have exchanged hundreds more prisoners on the first day of a New Year ceasefire that appears to be largely holding despite claims of numerous violations from both sides.",
+        "Reported by BBC World on 2026-12-31: Ukraine said that in one such incident a drone attack on its second largest city, Kharkiv, had killed a 16-year-old boy and injured two other people."
       ],
       "notEstablished": [
         "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
@@ -297,7 +373,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 15:24 UTC",
+      "lastUpdated": "2026-12-31 16:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-31)",
@@ -335,7 +411,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 15:24 UTC",
+      "lastUpdated": "2026-12-31 16:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -373,7 +449,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 15:24 UTC",
+      "lastUpdated": "2026-12-31 16:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -411,7 +487,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 15:24 UTC",
+      "lastUpdated": "2026-12-31 16:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -428,11 +504,12 @@
       "date": "2026-12-30",
       "lat": 35.6762,
       "lon": 139.6503,
-      "bluf": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing...",
+      "bluf": "Images of the exercise, shared on the DVIDS network , show Marines from VMFA-533 loading and inspecting the AGM-158C on Dec. 30. Notably, the weapon appears to be live, as shown by the yellow band visible around the missile’s forward section, rather than an inert training round.",
       "summary": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance i...",
-      "body": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing (STOVL) variant of the Lighting II, photographed carrying […]\n\nSource: The Aviationist — Read full article at the source link below.",
+      "body": "Images of the exercise, shared on the DVIDS network , show Marines from VMFA-533 loading and inspecting the AGM-158C on Dec. 30. Notably, the weapon appears to be live, as shown by the yellow band visible around the missile’s forward section, rather than an inert training round.\n\nThe U.S. Marine Corps said in the captions that the personnel of VMFA-533 and Marine Aviation Logistics Squadron 12 “maintained operational readiness through routine, safe and rapid loading of munitions.” The service also described the AGM-158C LRASM as “a stealthy, precision-guided anti-ship missile employed by the Joint Force in support of Combatant Commanders’ objectives.”\n\n🇺🇲🇯🇵 U.S. Marines inspect an AGM-158C LRASM under the starboard wing of a F-35B Lightning II STOVL stealth multirole fighter, assigned to VMFA-533, at MCAS Iwakuni, Yamaguchi, Japan, Dec. 30, 2026.\n\nSource: The Aviationist — Read full article at the source link below.",
       "established": [
-        "Reported by The Aviationist on 2026-12-30: A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing (STOVL) variant of the Lighting II, photographed carrying […]"
+        "Reported by The Aviationist on 2026-12-30: Images of the exercise, shared on the DVIDS network , show Marines from VMFA-533 loading and inspecting the AGM-158C on Dec. 30. Notably, the weapon appears to be live, as shown by the yellow band visible around the missile’s forward section, rather than an inert training round.",
+        "Reported by The Aviationist on 2026-12-30: The U.S. Marine Corps said in the captions that the personnel of VMFA-533 and Marine Aviation Logistics Squadron 12 “maintained operational readiness through routine, safe and rapid loading of munitions.” The service also described the AGM-158C LRASM as “a stealthy, precision-guided anti-ship missile employed by the Joint Force in support of Combatant Commanders’ objectives.”"
       ],
       "notEstablished": [
         "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
@@ -448,7 +525,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 15:24 UTC",
+      "lastUpdated": "2026-12-31 16:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-30)",
@@ -456,82 +533,6 @@
         "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
       ],
       "sourceUrl": "https://theaviationist.com/2026/12/30/usmc-f-35b-japan-live-agm-158c-lrasm/"
-    },
-    {
-      "id": "news-66200dcd00",
-      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-      "category": "Cyber & Privacy",
-      "region": "Global / Cyber",
-      "date": "2026-12-30",
-      "lat": 34.0,
-      "lon": -40.0,
-      "bluf": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes.",
-      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
-      "body": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes.\n\n​The threat actor targeted employees through external chats and voice calls, and tricked them into running remote support tools, various malicious payloads, and shell commands.\n\nResearchers at Unit 42, Palo Alto Networks' threat intelligence and incident response division, observed the activity between November 20 and December 10.\n\nSource: BleepingComputer — Read full article at the source link below.",
-      "established": [
-        "Reported by BleepingComputer on 2026-12-30: An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes.",
-        "Reported by BleepingComputer on 2026-12-30: ​The threat actor targeted employees through external chats and voice calls, and tricked them into running remote support tools, various malicious payloads, and shell commands."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "BleepingComputer",
-          "date": "2026-12-30",
-          "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 15:24 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: BleepingComputer (2026-12-30)",
-        "Location: Global / Cyber (34.0, -40.0)",
-        "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
-      ],
-      "sourceUrl": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
-    },
-    {
-      "id": "news-7060717701",
-      "title": "Apache Software Foundation discloses breach, resets credentials",
-      "category": "Cyber & Privacy",
-      "region": "Global / Cyber",
-      "date": "2026-12-30",
-      "lat": 34.0,
-      "lon": -40.0,
-      "bluf": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.",
-      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
-      "body": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.\n\nFounded in 1999 as a US-based 501(c)(3) non-profit organization to support the Apache HTTP Server, the ASF is now an influential organization that provides financial and legal backing for hundreds of open-source software projects.\n\nWhile it didn't say when the attackers gained access to its systems, the ASF said they exploited a high-severity flaw (tracked as CVE-2026-149407 ) affecting an online demo of Apache Syncope, an open-source Identity and Access Management (IAM) system maintained by the ASF.\n\nSource: BleepingComputer — Read full article at the source link below.",
-      "established": [
-        "Reported by BleepingComputer on 2026-12-30: The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.",
-        "Reported by BleepingComputer on 2026-12-30: Founded in 1999 as a US-based 501(c)(3) non-profit organization to support the Apache HTTP Server, the ASF is now an influential organization that provides financial and legal backing for hundreds of open-source software projects."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "BleepingComputer",
-          "date": "2026-12-30",
-          "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 15:24 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: BleepingComputer (2026-12-30)",
-        "Location: Global / Cyber (34.0, -40.0)",
-        "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
-      ],
-      "sourceUrl": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
     },
     {
       "id": "news-b900f183bd",
@@ -562,7 +563,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 15:24 UTC",
+      "lastUpdated": "2026-12-31 16:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-30)",
@@ -600,7 +601,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 15:24 UTC",
+      "lastUpdated": "2026-12-31 16:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-30)",
@@ -638,7 +639,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 15:24 UTC",
+      "lastUpdated": "2026-12-31 16:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -676,7 +677,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 15:24 UTC",
+      "lastUpdated": "2026-12-31 16:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -714,7 +715,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 15:24 UTC",
+      "lastUpdated": "2026-12-31 16:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-29)",
@@ -731,11 +732,12 @@
       "date": "2026-12-29",
       "lat": 35.8617,
       "lon": 104.1954,
-      "bluf": "Provisionally identified as the KJ-900, the aircraft features a dorsal radar array and multiple external antenna fairings that could point to additional Signal Intelligence and Electronic Warfare capabilities. A new Airborne Early Warning and Control (AEW&C) aircraft has emerged in China, provisionally identified...",
+      "bluf": "The aircraft previously appeared in an image of a relatively poor quality on June 5 , 2026, which showed it from below in flight. The KJ-900 is the latest in a series of previously unseen Chinese AEW&C designs to emerge in imagery over the last two years.",
       "summary": "Provisionally identified as the KJ-900, the aircraft features a dorsal radar array and multiple external antenna fairings that could point to additional Signal Intelligence and Electronic Warfare capabilities. A new Airborne Early Warning a...",
-      "body": "Provisionally identified as the KJ-900, the aircraft features a dorsal radar array and multiple external antenna fairings that could point to additional Signal Intelligence and Electronic Warfare capabilities. A new Airborne Early Warning and Control (AEW&C) aircraft has emerged in China, provisionally identified by observers as the KJ-900. Chinese military aviation researcher Andreas Rupprecht shared […]\n\nSource: The Aviationist — Read full article at the source link below.",
+      "body": "The aircraft previously appeared in an image of a relatively poor quality on June 5 , 2026, which showed it from below in flight. The KJ-900 is the latest in a series of previously unseen Chinese AEW&C designs to emerge in imagery over the last two years.\n\nThe KJ-500 is currently the mainstay of China’s AEW&C fleet, followed by the KJ-700 , another Y-9-based design, that first appeared in June 2024. China also operates the KJ-500H variant with its naval aviation units , providing the PLA Navy with a land-based AEW&C capability.\n\nCarrier-based AEW is provided by Z-18J helicopters aboard the Liaoning and Shandong, while the fixed-wing KJ-600 is designed to operate from the newer CNS Fujian .\n\nSource: The Aviationist — Read full article at the source link below.",
       "established": [
-        "Reported by The Aviationist on 2026-12-29: Provisionally identified as the KJ-900, the aircraft features a dorsal radar array and multiple external antenna fairings that could point to additional Signal Intelligence and Electronic Warfare capabilities. A new Airborne Early Warning and Control (AEW&C) aircraft has emerged in China, provisionally identified by observers as the KJ-900. Chinese military aviation researcher Andreas Rupprecht shared […]"
+        "Reported by The Aviationist on 2026-12-29: The aircraft previously appeared in an image of a relatively poor quality on June 5 , 2026, which showed it from below in flight. The KJ-900 is the latest in a series of previously unseen Chinese AEW&C designs to emerge in imagery over the last two years.",
+        "Reported by The Aviationist on 2026-12-29: The KJ-500 is currently the mainstay of China’s AEW&C fleet, followed by the KJ-700 , another Y-9-based design, that first appeared in June 2024. China also operates the KJ-500H variant with its naval aviation units , providing the PLA Navy with a land-based AEW&C capability."
       ],
       "notEstablished": [
         "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
@@ -751,7 +753,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 15:24 UTC",
+      "lastUpdated": "2026-12-31 16:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-29)",
@@ -789,7 +791,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 15:24 UTC",
+      "lastUpdated": "2026-12-31 16:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-29)",
@@ -827,7 +829,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 15:24 UTC",
+      "lastUpdated": "2026-12-31 16:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -865,7 +867,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 15:24 UTC",
+      "lastUpdated": "2026-12-31 16:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -903,7 +905,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 15:24 UTC",
+      "lastUpdated": "2026-12-31 16:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
