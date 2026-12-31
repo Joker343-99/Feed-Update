@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T20:43:00Z",
+  "updatedAt": "2026-12-31T21:24:06Z",
   "briefings": [
     {
       "id": "b-1",
@@ -107,7 +107,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 20:42 UTC",
+      "lastUpdated": "2026-12-31 21:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -145,7 +145,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 20:42 UTC",
+      "lastUpdated": "2026-12-31 21:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -183,7 +183,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 20:42 UTC",
+      "lastUpdated": "2026-12-31 21:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-31)",
@@ -221,7 +221,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 20:42 UTC",
+      "lastUpdated": "2026-12-31 21:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-31)",
@@ -259,7 +259,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 20:42 UTC",
+      "lastUpdated": "2026-12-31 21:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-31)",
@@ -297,7 +297,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 20:42 UTC",
+      "lastUpdated": "2026-12-31 21:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -335,7 +335,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 20:42 UTC",
+      "lastUpdated": "2026-12-31 21:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -373,7 +373,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 20:42 UTC",
+      "lastUpdated": "2026-12-31 21:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -411,7 +411,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 20:42 UTC",
+      "lastUpdated": "2026-12-31 21:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-31)",
@@ -449,7 +449,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 20:42 UTC",
+      "lastUpdated": "2026-12-31 21:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-31)",
@@ -467,7 +467,7 @@
       "lat": 48.3794,
       "lon": 31.1656,
       "bluf": "Russia and Ukraine have exchanged hundreds more prisoners on the first day of a New Year ceasefire that appears to be largely holding despite claims of violations from both sides.",
-      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy an...",
       "body": "Russia and Ukraine have exchanged hundreds more prisoners on the first day of a New Year ceasefire that appears to be largely holding despite claims of violations from both sides.\n\nThe mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect.\n\nMoscow accused Kyiv of hundreds of violations along the front line but said that \"overall, a decrease in the intensity of fire has been observed\".\n\nSource: BBC World — Read full article at the source link below.",
       "established": [
         "Reported by BBC World on 2026-12-31: Russia and Ukraine have exchanged hundreds more prisoners on the first day of a New Year ceasefire that appears to be largely holding despite claims of violations from both sides.",
@@ -487,7 +487,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 20:42 UTC",
+      "lastUpdated": "2026-12-31 21:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-31)",
@@ -525,7 +525,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 20:42 UTC",
+      "lastUpdated": "2026-12-31 21:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -563,7 +563,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 20:42 UTC",
+      "lastUpdated": "2026-12-31 21:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -580,11 +580,12 @@
       "date": "2026-12-30",
       "lat": 35.6762,
       "lon": 139.6503,
-      "bluf": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing...",
+      "bluf": "Images of the exercise, shared on the DVIDS network , show Marines from VMFA-533 loading and inspecting the AGM-158C on Dec. 30. Notably, the weapon appears to be live, as shown by the yellow band visible around the missile’s forward section, rather than an inert training round.",
       "summary": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance i...",
-      "body": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing (STOVL) variant of the Lighting II, photographed carrying […]\n\nSource: The Aviationist — Read full article at the source link below.",
+      "body": "Images of the exercise, shared on the DVIDS network , show Marines from VMFA-533 loading and inspecting the AGM-158C on Dec. 30. Notably, the weapon appears to be live, as shown by the yellow band visible around the missile’s forward section, rather than an inert training round.\n\nThe U.S. Marine Corps said in the captions that the personnel of VMFA-533 and Marine Aviation Logistics Squadron 12 “maintained operational readiness through routine, safe and rapid loading of munitions.” The service also described the AGM-158C LRASM as “a stealthy, precision-guided anti-ship missile employed by the Joint Force in support of Combatant Commanders’ objectives.”\n\n🇺🇲🇯🇵 U.S. Marines inspect an AGM-158C LRASM under the starboard wing of a F-35B Lightning II STOVL stealth multirole fighter, assigned to VMFA-533, at MCAS Iwakuni, Yamaguchi, Japan, Dec. 30, 2026.\n\nSource: The Aviationist — Read full article at the source link below.",
       "established": [
-        "Reported by The Aviationist on 2026-12-30: A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing (STOVL) variant of the Lighting II, photographed carrying […]"
+        "Reported by The Aviationist on 2026-12-30: Images of the exercise, shared on the DVIDS network , show Marines from VMFA-533 loading and inspecting the AGM-158C on Dec. 30. Notably, the weapon appears to be live, as shown by the yellow band visible around the missile’s forward section, rather than an inert training round.",
+        "Reported by The Aviationist on 2026-12-30: The U.S. Marine Corps said in the captions that the personnel of VMFA-533 and Marine Aviation Logistics Squadron 12 “maintained operational readiness through routine, safe and rapid loading of munitions.” The service also described the AGM-158C LRASM as “a stealthy, precision-guided anti-ship missile employed by the Joint Force in support of Combatant Commanders’ objectives.”"
       ],
       "notEstablished": [
         "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
@@ -600,7 +601,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 20:42 UTC",
+      "lastUpdated": "2026-12-31 21:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-30)",
@@ -638,7 +639,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 20:42 UTC",
+      "lastUpdated": "2026-12-31 21:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-30)",
@@ -676,7 +677,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 20:42 UTC",
+      "lastUpdated": "2026-12-31 21:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-30)",
@@ -714,7 +715,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 20:42 UTC",
+      "lastUpdated": "2026-12-31 21:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -752,7 +753,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 20:42 UTC",
+      "lastUpdated": "2026-12-31 21:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -789,7 +790,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 20:42 UTC",
+      "lastUpdated": "2026-12-31 21:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-29)",
@@ -827,7 +828,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 20:42 UTC",
+      "lastUpdated": "2026-12-31 21:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -846,10 +847,9 @@
       "lon": -40.0,
       "bluf": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are...",
       "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms ...",
-      "body": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.\n\nThe FBI recently joined many security firms in warning about a spike in automated attacks from ARTEX , an AI-based autonomous penetration testing tool first released on GitHub in July 2026. ARTEX’s developer pulled the code offline in October after media reports identified its use in a growing number of cyber intrusions, but by that time the code had already been incorporated or “forked” into several dozen open-source copycat variants, with names like CyberStrikeAI and Cairn .\n\nSource: Krebs on Security — Read full article at the source link below.",
+      "body": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.\n\nSource: Krebs on Security — Read full article at the source link below.",
       "established": [
-        "Reported by Krebs on Security on 2026-12-16: The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.",
-        "Reported by Krebs on Security on 2026-12-16: The FBI recently joined many security firms in warning about a spike in automated attacks from ARTEX , an AI-based autonomous penetration testing tool first released on GitHub in July 2026. ARTEX’s developer pulled the code offline in October after media reports identified its use in a growing number of cyber intrusions, but by that time the code had already been incorporated or “forked” into several dozen open-source copycat variants, with names like CyberStrikeAI and Cairn ."
+        "Reported by Krebs on Security on 2026-12-16: The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons."
       ],
       "notEstablished": [
         "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
@@ -865,7 +865,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 20:42 UTC",
+      "lastUpdated": "2026-12-31 21:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -903,7 +903,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 20:42 UTC",
+      "lastUpdated": "2026-12-31 21:24 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
