@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T05:30:42Z",
+  "updatedAt": "2026-12-31T06:30:35Z",
   "count": 38,
   "apiItems": 28,
   "rssItems": 10,
@@ -126,17 +126,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-ingledayforyearshtml",
-      "claim": "Post of President Trump saying “Jesus died once. I have been persecuted every single day for years” is real",
-      "claimant": "x.com",
-      "rating": "Fake-mas",
-      "publisher": "Lead Stories",
-      "date": "2026-12-24",
-      "title": "Fact Check: Trump Did NOT Post On Truth Social Saying, 'Jesus Died Once. I Have Been Persecuted Every Single Day For Years'",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-trump-did-not-post-on-truth-social-saying-jesus-died-once-i-have-been-persecuted-every-single-day-for-years.html",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-pchristmasypostjesus",
       "claim": "A screenshot shows an authentic Truth Social post from December in which U.S. President Donald Trump says, \"Nobody has ever sacrificed more for Christianity than I have.\"",
       "claimant": "Unspecified",
@@ -145,6 +134,17 @@
       "date": "2026-12-24",
       "title": "Did Trump post that no one has sacrificed more for Christianity than him?",
       "url": "https://www.snopes.com/fact-check/trump-christmasy-post-jesus/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-ingledayforyearshtml",
+      "claim": "Post of President Trump saying “Jesus died once. I have been persecuted every single day for years” is real",
+      "claimant": "x.com",
+      "rating": "Fake-mas",
+      "publisher": "Lead Stories",
+      "date": "2026-12-24",
+      "title": "Fact Check: Trump Did NOT Post On Truth Social Saying, 'Jesus Died Once. I Have Been Persecuted Every Single Day For Years'",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-trump-did-not-post-on-truth-social-saying-jesus-died-once-i-have-been-persecuted-every-single-day-for-years.html",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -225,17 +225,6 @@
       "sourceType": "RSS Feed"
     },
     {
-      "id": "fc-9salialsalemairbase",
-      "claim": "The latest Iranian attack on Ali Al Salem Air Base in Kuwait.",
-      "claimant": "Unspecified",
-      "rating": "misleading",
-      "publisher": "misbar.com",
-      "date": "2026-12-22",
-      "title": "Does the Video Show Iran’s Latest Attack on Kuwait’s Ali Al Salem Air Base?",
-      "url": "https://www.misbar.com/en/factcheck/2026/12/22/does-video-show-iran%E2%80%99s-latest-attack-kuwait%E2%80%99s-ali-al-salem-air-base",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-afttakingamidblockade",
       "claim": "Iran's first domestically made aircraft takes off from Tehran's Mehrabad Airport.",
       "claimant": "Unspecified",
@@ -244,6 +233,17 @@
       "date": "2026-12-22",
       "title": "Does the Video Show Iran’s First Domestically Made Aircraft Taking Off Amid the Blockade?",
       "url": "https://www.misbar.com/en/factcheck/2026/12/22/does-video-show-iran%E2%80%99s-first-domestically-made-aircraft-taking-amid-blockade",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-9salialsalemairbase",
+      "claim": "The latest Iranian attack on Ali Al Salem Air Base in Kuwait.",
+      "claimant": "Unspecified",
+      "rating": "misleading",
+      "publisher": "misbar.com",
+      "date": "2026-12-22",
+      "title": "Does the Video Show Iran’s Latest Attack on Kuwait’s Ali Al Salem Air Base?",
+      "url": "https://www.misbar.com/en/factcheck/2026/12/22/does-video-show-iran%E2%80%99s-latest-attack-kuwait%E2%80%99s-ali-al-salem-air-base",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -401,6 +401,17 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "fc-adetheusitsrichest",
+      "claim": "\"[W]e were richest, the richest, relatively, from, think of this, from 1870 to 1913 ... because we collected tariffs from foreign countries.\"",
+      "claimant": "Donald Trump",
+      "rating": "False",
+      "publisher": "FactCheck.org",
+      "date": "2025-03-11",
+      "title": "Trump's Flawed Claim that Tariffs Made the U.S. Its 'Richest'",
+      "url": "https://www.factcheck.org/2025/03/trumps-flawed-claim-that-tariffs-made-the-u-s-its-richest/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
       "id": "fc-heuseconomya68755181",
       "claim": "\"This is the Trump stock market because my polls against Biden are so good that investors are projecting that I will win, and that will drive the market up.\"",
       "claimant": "Donald Trump",
@@ -409,17 +420,6 @@
       "date": "2024-04-06",
       "title": "Fact check: Is Biden or Trump better for the US economy?",
       "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-kbiden15millionjobs",
-      "claim": "The U.S. economy added 15 million jobs between the time U.S. President Joe Biden took office and February 2024.",
-      "claimant": "Unspecified",
-      "rating": "Mixture",
-      "publisher": "Snopes.com",
-      "date": "2024-03-21",
-      "title": "US Economy Added 15M Jobs During Biden Administration?",
-      "url": "https://www.snopes.com/fact-check/biden-15-million-jobs/",
       "sourceType": "Google Fact Check API"
     }
   ]
