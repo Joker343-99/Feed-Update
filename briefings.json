@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:16:58Z",
+  "updatedAt": "2026-12-31T19:10:49Z",
   "briefings": [
     {
       "id": "b-1",
@@ -107,7 +107,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 18:16 UTC",
+      "lastUpdated": "2026-12-31 19:10 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -145,7 +145,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 18:16 UTC",
+      "lastUpdated": "2026-12-31 19:10 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -183,7 +183,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 18:16 UTC",
+      "lastUpdated": "2026-12-31 19:10 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-31)",
@@ -221,7 +221,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 18:16 UTC",
+      "lastUpdated": "2026-12-31 19:10 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-31)",
@@ -259,7 +259,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 18:16 UTC",
+      "lastUpdated": "2026-12-31 19:10 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -297,7 +297,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 18:16 UTC",
+      "lastUpdated": "2026-12-31 19:10 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -335,7 +335,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 18:16 UTC",
+      "lastUpdated": "2026-12-31 19:10 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -343,6 +343,44 @@
         "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
       ],
       "sourceUrl": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+    },
+    {
+      "id": "news-3cef5bb1b5",
+      "title": "What the US Strike on Cuba Means for Taiwan",
+      "category": "Geopolitics",
+      "region": "Cuba",
+      "date": "2026-12-31",
+      "lat": 21.5218,
+      "lon": -77.7812,
+      "bluf": "President Donald J. Trump walks on the West Colonnade en route to the South Lawn of the White House, Nov. 24, 2026.",
+      "summary": "Trump's Cuba misadventure should worry much of Asia.",
+      "body": "President Donald J. Trump walks on the West Colonnade en route to the South Lawn of the White House, Nov. 24, 2026.\n\nThe U.S. strike on Cuba may prove a performative display of force or the opening salvo in a protracted conflict whose ultimate test will be regime change. Neither prospect offers much reassurance to those focused on the United States’ most consequential geopolitical competition. The greatest beneficiary of Washington’s latest armed intervention may reside not in Havana or Miami but in Beijing.\n\nThe prospect of the United States becoming embroiled in another military morass and increasingly divided at home presents Chinese leader Xi Jinping with a strategic opening. He can continue coaxing President Donald Trump away from the longstanding U.S. policy of opposing unilateral changes to the cross-strait status quo through force or coercion. Better still, Xi can encourage Trump to believe he has struck a historic grand bargain by averting war over Taiwan while indulging the illusion that overthrowing Cuba’s communist regime will “Make America Great Again.”\n\nSource: The Diplomat — Read full article at the source link below.",
+      "established": [
+        "Reported by The Diplomat on 2026-12-31: President Donald J. Trump walks on the West Colonnade en route to the South Lawn of the White House, Nov. 24, 2026.",
+        "Reported by The Diplomat on 2026-12-31: The U.S. strike on Cuba may prove a performative display of force or the opening salvo in a protracted conflict whose ultimate test will be regime change. Neither prospect offers much reassurance to those focused on the United States’ most consequential geopolitical competition. The greatest beneficiary of Washington’s latest armed intervention may reside not in Havana or Miami but in Beijing."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The Diplomat",
+          "date": "2026-12-31",
+          "url": "https://thediplomat.com/2027/01/what-the-us-strike-on-cuba-means-for-taiwan/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-31 19:10 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: The Diplomat (2026-12-31)",
+        "Location: Cuba (21.5218, -77.7812)",
+        "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
+      ],
+      "sourceUrl": "https://thediplomat.com/2027/01/what-the-us-strike-on-cuba-means-for-taiwan/"
     },
     {
       "id": "news-4754dda08c",
@@ -373,7 +411,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 18:16 UTC",
+      "lastUpdated": "2026-12-31 19:10 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-31)",
@@ -411,7 +449,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 18:16 UTC",
+      "lastUpdated": "2026-12-31 19:10 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-31)",
@@ -449,7 +487,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 18:16 UTC",
+      "lastUpdated": "2026-12-31 19:10 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -487,7 +525,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 18:16 UTC",
+      "lastUpdated": "2026-12-31 19:10 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -525,7 +563,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 18:16 UTC",
+      "lastUpdated": "2026-12-31 19:10 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -562,7 +600,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 18:16 UTC",
+      "lastUpdated": "2026-12-31 19:10 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-30)",
@@ -600,7 +638,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 18:16 UTC",
+      "lastUpdated": "2026-12-31 19:10 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-30)",
@@ -638,7 +676,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 18:16 UTC",
+      "lastUpdated": "2026-12-31 19:10 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-30)",
@@ -676,7 +714,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 18:16 UTC",
+      "lastUpdated": "2026-12-31 19:10 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -714,7 +752,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 18:16 UTC",
+      "lastUpdated": "2026-12-31 19:10 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -751,7 +789,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 18:16 UTC",
+      "lastUpdated": "2026-12-31 19:10 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-29)",
@@ -759,44 +797,6 @@
         "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
       ],
       "sourceUrl": "https://theaviationist.com/2026/12/29/another-chinese-aewc-aircraft-emerges/"
-    },
-    {
-      "id": "news-c667a5d665",
-      "title": "Why China’s Aircraft Carrier Sailed Through the Philippines – Twice",
-      "category": "Maritime",
-      "region": "China",
-      "date": "2026-12-29",
-      "lat": 35.8617,
-      "lon": 104.1954,
-      "bluf": "Between October and December 2026, the Chinese People’s Liberation Army Navy (PLAN) aircraft carrier Liaoning conducted more than two months of combat-oriented training in distant waters. Its operations spanned the East China Sea, the Western Pacific, the South China Sea, the Sulu Sea, and the Celebes Sea.",
-      "summary": "The Liaoning’s repeated passage through Basilan Strait highlights an emerging southern route through the First Island Chain and Beijing’s growing capacity to sustain prolonged operations at sea.",
-      "body": "Between October and December 2026, the Chinese People’s Liberation Army Navy (PLAN) aircraft carrier Liaoning conducted more than two months of combat-oriented training in distant waters. Its operations spanned the East China Sea, the Western Pacific, the South China Sea, the Sulu Sea, and the Celebes Sea.\n\nThe deployment set a new endurance record for the Liaoning. Its most strategically significant feature, however, was the carrier’s decision to transit the internal waterways of the Philippine archipelago twice during a single deployment, moving between the South China Sea and the Western Pacific.\n\nThese movements offer important insights into the PLAN’s evolving approach to long-range maneuver, maritime route selection, and logistical sustainment. They also raise questions about how regional militaries should assess China’s growing ability to operate beyond the First Island Chain.\n\nSource: The Diplomat — Read full article at the source link below.",
-      "established": [
-        "Reported by The Diplomat on 2026-12-29: Between October and December 2026, the Chinese People’s Liberation Army Navy (PLAN) aircraft carrier Liaoning conducted more than two months of combat-oriented training in distant waters. Its operations spanned the East China Sea, the Western Pacific, the South China Sea, the Sulu Sea, and the Celebes Sea.",
-        "Reported by The Diplomat on 2026-12-29: The deployment set a new endurance record for the Liaoning. Its most strategically significant feature, however, was the carrier’s decision to transit the internal waterways of the Philippine archipelago twice during a single deployment, moving between the South China Sea and the Western Pacific."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "The Diplomat",
-          "date": "2026-12-29",
-          "url": "https://thediplomat.com/2026/12/why-chinas-aircraft-carrier-sailed-through-the-philippines-twice/"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 18:16 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: The Diplomat (2026-12-29)",
-        "Location: China (35.8617, 104.1954)",
-        "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
-      ],
-      "sourceUrl": "https://thediplomat.com/2026/12/why-chinas-aircraft-carrier-sailed-through-the-philippines-twice/"
     },
     {
       "id": "news-908dc45b08",
@@ -827,7 +827,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 18:16 UTC",
+      "lastUpdated": "2026-12-31 19:10 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -865,7 +865,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 18:16 UTC",
+      "lastUpdated": "2026-12-31 19:10 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -903,7 +903,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 18:16 UTC",
+      "lastUpdated": "2026-12-31 19:10 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
