@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T02:35:12Z",
+  "updatedAt": "2026-12-31T03:30:11Z",
   "briefings": [
     {
       "id": "b-1",
@@ -107,7 +107,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 02:35 UTC",
+      "lastUpdated": "2026-12-31 03:30 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -145,7 +145,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 02:35 UTC",
+      "lastUpdated": "2026-12-31 03:30 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -183,7 +183,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 02:35 UTC",
+      "lastUpdated": "2026-12-31 03:30 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -221,7 +221,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 02:35 UTC",
+      "lastUpdated": "2026-12-31 03:30 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -259,7 +259,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 02:35 UTC",
+      "lastUpdated": "2026-12-31 03:30 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -297,7 +297,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 02:35 UTC",
+      "lastUpdated": "2026-12-31 03:30 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-30)",
@@ -335,7 +335,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 02:35 UTC",
+      "lastUpdated": "2026-12-31 03:30 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-30)",
@@ -373,7 +373,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 02:35 UTC",
+      "lastUpdated": "2026-12-31 03:30 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -411,7 +411,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 02:35 UTC",
+      "lastUpdated": "2026-12-31 03:30 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -449,7 +449,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 02:35 UTC",
+      "lastUpdated": "2026-12-31 03:30 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-30)",
@@ -457,6 +457,44 @@
         "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
       ],
       "sourceUrl": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/"
+    },
+    {
+      "id": "news-b900f183bd",
+      "title": "Nuclear Power Alone Won’t Solve Taiwan’s Energy Security Woes",
+      "category": "Geopolitics",
+      "region": "Taiwan",
+      "date": "2026-12-30",
+      "lat": 23.6978,
+      "lon": 120.9605,
+      "bluf": "The Maanshan Nuclear Power Plant, Taiwan’s last operational nuclear power station before it shut down in 2025.",
+      "summary": "What does yet another “yes” vote on a nuclear energy referendum really mean for Taiwan?",
+      "body": "The Maanshan Nuclear Power Plant, Taiwan’s last operational nuclear power station before it shut down in 2025.\n\nUnlike neighboring countries, none of Taiwan’s nuclear facilities was built in the democratic era. Taiwan began construction of three nuclear power plants (NPPs) and the Lanyu low-level radioactive waste storage site in the 1970s, and began construction of the fourth NPP in the early 1980s. Meanwhile, Taiwan’s martial law, which had been in place since 1949, was lifted in 1987, meaning none of these facilities was built with people’s consultation or approval. This led to the later anti-nuclear movement.\n\nHowever, the consensus was short-lived, and nuclear energy became one of Taiwan’s most politically contentious policy topics. Over the past decade, as the three NPPs’ 40-year license life approached their respective ends, political debates heated up.\n\nSource: The Diplomat — Read full article at the source link below.",
+      "established": [
+        "Reported by The Diplomat on 2026-12-30: The Maanshan Nuclear Power Plant, Taiwan’s last operational nuclear power station before it shut down in 2025.",
+        "Reported by The Diplomat on 2026-12-30: Unlike neighboring countries, none of Taiwan’s nuclear facilities was built in the democratic era. Taiwan began construction of three nuclear power plants (NPPs) and the Lanyu low-level radioactive waste storage site in the 1970s, and began construction of the fourth NPP in the early 1980s. Meanwhile, Taiwan’s martial law, which had been in place since 1949, was lifted in 1987, meaning none of these facilities was built with people’s consultation or approval. This led to the later anti-nuclear movement."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The Diplomat",
+          "date": "2026-12-30",
+          "url": "https://thediplomat.com/2026/12/nuclear-power-alone-wont-solve-taiwans-energy-security-woes/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-31 03:30 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: The Diplomat (2026-12-30)",
+        "Location: Taiwan (23.6978, 120.9605)",
+        "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
+      ],
+      "sourceUrl": "https://thediplomat.com/2026/12/nuclear-power-alone-wont-solve-taiwans-energy-security-woes/"
     },
     {
       "id": "news-fc9c4578f6",
@@ -487,7 +525,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 02:35 UTC",
+      "lastUpdated": "2026-12-31 03:30 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-30)",
@@ -525,7 +563,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 02:35 UTC",
+      "lastUpdated": "2026-12-31 03:30 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -563,7 +601,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 02:35 UTC",
+      "lastUpdated": "2026-12-31 03:30 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -601,7 +639,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 02:35 UTC",
+      "lastUpdated": "2026-12-31 03:30 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-30)",
@@ -639,7 +677,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 02:35 UTC",
+      "lastUpdated": "2026-12-31 03:30 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-29)",
@@ -677,7 +715,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 02:35 UTC",
+      "lastUpdated": "2026-12-31 03:30 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-29)",
@@ -685,44 +723,6 @@
         "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
       ],
       "sourceUrl": "https://thediplomat.com/2026/12/why-chinas-aircraft-carrier-sailed-through-the-philippines-twice/"
-    },
-    {
-      "id": "news-53190a224f",
-      "title": "India’s Fighter Aircraft Redux",
-      "category": "Geopolitics",
-      "region": "New Delhi, India",
-      "date": "2026-12-29",
-      "lat": 28.6139,
-      "lon": 77.209,
-      "bluf": "A Mk1A lifts off at Aero India 2025, Air Force Station Yelahanka, Bengaluru, India, Feb. 10, 2025.",
-      "summary": "As deliveries, development, and acquisition of combat jets take off, India appears to be on a shopping spree. It is actually a belated catch-up.",
-      "body": "A Mk1A lifts off at Aero India 2025, Air Force Station Yelahanka, Bengaluru, India, Feb. 10, 2025.\n\nThere has been a flurry of reports about India’s fighter aircraft development programs and procurements — imminent deliveries of the Light Combat Aircraft (LCA) Mk1A, clarity on development of the Mk2, movement on the design and development of the Advanced Medium Combat Aircraft (AMCA), and the acquisition of 114 Rafale jets from France. Cumulatively, the reports paint a picture of unending delays in both development and procurement, and desperate attempts to catch up and avoid further erosion of operational capabilities.\n\nChips now seem to be falling into place, albeit after much delay. So many fighter aircraft projects at the same time may look like a splurge or a shopping spree, but it’s a rather belated catch-up.\n\nSource: The Diplomat — Read full article at the source link below.",
-      "established": [
-        "Reported by The Diplomat on 2026-12-29: A Mk1A lifts off at Aero India 2025, Air Force Station Yelahanka, Bengaluru, India, Feb. 10, 2025.",
-        "Reported by The Diplomat on 2026-12-29: There has been a flurry of reports about India’s fighter aircraft development programs and procurements — imminent deliveries of the Light Combat Aircraft (LCA) Mk1A, clarity on development of the Mk2, movement on the design and development of the Advanced Medium Combat Aircraft (AMCA), and the acquisition of 114 Rafale jets from France. Cumulatively, the reports paint a picture of unending delays in both development and procurement, and desperate attempts to catch up and avoid further erosion of operational capabilities."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "The Diplomat",
-          "date": "2026-12-29",
-          "url": "https://thediplomat.com/2026/12/indias-fighter-aircraft-redux/"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 02:35 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: The Diplomat (2026-12-29)",
-        "Location: New Delhi, India (28.6139, 77.209)",
-        "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
-      ],
-      "sourceUrl": "https://thediplomat.com/2026/12/indias-fighter-aircraft-redux/"
     },
     {
       "id": "news-908dc45b08",
@@ -753,7 +753,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 02:35 UTC",
+      "lastUpdated": "2026-12-31 03:30 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -791,7 +791,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 02:35 UTC",
+      "lastUpdated": "2026-12-31 03:30 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-28)",
@@ -829,7 +829,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 02:35 UTC",
+      "lastUpdated": "2026-12-31 03:30 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-28)",
@@ -867,7 +867,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 02:35 UTC",
+      "lastUpdated": "2026-12-31 03:30 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -905,7 +905,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 02:35 UTC",
+      "lastUpdated": "2026-12-31 03:30 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
@@ -913,6 +913,22 @@
         "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
       ],
       "sourceUrl": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/"
+    },
+    {
+      "id": "gdacs-1585305",
+      "title": "Green earthquake (Magnitude 6M, Depth:67km) in South Of Java, Indonesia 31/12/2026 02:17 UTC, [unknown].",
+      "category": "Natural Hazards",
+      "region": "South Of Java, Indonesia",
+      "date": "2026-12-31",
+      "lat": -9.4194,
+      "lon": 111.8264,
+      "summary": "On 12/31/2026 2:17:00 AM, an earthquake occurred in South Of Java, Indonesia potentially affecting [unknown]. The earthquake had Magnitude 6M, Depth:67km.",
+      "body": "On 12/31/2026 2:17:00 AM, an earthquake occurred in South Of Java, Indonesia potentially affecting [unknown]. The earthquake had Magnitude 6M, Depth:67km.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "watchpoints": [
+        "GDACS Alert Level: Green",
+        "Cross-check local emergency notices and satellite imagery for evolving impact."
+      ],
+      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1585305"
     },
     {
       "id": "gdacs-1585181",
@@ -995,22 +1011,6 @@
       "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104341"
     },
     {
-      "id": "gdacs-1034810",
-      "title": "Green forest fire notification in Argentina",
-      "category": "Natural Hazards",
-      "region": "Argentina",
-      "date": "2026-12-31",
-      "lat": -39.2249,
-      "lon": -63.5702,
-      "summary": "On 28/12/2026, a forest fire started in Argentina, until 30/12/2026.",
-      "body": "On 28/12/2026, a forest fire started in Argentina, until 30/12/2026.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
-      "watchpoints": [
-        "GDACS Alert Level: Green",
-        "Cross-check local emergency notices and satellite imagery for evolving impact."
-      ],
-      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034810"
-    },
-    {
       "id": "eonet-EONET_27375",
       "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
       "category": "Natural Hazards",
@@ -1076,14 +1076,14 @@
     },
     {
       "id": "usgs-us7000u9hv",
-      "title": "M6.1 Earthquake — 145 km S of Boyolangu, Indonesia",
+      "title": "M6.0 Earthquake — 144 km S of Boyolangu, Indonesia",
       "category": "Natural Hazards",
-      "region": "145 km S of Boyolangu, Indonesia",
+      "region": "144 km S of Boyolangu, Indonesia",
       "date": "2026-12-31",
-      "lat": -9.4371,
-      "lon": 111.8742,
-      "summary": "USGS confirmed M6.1 seismic event near 145 km S of Boyolangu, Indonesia at 72.1 km depth.",
-      "body": "Magnitude: M6.1\nLocation: 145 km S of Boyolangu, Indonesia\nDepth: 72.1 km\nCoordinates: -9.4371, 111.8742\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
+      "lat": -9.4194,
+      "lon": 111.8264,
+      "summary": "USGS confirmed M6.0 seismic event near 144 km S of Boyolangu, Indonesia at 67.0 km depth.",
+      "body": "Magnitude: M6.0\nLocation: 144 km S of Boyolangu, Indonesia\nDepth: 67.0 km\nCoordinates: -9.4194, 111.8264\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
       "watchpoints": [
         "Check USGS PAGER impact estimate and aftershock forecast.",
         "Monitor tsunami advisories if epicenter is shallow and offshore."

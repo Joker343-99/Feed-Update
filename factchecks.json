@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T02:35:19Z",
+  "updatedAt": "2026-12-31T03:30:17Z",
   "count": 38,
   "apiItems": 29,
   "rssItems": 9,
@@ -31,7 +31,7 @@
       "claim": "The FBI and director of national intelligence are investigating whether House Speaker nominee Hakeem Jeffries, D-N.Y., forewarned Cuban leaders about the Trump administration's December military strikes on Havana.",
       "claimant": "Unspecified",
       "rating": "False",
-      "publisher": "Snopes.com",
+      "publisher": "Snopes",
       "date": "2026-12-29",
       "title": "Is Hakeem Jeffries under investigation for warning Cuban leaders of US strikes?",
       "url": "https://www.snopes.com/fact-check/hakeem-jeffries-warn-cuba-strikes/",
@@ -115,6 +115,17 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "fc-comdocafpcomE34U9CT",
+      "claim": "CNN’s Kaitlan Collins asks: Can Trump trust Modi?",
+      "claimant": "Multiple Authors",
+      "rating": "False",
+      "publisher": "AFP Fact Check",
+      "date": "2026-12-24",
+      "title": "AI video fabricates CNN anchor's remarks about Trump and Modi",
+      "url": "https://factcheck.afp.com/doc.afp.com.E34U9CT",
+      "sourceType": "Google Fact Check API"
+    },
+    {
       "id": "fc-ingledayforyearshtml",
       "claim": "Post of President Trump saying “Jesus died once. I have been persecuted every single day for years” is real",
       "claimant": "x.com",
@@ -134,17 +145,6 @@
       "date": "2026-12-24",
       "title": "Did Trump post that no one has sacrificed more for Christianity than him?",
       "url": "https://www.snopes.com/fact-check/trump-christmasy-post-jesus/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-comdocafpcomE34U9CT",
-      "claim": "CNN’s Kaitlan Collins asks: Can Trump trust Modi?",
-      "claimant": "Multiple Authors",
-      "rating": "False",
-      "publisher": "AFP Fact Check",
-      "date": "2026-12-24",
-      "title": "AI video fabricates CNN anchor's remarks about Trump and Modi",
-      "url": "https://factcheck.afp.com/doc.afp.com.E34U9CT",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -347,9 +347,9 @@
     },
     {
       "id": "fc-msaboutinterestrates",
-      "claim": "\"There is no Inflation.\"",
+      "claim": "\"We should have a GDP of 20, and even 25%, and low Interest Rates will let us do that.\"",
       "claimant": "Donald Trump",
-      "rating": "False",
+      "rating": "Unsupported",
       "publisher": "FactCheck.org",
       "date": "2026-12-14",
       "title": "Trump's False, Unsupported Claims About Interest Rates",
@@ -391,7 +391,7 @@
     },
     {
       "id": "fc-entuseconomicgrowth",
-      "claim": "\"Under the Biden administration, America was plagued by the nightmare of stagflation, meaning low growth and high inflation, a recipe for misery, failure and decline.\"",
+      "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
@@ -412,14 +412,14 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-tradingandinvestment",
-      "claim": "The UK is the largest investor in the US economy.",
-      "claimant": "Unspecified",
-      "rating": "Correct. UK-based companies invested around $541 billion in the USA in 2017, based on official US figures. That made it the top investor in the country.",
-      "publisher": "Full Fact",
-      "date": "2019-06-06",
-      "title": "UK-US trading and investment: a special relationship – Full Fact",
-      "url": "https://fullfact.org/economy/uk-us-trading-and-investment/",
+      "id": "fc-heuseconomya68755181",
+      "claim": "\"Biden is destroying law and order, and our economy is in a free fall.\"",
+      "claimant": "Tim Scott",
+      "rating": "Misleading",
+      "publisher": "DW News",
+      "date": "2024-04-06",
+      "title": "Fact check: Is Biden or Trump better for the US economy?",
+      "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
       "sourceType": "Google Fact Check API"
     }
   ]
