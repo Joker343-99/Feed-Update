@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:23:10Z",
+  "updatedAt": "2026-12-31T18:16:58Z",
   "briefings": [
     {
       "id": "b-1",
@@ -107,7 +107,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 17:23 UTC",
+      "lastUpdated": "2026-12-31 18:16 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -145,7 +145,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 17:23 UTC",
+      "lastUpdated": "2026-12-31 18:16 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -153,6 +153,44 @@
         "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
       ],
       "sourceUrl": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/"
+    },
+    {
+      "id": "news-fa82a106d5",
+      "title": "China’s Nuclear Warhead Production Has Slowed And The Pentagon Isn’t Sure Why",
+      "category": "Aviation & OSINT",
+      "region": "Washington, D.C.",
+      "date": "2026-12-31",
+      "lat": 38.8719,
+      "lon": -77.0563,
+      "bluf": "China has tripled the size of its nuclear stockpile since 2020 , but warhead production has slowed in recent years, according to the Pentagon. The U.S. military says it is not clear why, but has laid out several potential reasons for the drop in output, including changing priorities, limited resources, corruption,...",
+      "summary": "The United States had assessed that China would have 1,000 warheads by 2030, but that is increasingly in question. The post China’s Nuclear Warhead Production Has Slowed And The Pentagon Isn’t Sure Why appeared first on TWZ .",
+      "body": "China has tripled the size of its nuclear stockpile since 2020 , but warhead production has slowed in recent years, according to the Pentagon. The U.S. military says it is not clear why, but has laid out several potential reasons for the drop in output, including changing priorities, limited resources, corruption, or even “a planned lull.” This raises questions about whether a previous U.S. assessment that the Chinese stockpile could grow to 1,000 warheads by 2030 still holds true.\n\nDiscussion about the slowdown in Chinese nuclear warhead production is part of a larger section on Chinese strategic developments in 2025 contained within the Pentagon’s newest unclassified China Military Power report . The annual review, which was released on Tuesday, also notes that China continues to work toward reestablishing its ability to produce weapons-grade plutonium domestically. It highlights U.S. allegations of secret Chinese nuclear weapon testing in recent years, which would have been conducted despite the country’s stated moratorium on such activities, as well.\n\nSource: The War Zone — Read full article at the source link below.",
+      "established": [
+        "Reported by The War Zone on 2026-12-31: China has tripled the size of its nuclear stockpile since 2020 , but warhead production has slowed in recent years, according to the Pentagon. The U.S. military says it is not clear why, but has laid out several potential reasons for the drop in output, including changing priorities, limited resources, corruption, or even “a planned lull.” This raises questions about whether a previous U.S. assessment that the Chinese stockpile could grow to 1,000 warheads by 2030 still holds true.",
+        "Reported by The War Zone on 2026-12-31: Discussion about the slowdown in Chinese nuclear warhead production is part of a larger section on Chinese strategic developments in 2025 contained within the Pentagon’s newest unclassified China Military Power report . The annual review, which was released on Tuesday, also notes that China continues to work toward reestablishing its ability to produce weapons-grade plutonium domestically. It highlights U.S. allegations of secret Chinese nuclear weapon testing in recent years, which would have been conducted despite the country’s stated moratorium on such activities, as well."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The War Zone",
+          "date": "2026-12-31",
+          "url": "https://www.twz.com/news-features/chinas-nuclear-warhead-production-has-slowed-and-the-pentagon-isnt-sure-why"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-31 18:16 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: The War Zone (2026-12-31)",
+        "Location: Washington, D.C. (38.8719, -77.0563)",
+        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
+      ],
+      "sourceUrl": "https://www.twz.com/news-features/chinas-nuclear-warhead-production-has-slowed-and-the-pentagon-isnt-sure-why"
     },
     {
       "id": "news-47942d0f52",
@@ -183,7 +221,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 17:23 UTC",
+      "lastUpdated": "2026-12-31 18:16 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-31)",
@@ -221,7 +259,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 17:23 UTC",
+      "lastUpdated": "2026-12-31 18:16 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -259,7 +297,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 17:23 UTC",
+      "lastUpdated": "2026-12-31 18:16 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -297,7 +335,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 17:23 UTC",
+      "lastUpdated": "2026-12-31 18:16 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -335,7 +373,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 17:23 UTC",
+      "lastUpdated": "2026-12-31 18:16 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-31)",
@@ -373,7 +411,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 17:23 UTC",
+      "lastUpdated": "2026-12-31 18:16 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-31)",
@@ -411,7 +449,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 17:23 UTC",
+      "lastUpdated": "2026-12-31 18:16 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -449,7 +487,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 17:23 UTC",
+      "lastUpdated": "2026-12-31 18:16 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -487,7 +525,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 17:23 UTC",
+      "lastUpdated": "2026-12-31 18:16 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -504,12 +542,11 @@
       "date": "2026-12-30",
       "lat": 35.6762,
       "lon": 139.6503,
-      "bluf": "Images of the exercise, shared on the DVIDS network , show Marines from VMFA-533 loading and inspecting the AGM-158C on Dec. 30. Notably, the weapon appears to be live, as shown by the yellow band visible around the missile’s forward section, rather than an inert training round.",
+      "bluf": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing...",
       "summary": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance i...",
-      "body": "Images of the exercise, shared on the DVIDS network , show Marines from VMFA-533 loading and inspecting the AGM-158C on Dec. 30. Notably, the weapon appears to be live, as shown by the yellow band visible around the missile’s forward section, rather than an inert training round.\n\nThe U.S. Marine Corps said in the captions that the personnel of VMFA-533 and Marine Aviation Logistics Squadron 12 “maintained operational readiness through routine, safe and rapid loading of munitions.” The service also described the AGM-158C LRASM as “a stealthy, precision-guided anti-ship missile employed by the Joint Force in support of Combatant Commanders’ objectives.”\n\n🇺🇲🇯🇵 U.S. Marines inspect an AGM-158C LRASM under the starboard wing of a F-35B Lightning II STOVL stealth multirole fighter, assigned to VMFA-533, at MCAS Iwakuni, Yamaguchi, Japan, Dec. 30, 2026.\n\nSource: The Aviationist — Read full article at the source link below.",
+      "body": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing (STOVL) variant of the Lighting II, photographed carrying […]\n\nSource: The Aviationist — Read full article at the source link below.",
       "established": [
-        "Reported by The Aviationist on 2026-12-30: Images of the exercise, shared on the DVIDS network , show Marines from VMFA-533 loading and inspecting the AGM-158C on Dec. 30. Notably, the weapon appears to be live, as shown by the yellow band visible around the missile’s forward section, rather than an inert training round.",
-        "Reported by The Aviationist on 2026-12-30: The U.S. Marine Corps said in the captions that the personnel of VMFA-533 and Marine Aviation Logistics Squadron 12 “maintained operational readiness through routine, safe and rapid loading of munitions.” The service also described the AGM-158C LRASM as “a stealthy, precision-guided anti-ship missile employed by the Joint Force in support of Combatant Commanders’ objectives.”"
+        "Reported by The Aviationist on 2026-12-30: A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing (STOVL) variant of the Lighting II, photographed carrying […]"
       ],
       "notEstablished": [
         "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
@@ -525,7 +562,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 17:23 UTC",
+      "lastUpdated": "2026-12-31 18:16 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-30)",
@@ -563,7 +600,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 17:23 UTC",
+      "lastUpdated": "2026-12-31 18:16 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-30)",
@@ -601,7 +638,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 17:23 UTC",
+      "lastUpdated": "2026-12-31 18:16 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-30)",
@@ -639,7 +676,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 17:23 UTC",
+      "lastUpdated": "2026-12-31 18:16 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -677,7 +714,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 17:23 UTC",
+      "lastUpdated": "2026-12-31 18:16 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -685,44 +722,6 @@
         "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
       ],
       "sourceUrl": "https://breakingdefense.com/2026/12/chinas-military-muscle-japans-currency-crunch-and-russias-asian-outreach-2027-preview/"
-    },
-    {
-      "id": "news-772388f967",
-      "title": "Cuban Shipyard Before And After 32 Small Diameter Bombs Hit It",
-      "category": "Aviation & OSINT",
-      "region": "Havana, Cuba",
-      "date": "2026-12-29",
-      "lat": 23.1136,
-      "lon": -82.3666,
-      "bluf": "The day after the U.S. executed an unprecedented strike on Cuba that the White House says was aimed at taking out the country’s weaponized drone capabilities , we are seeing what was actually targeted and the damage inflicted on those targets. The satellite images come to us courtesy of Vantor and were shot through...",
-      "summary": "Satellite images show what the F-35s attacked during their raid on a Cuban shipyard that the White House claimed to house \"advanced\" drone capabilities. The post Cuban Shipyard Before And After 32 Small Diameter Bombs Hit It appeared first ...",
-      "body": "The day after the U.S. executed an unprecedented strike on Cuba that the White House says was aimed at taking out the country’s weaponized drone capabilities , we are seeing what was actually targeted and the damage inflicted on those targets. The satellite images come to us courtesy of Vantor and were shot through partial cloud cover earlier today.\n\nThe facility that F-35s attacked, launching 32 Small Diameter Bombs at standoff range from the target (up to around 50 miles away), was the Granma Military Industrial Company, which sits opposite Old Havana, across the harbor in the Casablanca district. Presumably this is the same location that the images the Trump administration has shown as proof of advanced drone capabilities were taken. The facility helps sustain the Cuban navy and also does some development work.\n\nThe damage shown is consistent with GBU-39/B Small Diameter Bomb damage that we have seen repeatedly over the weapon’s two decades of service. The bomb, which has pop-out wings so it can glide to its target under GPS/INS autopilot, is a 250lb-class weapon (although it weighs closer to 300lbs) and contains a relatively small warhead that punches above its weight class. Capable of penetrating even fortified surface structures, SDBs are well proven for their pinpoint precision and low collateral damage, with localized yet powerful effects.\n\nSource: The War Zone — Read full article at the source link below.",
-      "established": [
-        "Reported by The War Zone on 2026-12-29: The day after the U.S. executed an unprecedented strike on Cuba that the White House says was aimed at taking out the country’s weaponized drone capabilities , we are seeing what was actually targeted and the damage inflicted on those targets. The satellite images come to us courtesy of Vantor and were shot through partial cloud cover earlier today.",
-        "Reported by The War Zone on 2026-12-29: The facility that F-35s attacked, launching 32 Small Diameter Bombs at standoff range from the target (up to around 50 miles away), was the Granma Military Industrial Company, which sits opposite Old Havana, across the harbor in the Casablanca district. Presumably this is the same location that the images the Trump administration has shown as proof of advanced drone capabilities were taken. The facility helps sustain the Cuban navy and also does some development work."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "The War Zone",
-          "date": "2026-12-29",
-          "url": "https://www.twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 17:23 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: The War Zone (2026-12-29)",
-        "Location: Havana, Cuba (23.1136, -82.3666)",
-        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
-      ],
-      "sourceUrl": "https://www.twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it"
     },
     {
       "id": "news-292ffe4262",
@@ -752,7 +751,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 17:23 UTC",
+      "lastUpdated": "2026-12-31 18:16 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-29)",
@@ -790,7 +789,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 17:23 UTC",
+      "lastUpdated": "2026-12-31 18:16 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-29)",
@@ -828,7 +827,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 17:23 UTC",
+      "lastUpdated": "2026-12-31 18:16 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -866,7 +865,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 17:23 UTC",
+      "lastUpdated": "2026-12-31 18:16 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -904,7 +903,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 17:23 UTC",
+      "lastUpdated": "2026-12-31 18:16 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
