@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T08:40:16Z",
-  "liveCount": 19,
+  "updatedAt": "2026-12-31T09:38:25Z",
+  "liveCount": 18,
   "streams": [
     {
       "id": "slot-1",
@@ -148,11 +148,11 @@
     {
       "key": "arirang",
       "label": "Arirang News",
-      "status": "live",
-      "isLive": true,
-      "videoId": "mF0LY2dEonc",
-      "liveTitle": "[LIVE] THE DAILY REPORT (2026-12-31)",
-      "lastSearchTs": 1798698624
+      "status": "offline",
+      "isLive": false,
+      "videoId": "",
+      "liveTitle": "",
+      "lastSearchTs": 1798709902
     },
     {
       "key": "euronews",

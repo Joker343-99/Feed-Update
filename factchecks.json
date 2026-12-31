@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-31T08:40:20Z",
+  "updatedAt": "2026-12-31T09:38:28Z",
   "count": 38,
-  "apiItems": 29,
-  "rssItems": 9,
+  "apiItems": 28,
+  "rssItems": 10,
   "checks": [
     {
       "id": "fc-trumpaccountsscamhtml",
@@ -82,17 +82,6 @@
       "sourceType": "RSS Feed"
     },
     {
-      "id": "fc-videogoesviral782040",
-      "claim": "Video shows Akhilesh Yadav saying Congress does not want an alliance ahead of the 2027 UP Assembly elections.",
-      "claimant": "Social media users",
-      "rating": "False",
-      "publisher": "NewsMeter",
-      "date": "2026-12-25",
-      "title": "Fact Check: 2027 UP elections: Akhilesh Yadav says Congress doesn’t want alliance? No, 2023 video goes viral",
-      "url": "https://newsmeter.in/fact-check/fact-check-2027-up-elections-akhilesh-yadav-says-congress-doesnt-want-alliance-no-2023-video-goes-viral-782040",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-soldvideo20231628451",
       "claim": "The video shows Samajwadi Party leader Akhilesh Yadav speaking against the SP-Congress alliance in Uttar Pradesh in 2026.",
       "claimant": "Unspecified",
@@ -101,6 +90,17 @@
       "date": "2026-12-25",
       "title": "Fact Check: 2023 Video of Akhilesh Yadav Speaking Against Congress Shared As Recent",
       "url": "https://www.telugupost.com/english-factcheck/fact-check-akhilesh-yadav-congress-old-video-2023-1628451",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-videogoesviral782040",
+      "claim": "Video shows Akhilesh Yadav saying Congress does not want an alliance ahead of the 2027 UP Assembly elections.",
+      "claimant": "Social media users",
+      "rating": "False",
+      "publisher": "NewsMeter",
+      "date": "2026-12-25",
+      "title": "Fact Check: 2027 UP elections: Akhilesh Yadav says Congress doesn’t want alliance? No, 2023 video goes viral",
+      "url": "https://newsmeter.in/fact-check/fact-check-2027-up-elections-akhilesh-yadav-says-congress-doesnt-want-alliance-no-2023-video-goes-viral-782040",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -346,15 +346,15 @@
       "sourceType": "RSS Feed"
     },
     {
-      "id": "fc-msaboutinterestrates",
-      "claim": "\"We should have a GDP of 20, and even 25%, and low Interest Rates will let us do that.\"",
-      "claimant": "Donald Trump",
-      "rating": "Unsupported",
+      "id": "rss-msaboutinterestrates",
+      "claim": "Trump’s False, Unsupported Claims About Interest Rates",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
       "publisher": "FactCheck.org",
       "date": "2026-12-14",
-      "title": "Trump's False, Unsupported Claims About Interest Rates",
+      "title": "Prior to the Federal Reserve announcing an increase in its benchmark interest rate on Dec. 9, President Donald Trump said that rates should be cut while making unsubstantiated claims that a rate decre…",
       "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/",
-      "sourceType": "Google Fact Check API"
+      "sourceType": "RSS Feed"
     },
     {
       "id": "rss-romotionwebsiteupdate",
@@ -366,17 +366,6 @@
       "title": "Centers for Disease Control and Prevention Director Dr. Erica Schwartz has indicated that a lawsuit brought by the American Academy of Pediatrics and other medical groups prevents her from promoting v…",
       "url": "https://www.factcheck.org/2026/12/cdc-director-wrongly-suggests-lawsuit-prevents-vaccine-promotion-website-update/",
       "sourceType": "RSS Feed"
-    },
-    {
-      "id": "fc-jointfastestg7growth",
-      "claim": "The UK is the joint fastest growing economy in the G7.",
-      "claimant": "Unspecified",
-      "rating": "Figures for the latest quarter and for 2026 so far both suggest that the US economy has been growing faster than the UK.",
-      "publisher": "Full Fact",
-      "date": "2026-11-25",
-      "title": "Does the UK have the 'joint fastest' growth in the G7? – Full Fact",
-      "url": "https://fullfact.org/economy/andy-burnham-joint-fastest-g7-growth/",
-      "sourceType": "Google Fact Check API"
     },
     {
       "id": "fc-anceuseconomytitanic",
@@ -413,13 +402,24 @@
     },
     {
       "id": "fc-heuseconomya68755181",
-      "claim": "\"This is the Trump stock market because my polls against Biden are so good that investors are projecting that I will win, and that will drive the market up.\"",
-      "claimant": "Donald Trump",
-      "rating": "False",
+      "claim": "\"In the last four years, reckless spending has driven the national debt past $34 trillion.\"",
+      "claimant": "Americans for Prosperity",
+      "rating": "Misleading",
       "publisher": "DW.com",
       "date": "2024-04-06",
       "title": "Fact check: Is Biden or Trump better for the US economy?",
       "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-kbiden15millionjobs",
+      "claim": "The U.S. economy added 15 million jobs between the time U.S. President Joe Biden took office and February 2024.",
+      "claimant": "Unspecified",
+      "rating": "Mixture",
+      "publisher": "Snopes",
+      "date": "2024-03-21",
+      "title": "US Economy Added 15M Jobs During Biden Administration?",
+      "url": "https://www.snopes.com/fact-check/biden-15-million-jobs/",
       "sourceType": "Google Fact Check API"
     }
   ]
