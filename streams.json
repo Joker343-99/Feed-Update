@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T11:26:29Z",
-  "liveCount": 19,
+  "updatedAt": "2026-12-31T12:19:47Z",
+  "liveCount": 18,
   "streams": [
     {
       "id": "slot-1",
@@ -87,8 +87,8 @@
       "label": "NBC News NOW",
       "status": "live",
       "isLive": true,
-      "videoId": "ql2DcH9hRqg",
-      "liveTitle": "LIVE: NBC News NOW",
+      "videoId": "C-An91uPF3g",
+      "liveTitle": "LIVE: NBC News NOW - Dec. 31",
       "lastSearchTs": 1798512709
     },
     {
@@ -148,10 +148,10 @@
     {
       "key": "arirang",
       "label": "Arirang News",
-      "status": "live",
-      "isLive": true,
-      "videoId": "FkPDgGMX_8A",
-      "liveTitle": "[LIVE] NEWSCENTER (2026-12-31)",
+      "status": "offline",
+      "isLive": false,
+      "videoId": "",
+      "liveTitle": "",
       "lastSearchTs": 1798709902
     },
     {

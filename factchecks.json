@@ -1,9 +1,31 @@
 {
-  "updatedAt": "2026-12-31T11:26:32Z",
-  "count": 38,
-  "apiItems": 29,
-  "rssItems": 9,
+  "updatedAt": "2026-12-31T12:19:50Z",
+  "count": 40,
+  "apiItems": 30,
+  "rssItems": 10,
   "checks": [
+    {
+      "id": "fc-outhisowncountryhtml",
+      "claim": "Real screenshot shows Trump post saying \"Governor Carney\" should worry less about Cuba's sovereignty and more about his own country",
+      "claimant": "x.com",
+      "rating": "Parody Account",
+      "publisher": "Lead Stories",
+      "date": "2026-12-30",
+      "title": "Fact Check: Trump Did NOT Post On Truth Social That 'Governor Carney' Should 'Worry Less About Cuba's Sovereignty' -- It Came From Comedy Account",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-trump-did-not-post-on-truth-social-saying-governor-carney-should-worry-less-about-cubas-sovereignty-and-more-about-his-own-country.html",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-acerussiasarsenalhtml",
+      "claim": "Putin issued an official statement giving Trump a 24-hour ultimatum to withdraw U.S. troops from Cuba or face Russia's arsenal",
+      "claimant": "x.com",
+      "rating": "AI Voice",
+      "publisher": "Lead Stories",
+      "date": "2026-12-30",
+      "title": "Fact Check: Putin Did NOT Issue Official Statement Giving Trump 24-Hour Ultimatum to Withdraw U.S. Troops from Cuba or Face Russia's Arsenal",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-putin-did-not-issue-official-statement-giving-trump-24-hour-ultimatum-to-withdraw-us-troops-from-cuba-or-face-russias-arsenal.html",
+      "sourceType": "Google Fact Check API"
+    },
     {
       "id": "fc-trumpaccountsscamhtml",
       "claim": "An email about Trump Accounts from irs@service.govdelivery.com is a phishing scam.",
@@ -104,6 +126,17 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "fc-ingledayforyearshtml",
+      "claim": "Post of President Trump saying “Jesus died once. I have been persecuted every single day for years” is real",
+      "claimant": "x.com",
+      "rating": "Fake-mas",
+      "publisher": "Lead Stories",
+      "date": "2026-12-24",
+      "title": "Fact Check: Trump Did NOT Post On Truth Social Saying, 'Jesus Died Once. I Have Been Persecuted Every Single Day For Years'",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-trump-did-not-post-on-truth-social-saying-jesus-died-once-i-have-been-persecuted-every-single-day-for-years.html",
+      "sourceType": "Google Fact Check API"
+    },
+    {
       "id": "fc-officeofseafoodusda",
       "claim": "In December, U.S. President Donald Trump announced that his administration created an \"Office of Seafood\" as part of the Department of Agriculture.",
       "claimant": "Unspecified",
@@ -126,28 +159,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-pchristmasypostjesus",
-      "claim": "A screenshot shows an authentic Truth Social post from December in which U.S. President Donald Trump says, \"Nobody has ever sacrificed more for Christianity than I have.\"",
-      "claimant": "Unspecified",
-      "rating": "Fake",
-      "publisher": "Snopes",
-      "date": "2026-12-24",
-      "title": "Did Trump post that no one has sacrificed more for Christianity than him?",
-      "url": "https://www.snopes.com/fact-check/trump-christmasy-post-jesus/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-ingledayforyearshtml",
-      "claim": "Post of President Trump saying “Jesus died once. I have been persecuted every single day for years” is real",
-      "claimant": "x.com",
-      "rating": "Fake-mas",
-      "publisher": "Lead Stories",
-      "date": "2026-12-24",
-      "title": "Fact Check: Trump Did NOT Post On Truth Social Saying, 'Jesus Died Once. I Have Been Persecuted Every Single Day For Years'",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-trump-did-not-post-on-truth-social-saying-jesus-died-once-i-have-been-persecuted-every-single-day-for-years.html",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-dvideofalsefactcheck",
       "claim": "Congress leader Rahul Gandhi openly blamed Hindus for communal tensions, claiming that they attack Sikhs, Muslims, and Christians wherever they go.",
       "claimant": "Twitter,Facebook,Instagram",
@@ -156,17 +167,6 @@
       "date": "2026-12-24",
       "title": "Did Rahul Gandhi Blame Hindus for Communal Attacks? No, Video Is Clipped!",
       "url": "https://www.thequint.com/news/webqoof/rahul-gandhi-blaming-hindus-for-communal-attacks-clipped-video-false-fact-check",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-quoterepublicanvoters",
-      "claim": "Donald Trump once called Republicans the “dumbest group of voters”.",
-      "claimant": "Unspecified",
-      "rating": "False. There’s no record of Donald Trump saying this.",
-      "publisher": "Full Fact",
-      "date": "2026-12-23",
-      "title": "Fake Trump quote about Republican voters reshared online – Full Fact",
-      "url": "https://fullfact.org/us/fake-trump-quote-republican-voters/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -225,17 +225,6 @@
       "sourceType": "RSS Feed"
     },
     {
-      "id": "fc-afttakingamidblockade",
-      "claim": "Iran's first domestically made aircraft takes off from Tehran's Mehrabad Airport.",
-      "claimant": "Unspecified",
-      "rating": "misleading",
-      "publisher": "misbar.com",
-      "date": "2026-12-22",
-      "title": "Does the Video Show Iran’s First Domestically Made Aircraft Taking Off Amid the Blockade?",
-      "url": "https://www.misbar.com/en/factcheck/2026/12/22/does-video-show-iran%E2%80%99s-first-domestically-made-aircraft-taking-amid-blockade",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-9salialsalemairbase",
       "claim": "The latest Iranian attack on Ali Al Salem Air Base in Kuwait.",
       "claimant": "Unspecified",
@@ -244,6 +233,17 @@
       "date": "2026-12-22",
       "title": "Does the Video Show Iran’s Latest Attack on Kuwait’s Ali Al Salem Air Base?",
       "url": "https://www.misbar.com/en/factcheck/2026/12/22/does-video-show-iran%E2%80%99s-latest-attack-kuwait%E2%80%99s-ali-al-salem-air-base",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-afttakingamidblockade",
+      "claim": "Iran's first domestically made aircraft takes off from Tehran's Mehrabad Airport.",
+      "claimant": "Unspecified",
+      "rating": "misleading",
+      "publisher": "misbar.com",
+      "date": "2026-12-22",
+      "title": "Does the Video Show Iran’s First Domestically Made Aircraft Taking Off Amid the Blockade?",
+      "url": "https://www.misbar.com/en/factcheck/2026/12/22/does-video-show-iran%E2%80%99s-first-domestically-made-aircraft-taking-amid-blockade",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -346,15 +346,15 @@
       "sourceType": "RSS Feed"
     },
     {
-      "id": "fc-msaboutinterestrates",
-      "claim": "Lowering interest rates \"alone would allow us to develop a major surplus, which would be used to rapidly pay down our 40 Trillion Dollars in Debt.\"",
-      "claimant": "Donald Trump",
-      "rating": "False",
+      "id": "rss-msaboutinterestrates",
+      "claim": "Trump’s False, Unsupported Claims About Interest Rates",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
       "publisher": "FactCheck.org",
       "date": "2026-12-14",
-      "title": "Trump's False, Unsupported Claims About Interest Rates",
+      "title": "Prior to the Federal Reserve announcing an increase in its benchmark interest rate on Dec. 9, President Donald Trump said that rates should be cut while making unsubstantiated claims that a rate decre…",
       "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/",
-      "sourceType": "Google Fact Check API"
+      "sourceType": "RSS Feed"
     },
     {
       "id": "rss-romotionwebsiteupdate",
@@ -401,6 +401,17 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "fc-trumpseconomicspeech",
+      "claim": "“More Americans are working today than at any time in the history of our country.”",
+      "claimant": "Donald Trump",
+      "rating": "Not the Whole Story",
+      "publisher": "FactCheck.org",
+      "date": "2025-12-11",
+      "title": "FactChecking Trump's Economic Speech",
+      "url": "https://www.factcheck.org/2025/12/factchecking-trumps-economic-speech/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
       "id": "fc-tariffsboycottthreat",
       "claim": "Mexico's president threatened a global boycott of US goods in an open letter to US voters.",
       "claimant": "Facebook user",
@@ -412,11 +423,22 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "fc-adetheusitsrichest",
+      "claim": "\"[W]e were richest, the richest, relatively, from, think of this, from 1870 to 1913 ... because we collected tariffs from foreign countries.\"",
+      "claimant": "Donald Trump",
+      "rating": "False",
+      "publisher": "FactCheck.org",
+      "date": "2025-03-11",
+      "title": "Trump's Flawed Claim that Tariffs Made the U.S. Its 'Richest'",
+      "url": "https://www.factcheck.org/2025/03/trumps-flawed-claim-that-tariffs-made-the-u-s-its-richest/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
       "id": "fc-heuseconomya68755181",
       "claim": "\"In the last four years, reckless spending has driven the national debt past $34 trillion.\"",
       "claimant": "Americans for Prosperity",
       "rating": "Misleading",
-      "publisher": "DW.com",
+      "publisher": "DW News",
       "date": "2024-04-06",
       "title": "Fact check: Is Biden or Trump better for the US economy?",
       "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
