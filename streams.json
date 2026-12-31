@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T01:40:35Z",
-  "liveCount": 19,
+  "updatedAt": "2026-12-31T02:35:16Z",
+  "liveCount": 18,
   "streams": [
     {
       "id": "slot-1",
@@ -148,11 +148,11 @@
     {
       "key": "arirang",
       "label": "Arirang News",
-      "status": "live",
-      "isLive": true,
-      "videoId": "c1SHEWhrw_c",
-      "liveTitle": "[LIVE] NEW DAY at arirang (2026-12-31)",
-      "lastSearchTs": 1798671473
+      "status": "offline",
+      "isLive": false,
+      "videoId": "",
+      "liveTitle": "",
+      "lastSearchTs": 1798684514
     },
     {
       "key": "euronews",

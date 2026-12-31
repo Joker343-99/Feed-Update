@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:40:38Z",
+  "updatedAt": "2026-12-31T02:35:19Z",
   "count": 38,
   "apiItems": 29,
   "rssItems": 9,
@@ -412,14 +412,14 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-heuseconomya68755181",
-      "claim": "\"Joe Biden unleashed inflation on America, at record levels, and it doesn't go away.\"",
-      "claimant": "Glenn Allen Youngkin",
-      "rating": "False",
-      "publisher": "DW News",
-      "date": "2024-04-06",
-      "title": "Fact check: Is Biden or Trump better for the US economy?",
-      "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
+      "id": "fc-tradingandinvestment",
+      "claim": "The UK is the largest investor in the US economy.",
+      "claimant": "Unspecified",
+      "rating": "Correct. UK-based companies invested around $541 billion in the USA in 2017, based on official US figures. That made it the top investor in the country.",
+      "publisher": "Full Fact",
+      "date": "2019-06-06",
+      "title": "UK-US trading and investment: a special relationship – Full Fact",
+      "url": "https://fullfact.org/economy/uk-us-trading-and-investment/",
       "sourceType": "Google Fact Check API"
     }
   ]
