@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:56:21Z",
+  "updatedAt": "2026-12-31T23:38:20Z",
   "briefings": [
     {
       "id": "b-1",
@@ -107,7 +107,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 22:56 UTC",
+      "lastUpdated": "2026-12-31 23:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -145,7 +145,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 22:56 UTC",
+      "lastUpdated": "2026-12-31 23:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -183,7 +183,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 22:56 UTC",
+      "lastUpdated": "2026-12-31 23:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-31)",
@@ -221,7 +221,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 22:56 UTC",
+      "lastUpdated": "2026-12-31 23:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-31)",
@@ -259,7 +259,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 22:56 UTC",
+      "lastUpdated": "2026-12-31 23:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-31)",
@@ -297,7 +297,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 22:56 UTC",
+      "lastUpdated": "2026-12-31 23:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -335,7 +335,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 22:56 UTC",
+      "lastUpdated": "2026-12-31 23:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -373,7 +373,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 22:56 UTC",
+      "lastUpdated": "2026-12-31 23:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -411,7 +411,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 22:56 UTC",
+      "lastUpdated": "2026-12-31 23:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-31)",
@@ -419,6 +419,44 @@
         "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
       ],
       "sourceUrl": "https://thediplomat.com/2027/01/what-the-us-strike-on-cuba-means-for-taiwan/"
+    },
+    {
+      "id": "news-45d6f0594c",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "category": "Geopolitics",
+      "region": "Ottawa, Canada",
+      "date": "2026-12-31",
+      "lat": 45.4215,
+      "lon": -75.6972,
+      "bluf": "President Donald Trump has raised US tariffs on Canadian vehicles by another 10%, marking an escalation in a trade war between the two countries.",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "body": "President Donald Trump has raised US tariffs on Canadian vehicles by another 10%, marking an escalation in a trade war between the two countries.\n\nTrump signed a proclamation on Thursday hiking auto tariffs from 25% to 35%. It will go into effect in a week. Washington and Ottawa have both said that a trade deal felt within reach, but that they had yet to resolve some key issues.\n\nExperts say the levies could result in disruptions to North America's automotive sector - the second-largest in the world behind China - which is deeply integrated between Canada, the US and Mexico.\n\nSource: BBC World — Read full article at the source link below.",
+      "established": [
+        "Reported by BBC World on 2026-12-31: President Donald Trump has raised US tariffs on Canadian vehicles by another 10%, marking an escalation in a trade war between the two countries.",
+        "Reported by BBC World on 2026-12-31: Trump signed a proclamation on Thursday hiking auto tariffs from 25% to 35%. It will go into effect in a week. Washington and Ottawa have both said that a trade deal felt within reach, but that they had yet to resolve some key issues."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "BBC World",
+          "date": "2026-12-31",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2026-12-31 23:38 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: BBC World (2026-12-31)",
+        "Location: Ottawa, Canada (45.4215, -75.6972)",
+        "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
+      ],
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "news-b79d887abd",
@@ -448,7 +486,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 22:56 UTC",
+      "lastUpdated": "2026-12-31 23:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-31)",
@@ -456,44 +494,6 @@
         "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
       ],
       "sourceUrl": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "news-4754dda08c",
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "category": "Geopolitics",
-      "region": "Iran",
-      "date": "2026-12-31",
-      "lat": 32.4279,
-      "lon": 53.688,
-      "bluf": "Image source, EPA Image caption, Iran's foreign minister held a news conference at a school in Minab where local authorities say at least 156 people were killed in a US missile strike in February",
-      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-      "body": "Image source, EPA Image caption, Iran's foreign minister held a news conference at a school in Minab where local authorities say at least 156 people were killed in a US missile strike in February\n\nIran is ready for any new attacks, Foreign Minister Abbas Araghchi has said, after US media reported that President Donald Trump was considering a fresh round of strikes.\n\nAccording to the New York Times and Axios, Trump met top advisers on Wednesday to discuss whether to resume major combat operations against Iran, amid frustration over the lack of progress on talks to end the war and escalating Iranian attacks on shipping in and around the Strait of Hormuz.\n\nSource: BBC World — Read full article at the source link below.",
-      "established": [
-        "Reported by BBC World on 2026-12-31: Image source, EPA Image caption, Iran's foreign minister held a news conference at a school in Minab where local authorities say at least 156 people were killed in a US missile strike in February",
-        "Reported by BBC World on 2026-12-31: Iran is ready for any new attacks, Foreign Minister Abbas Araghchi has said, after US media reported that President Donald Trump was considering a fresh round of strikes."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "BBC World",
-          "date": "2026-12-31",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 22:56 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: BBC World (2026-12-31)",
-        "Location: Iran (32.4279, 53.688)",
-        "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
-      ],
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "news-a662b46c50",
@@ -524,7 +524,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 22:56 UTC",
+      "lastUpdated": "2026-12-31 23:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -562,7 +562,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 22:56 UTC",
+      "lastUpdated": "2026-12-31 23:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -579,11 +579,12 @@
       "date": "2026-12-30",
       "lat": 35.6762,
       "lon": 139.6503,
-      "bluf": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing...",
+      "bluf": "Images of the exercise, shared on the DVIDS network , show Marines from VMFA-533 loading and inspecting the AGM-158C on Dec. 30. Notably, the weapon appears to be live, as shown by the yellow band visible around the missile’s forward section, rather than an inert training round.",
       "summary": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance i...",
-      "body": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing (STOVL) variant of the Lighting II, photographed carrying […]\n\nSource: The Aviationist — Read full article at the source link below.",
+      "body": "Images of the exercise, shared on the DVIDS network , show Marines from VMFA-533 loading and inspecting the AGM-158C on Dec. 30. Notably, the weapon appears to be live, as shown by the yellow band visible around the missile’s forward section, rather than an inert training round.\n\nThe U.S. Marine Corps said in the captions that the personnel of VMFA-533 and Marine Aviation Logistics Squadron 12 “maintained operational readiness through routine, safe and rapid loading of munitions.” The service also described the AGM-158C LRASM as “a stealthy, precision-guided anti-ship missile employed by the Joint Force in support of Combatant Commanders’ objectives.”\n\n🇺🇲🇯🇵 U.S. Marines inspect an AGM-158C LRASM under the starboard wing of a F-35B Lightning II STOVL stealth multirole fighter, assigned to VMFA-533, at MCAS Iwakuni, Yamaguchi, Japan, Dec. 30, 2026.\n\nSource: The Aviationist — Read full article at the source link below.",
       "established": [
-        "Reported by The Aviationist on 2026-12-30: A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing (STOVL) variant of the Lighting II, photographed carrying […]"
+        "Reported by The Aviationist on 2026-12-30: Images of the exercise, shared on the DVIDS network , show Marines from VMFA-533 loading and inspecting the AGM-158C on Dec. 30. Notably, the weapon appears to be live, as shown by the yellow band visible around the missile’s forward section, rather than an inert training round.",
+        "Reported by The Aviationist on 2026-12-30: The U.S. Marine Corps said in the captions that the personnel of VMFA-533 and Marine Aviation Logistics Squadron 12 “maintained operational readiness through routine, safe and rapid loading of munitions.” The service also described the AGM-158C LRASM as “a stealthy, precision-guided anti-ship missile employed by the Joint Force in support of Combatant Commanders’ objectives.”"
       ],
       "notEstablished": [
         "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
@@ -599,7 +600,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 22:56 UTC",
+      "lastUpdated": "2026-12-31 23:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-30)",
@@ -637,7 +638,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 22:56 UTC",
+      "lastUpdated": "2026-12-31 23:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-30)",
@@ -675,7 +676,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 22:56 UTC",
+      "lastUpdated": "2026-12-31 23:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-30)",
@@ -713,7 +714,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 22:56 UTC",
+      "lastUpdated": "2026-12-31 23:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -751,7 +752,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 22:56 UTC",
+      "lastUpdated": "2026-12-31 23:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -788,7 +789,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 22:56 UTC",
+      "lastUpdated": "2026-12-31 23:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-29)",
@@ -826,7 +827,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 22:56 UTC",
+      "lastUpdated": "2026-12-31 23:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -864,7 +865,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 22:56 UTC",
+      "lastUpdated": "2026-12-31 23:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -902,7 +903,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 22:56 UTC",
+      "lastUpdated": "2026-12-31 23:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
@@ -944,22 +945,6 @@
       "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1585181"
     },
     {
-      "id": "gdacs-1034812",
-      "title": "Green forest fire notification in Nigeria",
-      "category": "Natural Hazards",
-      "region": "Nigeria",
-      "date": "2026-12-31",
-      "lat": 10.7517,
-      "lon": 5.5565,
-      "summary": "On 30/12/2026, a forest fire started in Nigeria, until 31/12/2026.",
-      "body": "On 30/12/2026, a forest fire started in Nigeria, until 31/12/2026.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
-      "watchpoints": [
-        "GDACS Alert Level: Green",
-        "Cross-check local emergency notices and satellite imagery for evolving impact."
-      ],
-      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034812"
-    },
-    {
       "id": "gdacs-1034817",
       "title": "Green forest fire notification in South Sudan, Central African Republic",
       "category": "Natural Hazards",
@@ -974,6 +959,22 @@
         "Cross-check local emergency notices and satellite imagery for evolving impact."
       ],
       "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034817"
+    },
+    {
+      "id": "gdacs-1034812",
+      "title": "Green forest fire notification in Nigeria",
+      "category": "Natural Hazards",
+      "region": "Nigeria",
+      "date": "2026-12-31",
+      "lat": 10.7517,
+      "lon": 5.5565,
+      "summary": "On 30/12/2026, a forest fire started in Nigeria, until 31/12/2026.",
+      "body": "On 30/12/2026, a forest fire started in Nigeria, until 31/12/2026.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "watchpoints": [
+        "GDACS Alert Level: Green",
+        "Cross-check local emergency notices and satellite imagery for evolving impact."
+      ],
+      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034812"
     },
     {
       "id": "gdacs-1034813",
@@ -992,20 +993,20 @@
       "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034813"
     },
     {
-      "id": "gdacs-1034796",
+      "id": "gdacs-1034804",
       "title": "Green forest fire notification in Australia",
       "category": "Natural Hazards",
       "region": "Australia",
       "date": "2026-12-31",
-      "lat": -17.2564,
-      "lon": 134.1724,
+      "lat": -29.9889,
+      "lon": 131.5107,
       "summary": "On 29/12/2026, a forest fire started in Australia, until 31/12/2026.",
       "body": "On 29/12/2026, a forest fire started in Australia, until 31/12/2026.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
       "watchpoints": [
         "GDACS Alert Level: Green",
         "Cross-check local emergency notices and satellite imagery for evolving impact."
       ],
-      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034796"
+      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034804"
     },
     {
       "id": "eonet-EONET_27375",
