@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:14:17Z",
+  "updatedAt": "2026-12-31T22:56:29Z",
   "count": 38,
   "apiItems": 29,
   "rssItems": 9,
@@ -16,17 +16,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-outhisowncountryhtml",
-      "claim": "Real screenshot shows Trump post saying \"Governor Carney\" should worry less about Cuba's sovereignty and more about his own country",
-      "claimant": "x.com",
-      "rating": "Parody Account",
-      "publisher": "Lead Stories",
-      "date": "2026-12-30",
-      "title": "Fact Check: Trump Did NOT Post On Truth Social That 'Governor Carney' Should 'Worry Less About Cuba's Sovereignty' -- It Came From Comedy Account",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-trump-did-not-post-on-truth-social-saying-governor-carney-should-worry-less-about-cubas-sovereignty-and-more-about-his-own-country.html",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-acerussiasarsenalhtml",
       "claim": "Putin issued an official statement giving Trump a 24-hour ultimatum to withdraw U.S. troops from Cuba or face Russia's arsenal",
       "claimant": "x.com",
@@ -35,6 +24,17 @@
       "date": "2026-12-30",
       "title": "Fact Check: Putin Did NOT Issue Official Statement Giving Trump 24-Hour Ultimatum to Withdraw U.S. Troops from Cuba or Face Russia's Arsenal",
       "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-putin-did-not-issue-official-statement-giving-trump-24-hour-ultimatum-to-withdraw-us-troops-from-cuba-or-face-russias-arsenal.html",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-outhisowncountryhtml",
+      "claim": "Real screenshot shows Trump post saying \"Governor Carney\" should worry less about Cuba's sovereignty and more about his own country",
+      "claimant": "x.com",
+      "rating": "Parody Account",
+      "publisher": "Lead Stories",
+      "date": "2026-12-30",
+      "title": "Fact Check: Trump Did NOT Post On Truth Social That 'Governor Carney' Should 'Worry Less About Cuba's Sovereignty' -- It Came From Comedy Account",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-trump-did-not-post-on-truth-social-saying-governor-carney-should-worry-less-about-cubas-sovereignty-and-more-about-his-own-country.html",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -347,7 +347,7 @@
     },
     {
       "id": "fc-msaboutinterestrates",
-      "claim": "\"There is no Inflation.\"",
+      "claim": "Lowering interest rates \"alone would allow us to develop a major surplus, which would be used to rapidly pay down our 40 Trillion Dollars in Debt.\"",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
@@ -391,7 +391,7 @@
     },
     {
       "id": "fc-entuseconomicgrowth",
-      "claim": "\"Under the Biden administration, America was plagued by the nightmare of stagflation, meaning low growth and high inflation, a recipe for misery, failure and decline.\"",
+      "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
@@ -413,9 +413,9 @@
     },
     {
       "id": "fc-heuseconomya68755181",
-      "claim": "\"Joe Biden unleashed inflation on America, at record levels, and it doesn't go away.\"",
-      "claimant": "Glenn Allen Youngkin",
-      "rating": "False",
+      "claim": "\"In the last four years, reckless spending has driven the national debt past $34 trillion.\"",
+      "claimant": "Americans for Prosperity",
+      "rating": "Misleading",
       "publisher": "DW.com",
       "date": "2024-04-06",
       "title": "Fact check: Is Biden or Trump better for the US economy?",
