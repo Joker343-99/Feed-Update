@@ -1,0 +1,81 @@
+{
+  "updatedAt": "2026-12-31T00:00:34Z",
+  "usniTitle": "",
+  "usniDate": "",
+  "usniUrl": "https://news.usni.org/category/fleet-tracker",
+  "usniAssets": [],
+  "overrides": [],
+  "sightings": {
+    "USA": [
+      {
+        "nation": "USA",
+        "title": "First U.S. Navy MQ-25A Stingray Arrives at NAS Patuxent River",
+        "date": "Dec 23, 2026",
+        "source": "Naval News",
+        "url": "https://www.navalnews.com/naval-news/2026/12/first-mq-25a-stingray-arrives-nas-patuxent-river/"
+      },
+      {
+        "nation": "USA",
+        "title": "U.S. Navy Expeditionary Sea Base Near Cuba Gives Pentagon Options",
+        "date": "Dec 30, 2026",
+        "source": "The War Zone",
+        "url": "https://www.twz.com/news-features/u-s-navy-expeditionary-sea-base-near-cuba-gives-pentagon-lots-of-options"
+      },
+      {
+        "nation": "USA",
+        "title": "USS Pinckney Getting SPY-6 Radar To Go With Its Super Electronic Warfare System",
+        "date": "Dec 24, 2026",
+        "source": "The War Zone",
+        "url": "https://www.twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system"
+      }
+    ],
+    "China": [],
+    "Russia": [],
+    "Iran": [
+      {
+        "nation": "Iran",
+        "title": "Vehicle Carrier Ablaze After Attack Off UAE Coast",
+        "date": "Dec 30, 2026",
+        "source": "gCaptain",
+        "url": "https://gcaptain.com/vehicle-carrier-ablaze-after-attack-off-uae-coast/"
+      },
+      {
+        "nation": "Iran",
+        "title": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria",
+        "date": "Dec 30, 2026",
+        "source": "gCaptain",
+        "url": "https://gcaptain.com/iraq-tests-hormuz-bypass-with-second-oil-cargo-through-syria/"
+      },
+      {
+        "nation": "Iran",
+        "title": "Drone Attack Kills Indian Seafarer in Strait of Hormuz",
+        "date": "Dec 29, 2026",
+        "source": "gCaptain",
+        "url": "https://gcaptain.com/drone-attack-kills-indian-seafarer-in-strait-of-hormuz/"
+      }
+    ],
+    "Cuba": [
+      {
+        "nation": "Cuba",
+        "title": "U.S. Navy Expeditionary Sea Base Near Cuba Gives Pentagon Options",
+        "date": "Dec 30, 2026",
+        "source": "The War Zone",
+        "url": "https://www.twz.com/news-features/u-s-navy-expeditionary-sea-base-near-cuba-gives-pentagon-lots-of-options"
+      },
+      {
+        "nation": "Cuba",
+        "title": "Were Cuba’s Drones Really A Threat?",
+        "date": "Dec 28, 2026",
+        "source": "The War Zone",
+        "url": "https://www.twz.com/news-features/were-cubas-drones-really-a-threat"
+      },
+      {
+        "nation": "Cuba",
+        "title": "Everything We Know About The U.S. Strikes On Cuba",
+        "date": "Dec 28, 2026",
+        "source": "The War Zone",
+        "url": "https://www.twz.com/news-features/everything-we-know-about-the-u-s-strikes-on-cuba"
+      }
+    ]
+  }
+}

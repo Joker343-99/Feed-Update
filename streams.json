@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T23:40:05Z",
-  "liveCount": 18,
+  "updatedAt": "2026-12-31T00:00:38Z",
+  "liveCount": 17,
   "streams": [
     {
       "id": "slot-1",
@@ -175,11 +175,11 @@
     {
       "key": "kilauea",
       "label": "Kilauea Volcano Live (USGS Cams)",
-      "status": "live",
-      "isLive": true,
-      "videoId": "M5-sL0uYMfo",
-      "liveTitle": "Kilauea Volcano Eruption Live, 24/7 Live USGS Cams and Data",
-      "lastSearchTs": 0
+      "status": "offline",
+      "isLive": false,
+      "videoId": "",
+      "liveTitle": "",
+      "lastSearchTs": 1798675234
     },
     {
       "key": "explore",
