@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T12:15:50Z",
+  "updatedAt": "2027-01-01T13:29:56Z",
   "maxAgeHours": 24,
   "channelCount": 15,
   "channels": [
@@ -54,7 +54,7 @@
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
       "lang": "uk",
-      "count": 3,
+      "count": 4,
       "ok": true
     },
     {
@@ -135,22 +135,178 @@
       "theater": "Global",
       "tier": "Counter-Narrative",
       "lang": "en",
-      "count": 5,
+      "count": 6,
       "ok": true
     }
   ],
   "items": [
     {
-      "id": "OSINTLive/608432",
+      "id": "rybar_in_english/36849",
+      "channel": "rybar_in_english",
+      "channelName": "Rybar (EN)",
+      "theater": "Cuba / Caribbean",
+      "tier": "Counter-Narrative",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T13:29:43+00:00",
+      "text": "📝Zarubezhneft: From Vietnam to Cuba📝\n\nAmong Russian oil companies, there are those whose foreign operations have significant importance for interstate relations. One such company is Zarubezhneft, which is evident from its long-standing work in Vietnam.\n\nIn 2026, the company not only commissioned new facilities at joint fields but also concluded agreements on developing new sections of the Vietnamese shelf and coopera…",
+      "url": "https://t.me/rybar_in_english/36849"
+    },
+    {
+      "id": "rybar_in_english/36848",
+      "channel": "rybar_in_english",
+      "channelName": "Rybar (EN)",
+      "theater": "Global",
+      "tier": "Counter-Narrative",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T13:15:39+00:00",
+      "text": "📝Stop scrolling. Start exploring. 📝\n\nDive into the best Telegram channels—curated, categorized, and just one click away.\n\n🔸 Add the entire catalog",
+      "url": "https://t.me/rybar_in_english/36848"
+    },
+    {
+      "id": "OSINTLive/608438",
       "channel": "osintlive",
       "channelName": "OSINT Live",
       "theater": "Global",
       "tier": "Aggregator",
       "lang": "en",
       "translatedFrom": null,
-      "publishedAt": "2027-01-01T12:12:31+00:00",
-      "text": "Nuno Felix\nRT @nikicaga:\n\n🇺🇦👀 \"We reached the Altai Krai. So, enough with the claims that we are Nazis. The Nazis never made it that far, but we did.\" — Zelenskyy in his New Year's address. - MAKS 26 🇺🇦👀",
-      "url": "https://t.me/OSINTLive/608432"
+      "publishedAt": "2027-01-01T13:12:57+00:00",
+      "text": "North Korea welcoming new year 2027 last night.",
+      "url": "https://t.me/OSINTLive/608438"
+    },
+    {
+      "id": "OSINTLive/608437",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Ukraine / Europe",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T13:12:53+00:00",
+      "text": "WarTranslated\nValuiki in Russia's Belgorod Oblast in the fifth year of the so-called \"special military operation.\"",
+      "url": "https://t.me/OSINTLive/608437"
+    },
+    {
+      "id": "OSINTLive/608436",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Ukraine / Europe",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T12:42:44+00:00",
+      "text": "FP-5 Flamingo cruise missiles and FP-7 ballistic missiles launched at Russian targets. Shown in the Ukrainian president's end-of-year address.",
+      "url": "https://t.me/OSINTLive/608436"
+    },
+    {
+      "id": "OSINTLive/608435",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Ukraine / Europe",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T12:42:39+00:00",
+      "text": "OSINTtechnical\nFootage of Ukrainian forces launching FP-5 Flamingo cruise missiles and FP-7 tactical ballistic missiles at Russian targets, as seen in the Ukrainian President's end-of-year address.",
+      "url": "https://t.me/OSINTLive/608435"
+    },
+    {
+      "id": "OSINTLive/608433",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T12:42:37+00:00",
+      "text": "Two Lebanese soldiers are in serious condition among 24 army and security personnel wounded when Hezbollah supporters attacked them in Beirut overnight, the Lebanese army said.\n\nHezbollah rioters threw a grenade near Lebanese Army soldiers in Beirut. 8 security personnel wounded, some seriously.\n\nLebanese media footage. - Open Source Intel",
+      "url": "https://t.me/OSINTLive/608433"
+    },
+    {
+      "id": "OSINTLive/608434",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Ukraine / Europe",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T12:42:37+00:00",
+      "text": "WarTranslated\nUkraine has already deployed some of its own ballistic missiles, and its anti-ballistic system could go into operation in 2027 and eventually replace Patriot, Zelensky says.",
+      "url": "https://t.me/OSINTLive/608434"
+    },
+    {
+      "id": "informnapalm/29289",
+      "channel": "informnapalm",
+      "channelName": "InformNapalm",
+      "theater": "Ukraine / Europe",
+      "tier": "OSINT Telemetry",
+      "lang": "uk",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T12:42:08+00:00",
+      "text": "ШІ-аватар Путіна вчергове офіційно вітав росіян з Новим роком. Ще рік тому це викликало дискусії, а сьогодні ознаки можливої цифрової підміни стають дедалі помітнішими. Рівно рік тому, 1 січня 2026 року, міжнародна розвідувальна спільнота InformNapalm першою…",
+      "url": "https://t.me/informnapalm/29289"
+    },
+    {
+      "id": "eltoquecom/3135",
+      "channel": "eltoquecom",
+      "channelName": "elTOQUE",
+      "theater": "Cuba / Caribbean",
+      "tier": "Ground Press",
+      "lang": "es",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T12:30:01+00:00",
+      "text": "En 2026, mucho antes de que Estados Unidos decidiera aniquilar los drones cubanos, en Cuba no se podía vivir un día más de miseria y desesperación. Un día después del ataque norteamericano, la gente no sabe si habrá más bombas, si se trataba de un adelanto de algo más severo, si no era más que una advertencia, si eran bombas avisadas o si el objetivo no era más que avivar la llama que activara al pueblo cubano.\n\nhttp…",
+      "url": "https://t.me/eltoquecom/3135"
+    },
+    {
+      "id": "englishabuali/84050",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T12:29:54+00:00",
+      "text": "Gaza Strip: Two killed in a UAV strike a short time ago on Al-Mazra’a Street in Deir al-Balah in the center of the Strip The home of the Al-Azaizeh family, adjacent to the house of the mayor of Deir al-Balah (whose son was eliminated this morning), was attacked.…",
+      "url": "https://t.me/englishabuali/84050"
+    },
+    {
+      "id": "englishabuali/84049",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T12:26:45+00:00",
+      "text": "Gaza Strip: Two killed in a UAV strike a short time ago on Al-Mazra’a Street in Deir al-Balah in the center of the Strip The home of the Al-Azaizeh family, adjacent to the house of the mayor of Deir al-Balah (whose son was eliminated this morning), was attacked.…",
+      "url": "https://t.me/englishabuali/84049"
+    },
+    {
+      "id": "englishabuali/84048",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T12:26:12+00:00",
+      "text": "Gaza Strip: Two killed in a UAV strike a short time ago on Al-Mazra’a Street in Deir al-Balah in the center of the Strip\n\nThe home of the Al-Azaizeh family, adjacent to the house of the mayor of Deir al-Balah (whose son was eliminated this morning), was attacked.\n\nIn the strike, Salameh Baha al-Din Said and Abd al-Khaliq Nashbat were killed.\n\nSalameh Said is the son of Baha al-Din Said, the terrorist who carried out…",
+      "url": "https://t.me/englishabuali/84048"
+    },
+    {
+      "id": "eltoquecom/3132",
+      "channel": "eltoquecom",
+      "channelName": "elTOQUE",
+      "theater": "Cuba / Caribbean",
+      "tier": "Ground Press",
+      "lang": "es",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T12:26:05+00:00",
+      "text": "Actualización de tasas de mercado informal de divisas en Cuba\nFecha: 01/01/2027\n\nImagen 1: Tasa representativa del mercado informal (elTOQUE)\n\nEUR: 1000.00 CUP\nUSD: 970.00 CUP\n\nHay ofertas en los rangos:\nEUR: de 990.00 a 1015.00 CUP\nUSD: de 900.00 a 1100.00 CUP\n\nImagen 2: Tasas de cambio oficiales en Cuba\n\nImagen 3: Tasa representativa del mercado de criptomonedas",
+      "url": "https://t.me/eltoquecom/3132"
     },
     {
       "id": "informnapalm/29288",
@@ -165,54 +321,6 @@
       "url": "https://t.me/informnapalm/29288"
     },
     {
-      "id": "OSINTLive/608430",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T12:12:26+00:00",
-      "text": "Nuno Felix\nRT @ab3army: НОВОРІЧНЕ ЗВЕРНЕННЯ\n\nПро рік, у якому ми розбили мрії росіян захопити Донбас, про армію, яка не лише вистояла, а й пішла вперед, і про те, що чекає попереду, — говорять командувач УВ «Центр» Андрій Білецький, начальник штабу друг Ролло та т.в.о. командира Третього армійського корпусу друг Рогозь.\n\n«Ми зробили 2026 роком-катастрофою для російської армії — ворог втратив понад півмільйона солдаті…",
-      "url": "https://t.me/OSINTLive/608430"
-    },
-    {
-      "id": "OSINTLive/608431",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T12:12:26+00:00",
-      "text": "Nuno Felix\nRT @SudetakGaba: Rusové si vážně myslí že na UA bojují proti NATO.\n\nTvl, kdybyste tam bojovali oproti NATO tak už je v Moskvě druhý úřední jazyk polština a nejvíce by se tam točilo české pivo 🤣🤣🤣🤣🤣",
-      "url": "https://t.me/OSINTLive/608431"
-    },
-    {
-      "id": "OSINTLive/608429",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Ukraine / Europe",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T12:12:25+00:00",
-      "text": "WarTranslated\nThe Russian army began shrinking in 2026, as Russia loses over 50,000 occupiers a month and mobilizes over 40,000, Zelensky says.",
-      "url": "https://t.me/OSINTLive/608429"
-    },
-    {
-      "id": "OSINTLive/608428",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T12:12:24+00:00",
-      "text": "OSINTdefender\nRT @DefenceGeek: UPDATED: US Aircraft Casualties as of 31/12/2026\n--- #OperationEpicFury / #ProjectFreedom / #IranWar ---\n\nAs the year comes to an end, one more update of the graphic:\n- (1x) C-17A identified as damaged - recent photos show patches to upper side of fuselage, likely caused by shrapnel during near-miss on ground\n- 1 of the 8 damaged F-15Es has been identified as 88-0495 (SJ), so the remain…",
-      "url": "https://t.me/OSINTLive/608428"
-    },
-    {
       "id": "rybar_in_english/36847",
       "channel": "rybar_in_english",
       "channelName": "Rybar (EN)",
@@ -223,18 +331,6 @@
       "publishedAt": "2027-01-01T12:00:40+00:00",
       "text": "• Fwd from @\n📝A Road Without Guarantees📝\nthe name Donny doesn't help\n\nThe Armenian authorities have been talking for a year and a half about the \"Trump Route\" project (TRIPP), which is supposed to connect Azerbaijan with Nakhchivan and Turkey through Armenian Syunik. But what do the Armenians themselves think about it?\n\nAccording to a survey by the American IRI*, 51% of Armenian citizens do not support the declaratio…",
       "url": "https://t.me/rybar_in_english/36847"
-    },
-    {
-      "id": "OSINTLive/608427",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T11:42:17+00:00",
-      "text": "That post by Trump is a slap in the face to the families of the servicemen who lost their lives in a war started by a man who bought his way out of serving in one himself. The man has no dignity, honor or respect for anyone. He couldn't even call it for what it is... a war.\n\nTrump: - Clash Report",
-      "url": "https://t.me/OSINTLive/608427"
     },
     {
       "id": "ukraine_context/11180",
@@ -355,42 +451,6 @@
       "publishedAt": "2027-01-01T10:12:54+00:00",
       "text": "Russian Defence Ministry reports on progress of special military operation (26 December 2026–1 January 2027)\n\n❗️ In accordance with the order of the Supreme Commander-in-Chief of the Russian Armed Forces, all the Groups of Forces deployed in the special military operation zone strictly observe the ceasefire from 00:01 of 31 December remaining in previously taken lines and positions.\n\nDespite the announcement of a cea…",
       "url": "https://t.me/mod_russia_en/31464"
-    },
-    {
-      "id": "englishabuali/84044",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T10:01:33+00:00",
-      "text": "Gaza Strip: Fatality in third UAV strike since midnight – a total of 14 Gazan fatalities from IDF fire in the new calendar year A short time ago, a UAV struck the al-Razayneh family home in the Jabaliya refugee camp. According to Gazan journalists, there…",
-      "url": "https://t.me/englishabuali/84044"
-    },
-    {
-      "id": "englishabuali/84042",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T09:54:13+00:00",
-      "text": "One killed and 40 injured in last night's riots in Beirut between Lebanese security forces and Hezbollah activists\n\nA Hezbollah activist, Hasham Abu al-Hasan, was killed by a tear gas grenade that struck his neck. He served as a supervisor at Nasrallah's tomb compound.\n\nIn addition, 10 Lebanese Army soldiers were injured (as a result of a hand grenade), and another 30 Hezbollah supporters were wounded in clashes with…",
-      "url": "https://t.me/englishabuali/84042"
-    },
-    {
-      "id": "englishabuali/84040",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T09:15:10+00:00",
-      "text": "Another UAV strike a short while ago in Deir al-Balah in the central Gaza Strip:\nA Tucson jeep belonging to the mayor of Deir al-Balah was attacked. His eldest son, Ahmad Khalil Abu Samra, was killed.\n\nThis brings the number of Gazan fatalities from IDF fire in the Strip since midnight to 15.\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84040"
     },
     {
       "id": "rybar_in_english/36845",
@@ -549,18 +609,6 @@
       "url": "https://t.me/eltoquecom/3129"
     },
     {
-      "id": "rybar_in_english/36833",
-      "channel": "rybar_in_english",
-      "channelName": "Rybar (EN)",
-      "theater": "Ukraine / Europe",
-      "tier": "Counter-Narrative",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2026-12-31T21:03:54+00:00",
-      "text": "📝HAPPY NEW 2027!📝\n\nDear friends, the Kremlin chimes have already rung out over Moscow, and the old year has given way to the new. And even at the front, where our fighters continue to carry out their tasks at this very moment, soldiers and officers are also exchanging congratulations.\n\nNew Year is not just a date on the calendar. It is a holiday when, even in difficult conditions, you can feel warmth and light inside…",
-      "url": "https://t.me/rybar_in_english/36833"
-    },
-    {
       "id": "idfofficial/19691",
       "channel": "idfofficial",
       "channelName": "IDF Official",
@@ -621,18 +669,6 @@
       "url": "https://t.me/mod_russia_en/31461"
     },
     {
-      "id": "eltoquecom/3127",
-      "channel": "eltoquecom",
-      "channelName": "elTOQUE",
-      "theater": "Cuba / Caribbean",
-      "tier": "Ground Press",
-      "lang": "es",
-      "translatedFrom": null,
-      "publishedAt": "2026-12-31T19:38:10+00:00",
-      "text": "Un transporte de carga se volcó el 30 de diciembre de 2026 en las inmediaciones del puente de la calle 114, en la autopista Habana-Pinar del Río. Imágenes enviadas a nuestra redacción muestran una rastra y varios depósitos industriales tipo IBC junto a la carretera, policías y motocicletas en los alrededores.\n\n📹 6 MB",
-      "url": "https://t.me/eltoquecom/3127"
-    },
-    {
       "id": "ukraine_context/11176",
       "channel": "ukraine_context",
       "channelName": "Ukraine Context",
@@ -655,18 +691,6 @@
       "publishedAt": "2026-12-31T19:17:09+00:00",
       "text": "Головнокомандувач ЗСУ генерал-лейтенант Драпатий:\n\nСьогодні – Новий рік. Подарунки під ялинку для дітей, підсумки 2026-го, перші плани на 2027-й. Бажаю кожному і кожній здійснення і наших спільних мрій, і ваших, дуже особистих.\n\nДітям потрібна казка про диво, і нехай вона в них буде. А ми знаємо, що для здійснення дитячих мрій потрібні дорослі. Від нас, тих, хто стає на захист рідних і країни, залежить наше майбутнє.…",
       "url": "https://t.me/informnapalm/29287"
-    },
-    {
-      "id": "eltoquecom/3126",
-      "channel": "eltoquecom",
-      "channelName": "elTOQUE",
-      "theater": "Cuba / Caribbean",
-      "tier": "Ground Press",
-      "lang": "es",
-      "translatedFrom": null,
-      "publishedAt": "2026-12-31T19:03:22+00:00",
-      "text": "¿Se publicó una nueva ley en Cuba? ¿Qué cambia? ¿A quién afecta? ¿Qué debes saber sobre las últimas disposiciones de la Gaceta Oficial?\n\nSuscríbete al boletín de Legalis, un envío semanal que ofrece análisis jurídicos para entender cómo funcionan las leyes cubanas. Con la firma de Eloy Viera, recibirás información y explicaciones sobre novedades legislativas y temas de actualidad jurídica.\n\n📩 Regístrate a través del…",
-      "url": "https://t.me/eltoquecom/3126"
     },
     {
       "id": "GeneralStaffZSU/43346",
