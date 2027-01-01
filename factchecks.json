@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01T20:16:26Z",
-  "count": 37,
+  "updatedAt": "2027-01-01T20:59:28Z",
+  "count": 28,
   "apiItems": 28,
-  "rssItems": 9,
+  "rssItems": 0,
   "checks": [
     {
       "id": "fc-ktrumpcubafreehotel",
@@ -93,17 +93,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-hirchowdhuryfactcheck",
-      "claim": "The video shows INC members assaulting the former leader of the Congress in the Lok Sabha, Adhir Ranjan Chowdhury.",
-      "claimant": "Facebook,Instagram",
-      "rating": "False",
-      "publisher": "The Quint",
-      "date": "2026-12-28",
-      "title": "Does This Video Show Congress Workers Assaulting Adhir Ranjan Chowdhury? No!",
-      "url": "https://www.thequint.com/news/webqoof/this-video-doesnt-show-congress-workers-assaulting-adhir-chowdhury-fact-check",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-ongtoiumlparty782237",
       "claim": "Video shows Pakistan flags being waved in Kerala after Congress’ victory.",
       "claimant": "Social media users",
@@ -115,15 +104,15 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "rss-militarystrikeoncuba",
-      "claim": "Did Trump Need Congressional Authorization for Military Strike on Cuba?",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
-      "publisher": "FactCheck.org",
+      "id": "fc-hirchowdhuryfactcheck",
+      "claim": "The video shows INC members assaulting the former leader of the Congress in the Lok Sabha, Adhir Ranjan Chowdhury.",
+      "claimant": "Facebook,Instagram",
+      "rating": "False",
+      "publisher": "The Quint",
       "date": "2026-12-28",
-      "title": "The U.S. military strike on Cuba on Dec. 28 has once again raised questions about whether the president could take such action without congressional authorization. Experts have told us that under an o…",
-      "url": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/",
-      "sourceType": "RSS Feed"
+      "title": "Does This Video Show Congress Workers Assaulting Adhir Ranjan Chowdhury? No!",
+      "url": "https://www.thequint.com/news/webqoof/this-video-doesnt-show-congress-workers-assaulting-adhir-chowdhury-fact-check",
+      "sourceType": "Google Fact Check API"
     },
     {
       "id": "fc-videogoesviral782040",
@@ -203,28 +192,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "rss-militaryinsouthkorea",
-      "claim": "Trump Twists Shared Cost of American Military in South Korea",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-23",
-      "title": "In a meeting at his Mar-a-Lago estate with South Korean President Lee Jae Myung, President Donald Trump reiterated some of his false claims about military cost-sharing, saying that South Korea needed …",
-      "url": "https://www.factcheck.org/2026/12/trump-twists-shared-cost-of-american-military-in-south-korea/",
-      "sourceType": "RSS Feed"
-    },
-    {
-      "id": "rss-seclimatechangevideo",
-      "claim": "Lutnick’s ‘Wildly False’ Climate Change Video",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-23",
-      "title": "Invoking a pandemic meme, Commerce Secretary Howard Lutnick posted a video on social media falsely suggesting that climate models are incorrect and that humans aren’t significantly changing the climat…",
-      "url": "https://www.factcheck.org/2026/12/lutnicks-wildly-false-climate-change-video/",
-      "sourceType": "RSS Feed"
-    },
-    {
       "id": "fc-afttakingamidblockade",
       "claim": "Iran's first domestically made aircraft takes off from Tehran's Mehrabad Airport.",
       "claimant": "Unspecified",
@@ -269,17 +236,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "rss-hevergeoflosingsnap",
-      "claim": "In Touting Farm Bill, Jeffries Exaggerates How Many Were ‘On the Verge of Losing’ SNAP",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-21",
-      "title": "House Democratic Leader Hakeem Jeffries exaggerated the impact of Republicans' 2025 budget law in claiming that nearly 30 million Americans were “on the verge of losing” nutrition-assistance benefits …",
-      "url": "https://www.factcheck.org/2026/12/in-touting-farm-bill-jeffries-exaggerates-how-many-were-on-the-verge-of-losing-snap/",
-      "sourceType": "RSS Feed"
-    },
-    {
       "id": "fc-jetsresemblingusf16s",
       "claim": "New Iranian Air Force fighter jets resembling U.S. F-16s.",
       "claimant": "Unspecified",
@@ -291,28 +247,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "rss-trolsinsenatehearing",
-      "claim": "Lutnick Misleads on Chip Export Controls in Senate Hearing",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-18",
-      "title": "Asked to justify why the Commerce Department had not acted sooner to add Megaspeed — an Nvidia customer suspected of smuggling advanced computer chips into China — to a list of companies barred from r…",
-      "url": "https://www.factcheck.org/2026/12/lutnick-misleads-on-chip-export-controls-in-senate-hearing/",
-      "sourceType": "RSS Feed"
-    },
-    {
-      "id": "rss-12thewhoppersof2026",
-      "claim": "The Whoppers of 2026",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-18",
-      "title": "Our annual list of the worst falsehoods of the year. The post The Whoppers of 2026 appeared first on FactCheck.org .",
-      "url": "https://www.factcheck.org/2026/12/the-whoppers-of-2026/",
-      "sourceType": "RSS Feed"
-    },
-    {
       "id": "fc-rryingmissilematerials",
       "claim": "U.S. forces seizing an Iranian cargo ship.",
       "claimant": "Unspecified",
@@ -322,50 +256,6 @@
       "title": "Does the Video Show U.S. Forces Seizing an Iranian Ship Carrying Missile Materials?",
       "url": "https://www.misbar.com/en/factcheck/2026/12/16/does-video-show-us-forces-seizing-iranian-ship-carrying-missile-materials",
       "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "rss-orultraprocessedfoods",
-      "claim": "Q&A on the New Federal Definition for Ultraprocessed Foods",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-16",
-      "title": "The federal government has proposed its first-ever definition of ultraprocessed foods. But for now, the definition is only for research. Here, we explain what this latest action means and what researc…",
-      "url": "https://www.factcheck.org/2026/12/qa-on-the-new-federal-definition-for-ultraprocessed-foods/",
-      "sourceType": "RSS Feed"
-    },
-    {
-      "id": "rss-isfallinglacksupport",
-      "claim": "Rollins’ Claims About Why SNAP Enrollment Is Falling Lack Support",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-15",
-      "title": "Since the start of the second Trump administration, the number of people receiving food assistance benefits through the Supplemental Nutrition Assistance Program has dropped by nearly 6.6 million. Agr…",
-      "url": "https://www.factcheck.org/2026/12/rollins-claims-about-why-snap-enrollment-is-falling-lack-support/",
-      "sourceType": "RSS Feed"
-    },
-    {
-      "id": "fc-msaboutinterestrates",
-      "claim": "Lowering interest rates \"alone would allow us to develop a major surplus, which would be used to rapidly pay down our 40 Trillion Dollars in Debt.\"",
-      "claimant": "Donald Trump",
-      "rating": "False",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-14",
-      "title": "Trump's False, Unsupported Claims About Interest Rates",
-      "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "rss-romotionwebsiteupdate",
-      "claim": "CDC Director Wrongly Suggests Lawsuit Prevents Vaccine Promotion, Website Update",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-11",
-      "title": "Centers for Disease Control and Prevention Director Dr. Erica Schwartz has indicated that a lawsuit brought by the American Academy of Pediatrics and other medical groups prevents her from promoting v…",
-      "url": "https://www.factcheck.org/2026/12/cdc-director-wrongly-suggests-lawsuit-prevents-vaccine-promotion-website-update/",
-      "sourceType": "RSS Feed"
     },
     {
       "id": "fc-anceuseconomytitanic",
@@ -390,17 +280,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-whatistruea76117703",
-      "claim": "\"Inflation is plummeting,\" Trump said, adding, \"the Biden administration and its allies in Congress gave us the worst inflation in the history of our country.\"",
-      "claimant": "Donald Trump",
-      "rating": "False",
-      "publisher": "DW News",
-      "date": "2026-02-25",
-      "title": "Fact check: Trump's State of the Union address debunked",
-      "url": "https://www.dw.com/en/fact-check-donald-trump-claims-biden-inflation-ending-wars-migration-what-is-true/a-76117703",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-entuseconomicgrowth",
       "claim": "\"Under the Biden administration, America was plagued by the nightmare of stagflation, meaning low growth and high inflation, a recipe for misery, failure and decline.\"",
       "claimant": "Donald Trump",
@@ -409,6 +288,28 @@
       "date": "2026-02-11",
       "title": "Trump Oversells Recent U.S. Economic Growth",
       "url": "https://www.factcheck.org/2026/02/trump-oversells-recent-u-s-economic-growth/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-heuseconomya68755181",
+      "claim": "\"Biden is destroying law and order, and our economy is in a free fall.\"",
+      "claimant": "Tim Scott",
+      "rating": "Misleading",
+      "publisher": "DW.com",
+      "date": "2024-04-06",
+      "title": "Fact check: Is Biden or Trump better for the US economy?",
+      "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-kbiden15millionjobs",
+      "claim": "The U.S. economy added 15 million jobs between the time U.S. President Joe Biden took office and February 2024.",
+      "claimant": "Unspecified",
+      "rating": "Mixture",
+      "publisher": "Snopes",
+      "date": "2024-03-21",
+      "title": "US Economy Added 15M Jobs During Biden Administration?",
+      "url": "https://www.snopes.com/fact-check/biden-15-million-jobs/",
       "sourceType": "Google Fact Check API"
     }
   ]
