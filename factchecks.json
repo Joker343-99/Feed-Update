@@ -1,20 +1,9 @@
 {
-  "updatedAt": "2027-01-01T14:27:37Z",
+  "updatedAt": "2027-01-01T15:26:49Z",
   "count": 29,
   "apiItems": 29,
   "rssItems": 0,
   "checks": [
-    {
-      "id": "fc-trumpcubahugeflorida",
-      "claim": "Following U.S. airstrikes on Cuba in late December, President Donald Trump said, \"Cuba is huge. It's got four sides of borders,\" and \"Cuba is sort of like the Florida. Because it's south.\"",
-      "claimant": "Unspecified",
-      "rating": "False",
-      "publisher": "Snopes.com",
-      "date": "2026-12-31",
-      "title": "Did Trump say Cuba is 'huge' and like Florida 'because it's South'?",
-      "url": "https://www.snopes.com/fact-check/trump-cuba-huge-florida/",
-      "sourceType": "Google Fact Check API"
-    },
     {
       "id": "fc-ktrumpcubafreehotel",
       "claim": "Then-real estate developer Donald Trump opened a 1999 speech by saying, \"When Cuba's free, I get the first hotel? Is that true? Sounds like a good deal to me.\"",
@@ -24,6 +13,17 @@
       "date": "2026-12-31",
       "title": "Did Trump say he'd get 'first hotel' when Cuba was 'free' in 1999?",
       "url": "https://www.snopes.com/fact-check/trump-cuba-free-hotel/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-trumpcubahugeflorida",
+      "claim": "Following U.S. airstrikes on Cuba in late December, President Donald Trump said, \"Cuba is huge. It's got four sides of borders,\" and \"Cuba is sort of like the Florida. Because it's south.\"",
+      "claimant": "Unspecified",
+      "rating": "False",
+      "publisher": "Snopes.com",
+      "date": "2026-12-31",
+      "title": "Did Trump say Cuba is 'huge' and like Florida 'because it's South'?",
+      "url": "https://www.snopes.com/fact-check/trump-cuba-huge-florida/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -192,17 +192,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-afttakingamidblockade",
-      "claim": "Iran's first domestically made aircraft takes off from Tehran's Mehrabad Airport.",
-      "claimant": "Unspecified",
-      "rating": "misleading",
-      "publisher": "misbar.com",
-      "date": "2026-12-22",
-      "title": "Does the Video Show Iran’s First Domestically Made Aircraft Taking Off Amid the Blockade?",
-      "url": "https://www.misbar.com/en/factcheck/2026/12/22/does-video-show-iran%E2%80%99s-first-domestically-made-aircraft-taking-amid-blockade",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-9salialsalemairbase",
       "claim": "The latest Iranian attack on Ali Al Salem Air Base in Kuwait.",
       "claimant": "Unspecified",
@@ -211,6 +200,17 @@
       "date": "2026-12-22",
       "title": "Does the Video Show Iran’s Latest Attack on Kuwait’s Ali Al Salem Air Base?",
       "url": "https://www.misbar.com/en/factcheck/2026/12/22/does-video-show-iran%E2%80%99s-latest-attack-kuwait%E2%80%99s-ali-al-salem-air-base",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-afttakingamidblockade",
+      "claim": "Iran's first domestically made aircraft takes off from Tehran's Mehrabad Airport.",
+      "claimant": "Unspecified",
+      "rating": "misleading",
+      "publisher": "misbar.com",
+      "date": "2026-12-22",
+      "title": "Does the Video Show Iran’s First Domestically Made Aircraft Taking Off Amid the Blockade?",
+      "url": "https://www.misbar.com/en/factcheck/2026/12/22/does-video-show-iran%E2%80%99s-first-domestically-made-aircraft-taking-amid-blockade",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -259,13 +259,24 @@
     },
     {
       "id": "fc-msaboutinterestrates",
-      "claim": "\"We should have a GDP of 20, and even 25%, and low Interest Rates will let us do that.\"",
+      "claim": "\"There is no Inflation.\"",
       "claimant": "Donald Trump",
-      "rating": "Unsupported",
+      "rating": "False",
       "publisher": "FactCheck.org",
       "date": "2026-12-14",
       "title": "Trump's False, Unsupported Claims About Interest Rates",
       "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-imsoffakegdpfigures",
+      "claim": "The U.S. Bureau of Economic Analysis' late October estimate of 3.4% GDP growth in the third quarter of 2026 was “fake” and a “massive, and purposeful, error.”",
+      "claimant": "Donald Trump",
+      "rating": "No evidence",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-02",
+      "title": "Trump Offers No Evidence to Support His Claims of 'Fake' GDP ...",
+      "url": "https://www.factcheck.org/2026/12/trump-offers-no-evidence-to-support-his-claims-of-fake-gdp-figures/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -302,25 +313,14 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-tariffsboycottthreat",
-      "claim": "Mexico's president threatened a global boycott of US goods in an open letter to US voters.",
-      "claimant": "Facebook user",
-      "rating": "False. There's no evidence Claudia Sheinbaum made the statement, which has been circulating online without attribution since before she became president.",
-      "publisher": "aap.com.au",
-      "date": "2025-04-15",
-      "title": "Mexican president didn't say US economy will 'crumble' in tariffs ...",
-      "url": "https://aap.com.au/factcheck/mexican-president-didnt-say-us-economy-will-crumble-in-tariffs-boycott-threat/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-heuseconomya68755181",
-      "claim": "\"This is the Trump stock market because my polls against Biden are so good that investors are projecting that I will win, and that will drive the market up.\"",
-      "claimant": "Donald Trump",
-      "rating": "False",
-      "publisher": "DW.com",
-      "date": "2024-04-06",
-      "title": "Fact check: Is Biden or Trump better for the US economy?",
-      "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
+      "id": "fc-kbiden15millionjobs",
+      "claim": "The U.S. economy added 15 million jobs between the time U.S. President Joe Biden took office and February 2024.",
+      "claimant": "Unspecified",
+      "rating": "Mixture",
+      "publisher": "Snopes",
+      "date": "2024-03-21",
+      "title": "US Economy Added 15M Jobs During Biden Administration?",
+      "url": "https://www.snopes.com/fact-check/biden-15-million-jobs/",
       "sourceType": "Google Fact Check API"
     }
   ]
