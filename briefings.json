@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:21:56Z",
+  "updatedAt": "2027-01-01T22:59:19Z",
   "briefings": [
     {
       "id": "b-1",
@@ -107,7 +107,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:21 UTC",
+      "lastUpdated": "2027-01-01 22:59 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2027-01-01)",
@@ -145,7 +145,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:21 UTC",
+      "lastUpdated": "2027-01-01 22:59 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2027-01-01)",
@@ -183,7 +183,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:21 UTC",
+      "lastUpdated": "2027-01-01 22:59 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2027-01-01)",
@@ -221,7 +221,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:21 UTC",
+      "lastUpdated": "2027-01-01 22:59 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -259,7 +259,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:21 UTC",
+      "lastUpdated": "2027-01-01 22:59 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -297,7 +297,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:21 UTC",
+      "lastUpdated": "2027-01-01 22:59 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-31)",
@@ -335,7 +335,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:21 UTC",
+      "lastUpdated": "2027-01-01 22:59 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-31)",
@@ -373,7 +373,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:21 UTC",
+      "lastUpdated": "2027-01-01 22:59 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-31)",
@@ -411,7 +411,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:21 UTC",
+      "lastUpdated": "2027-01-01 22:59 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -449,7 +449,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:21 UTC",
+      "lastUpdated": "2027-01-01 22:59 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -487,7 +487,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:21 UTC",
+      "lastUpdated": "2027-01-01 22:59 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-31)",
@@ -525,7 +525,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:21 UTC",
+      "lastUpdated": "2027-01-01 22:59 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -563,7 +563,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:21 UTC",
+      "lastUpdated": "2027-01-01 22:59 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -580,12 +580,11 @@
       "date": "2026-12-30",
       "lat": 35.6762,
       "lon": 139.6503,
-      "bluf": "Images of the exercise, shared on the DVIDS network , show Marines from VMFA-533 loading and inspecting the AGM-158C on Dec. 30. Notably, the weapon appears to be live, as shown by the yellow band visible around the missile’s forward section, rather than an inert training round.",
+      "bluf": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing...",
       "summary": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance i...",
-      "body": "Images of the exercise, shared on the DVIDS network , show Marines from VMFA-533 loading and inspecting the AGM-158C on Dec. 30. Notably, the weapon appears to be live, as shown by the yellow band visible around the missile’s forward section, rather than an inert training round.\n\nThe U.S. Marine Corps said in the captions that the personnel of VMFA-533 and Marine Aviation Logistics Squadron 12 “maintained operational readiness through routine, safe and rapid loading of munitions.” The service also described the AGM-158C LRASM as “a stealthy, precision-guided anti-ship missile employed by the Joint Force in support of Combatant Commanders’ objectives.”\n\n🇺🇲🇯🇵 U.S. Marines inspect an AGM-158C LRASM under the starboard wing of a F-35B Lightning II STOVL stealth multirole fighter, assigned to VMFA-533, at MCAS Iwakuni, Yamaguchi, Japan, Dec. 30, 2026.\n\nSource: The Aviationist — Read full article at the source link below.",
+      "body": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing (STOVL) variant of the Lighting II, photographed carrying […]\n\nSource: The Aviationist — Read full article at the source link below.",
       "established": [
-        "Reported by The Aviationist on 2026-12-30: Images of the exercise, shared on the DVIDS network , show Marines from VMFA-533 loading and inspecting the AGM-158C on Dec. 30. Notably, the weapon appears to be live, as shown by the yellow band visible around the missile’s forward section, rather than an inert training round.",
-        "Reported by The Aviationist on 2026-12-30: The U.S. Marine Corps said in the captions that the personnel of VMFA-533 and Marine Aviation Logistics Squadron 12 “maintained operational readiness through routine, safe and rapid loading of munitions.” The service also described the AGM-158C LRASM as “a stealthy, precision-guided anti-ship missile employed by the Joint Force in support of Combatant Commanders’ objectives.”"
+        "Reported by The Aviationist on 2026-12-30: A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing (STOVL) variant of the Lighting II, photographed carrying […]"
       ],
       "notEstablished": [
         "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
@@ -601,7 +600,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:21 UTC",
+      "lastUpdated": "2027-01-01 22:59 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-30)",
@@ -639,7 +638,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:21 UTC",
+      "lastUpdated": "2027-01-01 22:59 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-30)",
@@ -677,7 +676,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:21 UTC",
+      "lastUpdated": "2027-01-01 22:59 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-30)",
@@ -715,7 +714,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:21 UTC",
+      "lastUpdated": "2027-01-01 22:59 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -753,7 +752,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:21 UTC",
+      "lastUpdated": "2027-01-01 22:59 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -790,7 +789,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:21 UTC",
+      "lastUpdated": "2027-01-01 22:59 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-29)",
@@ -828,7 +827,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:21 UTC",
+      "lastUpdated": "2027-01-01 22:59 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -847,10 +846,9 @@
       "lon": -40.0,
       "bluf": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are...",
       "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms ...",
-      "body": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.\n\nThe FBI recently joined many security firms in warning about a spike in automated attacks from ARTEX , an AI-based autonomous penetration testing tool first released on GitHub in July 2026. ARTEX’s developer pulled the code offline in October after media reports identified its use in a growing number of cyber intrusions, but by that time the code had already been incorporated or “forked” into several dozen open-source copycat variants, with names like CyberStrikeAI and Cairn .\n\nSource: Krebs on Security — Read full article at the source link below.",
+      "body": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.\n\nSource: Krebs on Security — Read full article at the source link below.",
       "established": [
-        "Reported by Krebs on Security on 2026-12-16: The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.",
-        "Reported by Krebs on Security on 2026-12-16: The FBI recently joined many security firms in warning about a spike in automated attacks from ARTEX , an AI-based autonomous penetration testing tool first released on GitHub in July 2026. ARTEX’s developer pulled the code offline in October after media reports identified its use in a growing number of cyber intrusions, but by that time the code had already been incorporated or “forked” into several dozen open-source copycat variants, with names like CyberStrikeAI and Cairn ."
+        "Reported by Krebs on Security on 2026-12-16: The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons."
       ],
       "notEstablished": [
         "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
@@ -866,7 +864,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:21 UTC",
+      "lastUpdated": "2027-01-01 22:59 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -883,12 +881,11 @@
       "date": "2026-12-11",
       "lat": 55.7558,
       "lon": 37.6173,
-      "bluf": "Cryptomus , a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus — currently transitioning to a new brand name...",
+      "bluf": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name...",
       "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since t...",
-      "body": "Cryptomus , a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus — currently transitioning to a new brand name “ Enigmoss ” — has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange’s domains are seized or sanctioned.\n\nOn October 8, the U.K. issued sanctions (PDF) against Cryptomus — previously known as Xeltox Enterprises and Certa Payments — for processing payments that benefit the Russian government and its financial institutions. The sanctions froze Cryptomus assets at U.K. banks, and barred British companies from offering it any business, virtual or otherwise.\n\nAs noted in our 2024 investigation How Cryptocurrency Turns to Cash in Russian Banks , Cryptomus has long been a key payment processor for dozens of cryptocurrency exchanges and websites hawking services advertised on cybercrime forums. The company has changed its name several times since emerging in 2022, most recently to “ Heleket ” last year after the Canadian government levied a record CAD $176 million fine against the platform for anti-money laundering (AML) violations.\n\nSource: Krebs on Security — Read full article at the source link below.",
+      "body": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name \"Enigmoss\" -- has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange's domains are seized or sanctioned.\n\nSource: Krebs on Security — Read full article at the source link below.",
       "established": [
-        "Reported by Krebs on Security on 2026-12-11: Cryptomus , a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus — currently transitioning to a new brand name “ Enigmoss ” — has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange’s domains are seized or sanctioned.",
-        "Reported by Krebs on Security on 2026-12-11: On October 8, the U.K. issued sanctions (PDF) against Cryptomus — previously known as Xeltox Enterprises and Certa Payments — for processing payments that benefit the Russian government and its financial institutions. The sanctions froze Cryptomus assets at U.K. banks, and barred British companies from offering it any business, virtual or otherwise."
+        "Reported by Krebs on Security on 2026-12-11: Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name \"Enigmoss\" -- has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange's domains are seized or sanctioned."
       ],
       "notEstablished": [
         "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
@@ -904,7 +901,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:21 UTC",
+      "lastUpdated": "2027-01-01 22:59 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
