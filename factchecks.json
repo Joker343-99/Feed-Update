@@ -1,20 +1,9 @@
 {
-  "updatedAt": "2027-01-01T00:22:40Z",
+  "updatedAt": "2027-01-01T01:48:13Z",
   "count": 38,
-  "apiItems": 29,
-  "rssItems": 9,
+  "apiItems": 28,
+  "rssItems": 10,
   "checks": [
-    {
-      "id": "fc-trumpcubahugeflorida",
-      "claim": "Following U.S. airstrikes on Cuba in late December, President Donald Trump said, \"Cuba is huge. It's got four sides of borders,\" and \"Cuba is sort of like the Florida. Because it's south.\"",
-      "claimant": "Unspecified",
-      "rating": "False",
-      "publisher": "Snopes.com",
-      "date": "2026-12-31",
-      "title": "Did Trump say Cuba is 'huge' and like Florida 'because it's South'?",
-      "url": "https://www.snopes.com/fact-check/trump-cuba-huge-florida/",
-      "sourceType": "Google Fact Check API"
-    },
     {
       "id": "fc-ktrumpcubafreehotel",
       "claim": "Then-real estate developer Donald Trump opened a 1999 speech by saying, \"When Cuba's free, I get the first hotel? Is that true? Sounds like a good deal to me.\"",
@@ -27,17 +16,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-outhisowncountryhtml",
-      "claim": "Real screenshot shows Trump post saying \"Governor Carney\" should worry less about Cuba's sovereignty and more about his own country",
-      "claimant": "x.com",
-      "rating": "Parody Account",
-      "publisher": "Lead Stories",
-      "date": "2026-12-30",
-      "title": "Fact Check: Trump Did NOT Post On Truth Social That 'Governor Carney' Should 'Worry Less About Cuba's Sovereignty' -- It Came From Comedy Account",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-trump-did-not-post-on-truth-social-saying-governor-carney-should-worry-less-about-cubas-sovereignty-and-more-about-his-own-country.html",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-acerussiasarsenalhtml",
       "claim": "Putin issued an official statement giving Trump a 24-hour ultimatum to withdraw U.S. troops from Cuba or face Russia's arsenal",
       "claimant": "x.com",
@@ -46,6 +24,17 @@
       "date": "2026-12-30",
       "title": "Fact Check: Putin Did NOT Issue Official Statement Giving Trump 24-Hour Ultimatum to Withdraw U.S. Troops from Cuba or Face Russia's Arsenal",
       "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-putin-did-not-issue-official-statement-giving-trump-24-hour-ultimatum-to-withdraw-us-troops-from-cuba-or-face-russias-arsenal.html",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-outhisowncountryhtml",
+      "claim": "Real screenshot shows Trump post saying \"Governor Carney\" should worry less about Cuba's sovereignty and more about his own country",
+      "claimant": "x.com",
+      "rating": "Parody Account",
+      "publisher": "Lead Stories",
+      "date": "2026-12-30",
+      "title": "Fact Check: Trump Did NOT Post On Truth Social That 'Governor Carney' Should 'Worry Less About Cuba's Sovereignty' -- It Came From Comedy Account",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-trump-did-not-post-on-truth-social-saying-governor-carney-should-worry-less-about-cubas-sovereignty-and-more-about-his-own-country.html",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -156,6 +145,17 @@
       "date": "2026-12-24",
       "title": "Fact Check: Trump Did NOT Post On Truth Social Saying, 'Jesus Died Once. I Have Been Persecuted Every Single Day For Years'",
       "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-trump-did-not-post-on-truth-social-saying-jesus-died-once-i-have-been-persecuted-every-single-day-for-years.html",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-officeofseafoodusda",
+      "claim": "In December, U.S. President Donald Trump announced that his administration created an \"Office of Seafood\" as part of the Department of Agriculture.",
+      "claimant": "Unspecified",
+      "rating": "True",
+      "publisher": "Snopes",
+      "date": "2026-12-24",
+      "title": "Did Trump announce 'Office of Seafood' within USDA? Tracing the timeline",
+      "url": "https://www.snopes.com/fact-check/trump-office-of-seafood-usda/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -346,15 +346,15 @@
       "sourceType": "RSS Feed"
     },
     {
-      "id": "fc-msaboutinterestrates",
-      "claim": "Lowering interest rates \"alone would allow us to develop a major surplus, which would be used to rapidly pay down our 40 Trillion Dollars in Debt.\"",
-      "claimant": "Donald Trump",
-      "rating": "False",
+      "id": "rss-msaboutinterestrates",
+      "claim": "Trump’s False, Unsupported Claims About Interest Rates",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
       "publisher": "FactCheck.org",
       "date": "2026-12-14",
-      "title": "Trump's False, Unsupported Claims About Interest Rates",
+      "title": "Prior to the Federal Reserve announcing an increase in its benchmark interest rate on Dec. 9, President Donald Trump said that rates should be cut while making unsubstantiated claims that a rate decre…",
       "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/",
-      "sourceType": "Google Fact Check API"
+      "sourceType": "RSS Feed"
     },
     {
       "id": "rss-romotionwebsiteupdate",
@@ -366,28 +366,6 @@
       "title": "Centers for Disease Control and Prevention Director Dr. Erica Schwartz has indicated that a lawsuit brought by the American Academy of Pediatrics and other medical groups prevents her from promoting v…",
       "url": "https://www.factcheck.org/2026/12/cdc-director-wrongly-suggests-lawsuit-prevents-vaccine-promotion-website-update/",
       "sourceType": "RSS Feed"
-    },
-    {
-      "id": "fc-imsoffakegdpfigures",
-      "claim": "The U.S. Bureau of Economic Analysis' late October estimate of 3.4% GDP growth in the third quarter of 2026 was “fake” and a “massive, and purposeful, error.”",
-      "claimant": "Donald Trump",
-      "rating": "No evidence",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-02",
-      "title": "Trump Offers No Evidence to Support His Claims of 'Fake' GDP ...",
-      "url": "https://www.factcheck.org/2026/12/trump-offers-no-evidence-to-support-his-claims-of-fake-gdp-figures/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-anceuseconomytitanic",
-      "claim": "U.S. Vice President J.D. Vance once said, “You don't turn the Titanic around overnight. It takes time to fix what was broken,” describing the state of the U.S. economy.",
-      "claimant": "Unspecified",
-      "rating": "Correct Attribution",
-      "publisher": "Snopes",
-      "date": "2026-10-21",
-      "title": "Did JD Vance compare US economy to Titanic?",
-      "url": "https://www.snopes.com/fact-check/vance-us-economy-titanic/",
-      "sourceType": "Google Fact Check API"
     },
     {
       "id": "fc-usmilitarybaseskuwait",
@@ -402,7 +380,7 @@
     },
     {
       "id": "fc-entuseconomicgrowth",
-      "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
+      "claim": "\"Under the Biden administration, America was plagued by the nightmare of stagflation, meaning low growth and high inflation, a recipe for misery, failure and decline.\"",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
@@ -412,14 +390,36 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-trumpseconomicspeech",
-      "claim": "“More Americans are working today than at any time in the history of our country.”",
-      "claimant": "Donald Trump",
-      "rating": "Not the Whole Story",
-      "publisher": "FactCheck.org",
-      "date": "2025-12-11",
-      "title": "FactChecking Trump's Economic Speech",
-      "url": "https://www.factcheck.org/2025/12/factchecking-trumps-economic-speech/",
+      "id": "fc-heuseconomya68755181",
+      "claim": "\"Biden is destroying law and order, and our economy is in a free fall.\"",
+      "claimant": "Tim Scott",
+      "rating": "Misleading",
+      "publisher": "DW.com",
+      "date": "2024-04-06",
+      "title": "Fact check: Is Biden or Trump better for the US economy?",
+      "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-atesbudgetgapsanders",
+      "claim": "The budget hole in Bernie Sanders’ plans “is bigger than the size of the entire economy of the United States.\"",
+      "claimant": "Pete Buttigieg",
+      "rating": "Half True",
+      "publisher": "PolitiFact",
+      "date": "2020-02-19",
+      "title": "Buttigieg’s bad math exaggerates money gap in Sanders’ plans",
+      "url": "https://politifact.com/factchecks/2020/feb/20/pete-buttigieg/buttigiegs-bad-math-exaggerates-budget-gap-sanders/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-tradingandinvestment",
+      "claim": "The UK is the largest investor in the US economy.",
+      "claimant": "Unspecified",
+      "rating": "Correct. UK-based companies invested around $541 billion in the USA in 2017, based on official US figures. That made it the top investor in the country.",
+      "publisher": "Full Fact",
+      "date": "2019-06-06",
+      "title": "UK-US trading and investment: a special relationship – Full Fact",
+      "url": "https://fullfact.org/economy/uk-us-trading-and-investment/",
       "sourceType": "Google Fact Check API"
     }
   ]
