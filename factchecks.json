@@ -1,20 +1,9 @@
 {
-  "updatedAt": "2027-01-01T10:39:19Z",
+  "updatedAt": "2027-01-01T11:30:44Z",
   "count": 38,
   "apiItems": 29,
   "rssItems": 9,
   "checks": [
-    {
-      "id": "fc-trumpcubahugeflorida",
-      "claim": "Following U.S. airstrikes on Cuba in late December, President Donald Trump said, \"Cuba is huge. It's got four sides of borders,\" and \"Cuba is sort of like the Florida. Because it's south.\"",
-      "claimant": "Unspecified",
-      "rating": "False",
-      "publisher": "Snopes.com",
-      "date": "2026-12-31",
-      "title": "Did Trump say Cuba is 'huge' and like Florida 'because it's South'?",
-      "url": "https://www.snopes.com/fact-check/trump-cuba-huge-florida/",
-      "sourceType": "Google Fact Check API"
-    },
     {
       "id": "fc-ktrumpcubafreehotel",
       "claim": "Then-real estate developer Donald Trump opened a 1999 speech by saying, \"When Cuba's free, I get the first hotel? Is that true? Sounds like a good deal to me.\"",
@@ -24,6 +13,17 @@
       "date": "2026-12-31",
       "title": "Did Trump say he'd get 'first hotel' when Cuba was 'free' in 1999?",
       "url": "https://www.snopes.com/fact-check/trump-cuba-free-hotel/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-trumpcubahugeflorida",
+      "claim": "Following U.S. airstrikes on Cuba in late December, President Donald Trump said, \"Cuba is huge. It's got four sides of borders,\" and \"Cuba is sort of like the Florida. Because it's south.\"",
+      "claimant": "Unspecified",
+      "rating": "False",
+      "publisher": "Snopes.com",
+      "date": "2026-12-31",
+      "title": "Did Trump say Cuba is 'huge' and like Florida 'because it's South'?",
+      "url": "https://www.snopes.com/fact-check/trump-cuba-huge-florida/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -347,9 +347,9 @@
     },
     {
       "id": "fc-msaboutinterestrates",
-      "claim": "Lowering interest rates \"alone would allow us to develop a major surplus, which would be used to rapidly pay down our 40 Trillion Dollars in Debt.\"",
+      "claim": "\"We should have a GDP of 20, and even 25%, and low Interest Rates will let us do that.\"",
       "claimant": "Donald Trump",
-      "rating": "False",
+      "rating": "Unsupported",
       "publisher": "FactCheck.org",
       "date": "2026-12-14",
       "title": "Trump's False, Unsupported Claims About Interest Rates",
@@ -391,7 +391,7 @@
     },
     {
       "id": "fc-entuseconomicgrowth",
-      "claim": "\"Under the Biden administration, America was plagued by the nightmare of stagflation, meaning low growth and high inflation, a recipe for misery, failure and decline.\"",
+      "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
@@ -405,7 +405,7 @@
       "claim": "Mexico's president threatened a global boycott of US goods in an open letter to US voters.",
       "claimant": "Facebook user",
       "rating": "False. There's no evidence Claudia Sheinbaum made the statement, which has been circulating online without attribution since before she became president.",
-      "publisher": "aap.com.au",
+      "publisher": "AAP",
       "date": "2025-04-15",
       "title": "Mexican president didn't say US economy will 'crumble' in tariffs ...",
       "url": "https://aap.com.au/factcheck/mexican-president-didnt-say-us-economy-will-crumble-in-tariffs-boycott-threat/",
@@ -413,9 +413,9 @@
     },
     {
       "id": "fc-heuseconomya68755181",
-      "claim": "\"In the last four years, reckless spending has driven the national debt past $34 trillion.\"",
-      "claimant": "Americans for Prosperity",
-      "rating": "Misleading",
+      "claim": "\"This is the Trump stock market because my polls against Biden are so good that investors are projecting that I will win, and that will drive the market up.\"",
+      "claimant": "Donald Trump",
+      "rating": "False",
       "publisher": "DW.com",
       "date": "2024-04-06",
       "title": "Fact check: Is Biden or Trump better for the US economy?",
