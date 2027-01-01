@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T06:22:02Z",
+  "updatedAt": "2027-01-01T07:45:37Z",
   "maxAgeHours": 24,
   "channelCount": 15,
   "channels": [
@@ -63,7 +63,7 @@
       "theater": "Middle East",
       "tier": "Official",
       "lang": "en",
-      "count": 3,
+      "count": 4,
       "ok": true
     },
     {
@@ -141,6 +141,162 @@
   ],
   "items": [
     {
+      "id": "idfofficial/19692",
+      "channel": "idfofficial",
+      "channelName": "IDF Official",
+      "theater": "Middle East",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T07:41:27+00:00",
+      "text": "Joint IDF and ISA announcement:\n\nThe IDF and ISA eliminated two Hamas terrorists, one of them infiltrated Israeli territory during the October 7th Massacre\n\nEarlier this week (Wednesday), the IDF and ISA struck in the central Gaza Strip and eliminated the terrorist Baraa Hassan Muhammad Taha, a Nukhba cell commander in Hamas’ military wing.\n\nThe terrorist infiltrated Israeli territory during the October 7th Massacre.…",
+      "url": "https://t.me/idfofficial/19692"
+    },
+    {
+      "id": "OSINTLive/608372",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Ukraine / Europe",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T07:40:29+00:00",
+      "text": "RT @PhillipsPOBrien: Latest in @TheAtlantic . 2026 should be seen as the year when Ukraine was able to take the initiative, but the US changed sides to help Russia, which has provided Putin with a vital lifeline in the war. The US is now a Russian ally. https://www.theatlantic.com/ideas/2026/12/us-aid-ukraine-russia-war/689930/?gift=BQHDq1p24LRO8cUUEyLQ67tcpuVrgYQdOT5aOYUh6SI&utm_source=copy-link&utm_medium=social&ut…",
+      "url": "https://t.me/OSINTLive/608372"
+    },
+    {
+      "id": "OSINTLive/608371",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Global",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T07:40:28+00:00",
+      "text": "RT @washingtonpost: When the Trump administration removed nearly all members of the National Council on the Humanities, it left the advisory body short of the 14 members required to review grants.\n\nBut more than a year later, grants worth more than $70 million have passed through. https://wapo.st/4DnovxX",
+      "url": "https://t.me/OSINTLive/608371"
+    },
+    {
+      "id": "OSINTLive/608370",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Global",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T07:40:27+00:00",
+      "text": "This is quite amazing assuming it's legitimate.\n\nIn Guatemala a volcano erupts as meteor flies into it.\n\nWelcome to 2027. - Vision4theBlind",
+      "url": "https://t.me/OSINTLive/608370"
+    },
+    {
+      "id": "englishabuali/84035",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T07:40:18+00:00",
+      "text": "The start of the new civil year in the Gaza Strip: 13 killed by IDF fire since midnight 1. Earlier tonight, according to Gazan sources, 7 members of the al-Khalili family were killed in the Tuffah neighborhood in eastern Gaza City as a result of IDF artillery…",
+      "url": "https://t.me/englishabuali/84035"
+    },
+    {
+      "id": "englishabuali/84034",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T07:40:05+00:00",
+      "text": "The start of the new civil year in the Gaza Strip: 13 killed by IDF fire since midnight\n\n1. Earlier tonight, according to Gazan sources, 7 members of the al-Khalili family were killed in the Tuffah neighborhood in eastern Gaza City as a result of IDF artillery shelling.\n\n2. Afterwards, it was reported that two people were killed in an Israeli UAV strike early in the morning near the technological college in Deir al-B…",
+      "url": "https://t.me/englishabuali/84034"
+    },
+    {
+      "id": "englishabuali/84033",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T07:31:26+00:00",
+      "text": "Iranian Foreign Minister Abbas Araghchi switches to English to deliver a message to Trump regarding a possible strike on Iran: “We have heard about the possibility of another round of attacks against Iran. We have heard these threats. My response is this:…",
+      "url": "https://t.me/englishabuali/84033"
+    },
+    {
+      "id": "mod_russia_en/31463",
+      "channel": "mod_russia_en",
+      "channelName": "Russian MoD (EN)",
+      "theater": "Ukraine / Europe",
+      "tier": "Counter-Narrative",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T07:30:32+00:00",
+      "text": "High awards for military service\n\n🤝 Servicemen of the Kedr Separate Motorised Rifle Battalion were presented with state and departmental awards for successfully carrying out tasks in Dnepropetrovsk direction.\n\n🔹 Russian Defence Ministry",
+      "url": "https://t.me/mod_russia_en/31463"
+    },
+    {
+      "id": "rybar_in_english/36844",
+      "channel": "rybar_in_english",
+      "channelName": "Rybar (EN)",
+      "theater": "Ukraine / Europe",
+      "tier": "Counter-Narrative",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T07:29:43+00:00",
+      "text": "📝\"EuroKhim\": Where to Sell Fertilizers?📝\n\nRussian fertilizer producers with their own factories outside the country faced specific challenges in 2026. One such example is EuroKhim.\n\nNevertheless, even amid sanctions and logistics problems, the company continued to develop production capacity in Russia. At the Usolsky plant alone, they plan to nearly double potash fertilizer output by 2029.\n\nHowever, in the coming yea…",
+      "url": "https://t.me/rybar_in_english/36844"
+    },
+    {
+      "id": "englishabuali/84032",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T07:21:48+00:00",
+      "text": "Trump tonight on the tensions with Iran:\n\n“They are really behaving in an inappropriate manner. Nothing is expected to happen immediately, but Iran is behaving in an inappropriate manner.”\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84032"
+    },
+    {
+      "id": "OSINTLive/608369",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Global",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T07:10:21+00:00",
+      "text": "He recently realized that he can't veto a veto override, and that if a Republican-run Congress is willing to override him, the incoming Congress, with a much larger majority, can do it on a regular basis.\n\nTrump was booed at his own house — Mar-a-Lago - Ed Krassenstein",
+      "url": "https://t.me/OSINTLive/608369"
+    },
+    {
+      "id": "OSINTLive/608368",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Ukraine / Europe",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T07:10:19+00:00",
+      "text": "RT @TheStudyofWar: KEY TAKEAWAY: Putin is highly unlikely to accept any ceasefire proposal that would prevent Russian forces from regularly conducting their devastating long-range strikes against Ukraine so long as Putin believes that his theory of victory stands. Putin’s commitment to his latest theory of victory underscores Ukraine’s need for additional Western-made air defense systems to defend civilian lives from…",
+      "url": "https://t.me/OSINTLive/608368"
+    },
+    {
+      "id": "OSINTLive/608365",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T07:10:14+00:00",
+      "text": "Riyadh does not believe President Trump can guarantee the complete removal of the threat from Tehran, particularly after his political weakening in the U.S. Without such guarantees, Saudi Arabia opposes a resumption of American attacks on Iran.\n\nKann news",
+      "url": "https://t.me/OSINTLive/608365"
+    },
+    {
       "id": "GeneralStaffZSU/43351",
       "channel": "GeneralStaffZSU",
       "channelName": "General Staff ZSU",
@@ -153,66 +309,6 @@
       "url": "https://t.me/GeneralStaffZSU/43351"
     },
     {
-      "id": "OSINTLive/608357",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T05:39:52+00:00",
-      "text": "OSINTdefender\nHappy New Year to all of our followers and subscribers! 2026 was a busy year for our community, here’s to a accomplished and peaceful 2027!",
-      "url": "https://t.me/OSINTLive/608357"
-    },
-    {
-      "id": "OSINTLive/608358",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T05:39:52+00:00",
-      "text": "It’s gonna be good year. Whatever happens. A very good year coming. Happy New Years\n\nJay",
-      "url": "https://t.me/OSINTLive/608358"
-    },
-    {
-      "id": "OSINTLive/608356",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T05:39:51+00:00",
-      "text": "GMI\nHappy New Year! Looking ahead to 2027, I’m hopeful to increase the frequency of my posts and continue sharing quality, and credible information.\n\nI’ll remain committed to monitoring the ever-evolving global situation and bringing important developments to your attention as they unfold.\n\nThank you all for sticking with me, following along, and being part of this community. I genuinely appreciate the support.\n\nWish…",
-      "url": "https://t.me/OSINTLive/608356"
-    },
-    {
-      "id": "OSINTLive/608354",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T05:39:50+00:00",
-      "text": "RT @washingtonpost: By analyzing Flock search records, The Post identified hundreds of employees in more than 200 state and local government agencies whose activity showed patterns that could signal misuse.\nhttps://wapo.st/4k3awWB",
-      "url": "https://t.me/OSINTLive/608354"
-    },
-    {
-      "id": "OSINTLive/608355",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T05:39:50+00:00",
-      "text": "Happy New Year's, folks! Here's hoping 2027 is the year we get back to moving forward instead of backward.",
-      "url": "https://t.me/OSINTLive/608355"
-    },
-    {
       "id": "GeneralStaffZSU/43350",
       "channel": "GeneralStaffZSU",
       "channelName": "General Staff ZSU",
@@ -223,18 +319,6 @@
       "publishedAt": "2027-01-01T04:49:26+00:00",
       "text": "[UK→EN] Total enemy combat losses since the start of a full-scale invasion as of January 1, 2027\n\nThe enemy does not stop the assaults and tries to move forward. Ukrainian defense forces repel these attacks and inflict casualties on the occupiers, as they have done every day since the beginning of the full-scale invasion.\n\nPersonnel:\n* about 1,715,836 (+759) people\n\nArmament and military equipment:\n* Tanks: 12,630\n* Armored…",
       "url": "https://t.me/GeneralStaffZSU/43350"
-    },
-    {
-      "id": "OSINTLive/608352",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T04:29:44+00:00",
-      "text": "The California Supreme Court has denied Governor Gavin Newsom’s request to commute most death sentences in the state.",
-      "url": "https://t.me/OSINTLive/608352"
     },
     {
       "id": "eltoquecom/3130",
@@ -281,7 +365,7 @@
       "lang": "en",
       "translatedFrom": "uk",
       "publishedAt": "2026-12-31T22:15:02+00:00",
-      "text": "[UK→EN] 🎄 Happy New Year, Ukraine!\n\nThe year 2027 has come.\n\nOnce upon a time, our grandmothers used to say at the festive table, \"Let there be no war.\" Now this is the most cherished desire in every Ukrainian family.\n\nWe wish you a peaceful sky. Quiet nights. A call from the person you are waiting for. The return home of all our people from the front, from captivity, from abroad. And that this year we finally repelled the e…",
+      "text": "[UK→EN] 🎄 Happy New Year, Ukraine!\n\nThe year 2027 has come.\n\nOnce upon a time, our grandmothers used to say at the festive table, \"Let there be no war.\" Now this is the most cherished wish in every Ukrainian family.\n\nWe wish you a peaceful sky. Quiet nights. A call from the person you are waiting for. The return home of all our people from the front, from captivity, from abroad. And that this year we finally repelled the ene…",
       "url": "https://t.me/GeneralStaffZSU/43349"
     },
     {
@@ -417,42 +501,6 @@
       "url": "https://t.me/mod_russia_en/31461"
     },
     {
-      "id": "englishabuali/84027",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2026-12-31T19:59:02+00:00",
-      "text": "New Year celebrations in the city of Nanchang, China.\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84027"
-    },
-    {
-      "id": "englishabuali/84021",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2026-12-31T19:50:34+00:00",
-      "text": "New Year's celebrations in Hong Kong.\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84021"
-    },
-    {
-      "id": "englishabuali/84020",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2026-12-31T19:45:02+00:00",
-      "text": "President Trump a short time ago:\n\nThe United States is winning as it has never won before!\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84020"
-    },
-    {
       "id": "eltoquecom/3127",
       "channel": "eltoquecom",
       "channelName": "elTOQUE",
@@ -463,18 +511,6 @@
       "publishedAt": "2026-12-31T19:38:10+00:00",
       "text": "[ES→EN] A cargo transport overturned on December 30, 2026 in the vicinity of the 114th Street bridge, on the Havana-Pinar del Río highway. Images sent to our editorial office show a harrow and several IBC-type industrial tanks next to the road, police and motorcycles in the surroundings.\n\n📹 6MB",
       "url": "https://t.me/eltoquecom/3127"
-    },
-    {
-      "id": "englishabuali/84019",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2026-12-31T19:36:45+00:00",
-      "text": "Hezbollah protests in Lebanon: At least 10 soldiers in the Lebanese army were injured after a hand grenade was thrown at them on Bliss Street in the Al-Hamra neighborhood of Beirut.\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84019"
     },
     {
       "id": "ukraine_context/11176",
@@ -521,7 +557,7 @@
       "lang": "en",
       "translatedFrom": "uk",
       "publishedAt": "2026-12-31T18:29:01+00:00",
-      "text": "[UK→EN] Ceasefire status\n\nThe ceasefire came into effect on December 30 at 11:01 p.m. It is designed for 48 hours, operates throughout the territory of Ukraine and covers all types of weapons.\n\nSince the beginning of the day, Russia has not launched missile strikes, used aerial bombs, and has not carried out massive drone attacks.\n\nHowever, violations are recorded. Since the beginning of the second phase of the ceasefire, as…",
+      "text": "[UK→EN] Ceasefire status\n\nThe ceasefire came into effect on December 30 at 11:01 p.m. It is designed for 48 hours, operates throughout the territory of Ukraine and covers all types of weapons.\n\nSince the beginning of the day, Russia has not launched missile strikes, used aerial bombs, and has not carried out massive drone attacks.\n\nHowever, violations are recorded. Since the beginning of the second stage of the ceasefire reg…",
       "url": "https://t.me/GeneralStaffZSU/43346"
     },
     {
@@ -595,18 +631,6 @@
       "publishedAt": "2026-12-31T17:16:44+00:00",
       "text": "[UK→EN] ⚔️ Video with the commander of 129 OVMBr about a successful operation to recapture territory near Vilkhuvatka in Kharkiv Oblast\n\n🤝 With the joint efforts of 475 OSHP, 120 ORP, 129 OVMBr and related units, countermeasures were carried out, as a result of which many Katsap bastards were captured.\n\n🚰 Near Ustinivka, it was possible to surround the enemy group, which was accumulating for further infiltrations to the west…",
       "url": "https://t.me/DeepStateUA/24357"
-    },
-    {
-      "id": "rybar_in_english/36822",
-      "channel": "rybar_in_english",
-      "channelName": "Rybar (EN)",
-      "theater": "Ukraine / Europe",
-      "tier": "Counter-Narrative",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2026-12-31T17:16:27+00:00",
-      "text": "• 📕 #Comic from Rybar №95: Field Post Office of Grandfather Frost\nThe biggest miracles have a child's handwriting\n\nIn December 2025, Grandfather Frost received a rather unusual mailing address: field post of the 3rd General Army. This is where letters from children of military personnel were sent as part of the \"Army Christmas Wish Tree\" campaign. But some kids this year had just one request instead of long lists of…",
-      "url": "https://t.me/rybar_in_english/36822"
     },
     {
       "id": "war_monitor/48657",
@@ -761,20 +785,8 @@
       "lang": "en",
       "translatedFrom": "uk",
       "publishedAt": "2026-12-31T11:21:57+00:00",
-      "text": "[UK→EN] New Year — on home soil: seven Air Force soldiers returned from captivity\n➖➖➖➖➖➖➖➖➖\nToday, on the last day of 2026, seven Air Force servicemen returned home. They will celebrate the New Year in Ukraine. Not so long ago, their families could only dream of such a holiday.\n\nWith return:\n\nsenior soldier Oleg Moroz\nsoldier Mykola Babenko\nsoldier Yevgeny Berestenko\nsoldier Mykola Zhurba\nsoldier Serhii Naselevskyi\nsoldier O…",
+      "text": "[UK→EN] New Year — on home soil: seven Air Force soldiers returned from captivity\n➖➖➖➖➖➖➖➖➖\nToday, on the last day of 2026, seven Air Force servicemen returned home. They will celebrate the New Year in Ukraine. Not so long ago, their families could only dream of such a holiday.\n\nWith return:\n\nsenior soldier Oleg Moroz\nsoldier Mykola Babenko\nsoldier Yevgeny Berestenko\nsoldier Mykola Zhurba\nsoldier Serhiy Naselevskyi\nsoldier O…",
       "url": "https://t.me/kpszsu/109107"
-    },
-    {
-      "id": "mod_russia_en/31457",
-      "channel": "mod_russia_en",
-      "channelName": "Russian MoD (EN)",
-      "theater": "Ukraine / Europe",
-      "tier": "Counter-Narrative",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2026-12-31T11:03:15+00:00",
-      "text": "Russian Defence Ministry reports on progress of special military operation (31 December 2026) ❗️ In accordance with the order of the Supreme Commander-in-Chief of the Russian Armed Forces, all the Groups of Forces deployed in the special military operation…",
-      "url": "https://t.me/mod_russia_en/31457"
     },
     {
       "id": "mod_russia_en/31458",
