@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:25:04Z",
+  "updatedAt": "2027-01-01T14:27:35Z",
   "liveCount": 18,
   "streams": [
     {
@@ -14,9 +14,9 @@
       "id": "slot-2",
       "presetKey": "cbsnews",
       "label": "LiveNOW from FOX",
-      "hint": "WATCH LIVE: New Year's Eve fireworks around the World, Times Square NYE ball drop & more",
+      "hint": "LIVE NEWS: London New Year's parade, New Year's day shootings, Philly Mummers parade 9AM ET & more",
       "searchUrl": "https://www.youtube.com/@livenowfox/streams",
-      "url": "hLJcoWuwiXo"
+      "url": "CHQX-z_LUoM"
     },
     {
       "id": "slot-3",
@@ -96,8 +96,8 @@
       "label": "LiveNOW from FOX",
       "status": "live",
       "isLive": true,
-      "videoId": "hLJcoWuwiXo",
-      "liveTitle": "WATCH LIVE: New Year's Eve fireworks around the World, Times Square NYE ball drop & more",
+      "videoId": "CHQX-z_LUoM",
+      "liveTitle": "LIVE NEWS: London New Year's parade, New Year's day shootings, Philly Mummers parade 9AM ET & more",
       "lastSearchTs": 1798635402
     },
     {
