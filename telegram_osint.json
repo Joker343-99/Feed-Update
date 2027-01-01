@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T10:43:06Z",
+  "updatedAt": "2027-01-01T11:28:53Z",
   "maxAgeHours": 24,
   "channelCount": 15,
   "channels": [
@@ -81,7 +81,7 @@
       "theater": "Ukraine / Europe",
       "tier": "Official",
       "lang": "uk",
-      "count": 2,
+      "count": 1,
       "ok": true
     },
     {
@@ -117,7 +117,7 @@
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
       "lang": "uk",
-      "count": 5,
+      "count": 6,
       "ok": true
     },
     {
@@ -141,76 +141,112 @@
   ],
   "items": [
     {
-      "id": "OSINTLive/608410",
+      "id": "ukraine_context/11180",
+      "channel": "ukraine_context",
+      "channelName": "Ukraine Context",
+      "theater": "Ukraine / Europe",
+      "tier": "OSINT Telemetry",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-01T11:14:31+00:00",
+      "text": "[UK→EN] The main summary of the year: in 2026, the rate of advancement of the Russian Armed Forces in Ukraine decreased fivefold compared to 2025.\n\nDuring the year, the area of ​​the occupied territories of Ukraine increased by 846 km². Of these, 770 km² fell in the first half of the year and only 76 km² in the second.\n\nFor comparison, for the second half of 2025, this figure was 2,503 km². The difference is 33 times.\n\nIf th…",
+      "url": "https://t.me/ukraine_context/11180"
+    },
+    {
+      "id": "OSINTLive/608424",
       "channel": "osintlive",
       "channelName": "OSINT Live",
       "theater": "Global",
       "tier": "Aggregator",
       "lang": "en",
       "translatedFrom": null,
-      "publishedAt": "2027-01-01T10:41:46+00:00",
-      "text": "Sana'a roads nearly empty of cars on Friday. Houthis diverted the city's fuel to their war fronts, leaving stations closed.",
-      "url": "https://t.me/OSINTLive/608410"
+      "publishedAt": "2027-01-01T11:12:08+00:00",
+      "text": "That post by Trump is a slap in the face to the families of the servicemen who lost their lives in a war started by a man who bought his way out of serving in one himself.\n\nTrump: - Clash Report",
+      "url": "https://t.me/OSINTLive/608424"
     },
     {
-      "id": "OSINTLive/608409",
+      "id": "OSINTLive/608423",
       "channel": "osintlive",
       "channelName": "OSINT Live",
       "theater": "Middle East",
       "tier": "Aggregator",
       "lang": "en",
       "translatedFrom": null,
-      "publishedAt": "2027-01-01T10:41:44+00:00",
-      "text": "Hashem Abu al-Hassan, a Hezbollah supporter, was killed last night when a hand grenade exploded in his hand in the Zokak el-Blat neighborhood, according to a security source cited by MTV Lebanon. Additional reports say he was about to throw the grenade at Lebanese forces.\n\nLast night a grenade was thrown at Lebanese army during Hezbollah protests leaving many soldiers injured.\n\nHezbollah rioters threw a grenade near…",
-      "url": "https://t.me/OSINTLive/608409"
+      "publishedAt": "2027-01-01T11:12:06+00:00",
+      "text": "IRGC commander: \"The enemy is weakening, but we must not underestimate him.\"",
+      "url": "https://t.me/OSINTLive/608423"
     },
     {
-      "id": "OSINTLive/608408",
+      "id": "OSINTLive/608422",
       "channel": "osintlive",
       "channelName": "OSINT Live",
-      "theater": "Ukraine / Europe",
+      "theater": "Global",
       "tier": "Aggregator",
       "lang": "en",
       "translatedFrom": null,
-      "publishedAt": "2027-01-01T10:41:42+00:00",
-      "text": "WarTranslated\nZelensky says in his New Year address that Ukrainian ballistic missiles will be in regular use in 2027 and Ukraine will do everything to launch the FREYJA anti-ballistic program next year.\n\nUkraine will receive Gripen fighters in February to shoot down glide bombs, and talks with the US on 100 new F-16s are underway. Ukraine also signed 11 Drone Deals in 2026 with countries in the Middle East and Europe…",
-      "url": "https://t.me/OSINTLive/608408"
+      "publishedAt": "2027-01-01T11:12:05+00:00",
+      "text": "Nuno Felix\nRT @Maks_NAFO_FELLA: ⚡️They say it right: when the young generation of Ukrainians grows up, Russians will look back on the Banderites with nostalgia — Zelenskyy",
+      "url": "https://t.me/OSINTLive/608422"
     },
     {
-      "id": "OSINTLive/608405",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Ukraine / Europe",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T10:41:40+00:00",
-      "text": "WarTranslated\nThe EU banned Russian LNG imports on January 1, and Russia loses the Yamal gas market worth about 1 billion euros a year. Pipeline gas under long-term contracts must end by September 30, 2027, and Slovakia plans to keep buying Russian gas until then.",
-      "url": "https://t.me/OSINTLive/608405"
-    },
-    {
-      "id": "OSINTLive/608406",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Ukraine / Europe",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T10:41:40+00:00",
-      "text": "WarTranslated\nZelensky tells The Atlantic that Ukraine will be ready to support the Baltic states if Russia attacks them, because \"they supported us during this war.\" He adds that Ukraine would help any European country facing Russian aggression, not just Lithuania, Latvia and Estonia.",
-      "url": "https://t.me/OSINTLive/608406"
-    },
-    {
-      "id": "OSINTLive/608404",
+      "id": "OSINTLive/608421",
       "channel": "osintlive",
       "channelName": "OSINT Live",
       "theater": "Middle East",
       "tier": "Aggregator",
       "lang": "en",
       "translatedFrom": null,
-      "publishedAt": "2027-01-01T10:41:39+00:00",
-      "text": "Syria's Sharaa observed New Year celebrations outside Damascus.",
-      "url": "https://t.me/OSINTLive/608404"
+      "publishedAt": "2027-01-01T11:12:04+00:00",
+      "text": "IRGC Navy: 2 \"offending\" supertankers hit \"sea mines\" and exploded.\n\nOne was east of the Strait of Hormuz. The other was north of Ghanam Island. Both are on fire.\n\n(Sea mines mean Iran attacked ships via drones or missiles)\n\nThe report remains unconfirmed.",
+      "url": "https://t.me/OSINTLive/608421"
+    },
+    {
+      "id": "OSINTLive/608420",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Ukraine / Europe",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T11:12:03+00:00",
+      "text": "Nuno Felix\nRT @P_O_Heinemann: Es ist wirklich der maximale russische Propaganda-Stuss (dem hierzulande aber leider viele aufsitzen), dass Russland, wenn es die Ukraine nicht erobert, in seiner Existenz bedroht ist und dann sofort Atomwaffen einsetzt. Auf solche Sirenen (Σειρῆνες) sollten wir nicht hören.\n\nWenn Moskauer Korrespondenten deutscher Nachrichtensender nichts mehr fürchten, als eine russische Niederlage im…",
+      "url": "https://t.me/OSINTLive/608420"
+    },
+    {
+      "id": "OSINTLive/608419",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Ukraine / Europe",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T11:12:01+00:00",
+      "text": "Nuno Felix\nRT @RubizhBrigade: We're gonna be honest with you - the mood was rather pessimistic for us this year. Ukrainian forces were steadily losing ground before and many of us weren't sure we'd even hold Dobropillia till 2027\n\nAnd here we are - no breakthrough into Dobropillia in sight. Russians infiltrate into the city - and never exfiltrate",
+      "url": "https://t.me/OSINTLive/608419"
+    },
+    {
+      "id": "englishabuali/84047",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T11:05:55+00:00",
+      "text": "I watched the video in which a resident of Ramla, Yaakov Matzlawi, is allegedly “verbally attacking” and “inciting” against Minister Shira Shapira, up to the point of his arrest. The incident was described in the media as incitement and led to a phone call from the Prime Minister and a harsh statement from his party against the incitement.\n\nThe country should be shaken by what happened there, but not because of Matzl…",
+      "url": "https://t.me/englishabuali/84047"
+    },
+    {
+      "id": "eltoquecom/3131",
+      "channel": "eltoquecom",
+      "channelName": "elTOQUE",
+      "theater": "Cuba / Caribbean",
+      "tier": "Ground Press",
+      "lang": "en",
+      "translatedFrom": "es",
+      "publishedAt": "2027-01-01T11:03:19+00:00",
+      "text": "[ES→EN] New report on blackouts in Cuba\nThe Electrical Union (UNE) has updated its forecast of the impacts on the service today, 01/01/2027.\nAccording to the report, they expect that the maximum impact will amount to 1,320 MW.\nCheck the information here:\n\nhttps://eltoque.com/apagon-en-cuba",
+      "url": "https://t.me/eltoquecom/3131"
     },
     {
       "id": "DeepStateUA/24359",
@@ -345,18 +381,6 @@
       "url": "https://t.me/rybar_in_english/36845"
     },
     {
-      "id": "englishabuali/84039",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T08:22:08+00:00",
-      "text": "The start of the new civil year in the Gaza Strip: 13 killed by IDF fire since midnight 1. Earlier tonight, according to Gazan sources, 7 members of the al-Khalili family were killed in the Tuffah neighborhood in eastern Gaza City as a result of IDF artillery…",
-      "url": "https://t.me/englishabuali/84039"
-    },
-    {
       "id": "idfofficial/19692",
       "channel": "idfofficial",
       "channelName": "IDF Official",
@@ -461,7 +485,7 @@
       "lang": "en",
       "translatedFrom": "uk",
       "publishedAt": "2026-12-31T22:15:02+00:00",
-      "text": "[UK→EN] 🎄 Happy New Year, Ukraine!\n\nThe year 2027 has come.\n\nOnce upon a time, our grandmothers used to say at the festive table, \"Let there be no war.\" Now this is the most cherished wish in every Ukrainian family.\n\nWe wish you a peaceful sky. Quiet nights. A call from the person you are waiting for. The return home of all our people from the front, from captivity, from abroad. And that this year we finally repelled the ene…",
+      "text": "[UK→EN] 🎄 Happy New Year, Ukraine!\n\nThe year 2027 has come.\n\nOnce upon a time, our grandmothers used to say at the festive table, \"Let there be no war.\" Now this is the most cherished desire in every Ukrainian family.\n\nWe wish you a peaceful sky. Quiet nights. A call from the person you are waiting for. The return home of all our people from the front, from captivity, from abroad. And that this year we finally repelled the e…",
       "url": "https://t.me/GeneralStaffZSU/43349"
     },
     {
@@ -533,7 +557,7 @@
       "lang": "en",
       "translatedFrom": "es",
       "publishedAt": "2026-12-31T20:25:30+00:00",
-      "text": "[ES→EN] In recent days, a helicopter flew over residential areas of Bauta, Artemisa province. Recordings sent by citizens to our media show the passage of an aircraft from different points, in the midst of the military movements that are reported in various areas of Cuba after the US attack against military installations in Havana.\n\nAre there military movements in your area? We read you 👇🏽\n\n📹 5MB",
+      "text": "[ES→EN] In recent days, a helicopter flew over residential areas of Bauta, Artemisa province. Recordings sent by citizens to our media show the passage of an aircraft from different points, in the midst of the military movements that are reported in various areas of Cuba after the US attack against military installations in Havana.\n\nAre there military movements in your area? We read you 👇🏽\n\n📹 5 MB",
       "url": "https://t.me/eltoquecom/3128"
     },
     {
@@ -629,7 +653,7 @@
       "lang": "en",
       "translatedFrom": "uk",
       "publishedAt": "2026-12-31T18:29:01+00:00",
-      "text": "[UK→EN] Ceasefire status\n\nThe ceasefire came into effect on December 30 at 11:01 p.m. It is designed for 48 hours, operates throughout the territory of Ukraine and covers all types of weapons.\n\nSince the beginning of the day, Russia has not launched missile strikes, used aerial bombs, and has not carried out massive drone attacks.\n\nHowever, violations are recorded. Since the beginning of the second stage of the ceasefire reg…",
+      "text": "[UK→EN] Ceasefire status\n\nThe ceasefire came into effect on December 30 at 11:01 p.m. It is designed for 48 hours, operates throughout the territory of Ukraine and covers all types of weapons.\n\nSince the beginning of the day, Russia has not launched missile strikes, used aerial bombs, and has not carried out massive drone attacks.\n\nHowever, violations are recorded. Since the beginning of the second phase of the ceasefire, as…",
       "url": "https://t.me/GeneralStaffZSU/43346"
     },
     {
@@ -667,18 +691,6 @@
       "publishedAt": "2026-12-31T17:49:49+00:00",
       "text": "[ES→EN] 🗞🇨🇺☁️ We wish a happy New Year's Eve to all our readers this Thursday and a successful 2027. We share the notes that can be read with VPN from Cuba:\n\n📉 #Editorial 2026, the year of the debacle https://bit.ly/4lxHAqR\n\n🥖 #DayPhoto Saying goodbye to the year in a line to buy bread https://bit.ly/4AQcn64\n\n🎯 Against whom is the regime preparing to fight?, by Reinaldo Escobar https://bit.ly/4DrGWBL\n\n✈️ US tanker planes con…",
       "url": "https://t.me/diario14ymedio/4809"
-    },
-    {
-      "id": "eltoquecom/3124",
-      "channel": "eltoquecom",
-      "channelName": "elTOQUE",
-      "theater": "Cuba / Caribbean",
-      "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
-      "publishedAt": "2026-12-31T17:35:07+00:00",
-      "text": "[ES→EN] Update of informal currency market rates in Cuba\nDate: 12/31/2026\n\nImage 1: Representative rate of the informal market (elTOQUE)\n\nEUR: 1005.00 CUP\nUSD: 970.00 CUP\n\nThere are offers in the ranges:\nEUR: from 990.00 to 1020.00 CUP\nUSD: from 900.00 to 1030.00 CUP\n\nImage 2: Official exchange rates in Cuba",
-      "url": "https://t.me/eltoquecom/3124"
     },
     {
       "id": "ukraine_context/11175",
@@ -823,18 +835,6 @@
       "publishedAt": "2026-12-31T11:49:42+00:00",
       "text": "[UK→EN] As during the previous stage of the \"ceasefire\", Russian drones continue to be used in certain areas of the front.\n\nAlso, the Russians are trying to take advantage of the silence mode in order to infiltrate deep into our positions in small infantry groups. Such attempts cost them dearly.",
       "url": "https://t.me/ukraine_context/11168"
-    },
-    {
-      "id": "kpszsu/109107",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2026-12-31T11:21:57+00:00",
-      "text": "[UK→EN] New Year — on home soil: seven Air Force soldiers returned from captivity\n➖➖➖➖➖➖➖➖➖\nToday, on the last day of 2026, seven Air Force servicemen returned home. They will celebrate the New Year in Ukraine. Not so long ago, their families could only dream of such a holiday.\n\nWith return:\n\nsenior soldier Oleg Moroz\nsoldier Mykola Babenko\nsoldier Yevgeny Berestenko\nsoldier Mykola Zhurba\nsoldier Serhiy Naselevskyi\nsoldier O…",
-      "url": "https://t.me/kpszsu/109107"
     }
   ]
 }
