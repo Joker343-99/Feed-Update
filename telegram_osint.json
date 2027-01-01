@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T07:45:37Z",
+  "updatedAt": "2027-01-01T08:47:51Z",
   "maxAgeHours": 24,
   "channelCount": 15,
   "channels": [
@@ -45,7 +45,7 @@
       "theater": "Global",
       "tier": "Aggregator",
       "lang": "en",
-      "count": 4,
+      "count": 3,
       "ok": true
     },
     {
@@ -141,6 +141,114 @@
   ],
   "items": [
     {
+      "id": "OSINTLive/608381",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Global",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T08:40:50+00:00",
+      "text": "Iranian Foreign Ministry: The foreign ministers of Saudi Arabia, Qatar, Egypt, Turkey and Pakistan will be in Tehran early this week.\n\nRegional security tops the agenda.",
+      "url": "https://t.me/OSINTLive/608381"
+    },
+    {
+      "id": "OSINTLive/608379",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Global",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T08:40:49+00:00",
+      "text": "Anwar Gargash, adviser to the UAE president, on regional fears that fighting will resume:\n\n\"The experience of the past year has shown that escalation and damage to tankers, commercial ships, civilian facilities and neighboring countries do not help change the reality or get out of the crisis. Also, sticking to conditions that are difficult to fulfill does not prepare the ground for reaching sustainable solutions.\"",
+      "url": "https://t.me/OSINTLive/608379"
+    },
+    {
+      "id": "OSINTLive/608380",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T08:40:49+00:00",
+      "text": "UAE's Anwar Gargash on Iran:\n\n\"What was not achieved through escalation can be achieved through direct dialogue, mutual understanding, flexibility and political will.\"",
+      "url": "https://t.me/OSINTLive/608380"
+    },
+    {
+      "id": "OSINTLive/608378",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Global",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T08:40:48+00:00",
+      "text": "Taiwan's President Lai Ching-te on product origin labels:\n\n\"Made in Taiwan and Made in China are completely different and must never be confused.\"",
+      "url": "https://t.me/OSINTLive/608378"
+    },
+    {
+      "id": "englishabuali/84039",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T08:22:08+00:00",
+      "text": "The start of the new civil year in the Gaza Strip: 13 killed by IDF fire since midnight 1. Earlier tonight, according to Gazan sources, 7 members of the al-Khalili family were killed in the Tuffah neighborhood in eastern Gaza City as a result of IDF artillery…",
+      "url": "https://t.me/englishabuali/84039"
+    },
+    {
+      "id": "OSINTLive/608376",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T08:10:42+00:00",
+      "text": "Bilal Radwan Mohammed Sharif and Baraa Hassan Mohammed Taha, both from Hamas's Nukhba force, were eliminated in central Gaza two days ago.\n\nTaha headed a Nukhba squad in the military wing. He infiltrated Israeli territory during the October 7 massacre. Other Hamas operatives in the area were also hit.\n\nThe pair pushed forward terror plots against troops and civilians and worked to restore Hamas military capabilities,…",
+      "url": "https://t.me/OSINTLive/608376"
+    },
+    {
+      "id": "OSINTLive/608375",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Global",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T08:10:41+00:00",
+      "text": "2027 feels like the year to stop feeding the big corporations and put that money into local businesses, where the owners wave at us on the way to work each morning.",
+      "url": "https://t.me/OSINTLive/608375"
+    },
+    {
+      "id": "englishabuali/84038",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T08:10:03+00:00",
+      "text": "IDF Spokesperson: In 2026, 113 IDF fallen soldiers were recorded according to the following breakdown:\n\n50 fallen in operational activity\n19 from illness\n13 in civilian road accidents\nand 5 in other circumstances that we cannot specify.\n\nAn additional 26 cases are being investigated under suspicion of suicide, including 16 conscript soldiers, 7 reservists, and 3 career soldiers.\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84038"
+    },
+    {
+      "id": "englishabuali/84036",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T07:57:59+00:00",
+      "text": "Official Iranian channels are publishing footage distributed this morning by the hacker group Khantala, which claims it is from the \"Robotics Division,\" whose goal is to produce one million miniature drones to carry out disruption operations in various countries.\n\nIn the footage, IDF soldiers can be seen assembling drones.\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84036"
+    },
+    {
       "id": "idfofficial/19692",
       "channel": "idfofficial",
       "channelName": "IDF Official",
@@ -151,42 +259,6 @@
       "publishedAt": "2027-01-01T07:41:27+00:00",
       "text": "Joint IDF and ISA announcement:\n\nThe IDF and ISA eliminated two Hamas terrorists, one of them infiltrated Israeli territory during the October 7th Massacre\n\nEarlier this week (Wednesday), the IDF and ISA struck in the central Gaza Strip and eliminated the terrorist Baraa Hassan Muhammad Taha, a Nukhba cell commander in Hamas’ military wing.\n\nThe terrorist infiltrated Israeli territory during the October 7th Massacre.…",
       "url": "https://t.me/idfofficial/19692"
-    },
-    {
-      "id": "OSINTLive/608372",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Ukraine / Europe",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T07:40:29+00:00",
-      "text": "RT @PhillipsPOBrien: Latest in @TheAtlantic . 2026 should be seen as the year when Ukraine was able to take the initiative, but the US changed sides to help Russia, which has provided Putin with a vital lifeline in the war. The US is now a Russian ally. https://www.theatlantic.com/ideas/2026/12/us-aid-ukraine-russia-war/689930/?gift=BQHDq1p24LRO8cUUEyLQ67tcpuVrgYQdOT5aOYUh6SI&utm_source=copy-link&utm_medium=social&ut…",
-      "url": "https://t.me/OSINTLive/608372"
-    },
-    {
-      "id": "OSINTLive/608371",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T07:40:28+00:00",
-      "text": "RT @washingtonpost: When the Trump administration removed nearly all members of the National Council on the Humanities, it left the advisory body short of the 14 members required to review grants.\n\nBut more than a year later, grants worth more than $70 million have passed through. https://wapo.st/4DnovxX",
-      "url": "https://t.me/OSINTLive/608371"
-    },
-    {
-      "id": "OSINTLive/608370",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T07:40:27+00:00",
-      "text": "This is quite amazing assuming it's legitimate.\n\nIn Guatemala a volcano erupts as meteor flies into it.\n\nWelcome to 2027. - Vision4theBlind",
-      "url": "https://t.me/OSINTLive/608370"
     },
     {
       "id": "englishabuali/84035",
@@ -249,63 +321,15 @@
       "url": "https://t.me/rybar_in_english/36844"
     },
     {
-      "id": "englishabuali/84032",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T07:21:48+00:00",
-      "text": "Trump tonight on the tensions with Iran:\n\n“They are really behaving in an inappropriate manner. Nothing is expected to happen immediately, but Iran is behaving in an inappropriate manner.”\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84032"
-    },
-    {
-      "id": "OSINTLive/608369",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T07:10:21+00:00",
-      "text": "He recently realized that he can't veto a veto override, and that if a Republican-run Congress is willing to override him, the incoming Congress, with a much larger majority, can do it on a regular basis.\n\nTrump was booed at his own house — Mar-a-Lago - Ed Krassenstein",
-      "url": "https://t.me/OSINTLive/608369"
-    },
-    {
-      "id": "OSINTLive/608368",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Ukraine / Europe",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T07:10:19+00:00",
-      "text": "RT @TheStudyofWar: KEY TAKEAWAY: Putin is highly unlikely to accept any ceasefire proposal that would prevent Russian forces from regularly conducting their devastating long-range strikes against Ukraine so long as Putin believes that his theory of victory stands. Putin’s commitment to his latest theory of victory underscores Ukraine’s need for additional Western-made air defense systems to defend civilian lives from…",
-      "url": "https://t.me/OSINTLive/608368"
-    },
-    {
-      "id": "OSINTLive/608365",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T07:10:14+00:00",
-      "text": "Riyadh does not believe President Trump can guarantee the complete removal of the threat from Tehran, particularly after his political weakening in the U.S. Without such guarantees, Saudi Arabia opposes a resumption of American attacks on Iran.\n\nKann news",
-      "url": "https://t.me/OSINTLive/608365"
-    },
-    {
       "id": "GeneralStaffZSU/43351",
       "channel": "GeneralStaffZSU",
       "channelName": "General Staff ZSU",
       "theater": "Ukraine / Europe",
       "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T06:02:59+00:00",
-      "text": "[UK→EN] Operational information as of 08:00 on 01/01/2027 regarding the repulsion of the Russian invasion and the enemy's violation of the ceasefire regime\n\nGlory to Ukraine!\n\nThe 1773 era of large-scale armed aggression of the Russian Federation against Ukraine began.\n\nSince the beginning of the second stage of the ceasefire regime, as of 08:00 on January 1, 2027, 5,726 violations by the enemy have been recorded, including…",
+      "text": "Оперативна інформація станом на 08:00 01.01.2027 щодо відбиття російського вторгнення і порушення ворогом режиму припинення вогню\n\nСлава Україні!\n\nРозпочалася 1773-тя доба широкомасштабної збройної агресії рф проти України.\n\nВід початку другого етапу режиму припинення вогню станом на 08:00 1 січня 2027 року зафіксовано 5726 порушень з боку противника, зокрема 4681 удар безпілотними літальними апаратами, 990 обстрілів…",
       "url": "https://t.me/GeneralStaffZSU/43351"
     },
     {
@@ -314,10 +338,10 @@
       "channelName": "General Staff ZSU",
       "theater": "Ukraine / Europe",
       "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T04:49:26+00:00",
-      "text": "[UK→EN] Total enemy combat losses since the start of a full-scale invasion as of January 1, 2027\n\nThe enemy does not stop the assaults and tries to move forward. Ukrainian defense forces repel these attacks and inflict casualties on the occupiers, as they have done every day since the beginning of the full-scale invasion.\n\nPersonnel:\n* about 1,715,836 (+759) people\n\nArmament and military equipment:\n* Tanks: 12,630\n* Armored…",
+      "text": "Загальні бойові втрати противника від початку повномасштабного вторгнення станом на 01 січня 2027 року\n\nПротивник не припиняє штурмів і намагається просуватися вперед. Сили оборони України відбивають ці атаки та завдають окупантам втрат, як і щодня від початку повномасштабного вторгнення.\n\nОсобовий склад:\n* близько 1 715 836 (+759) осіб\n\nОзброєння та військова техніка:\n* Танки: 12 630\n* Бойові броньовані машини: 26 6…",
       "url": "https://t.me/GeneralStaffZSU/43350"
     },
     {
@@ -326,10 +350,10 @@
       "channelName": "elTOQUE",
       "theater": "Cuba / Caribbean",
       "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
+      "lang": "es",
+      "translatedFrom": null,
       "publishedAt": "2026-12-31T22:59:01+00:00",
-      "text": "[ES→EN] Is the dollar heading up or down? What can happen to the rate in the next 24 hours? 🤔\n\nSami shows you his daily dollar forecast on a visual card: expected direction, probability, range and explanation of the result.\n\n💱 Don't just check how the dollar is doing. See how it looks tomorrow.\n\nDownload the app and try it for free:\n📌App Store: https://ltq.cx/jQJ\n📌Play Store: https://ltq.cx/pvA",
+      "text": "¿El dólar apunta a subir o a bajar? ¿Qué puede pasar con la tasa en las próximas 24 horas? 🤔\n\nSami te muestra su pronóstico diario del dólar en una tarjeta visual: dirección esperada, probabilidad, rango y explicación del resultado.\n\n💱 No solo consultes a cómo está el dólar. Mira cómo pinta mañana.\n\nDescarga la app y pruébala gratis:\n📌App Store: https://ltq.cx/jQJ\n📌Play Store: https://ltq.cx/pvA",
       "url": "https://t.me/eltoquecom/3130"
     },
     {
@@ -338,10 +362,10 @@
       "channelName": "DeepState UA",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2026-12-31T22:23:08+00:00",
-      "text": "[UK→EN] 🎄 Happy New Year, friends!\n\n🫡 Thanks to the Defense Forces for the opportunity to meet him! And we do everything possible to make it a year of victory!",
+      "text": "🎄З Новим роком, друзі!\n\n🫡 Дякуємо Силам Оборони за можливість його зустрічати! І робимо все можливе, щоб він став роком перемоги!",
       "url": "https://t.me/DeepStateUA/24358"
     },
     {
@@ -362,10 +386,10 @@
       "channelName": "General Staff ZSU",
       "theater": "Ukraine / Europe",
       "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2026-12-31T22:15:02+00:00",
-      "text": "[UK→EN] 🎄 Happy New Year, Ukraine!\n\nThe year 2027 has come.\n\nOnce upon a time, our grandmothers used to say at the festive table, \"Let there be no war.\" Now this is the most cherished wish in every Ukrainian family.\n\nWe wish you a peaceful sky. Quiet nights. A call from the person you are waiting for. The return home of all our people from the front, from captivity, from abroad. And that this year we finally repelled the ene…",
+      "text": "🎄 З Новим роком, Україно!\n\nНастав 2027-й.\n\nКолись наші бабусі за святковим столом казали «аби не було війни». Тепер це - найзаповітніше бажання в кожній українській родині.\n\nБажаємо вам мирного неба. Тихих ночей. Дзвінка від того, на кого чекаєте. Повернення додому всіх наших з фронту, з полону, з чужини. І щоб цього року ми нарешті відбили ворога.\n\nМрія у нас одна на всіх. Справедливий мир.\n\nУ дитинстві ми думали, щ…",
       "url": "https://t.me/GeneralStaffZSU/43349"
     },
     {
@@ -374,10 +398,10 @@
       "channelName": "Ukraine Context",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2026-12-31T21:52:08+00:00",
-      "text": "[UK→EN] Ukrainian ballistic missiles in the President's New Year's address.",
+      "text": "Українські балістичні ракети у новорічному зверненні президента.",
       "url": "https://t.me/ukraine_context/11177"
     },
     {
@@ -398,10 +422,10 @@
       "channelName": "elTOQUE",
       "theater": "Cuba / Caribbean",
       "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
+      "lang": "es",
+      "translatedFrom": null,
       "publishedAt": "2026-12-31T21:05:11+00:00",
-      "text": "[ES→EN] What makes a program become a reference space for its audience? Consistency, the possibility of finding explanations for complex topics and, above all, dialogue with those on the other side of the screen.\n\nDuring this year, the program hosted by jurist Eloy Viera has built a loyal audience that returns several times a week to analyze Cuban news, follow legislative changes, understand relations between Cuba and the Un…",
+      "text": "¿Qué hace que un programa se convierta en un espacio de referencia para su audiencia? La constancia, la posibilidad de encontrar explicaciones a temas complejos y, sobre todo, el diálogo con quienes están del otro lado de la pantalla.\n\nDurante este año, el programa conducido por el jurista Eloy Viera ha construido una audiencia fiel que regresa varias veces a la semana para analizar la actualidad cubana, seguir los c…",
       "url": "https://t.me/eltoquecom/3129"
     },
     {
@@ -434,23 +458,11 @@
       "channelName": "elTOQUE",
       "theater": "Cuba / Caribbean",
       "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
-      "publishedAt": "2026-12-31T20:25:30+00:00",
-      "text": "[ES→EN] In recent days, a helicopter flew over residential areas of Bauta, Artemisa province. Recordings sent by citizens to our media show the passage of an aircraft from different points, in the midst of the military movements that are reported in various areas of Cuba after the US attack against military installations in Havana.\n\nAre there military movements in your area? We read you 👇🏽\n\n📹 5MB",
-      "url": "https://t.me/eltoquecom/3128"
-    },
-    {
-      "id": "englishabuali/84031",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
+      "lang": "es",
       "translatedFrom": null,
-      "publishedAt": "2026-12-31T20:24:57+00:00",
-      "text": "Reuters news agency claims, citing its sources: In 2025, Israel provided information to the US that Iran had transferred UAVs to Cuba that could be used for attacks on US soil. Trump's residence—Mar-a-Lago—is located about 370 km from Cuba, a reasonable range…",
-      "url": "https://t.me/englishabuali/84031"
+      "publishedAt": "2026-12-31T20:25:30+00:00",
+      "text": "Un helicóptero sobrevoló en días recientes zonas residenciales de Bauta, provincia Artemisa. Grabaciones enviadas por ciudadanos a nuestro medio muestran el paso de una aeronave desde distintos puntos, en medio de los movimientos militares que se reportan en varias zonas de Cuba tras el ataque estadounidense contra instalaciones militares de La Habana.\n\n¿Hay movimientos militares en tu zona? Te leemos 👇🏽\n\n📹 5 MB",
+      "url": "https://t.me/eltoquecom/3128"
     },
     {
       "id": "GeneralStaffZSU/43348",
@@ -458,23 +470,11 @@
       "channelName": "General Staff ZSU",
       "theater": "Ukraine / Europe",
       "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2026-12-31T20:10:17+00:00",
-      "text": "[UK→EN] We spent this year together.\n\nA year of new achievements and new challenges.\n\nThe year of our ingenuity and our resilience.\n\nA year when we foiled the enemy's plans and the enemy blew the roof off.\n\nA year when we lost and when we gained.\n\nA year when we fought every day for our people. And when our people held us.\n\nA year that brings us closer to victory.\n\nHappy New Year!\n\nThank you for being our back.\n\nArmed Forces…",
-      "url": "https://t.me/GeneralStaffZSU/43348"
-    },
-    {
-      "id": "englishabuali/84028",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
+      "lang": "uk",
       "translatedFrom": null,
-      "publishedAt": "2026-12-31T20:09:05+00:00",
-      "text": "New Year's celebrations in Sydney, Australia.\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84028"
+      "publishedAt": "2026-12-31T20:10:17+00:00",
+      "text": "Цей рік ми пройшли разом.\n\nРік нових досягнень і нових випробувань.\n\nРік нашої кмітливості і нашої стійкості.\n\nРік, коли ми зривали плани ворога і ворогу зривало дах.\n\nРік, коли ми втрачали і коли здобували.\n\nРік, коли ми щодня боролися за наших людей. І коли наші люди тримали нас.\n\nРік, що наближає нас до перемоги.\n\nЗ Новим Роком!\n\nДякуємо, що ви – наш тил.\n\nЗбройні Сили України",
+      "url": "https://t.me/GeneralStaffZSU/43348"
     },
     {
       "id": "GeneralStaffZSU/43347",
@@ -482,10 +482,10 @@
       "channelName": "General Staff ZSU",
       "theater": "Ukraine / Europe",
       "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2026-12-31T20:02:52+00:00",
-      "text": "[UK→EN] Operational information as of 22:00 on 12/31/2026 regarding repelling the Russian invasion\n\nThe Defense Forces of Ukraine observe a ceasefire and act exclusively in response to enemy attacks.\n\nIn total, since the beginning of this day, despite the regime of silence, there have been 96 combat clashes.\n\nDuring the ceasefire regime, the enemy used 3,142 kamikaze drones and carried out 750 attacks on populated areas and…",
+      "text": "Оперативна інформація станом на 22:00 31.12.2026 щодо відбиття російського вторгнення\n\nСили оборони України дотримуються режиму припинення вогню та діють виключно у відповідь на атаки противника.\n\nЗагалом від початку цієї доби, попри режим тиші, відбулося 96 бойових зіткнень.\n\nПід час дії режиму припинення вогню противник залучив для ураження 3142 дрони-камікадзе та здійснив 750 обстрілів населених пунктів і позицій…",
       "url": "https://t.me/GeneralStaffZSU/43347"
     },
     {
@@ -506,10 +506,10 @@
       "channelName": "elTOQUE",
       "theater": "Cuba / Caribbean",
       "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
+      "lang": "es",
+      "translatedFrom": null,
       "publishedAt": "2026-12-31T19:38:10+00:00",
-      "text": "[ES→EN] A cargo transport overturned on December 30, 2026 in the vicinity of the 114th Street bridge, on the Havana-Pinar del Río highway. Images sent to our editorial office show a harrow and several IBC-type industrial tanks next to the road, police and motorcycles in the surroundings.\n\n📹 6MB",
+      "text": "Un transporte de carga se volcó el 30 de diciembre de 2026 en las inmediaciones del puente de la calle 114, en la autopista Habana-Pinar del Río. Imágenes enviadas a nuestra redacción muestran una rastra y varios depósitos industriales tipo IBC junto a la carretera, policías y motocicletas en los alrededores.\n\n📹 6 MB",
       "url": "https://t.me/eltoquecom/3127"
     },
     {
@@ -518,10 +518,10 @@
       "channelName": "Ukraine Context",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2026-12-31T19:17:36+00:00",
-      "text": "[UK→EN] In order to thank everyone by name, thanks to whom Ukraine has the opportunity to meet the year 2027, we simply would not have enough time.\n\nWe thank absolutely everyone who defended the country all this year on the front lines and in the rear, in the trenches and at command posts, in the sky and at sea, at the remote control of a drone and at the wheel of an airplane, at firing positions and in air defense calculati…",
+      "text": "Для того щоб поіменно подякувати всім, завдяки кому Україна має можливість зустрічати 2027 рік, нам би просто не вистачило часу.\n\nДякуємо абсолютно кожному й кожній, хто захищав країну весь цей рік на передовій і в тилу, в окопах і на командних пунктах, у небі й на морі, за пультом дрона й за штурвалом літака, на вогневих позиціях і в розрахунках ППО, за кермом евакуаційного авто й біля операційного столу.\n\nЧесть і в…",
       "url": "https://t.me/ukraine_context/11176"
     },
     {
@@ -530,10 +530,10 @@
       "channelName": "InformNapalm",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2026-12-31T19:17:09+00:00",
-      "text": "[UK→EN] Commander-in-Chief of the Armed Forces of Ukraine, Lieutenant General Drapaty:\n\nToday is the New Year. Christmas tree gifts for children, results of 2026, first plans for 2027. I wish each and every one of us the fulfillment of both our common dreams and yours, which are very personal.\n\nChildren need a fairy tale about a miracle, and let them have it. And we know that it takes adults to make children's dreams come tr…",
+      "text": "Головнокомандувач ЗСУ генерал-лейтенант Драпатий:\n\nСьогодні – Новий рік. Подарунки під ялинку для дітей, підсумки 2026-го, перші плани на 2027-й. Бажаю кожному і кожній здійснення і наших спільних мрій, і ваших, дуже особистих.\n\nДітям потрібна казка про диво, і нехай вона в них буде. А ми знаємо, що для здійснення дитячих мрій потрібні дорослі. Від нас, тих, хто стає на захист рідних і країни, залежить наше майбутнє.…",
       "url": "https://t.me/informnapalm/29287"
     },
     {
@@ -542,10 +542,10 @@
       "channelName": "elTOQUE",
       "theater": "Cuba / Caribbean",
       "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
+      "lang": "es",
+      "translatedFrom": null,
       "publishedAt": "2026-12-31T19:03:22+00:00",
-      "text": "[ES→EN] Was a new law published in Cuba? What changes? Who is affected? What should you know about the latest provisions of the Official Gazette?\n\nSubscribe to the Legalis newsletter, a weekly shipment that offers legal analysis to understand how Cuban laws work. With the signature of Eloy Viera, you will receive information and explanations about legislative developments and current legal issues.\n\n📩 Register through the lin…",
+      "text": "¿Se publicó una nueva ley en Cuba? ¿Qué cambia? ¿A quién afecta? ¿Qué debes saber sobre las últimas disposiciones de la Gaceta Oficial?\n\nSuscríbete al boletín de Legalis, un envío semanal que ofrece análisis jurídicos para entender cómo funcionan las leyes cubanas. Con la firma de Eloy Viera, recibirás información y explicaciones sobre novedades legislativas y temas de actualidad jurídica.\n\n📩 Regístrate a través del…",
       "url": "https://t.me/eltoquecom/3126"
     },
     {
@@ -554,10 +554,10 @@
       "channelName": "General Staff ZSU",
       "theater": "Ukraine / Europe",
       "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2026-12-31T18:29:01+00:00",
-      "text": "[UK→EN] Ceasefire status\n\nThe ceasefire came into effect on December 30 at 11:01 p.m. It is designed for 48 hours, operates throughout the territory of Ukraine and covers all types of weapons.\n\nSince the beginning of the day, Russia has not launched missile strikes, used aerial bombs, and has not carried out massive drone attacks.\n\nHowever, violations are recorded. Since the beginning of the second stage of the ceasefire reg…",
+      "text": "Статус режиму припинення вогню\n\nРежим припинення вогню набув чинності 30 грудня о 23:01. Він розрахований на 48 годин, діє на всій території України та охоплює всі типи озброєння.\n\nВід початку доби росія не завдавала ракетних ударів, не застосовувала авіабомби та не здійснювала масованих дронових атак.\n\nВтім, фіксуються порушення. Усього з початку другого етапу режиму припинення вогню станом на 20:00 зафіксовано 3940…",
       "url": "https://t.me/GeneralStaffZSU/43346"
     },
     {
@@ -590,10 +590,10 @@
       "channelName": "14ymedio",
       "theater": "Cuba / Caribbean",
       "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
+      "lang": "es",
+      "translatedFrom": null,
       "publishedAt": "2026-12-31T17:49:49+00:00",
-      "text": "[ES→EN] 🗞🇨🇺☁️ We wish a happy New Year's Eve to all our readers this Thursday and a successful 2027. We share the notes that can be read with VPN from Cuba:\n\n📉 #Editorial 2026, the year of the debacle https://bit.ly/4lxHAqR\n\n🥖 #DayPhoto Saying goodbye to the year in a line to buy bread https://bit.ly/4AQcn64\n\n🎯 Against whom is the regime preparing to fight?, by Reinaldo Escobar https://bit.ly/4DrGWBL\n\n✈️ US tanker planes con…",
+      "text": "🗞🇨🇺☁️ Deseamos una feliz Nochevieja a todos nuestros lectores este jueves y un exitoso 2027. Les compartimos las notas que se pueden leer con VPN desde Cuba:\n\n📉 #Editorial 2026, el año de la debacle https://bit.ly/4lxHAqR\n\n🥖 #FotoDeDía Despedir el año en una cola para comprar pan https://bit.ly/4AQcn64\n\n🎯 ¿Contra quién se prepara para combatir el régimen?, por Reinaldo Escobar https://bit.ly/4DrGWBL\n\n✈️ Los aviones c…",
       "url": "https://t.me/diario14ymedio/4809"
     },
     {
@@ -602,10 +602,10 @@
       "channelName": "elTOQUE",
       "theater": "Cuba / Caribbean",
       "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
+      "lang": "es",
+      "translatedFrom": null,
       "publishedAt": "2026-12-31T17:35:07+00:00",
-      "text": "[ES→EN] Update of informal currency market rates in Cuba\nDate: 12/31/2026\n\nImage 1: Representative rate of the informal market (elTOQUE)\n\nEUR: 1005.00 CUP\nUSD: 970.00 CUP\n\nThere are offers in the ranges:\nEUR: from 990.00 to 1020.00 CUP\nUSD: from 900.00 to 1030.00 CUP\n\nImage 2: Official exchange rates in Cuba",
+      "text": "Actualización de tasas de mercado informal de divisas en Cuba\nFecha: 31/12/2026\n\nImagen 1: Tasa representativa del mercado informal (elTOQUE)\n\nEUR: 1005.00 CUP\nUSD: 970.00 CUP\n\nHay ofertas en los rangos:\nEUR: de 990.00 a 1020.00 CUP\nUSD: de 900.00 a 1030.00 CUP\n\nImagen 2: Tasas de cambio oficiales en Cuba",
       "url": "https://t.me/eltoquecom/3124"
     },
     {
@@ -614,10 +614,10 @@
       "channelName": "Ukraine Context",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2026-12-31T17:30:42+00:00",
-      "text": "[UK→EN] Many personnel decisions are being prepared. And not only in the diplomatic corps.",
+      "text": "Готується багато кадрових рішень. І не лише в дипломатичному корпусі.",
       "url": "https://t.me/ukraine_context/11175"
     },
     {
@@ -626,10 +626,10 @@
       "channelName": "DeepState UA",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2026-12-31T17:16:44+00:00",
-      "text": "[UK→EN] ⚔️ Video with the commander of 129 OVMBr about a successful operation to recapture territory near Vilkhuvatka in Kharkiv Oblast\n\n🤝 With the joint efforts of 475 OSHP, 120 ORP, 129 OVMBr and related units, countermeasures were carried out, as a result of which many Katsap bastards were captured.\n\n🚰 Near Ustinivka, it was possible to surround the enemy group, which was accumulating for further infiltrations to the west…",
+      "text": "⚔️ Відео з командиром 129 ОВМБр про успішну операцію з відбиття території поблизу Вільхуватки на Харківщині\n\n🤝 Спільними зусиллями 475 ОШП, 120 ОРП, 129 ОВМБр та суміжних підрозділів було проведено контрдії, в результаті яких було взято в полон чимало кацапських виродків.\n\n🚰 Поблизу Устинівки вдалося взяти в оточення угрупування противника, яке накопичувалося для подальших інфільтрацій на захід, північний захід та пі…",
       "url": "https://t.me/DeepStateUA/24357"
     },
     {
@@ -638,10 +638,10 @@
       "channelName": "War Monitor",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2026-12-31T16:06:47+00:00",
-      "text": "[UK→EN] Dear community, dear subscribers, friends! We congratulate you on the coming New Year!\n\nDuring the year, Russia launched more than 97,000 drones and more than 2,900 missiles over Ukraine. All this fit into 49 seconds of video.\nYou and I have followed almost every mark here. And after every night came the morning.\n\nThank you to those who hold the sky, return the light and save people.\nAnd thank you for your trust, mes…",
+      "text": "Шановна громадо, дорогі підписники, друзі! Вітаємо вас із прийдешнім Новим роком!\n\nЗа рік росія запустила по Україні понад 97 тисяч дронів і понад 2 900 ракет. Усе це вмістилося в 49 секунд відео.\nМайже за кожною позначкою ми з вами стежили тут. І після кожної ночі наставав ранок.\n\nДякуємо тим, хто тримає небо, повертає світло й рятує людей.\nІ дякуємо вам за довіру, повідомлення та підтримку.\n\n2027 рік зустрічаємо вт…",
       "url": "https://t.me/war_monitor/48657"
     },
     {
@@ -650,10 +650,10 @@
       "channelName": "DeepState UA",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2026-12-31T15:47:24+00:00",
-      "text": "[UK→EN] 🔄 The map has been updated\n\n⚔️ The Defense Forces of Ukraine liberated Vodyane, Anyskyne, and also cleared the territories near Vilkhuvatka and Kupyny. The presence of the enemy near Ustinivka and Shevyakivka has been confirmed.\n\n💬 In case of inaccuracies, you can inform us about it via the bot @newsdeepstatebot.\n\n🗺 deepstatemap.live\n\nMap🛑Blog🛑Write to us🛑ZSUHelp🛑Support us",
+      "text": "🔄 Мапу оновлено\n\n⚔️ Сили Оборони України звільнили Водяне, Аниськине, а також зачистили території поблизу Вільхуватки та Купиного. Уточнено присутність ворога поблизу Устинівки та Шев'яківки.\n\n💬 У випадку неточностей, можете повідомити нам про це через бот @newsdeepstatebot.\n\n🗺 deepstatemap.live\n\nМапа🛑Блог🛑Написати нам🛑 ЗСУHelp🛑Підтримати нас",
       "url": "https://t.me/DeepStateUA/24356"
     },
     {
@@ -662,10 +662,10 @@
       "channelName": "War Monitor",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2026-12-31T15:23:36+00:00",
-      "text": "[UK→EN] 🎄New Year's greetings from \"Neptune\", as always bright and with fire!🎇",
+      "text": "🎄Новорічні вітання від «Нептуна», як завжди яскраво і з вогником!🎇",
       "url": "https://t.me/war_monitor/48656"
     },
     {
@@ -686,10 +686,10 @@
       "channelName": "Ukraine Context",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2026-12-31T15:03:07+00:00",
-      "text": "[UK→EN] New Year's rocket complex \"Neptun\".",
+      "text": "Новорічний ракетний комплекс «Нептун».",
       "url": "https://t.me/ukraine_context/11169"
     },
     {
@@ -722,10 +722,10 @@
       "channelName": "InformNapalm",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2026-12-31T14:01:39+00:00",
-      "text": "[UK→EN] Today we received a poetic New Year's greeting from our friend and brother Olbeg, a native of the Ukrainian Donbass and a resident of Crimea, who has been defending Ukraine in the ranks of the Defense Forces since 2014.\n\nWe decided to share his greeting with all InformNapalm readers.\n\n\"On the verge of years\"\n\n\"Happy New Year to everyone alive,\nWho has passed with honor to a new threshold,\nWho saved his mind from the…",
+      "text": "Сьогодні отримали віршоване новорічне вітання від нашого друга й побратима Ольбега, уродженця українського Донбасу і мешканця Криму, який із 2014 року боронить Україну в лавах Сил оборони.\n\nВирішили поділитися його вітанням з усіма читачами InformNapalm.\n\n«На межі років»\n\n\"Вітаю із роком Новим всіх живих,\nХто з честю пройшов до нового порога,\nХто розум у горні війни уберіг\nІ дух свій іще не відправив до Бога.\n\nЗгадаю…",
       "url": "https://t.me/informnapalm/29286"
     },
     {
@@ -734,10 +734,10 @@
       "channelName": "War Monitor",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2026-12-31T13:40:51+00:00",
-      "text": "[UK→EN] For the New Year, we added the Inset view function to map.war-monitor.org.\nNow you can separately record the area you are interested in (for example, your city) in a small window •",
+      "text": "Під Новий рік ми на map.war-monitor.org додали функцію Inset view.\nТепер можна окремо зафіксувати цікаву вам ділянку (наприклад ваше місто) у маленькому вікні •",
       "url": "https://t.me/war_monitor/48655"
     },
     {
@@ -758,10 +758,10 @@
       "channelName": "Ukrainian Air Force",
       "theater": "Ukraine / Europe",
       "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2026-12-31T12:04:31+00:00",
-      "text": "[UK→EN] ❗️ During 2026, the Defense Forces destroyed more than 102,000 air targets, in addition, neutralized more than 488,000 tactical-level UAVs:\n\n▪️ 165 Kalibr cruise missiles;\n▪️5 Onyx anti-ship missiles;\n▪️ 718 Kh-101 cruise missiles;\n▪️ 168 Iskander-M/KN-23 ballistic missiles;\n▪️ 13 Kh-22 cruise missiles;\n▪️ 140 Kh-59/69 guided air missiles;\n▪️ 107 Iskander-K cruise missiles;\n▪️23 Zircon anti-ship missiles;\n▪️4 Kh-35 a…",
+      "text": "❗️ Протягом 2026 року Cилами оборони знищено понад 102000 повітряних цілей, крім того, знешкоджено понад 488000 БпЛА тактичного рівня :\n\n▪️ 165 крилатих ракет Калібр;\n▪️5 протикорабельних ракет Онікс;\n▪️ 718 крилатих ракет Х-101;\n▪️ 168 балістичних ракет Іскандер-М/KN-23;\n▪️ 13 крилатих ракет Х-22;\n▪️ 140 керованих авіаційних ракет Х-59/69;\n▪️ 107 крилатих ракет Іскандер-К;\n▪️23 протикорабельнихельних ракет \"Циркон\";…",
       "url": "https://t.me/kpszsu/109108"
     },
     {
@@ -770,10 +770,10 @@
       "channelName": "Ukraine Context",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2026-12-31T11:49:42+00:00",
-      "text": "[UK→EN] As during the previous stage of the \"ceasefire\", Russian drones continue to be used in certain areas of the front.\n\nAlso, the Russians are trying to take advantage of the silence mode in order to infiltrate deep into our positions in small infantry groups. Such attempts cost them dearly.",
+      "text": "Як і під час попереднього етапу «перемир’я», на окремих ділянках фронту продовжують застосовуватися російські дрони.\n\nТакож росіяни намагаються скористатися режимом тиші, щоб малими піхотними групами просочитися вглиб наших позицій. Такі спроби дорого їм обходяться.",
       "url": "https://t.me/ukraine_context/11168"
     },
     {
@@ -782,10 +782,10 @@
       "channelName": "Ukrainian Air Force",
       "theater": "Ukraine / Europe",
       "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2026-12-31T11:21:57+00:00",
-      "text": "[UK→EN] New Year — on home soil: seven Air Force soldiers returned from captivity\n➖➖➖➖➖➖➖➖➖\nToday, on the last day of 2026, seven Air Force servicemen returned home. They will celebrate the New Year in Ukraine. Not so long ago, their families could only dream of such a holiday.\n\nWith return:\n\nsenior soldier Oleg Moroz\nsoldier Mykola Babenko\nsoldier Yevgeny Berestenko\nsoldier Mykola Zhurba\nsoldier Serhiy Naselevskyi\nsoldier O…",
+      "text": "Новий рік — на рідній землі: семеро воїнів Повітряних Сил повернулися з полону\n➖➖➖➖➖➖➖➖➖➖\nСьогодні, в останній день 2026 року, додому повернулися семеро військовослужбовців Повітряних Сил. Новий рік вони зустрінуть в Україні. Ще зовсім недавно про таке свято їхні родини могли тільки мріяти.\n\nЗ поверненням:\n\nстарший солдат Олег Мороз\nсолдат Микола Бабенко\nсолдат Євгеній Берестенко\nсолдат Микола Журба\nсолдат Сергій Нас…",
       "url": "https://t.me/kpszsu/109107"
     },
     {
@@ -806,23 +806,11 @@
       "channelName": "Ukraine Context",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2026-12-31T10:16:48+00:00",
-      "text": "[UK→EN] The final stage of this year's prisoner exchange will take place today. Buses from both sides have already arrived at the Belarusian-Ukrainian border. In a few hours, another 350 Ukrainians will be at home.",
-      "url": "https://t.me/ukraine_context/11167"
-    },
-    {
-      "id": "OSINTdefender/21031",
-      "channel": "OSINTdefender",
-      "channelName": "OSINTdefender",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
+      "lang": "uk",
       "translatedFrom": null,
-      "publishedAt": "2026-12-31T08:36:01+00:00",
-      "text": "#Iran\n\nKilling Ali Khamenei did not quickly change the war because Iran’s governing and security institutions remained intact, allowing senior officials and the Islamic Revolutionary Guard Corps to maintain decision-making and military operations. A leadership change alone was unlikely to collapse the system or end its strategy, while both sides remained engaged in the broader conflict.\n\nSubscribe to @OSINTdefender |…",
-      "url": "https://t.me/OSINTdefender/21031"
+      "publishedAt": "2026-12-31T10:16:48+00:00",
+      "text": "Сьогодні відбудеться завершальний у цьому році етап обміну полоненими. Автобуси з обох сторін вже прибули на білорусько-український кордон. Через кілька годин ще 350 українців будуть вдома.",
+      "url": "https://t.me/ukraine_context/11167"
     }
   ]
 }
