@@ -1,20 +1,9 @@
 {
-  "updatedAt": "2027-01-01T17:54:55Z",
+  "updatedAt": "2027-01-01T18:50:06Z",
   "count": 38,
   "apiItems": 28,
   "rssItems": 10,
   "checks": [
-    {
-      "id": "fc-trumpcubahugeflorida",
-      "claim": "Following U.S. airstrikes on Cuba in late December, President Donald Trump said, \"Cuba is huge. It's got four sides of borders,\" and \"Cuba is sort of like the Florida. Because it's south.\"",
-      "claimant": "Unspecified",
-      "rating": "False",
-      "publisher": "Snopes.com",
-      "date": "2026-12-31",
-      "title": "Did Trump say Cuba is 'huge' and like Florida 'because it's South'?",
-      "url": "https://www.snopes.com/fact-check/trump-cuba-huge-florida/",
-      "sourceType": "Google Fact Check API"
-    },
     {
       "id": "fc-ktrumpcubafreehotel",
       "claim": "Then-real estate developer Donald Trump opened a 1999 speech by saying, \"When Cuba's free, I get the first hotel? Is that true? Sounds like a good deal to me.\"",
@@ -24,6 +13,17 @@
       "date": "2026-12-31",
       "title": "Did Trump say he'd get 'first hotel' when Cuba was 'free' in 1999?",
       "url": "https://www.snopes.com/fact-check/trump-cuba-free-hotel/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-trumpcubahugeflorida",
+      "claim": "Following U.S. airstrikes on Cuba in late December, President Donald Trump said, \"Cuba is huge. It's got four sides of borders,\" and \"Cuba is sort of like the Florida. Because it's south.\"",
+      "claimant": "Unspecified",
+      "rating": "False",
+      "publisher": "Snopes.com",
+      "date": "2026-12-31",
+      "title": "Did Trump say Cuba is 'huge' and like Florida 'because it's South'?",
+      "url": "https://www.snopes.com/fact-check/trump-cuba-huge-florida/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -152,7 +152,7 @@
       "claim": "In December, U.S. President Donald Trump announced that his administration created an \"Office of Seafood\" as part of the Department of Agriculture.",
       "claimant": "Unspecified",
       "rating": "True",
-      "publisher": "Snopes.com",
+      "publisher": "Snopes",
       "date": "2026-12-24",
       "title": "Did Trump announce 'Office of Seafood' within USDA? Tracing the ...",
       "url": "https://www.snopes.com/fact-check/trump-office-of-seafood-usda/",
@@ -391,7 +391,7 @@
     },
     {
       "id": "fc-entuseconomicgrowth",
-      "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
+      "claim": "\"Under the Biden administration, America was plagued by the nightmare of stagflation, meaning low growth and high inflation, a recipe for misery, failure and decline.\"",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
@@ -402,9 +402,9 @@
     },
     {
       "id": "fc-heuseconomya68755181",
-      "claim": "\"This is the Trump stock market because my polls against Biden are so good that investors are projecting that I will win, and that will drive the market up.\"",
-      "claimant": "Donald Trump",
-      "rating": "False",
+      "claim": "\"Biden is destroying law and order, and our economy is in a free fall.\"",
+      "claimant": "Tim Scott",
+      "rating": "Misleading",
       "publisher": "DW.com",
       "date": "2024-04-06",
       "title": "Fact check: Is Biden or Trump better for the US economy?",
