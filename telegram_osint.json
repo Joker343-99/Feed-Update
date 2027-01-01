@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:29:56Z",
+  "updatedAt": "2027-01-01T14:25:58Z",
   "maxAgeHours": 24,
   "channelCount": 15,
   "channels": [
@@ -18,7 +18,7 @@
       "theater": "Cuba / Caribbean",
       "tier": "Ground Press",
       "lang": "es",
-      "count": 1,
+      "count": 2,
       "ok": true
     },
     {
@@ -54,7 +54,7 @@
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
       "lang": "uk",
-      "count": 4,
+      "count": 3,
       "ok": true
     },
     {
@@ -63,7 +63,7 @@
       "theater": "Middle East",
       "tier": "Official",
       "lang": "en",
-      "count": 4,
+      "count": 2,
       "ok": true
     },
     {
@@ -108,7 +108,7 @@
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
       "lang": "uk",
-      "count": 3,
+      "count": 2,
       "ok": true
     },
     {
@@ -140,6 +140,90 @@
     }
   ],
   "items": [
+    {
+      "id": "englishabuali/84053",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T14:14:59+00:00",
+      "text": "Southern Lebanon: Lebanese sources report that about ten explosive drones of the IDF exploded on buildings in the villages of Kabrikhah and Mifdoun in recent hours – attached is documentation of some of the explosions.\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84053"
+    },
+    {
+      "id": "OSINTLive/608442",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T14:13:10+00:00",
+      "text": "U.S. Central Command\nAircraft carrier USS Theodore Roosevelt (CVN 71) and guided-missile destroyer USS Donald Cook (DDG 75) operate in the Arabian Sea. There are more than 20 U.S. Navy warships supporting CENTCOM missions, including America's naval blockade against Iran.\n\nIn 2026, CENTCOM forces strictly enforced the blockade by redirecting 323 commercial vessels and disabling 17. The U.S. military's ironclad enforce…",
+      "url": "https://t.me/OSINTLive/608442"
+    },
+    {
+      "id": "englishabuali/84051",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T14:06:33+00:00",
+      "text": "Gaza Strip: Two killed in another strike in Khan Yunis in the south of the Strip\n\nGazan sources report two fatalities a short time ago in a UAV strike in the Al-Mazra'a – Al-Qarara area, in the Mawasi of Khan Yunis.\n\nThe deceased are:\nAbdallah Al-Abadla\nBaraa' Al-Abadla\n\n##\nThis brings the number of people killed by IDF fire since midnight to 19.\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84051"
+    },
+    {
+      "id": "diario14ymedio/4810",
+      "channel": "diario14ymedio",
+      "channelName": "14ymedio",
+      "theater": "Cuba / Caribbean",
+      "tier": "Ground Press",
+      "lang": "es",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T13:57:47+00:00",
+      "text": "🗞🇨🇺☁️ Buenos días. Les compartimos las notas de este viernes, que se pueden leer con VPN desde Cuba:\n\n💬 “Los Castro preferirían morir antes que huir del país” https://bit.ly/4ASWxb6\n\n📂 Archivo Cuba pide a las democracias del mundo que ayuden a los cubanos a recuperar su libertad https://bit.ly/4C0XpLw\n\n🐚 Los yorubas oficialistas auguran prosperidad económica y los independientes, el vencimiento de los enemigos https:…",
+      "url": "https://t.me/diario14ymedio/4810"
+    },
+    {
+      "id": "OSINTLive/608441",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T13:43:04+00:00",
+      "text": "Hezbollah is trying to figure out how Israel found Mohammad Ali Sharaf.\n\nHe used no electronics and drove himself. At most 4 operatives knew the location of his secret apartment.\n\nHezbollah is also checking whether he was spotted at the group's protests and road blockades he oversaw.\n\nSharaf, the group's military commander, was eliminated by the IDF last Saturday.\n\nLebanon MTV.",
+      "url": "https://t.me/OSINTLive/608441"
+    },
+    {
+      "id": "OSINTLive/608440",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Global",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T13:43:03+00:00",
+      "text": "Lapid says he’s headed to the U.S. this month for an official visit.",
+      "url": "https://t.me/OSINTLive/608440"
+    },
+    {
+      "id": "OSINTLive/608439",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T13:43:02+00:00",
+      "text": "UNIFIL's mandate has ended. Its phased pullout from southern Lebanon is underway, with full withdrawal expected by the end of 2027.\n\nUNIFIL will begin drawing down its forces in southern Lebanon tomorrow, in a process set to continue through 2027 in close coordination with the Lebanese army. The peacekeeping mission's mandate expires tonight under UN Security Council resolutions 2790 and 2844 - Open Source Intel",
+      "url": "https://t.me/OSINTLive/608439"
+    },
     {
       "id": "rybar_in_english/36849",
       "channel": "rybar_in_english",
@@ -187,54 +271,6 @@
       "publishedAt": "2027-01-01T13:12:53+00:00",
       "text": "WarTranslated\nValuiki in Russia's Belgorod Oblast in the fifth year of the so-called \"special military operation.\"",
       "url": "https://t.me/OSINTLive/608437"
-    },
-    {
-      "id": "OSINTLive/608436",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Ukraine / Europe",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T12:42:44+00:00",
-      "text": "FP-5 Flamingo cruise missiles and FP-7 ballistic missiles launched at Russian targets. Shown in the Ukrainian president's end-of-year address.",
-      "url": "https://t.me/OSINTLive/608436"
-    },
-    {
-      "id": "OSINTLive/608435",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Ukraine / Europe",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T12:42:39+00:00",
-      "text": "OSINTtechnical\nFootage of Ukrainian forces launching FP-5 Flamingo cruise missiles and FP-7 tactical ballistic missiles at Russian targets, as seen in the Ukrainian President's end-of-year address.",
-      "url": "https://t.me/OSINTLive/608435"
-    },
-    {
-      "id": "OSINTLive/608433",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T12:42:37+00:00",
-      "text": "Two Lebanese soldiers are in serious condition among 24 army and security personnel wounded when Hezbollah supporters attacked them in Beirut overnight, the Lebanese army said.\n\nHezbollah rioters threw a grenade near Lebanese Army soldiers in Beirut. 8 security personnel wounded, some seriously.\n\nLebanese media footage. - Open Source Intel",
-      "url": "https://t.me/OSINTLive/608433"
-    },
-    {
-      "id": "OSINTLive/608434",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Ukraine / Europe",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T12:42:37+00:00",
-      "text": "WarTranslated\nUkraine has already deployed some of its own ballistic missiles, and its anti-ballistic system could go into operation in 2027 and eventually replace Patriot, Zelensky says.",
-      "url": "https://t.me/OSINTLive/608434"
     },
     {
       "id": "informnapalm/29289",
@@ -391,30 +427,6 @@
       "publishedAt": "2027-01-01T10:34:49+00:00",
       "text": "• 📝The Intelligence Race📝\n\nPicture this: a single construction site in Tennessee is about to overtake 27 countries with a combined population of 450 million in computing power. And this isn't a forecast for 2030, but a matter of months away.\n\nAccording to the European Commission's assessment, AI computing power is distributed as follows: the US has 28 GW, China has 4 GW, and the EU has about 2 GW. The Memphis data ce…",
       "url": "https://t.me/rybar_in_english/36846"
-    },
-    {
-      "id": "englishabuali/84046",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T10:28:03+00:00",
-      "text": "“New Year’s” celebrations tonight in the city of Rotterdam, Netherlands: massive fireworks and the detonation of a fuel bomb. To comment, follow this link",
-      "url": "https://t.me/englishabuali/84046"
-    },
-    {
-      "id": "englishabuali/84045",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T10:17:36+00:00",
-      "text": "“New Year’s” celebrations tonight in the city of Rotterdam, Netherlands: massive fireworks and the detonation of a fuel bomb.\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84045"
     },
     {
       "id": "mod_russia_en/31466",
@@ -811,54 +823,6 @@
       "publishedAt": "2026-12-31T15:03:07+00:00",
       "text": "Новорічний ракетний комплекс «Нептун».",
       "url": "https://t.me/ukraine_context/11169"
-    },
-    {
-      "id": "idfofficial/19689",
-      "channel": "idfofficial",
-      "channelName": "IDF Official",
-      "theater": "Middle East",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2026-12-31T14:02:06+00:00",
-      "text": "IDF: Summary of the Humanitarian Effort in the Gaza Strip: From the Beginning of the Ceasefire to the End of 2026\n\nSince the ceasefire came into effect in October 2025 and through the end of 2026, the IDF and COGAT have worked to advance the humanitarian response in the Gaza Strip, in cooperation with the UN, aid organizations and donor countries.\nDuring this period, hundreds of thousands of trucks carrying millions…",
-      "url": "https://t.me/idfofficial/19689"
-    },
-    {
-      "id": "idfofficial/19690",
-      "channel": "idfofficial",
-      "channelName": "IDF Official",
-      "theater": "Middle East",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2026-12-31T14:02:06+00:00",
-      "text": "cooperation with the Board of Peace, the UN and the international community to address the population's needs, particularly during the winter.\nWe call on the UN and international organizations to act on approvals already granted, including for tens of thousands of tents and additional equipment awaiting entry into the Gaza Strip, accelerate the delivery of equipment and implementation of approved projects, and submit…",
-      "url": "https://t.me/idfofficial/19690"
-    },
-    {
-      "id": "informnapalm/29286",
-      "channel": "informnapalm",
-      "channelName": "InformNapalm",
-      "theater": "Ukraine / Europe",
-      "tier": "OSINT Telemetry",
-      "lang": "uk",
-      "translatedFrom": null,
-      "publishedAt": "2026-12-31T14:01:39+00:00",
-      "text": "Сьогодні отримали віршоване новорічне вітання від нашого друга й побратима Ольбега, уродженця українського Донбасу і мешканця Криму, який із 2014 року боронить Україну в лавах Сил оборони.\n\nВирішили поділитися його вітанням з усіма читачами InformNapalm.\n\n«На межі років»\n\n\"Вітаю із роком Новим всіх живих,\nХто з честю пройшов до нового порога,\nХто розум у горні війни уберіг\nІ дух свій іще не відправив до Бога.\n\nЗгадаю…",
-      "url": "https://t.me/informnapalm/29286"
-    },
-    {
-      "id": "war_monitor/48655",
-      "channel": "war_monitor",
-      "channelName": "War Monitor",
-      "theater": "Ukraine / Europe",
-      "tier": "OSINT Telemetry",
-      "lang": "uk",
-      "translatedFrom": null,
-      "publishedAt": "2026-12-31T13:40:51+00:00",
-      "text": "Під Новий рік ми на map.war-monitor.org додали функцію Inset view.\nТепер можна окремо зафіксувати цікаву вам ділянку (наприклад ваше місто) у маленькому вікні •",
-      "url": "https://t.me/war_monitor/48655"
     }
   ]
 }
