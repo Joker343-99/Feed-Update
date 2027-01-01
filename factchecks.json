@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-01T22:59:27Z",
-  "count": 28,
-  "apiItems": 28,
+  "updatedAt": "2027-01-01T23:37:43Z",
+  "count": 29,
+  "apiItems": 29,
   "rssItems": 0,
   "checks": [
     {
@@ -299,6 +299,17 @@
       "date": "2026-02-11",
       "title": "Trump Oversells Recent U.S. Economic Growth",
       "url": "https://www.factcheck.org/2026/02/trump-oversells-recent-u-s-economic-growth/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-tariffsboycottthreat",
+      "claim": "Mexico's president threatened a global boycott of US goods in an open letter to US voters.",
+      "claimant": "Facebook user",
+      "rating": "False. There's no evidence Claudia Sheinbaum made the statement, which has been circulating online without attribution since before she became president.",
+      "publisher": "aap.com.au",
+      "date": "2025-04-15",
+      "title": "Mexican president didn't say US economy will 'crumble' in tariffs ...",
+      "url": "https://aap.com.au/factcheck/mexican-president-didnt-say-us-economy-will-crumble-in-tariffs-boycott-threat/",
       "sourceType": "Google Fact Check API"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:59:19Z",
+  "updatedAt": "2027-01-01T23:37:35Z",
   "briefings": [
     {
       "id": "b-1",
@@ -79,6 +79,44 @@
       "sourceUrl": "https://www.worldmonitor.app/"
     },
     {
+      "id": "news-a6eed4c7c3",
+      "title": "U.S., Israel Launch New Strikes On Iran",
+      "category": "Aviation & OSINT",
+      "region": "Israel",
+      "date": "2027-01-01",
+      "lat": 31.0461,
+      "lon": 34.8516,
+      "bluf": "The U.S. has launched a new wave of airstrikes against multiple targets in Iran, U.S. President Donald Trump announced Friday evening on his Truth Social site. Axios stated that the attack was launched along with Israel .",
+      "summary": "Parts of Iran are burning after major air campaign operations commence deep in Iranian territory. The post U.S., Israel Launch New Strikes On Iran appeared first on TWZ .",
+      "body": "The U.S. has launched a new wave of airstrikes against multiple targets in Iran, U.S. President Donald Trump announced Friday evening on his Truth Social site. Axios stated that the attack was launched along with Israel .\n\n“This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,” the president stated. “This should have been done long ago by previous Presidents, but none had the courage or will to do so!”\n\nA STATEMENT FROM DONALD J. TRUMP, PRESIDENT OF THE UNITED STATES OF AMERICA: This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era. This should have been…\n\nSource: The War Zone — Read full article at the source link below.",
+      "established": [
+        "Reported by The War Zone on 2027-01-01: The U.S. has launched a new wave of airstrikes against multiple targets in Iran, U.S. President Donald Trump announced Friday evening on his Truth Social site. Axios stated that the attack was launched along with Israel .",
+        "Reported by The War Zone on 2027-01-01: “This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,” the president stated. “This should have been done long ago by previous Presidents, but none had the courage or will to do so!”"
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The War Zone",
+          "date": "2027-01-01",
+          "url": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2027-01-01 23:37 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: The War Zone (2027-01-01)",
+        "Location: Israel (31.0461, 34.8516)",
+        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
+      ],
+      "sourceUrl": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran"
+    },
+    {
       "id": "news-3f4b7acfc7",
       "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
       "category": "Cyber & Privacy",
@@ -107,7 +145,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:59 UTC",
+      "lastUpdated": "2027-01-01 23:37 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2027-01-01)",
@@ -145,7 +183,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:59 UTC",
+      "lastUpdated": "2027-01-01 23:37 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2027-01-01)",
@@ -183,7 +221,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:59 UTC",
+      "lastUpdated": "2027-01-01 23:37 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2027-01-01)",
@@ -221,7 +259,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:59 UTC",
+      "lastUpdated": "2027-01-01 23:37 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -259,7 +297,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:59 UTC",
+      "lastUpdated": "2027-01-01 23:37 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -267,44 +305,6 @@
         "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
       ],
       "sourceUrl": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/"
-    },
-    {
-      "id": "news-deedc35a9c",
-      "title": "Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba (Updated)",
-      "category": "Aviation & OSINT",
-      "region": "Cuba",
-      "date": "2026-12-31",
-      "lat": 21.5218,
-      "lon": -77.7812,
-      "bluf": "As a tumultuous 2026 enters its last hours, President Donald Trump is reportedly considering a new wave of attacks on Iran , and U.S. aerial refueling tankers are headed back toward the Middle East. A senior IDF official told us Israel would almost certainly be involved. At the same time, Washington is still...",
-      "summary": "Aerial refueling tankers are heading back to the Middle East while air operations continue over Cuba. The post Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba (Updated) appeared first on TWZ...",
-      "body": "As a tumultuous 2026 enters its last hours, President Donald Trump is reportedly considering a new wave of attacks on Iran , and U.S. aerial refueling tankers are headed back toward the Middle East. A senior IDF official told us Israel would almost certainly be involved. At the same time, Washington is still weighing how to respond if Cuba retaliates for Monday’s U.S. attack on Havana .\n\nThursday afternoon, U.S. President Donald Trump told Axios he has yet to make a decision on attacking Iran again.\n\n“I can’t tell you,” he said. “We haven’t made a decision. No decisions yet.”\n\nSource: The War Zone — Read full article at the source link below.",
-      "established": [
-        "Reported by The War Zone on 2026-12-31: As a tumultuous 2026 enters its last hours, President Donald Trump is reportedly considering a new wave of attacks on Iran , and U.S. aerial refueling tankers are headed back toward the Middle East. A senior IDF official told us Israel would almost certainly be involved. At the same time, Washington is still weighing how to respond if Cuba retaliates for Monday’s U.S. attack on Havana .",
-        "Reported by The War Zone on 2026-12-31: Thursday afternoon, U.S. President Donald Trump told Axios he has yet to make a decision on attacking Iran again."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "The War Zone",
-          "date": "2026-12-31",
-          "url": "https://www.twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:59 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: The War Zone (2026-12-31)",
-        "Location: Cuba (21.5218, -77.7812)",
-        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
-      ],
-      "sourceUrl": "https://www.twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba"
     },
     {
       "id": "news-fa82a106d5",
@@ -335,7 +335,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:59 UTC",
+      "lastUpdated": "2027-01-01 23:37 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-31)",
@@ -373,7 +373,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:59 UTC",
+      "lastUpdated": "2027-01-01 23:37 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-31)",
@@ -411,7 +411,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:59 UTC",
+      "lastUpdated": "2027-01-01 23:37 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -449,7 +449,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:59 UTC",
+      "lastUpdated": "2027-01-01 23:37 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -487,7 +487,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:59 UTC",
+      "lastUpdated": "2027-01-01 23:37 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-31)",
@@ -525,7 +525,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:59 UTC",
+      "lastUpdated": "2027-01-01 23:37 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -563,7 +563,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:59 UTC",
+      "lastUpdated": "2027-01-01 23:37 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -600,7 +600,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:59 UTC",
+      "lastUpdated": "2027-01-01 23:37 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-30)",
@@ -638,7 +638,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:59 UTC",
+      "lastUpdated": "2027-01-01 23:37 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-30)",
@@ -676,7 +676,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:59 UTC",
+      "lastUpdated": "2027-01-01 23:37 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-30)",
@@ -714,7 +714,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:59 UTC",
+      "lastUpdated": "2027-01-01 23:37 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -752,7 +752,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:59 UTC",
+      "lastUpdated": "2027-01-01 23:37 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -789,7 +789,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:59 UTC",
+      "lastUpdated": "2027-01-01 23:37 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-29)",
@@ -827,7 +827,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:59 UTC",
+      "lastUpdated": "2027-01-01 23:37 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -864,7 +864,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:59 UTC",
+      "lastUpdated": "2027-01-01 23:37 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -901,7 +901,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 22:59 UTC",
+      "lastUpdated": "2027-01-01 23:37 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
@@ -1069,6 +1069,22 @@
         "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor."
       ],
       "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000020"
+    },
+    {
+      "id": "usgs-us7000u9tn",
+      "title": "M5.4 Earthquake — 80 km WNW of Kirakira, Solomon Islands",
+      "category": "Natural Hazards",
+      "region": "80 km WNW of Kirakira, Solomon Islands",
+      "date": "2027-01-01",
+      "lat": -10.2383,
+      "lon": 161.2215,
+      "summary": "USGS confirmed M5.4 seismic event near 80 km WNW of Kirakira, Solomon Islands at 48.9 km depth.",
+      "body": "Magnitude: M5.4\nLocation: 80 km WNW of Kirakira, Solomon Islands\nDepth: 48.9 km\nCoordinates: -10.2383, 161.2215\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
+      "watchpoints": [
+        "Check USGS PAGER impact estimate and aftershock forecast.",
+        "Monitor tsunami advisories if epicenter is shallow and offshore."
+      ],
+      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tn"
     },
     {
       "id": "usgs-us7000u9t0",

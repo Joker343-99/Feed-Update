@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:59:25Z",
+  "updatedAt": "2027-01-01T23:37:41Z",
   "liveCount": 18,
   "streams": [
     {
@@ -14,7 +14,7 @@
       "id": "slot-2",
       "presetKey": "cbsnews",
       "label": "LiveNOW from FOX",
-      "hint": "LIVE NEWS: NYC box truck explosion, New Year's day shootings, Philly Mummers parade 9AM ET & more",
+      "hint": "LIVE: U.S. and Israel launch strikes against Iran, Middle East updates",
       "searchUrl": "https://www.youtube.com/@livenowfox/streams",
       "url": "CHQX-z_LUoM"
     },
@@ -87,8 +87,8 @@
       "label": "NBC News NOW",
       "status": "live",
       "isLive": true,
-      "videoId": "UnziRR1jGk8",
-      "liveTitle": "LIVE: NBC News NOW - Jan. 1",
+      "videoId": "5c2jgEqDPAc",
+      "liveTitle": "BREAKING: U.S. and Israel launch multiple strikes across Iran | NBC News NOW",
       "lastSearchTs": 1798512709
     },
     {
@@ -97,7 +97,7 @@
       "status": "live",
       "isLive": true,
       "videoId": "CHQX-z_LUoM",
-      "liveTitle": "LIVE NEWS: NYC box truck explosion, New Year's day shootings, Philly Mummers parade 9AM ET & more",
+      "liveTitle": "LIVE: U.S. and Israel launch strikes against Iran, Middle East updates",
       "lastSearchTs": 1798635402
     },
     {
