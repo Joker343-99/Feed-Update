@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T20:55:17Z",
+  "updatedAt": "2027-01-01T21:30:03Z",
   "maxAgeHours": 24,
   "channelCount": 15,
   "channels": [
@@ -81,7 +81,7 @@
       "theater": "Ukraine / Europe",
       "tier": "Official",
       "lang": "uk",
-      "count": 0,
+      "count": 6,
       "ok": true
     },
     {
@@ -108,7 +108,7 @@
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
       "lang": "uk",
-      "count": 1,
+      "count": 2,
       "ok": true
     },
     {
@@ -141,76 +141,208 @@
   ],
   "items": [
     {
-      "id": "OSINTLive/608528",
+      "id": "kpszsu/109117",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-01T21:24:58+00:00",
+      "text": "[UK→EN] 🛵 BpLA in Chernihiv Oblast, heading for Nizhyn.",
+      "url": "https://t.me/kpszsu/109117"
+    },
+    {
+      "id": "kpszsu/109116",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-01T21:23:32+00:00",
+      "text": "[UK→EN] 🛵 Sumyshchyna: BpLA past Khotyn in the direction of Stepanivka.",
+      "url": "https://t.me/kpszsu/109116"
+    },
+    {
+      "id": "kpszsu/109115",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-01T21:22:10+00:00",
+      "text": "[UK→EN] 🛵 Zaporizhzhia: an attack on the city from the south by an unmanned aerial vehicle",
+      "url": "https://t.me/kpszsu/109115"
+    },
+    {
+      "id": "kpszsu/109114",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-01T21:18:29+00:00",
+      "text": "[UK→EN] 🛵 Strike drones from Donetsk region - to Kharkiv region, heading for Barvinkovo",
+      "url": "https://t.me/kpszsu/109114"
+    },
+    {
+      "id": "OSINTLive/608549",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Cuba / Caribbean",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T21:17:52+00:00",
+      "text": "Faytuks News\nThe U.S. is moving offensive military equipment into place for a potential second round of strikes in Cuba should President Trump order it, according to U.S. officials. -WSJ",
+      "url": "https://t.me/OSINTLive/608549"
+    },
+    {
+      "id": "OSINTLive/608547",
       "channel": "osintlive",
       "channelName": "OSINT Live",
       "theater": "Middle East",
       "tier": "Aggregator",
       "lang": "en",
       "translatedFrom": null,
-      "publishedAt": "2027-01-01T20:46:46+00:00",
-      "text": "ELINT News\nRT @FaytuksNetwork: A tanker aircraft, which appears to be a U.S. Air Force KC-135 Stratotanker, was seen over central Israel.\n\nAt least 11 tankers have taken off from Tel Aviv in a short period, a local tells Faytuks Network.",
-      "url": "https://t.me/OSINTLive/608528"
+      "publishedAt": "2027-01-01T21:17:21+00:00",
+      "text": "RT @FaytuksNetwork: BREAKING: President Trump has decided to launch new airstrikes against Iran, the New York Post reports, citing two sources. The timing remains unclear. White House Chief of Staff Stephen Miller and Secretary of State Marco Rubio reportedly support the move.",
+      "url": "https://t.me/OSINTLive/608547"
     },
     {
-      "id": "OSINTLive/608526",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T20:46:41+00:00",
-      "text": "ELINT News\nRT @BarakRavid: 🚨Scoop: President Trump spoke with Israeli Prime Minister Gadi Eisenkot Thursday and discussed Iran, according to two U.S. officials and another source with knowledge of the call. My story on @axios\nhttps://www.axios.com/2027/01/01/scoop-eisenkot-call-iran-strikes",
-      "url": "https://t.me/OSINTLive/608526"
-    },
-    {
-      "id": "OSINTLive/608527",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T20:46:41+00:00",
-      "text": "Faytuks News\nRaquel Krähenbühl, Brazil's Globo News Washington bureau chief, reports:\n\n\"Sources tell me the US is expected to resume strikes on Iran as early as today.\"\n\nFontes me dizem que os EUA devem retomar os ataque contra o Irã já hoje. - Raquel Krähenbühl",
-      "url": "https://t.me/OSINTLive/608527"
-    },
-    {
-      "id": "OSINTLive/608525",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T20:46:40+00:00",
-      "text": "ELINT News\nRT @BarakRavid: 🚨Trump is expected to convene another meeting about Iran with his top national security team on Friday, a U.S. official said - despite the New Year's Day holiday\n\n🚨Scoop: President Trump spoke with Israeli Prime Minister Gadi Eisenkot Thursday and discussed Iran, according to two U.S. officials and another source with knowledge of the call. My story on @axios\nhttps://www.axios.com/2027/01/0…",
-      "url": "https://t.me/OSINTLive/608525"
-    },
-    {
-      "id": "OSINTLive/608524",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T20:46:38+00:00",
-      "text": "ELINT News\nRT @BarakRavid: 🚨The UK foreign office said on Friday that “due to the ongoing security situation, we have taken the precautionary measure to temporarily withdraw UK staff from Iran”. The UK foreign office said the British embassy in Tehran continues to operate remotely\n\n🚨Scoop: President Trump spoke with Israeli Prime Minister Gadi Eisenkot Thursday and discussed Iran, according to two U.S. officials and…",
-      "url": "https://t.me/OSINTLive/608524"
-    },
-    {
-      "id": "OSINTLive/608523",
+      "id": "OSINTLive/608548",
       "channel": "osintlive",
       "channelName": "OSINT Live",
       "theater": "Ukraine / Europe",
       "tier": "Aggregator",
       "lang": "en",
       "translatedFrom": null,
-      "publishedAt": "2027-01-01T20:46:36+00:00",
-      "text": "Visioner\nBIG | 🇪🇪🇷🇺‼️‼️ Estonia has established a permanent military presence in Narva, a strategically important city directly on the Russian border, according to Estonian public broadcaster ERR.\n\nMoscow has sought to destabilize Narva for years, while pro-Russian separatists have promoted the creation of a so-called “Narva People’s Republic” on social media, echoing the Kremlin’s “Novorossiya” project in Ukraine.…",
-      "url": "https://t.me/OSINTLive/608523"
+      "publishedAt": "2027-01-01T21:17:21+00:00",
+      "text": "Michael A. Horowitz\nRT @IAPonomarenko: And of course, at precisely 11 p.m. Kyiv time on January 1, the very minute yet another sham “ceasefire” expired, Russia once again unleashed a barrage of ballistic missiles and drones on Ukrainian cities.\n\nNot a single minute to waste in keeping the endless bloodbath going in our homes!",
+      "url": "https://t.me/OSINTLive/608548"
+    },
+    {
+      "id": "OSINTLive/608546",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Cuba / Caribbean",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T21:17:20+00:00",
+      "text": "RT @FaytuksNetwork: US offensive military assets are being positioned for a possible second round of strikes on Cuba, US officials say. President Donald Trump has not made a final decision and wants to leave room for diplomacy, some officials cautioned - WSJ",
+      "url": "https://t.me/OSINTLive/608546"
+    },
+    {
+      "id": "OSINTLive/608545",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T21:17:19+00:00",
+      "text": "The Spectator Index\nSeveral reports of fighter jet and refueling aircraft activity over Iraq, Israel and Jordan amid possibility of new US strikes against Iran.",
+      "url": "https://t.me/OSINTLive/608545"
+    },
+    {
+      "id": "OSINTLive/608544",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T21:17:18+00:00",
+      "text": "OSINTdefender\nJets now over Iraq.\n\nPirmagroon, KRI, #Iraq 🇮🇶 - Shin",
+      "url": "https://t.me/OSINTLive/608544"
+    },
+    {
+      "id": "kpszsu/109113",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-01T21:13:33+00:00",
+      "text": "[UK→EN] 📢 Countering the threat of using ballistic weapons.",
+      "url": "https://t.me/kpszsu/109113"
+    },
+    {
+      "id": "englishabuali/84071",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T21:08:52+00:00",
+      "text": "Fighter jets in the skies of the Iraqi Kurdistan region.\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84071"
+    },
+    {
+      "id": "englishabuali/84070",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T21:02:15+00:00",
+      "text": "Iraqi channels affiliated with the Shiite axis:\nFighter jets in the skies over the Nasiriyah area in southern Iraq.\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84070"
+    },
+    {
+      "id": "war_monitor/48659",
+      "channel": "war_monitor",
+      "channelName": "War Monitor",
+      "theater": "Ukraine / Europe",
+      "tier": "OSINT Telemetry",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-01T21:00:53+00:00",
+      "text": "[UK→EN] 🟣 Threat of ballistics from Bryansk. WARNING.\n\nProbable launch of ballistic missiles of the \"Iskander\" / S-400 complexes.\nor the work of enemy anti-aircraft S-300.\n\nDo not be under the open sky - it is dangerous!",
+      "url": "https://t.me/war_monitor/48659"
+    },
+    {
+      "id": "kpszsu/109111",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-01T21:00:37+00:00",
+      "text": "[UK→EN] ☄️ The threat of using ballistic weapons",
+      "url": "https://t.me/kpszsu/109111"
+    },
+    {
+      "id": "englishabuali/84069",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T20:57:26+00:00",
+      "text": "Local reports in Iran: Mehrabad Airport in Tehran is being evacuated. Several planes took off from there within just ten minutes.\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84069"
+    },
+    {
+      "id": "englishabuali/84068",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T20:56:01+00:00",
+      "text": "The New York Post, citing its sources: Trump is expected to give the green light for further strikes in Iran.\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84068"
     },
     {
       "id": "englishabuali/84067",
@@ -237,18 +369,6 @@
       "url": "https://t.me/englishabuali/84066"
     },
     {
-      "id": "englishabuali/84065",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T20:32:28+00:00",
-      "text": "Mohsen Rezaei, Secretary of Iran’s Supreme National Security Council, threatened a short time ago:\n\n“The enemy must know that in the event of further aggression against Iran, it will face new offensive capabilities and power of the armed forces of the Islamic Republic of Iran, the likes of which it has not yet experienced.\n\nThe responsibility for an unprecedented global economic crisis will fall on you.”\n\nTo comment,…",
-      "url": "https://t.me/englishabuali/84065"
-    },
-    {
       "id": "GeneralStaffZSU/43353",
       "channel": "GeneralStaffZSU",
       "channelName": "General Staff ZSU",
@@ -259,18 +379,6 @@
       "publishedAt": "2027-01-01T20:13:57+00:00",
       "text": "[UK→EN] Operational information as of 22:00 01.01.2027 regarding repelling the Russian invasion\n\nA total of 44 combat clashes took place since the beginning of this day.\n\nThe enemy engaged 4,624 kamikaze drones for destruction and carried out 761 attacks on populated areas and positions of our troops.\n\nDuring the day, in the North-Slobozhansk direction, the enemy carried out one assault operation and three shelling of the po…",
       "url": "https://t.me/GeneralStaffZSU/43353"
-    },
-    {
-      "id": "englishabuali/84064",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T19:42:57+00:00",
-      "text": "Hussein al-Sheikh, Deputy Chairman of the PA:\n\nWe maintain contact with the Eisenkot government, but not at the desired level. I do not notice any change in its conduct, and we have no objection to strengthening ties with it.\n\n▪️ We are receiving positive signals from Israeli, international, and regional actors regarding the renewal of the transfer of the Palestinian clearance funds and their regular and full transfe…",
-      "url": "https://t.me/englishabuali/84064"
     },
     {
       "id": "rybar_in_english/36854",
@@ -345,18 +453,6 @@
       "url": "https://t.me/mod_russia_en/31468"
     },
     {
-      "id": "englishabuali/84063",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T18:34:43+00:00",
-      "text": "Documentation from March 2026 published now for the first time:\nAn Iranian UAV of the Shahed 136 model strikes an American E-3 Sentry aircraft, which is used for early warning and airborne control (AWACS), at the Al Amir Sultan Air Force Base in Saudi Arabia.\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84063"
-    },
-    {
       "id": "rybar_in_english/36853",
       "channel": "rybar_in_english",
       "channelName": "Rybar (EN)",
@@ -391,18 +487,6 @@
       "publishedAt": "2027-01-01T18:00:52+00:00",
       "text": "• Fwd from @\n📝The year of choice has arrived📝\nRussia and Armenia — year-end summary\n\nArmenia's authorities' attempt to sit on two stools predictably backfired in 2026. Everything unfolded as we predicted after the more restrained 2025, when contradictions could still hide behind diplomatic formulations.\n\nThe course toward European integration and attempts to change legislation to comply with EU norms resulted in Russ…",
       "url": "https://t.me/rybar_in_english/36852"
-    },
-    {
-      "id": "englishabuali/84060",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T17:52:05+00:00",
-      "text": "New York: Four people were evacuated to the hospital following a truck explosion in the East Village in Manhattan.\n\nThe condition of two of the injured is defined as critical, and one of them was trapped under the rubble.\n\nEmergency teams are checking the stability of the buildings adjacent to the explosion site.\n\nThe circumstances of the explosion are still unknown.\n\none comment",
-      "url": "https://t.me/englishabuali/84060"
     },
     {
       "id": "eltoquecom/3138",
@@ -713,7 +797,7 @@
       "lang": "en",
       "translatedFrom": "uk",
       "publishedAt": "2026-12-31T22:15:02+00:00",
-      "text": "[UK→EN] 🎄 Happy New Year, Ukraine!\n\nThe year 2027 has come.\n\nOnce upon a time, our grandmothers used to say at the festive table, \"Let there be no war.\" Now this is the most cherished desire in every Ukrainian family.\n\nWe wish you a peaceful sky. Quiet nights. A call from the person you are waiting for. The return home of all our people from the front, from captivity, from abroad. And that this year we finally repelled the e…",
+      "text": "[UK→EN] 🎄 Happy New Year, Ukraine!\n\nThe year 2027 has come.\n\nOnce upon a time, our grandmothers used to say at the festive table, \"Let there be no war.\" Now this is the most cherished wish in every Ukrainian family.\n\nWe wish you a peaceful sky. Quiet nights. A call from the person you are waiting for. The return home of all our people from the front, from captivity, from abroad. And that this year we finally repelled the ene…",
       "url": "https://t.me/GeneralStaffZSU/43349"
     },
     {
