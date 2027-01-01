@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T01:48:05Z",
+  "updatedAt": "2027-01-01T02:38:40Z",
   "briefings": [
     {
       "id": "b-1",
@@ -107,7 +107,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 01:47 UTC",
+      "lastUpdated": "2027-01-01 02:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -145,7 +145,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 01:47 UTC",
+      "lastUpdated": "2027-01-01 02:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -183,7 +183,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 01:47 UTC",
+      "lastUpdated": "2027-01-01 02:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-31)",
@@ -221,7 +221,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 01:47 UTC",
+      "lastUpdated": "2027-01-01 02:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-31)",
@@ -259,7 +259,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 01:47 UTC",
+      "lastUpdated": "2027-01-01 02:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-31)",
@@ -297,7 +297,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 01:47 UTC",
+      "lastUpdated": "2027-01-01 02:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -335,7 +335,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 01:47 UTC",
+      "lastUpdated": "2027-01-01 02:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -373,7 +373,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 01:47 UTC",
+      "lastUpdated": "2027-01-01 02:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -411,7 +411,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 01:48 UTC",
+      "lastUpdated": "2027-01-01 02:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-31)",
@@ -449,7 +449,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 01:48 UTC",
+      "lastUpdated": "2027-01-01 02:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-31)",
@@ -486,7 +486,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 01:48 UTC",
+      "lastUpdated": "2027-01-01 02:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-31)",
@@ -524,7 +524,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 01:47 UTC",
+      "lastUpdated": "2027-01-01 02:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -562,7 +562,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 01:47 UTC",
+      "lastUpdated": "2027-01-01 02:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -579,11 +579,12 @@
       "date": "2026-12-30",
       "lat": 35.6762,
       "lon": 139.6503,
-      "bluf": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing...",
+      "bluf": "Images of the exercise, shared on the DVIDS network , show Marines from VMFA-533 loading and inspecting the AGM-158C on Dec. 30. Notably, the weapon appears to be live, as shown by the yellow band visible around the missile’s forward section, rather than an inert training round.",
       "summary": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance i...",
-      "body": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing (STOVL) variant of the Lighting II, photographed carrying […]\n\nSource: The Aviationist — Read full article at the source link below.",
+      "body": "Images of the exercise, shared on the DVIDS network , show Marines from VMFA-533 loading and inspecting the AGM-158C on Dec. 30. Notably, the weapon appears to be live, as shown by the yellow band visible around the missile’s forward section, rather than an inert training round.\n\nThe U.S. Marine Corps said in the captions that the personnel of VMFA-533 and Marine Aviation Logistics Squadron 12 “maintained operational readiness through routine, safe and rapid loading of munitions.” The service also described the AGM-158C LRASM as “a stealthy, precision-guided anti-ship missile employed by the Joint Force in support of Combatant Commanders’ objectives.”\n\n🇺🇲🇯🇵 U.S. Marines inspect an AGM-158C LRASM under the starboard wing of a F-35B Lightning II STOVL stealth multirole fighter, assigned to VMFA-533, at MCAS Iwakuni, Yamaguchi, Japan, Dec. 30, 2026.\n\nSource: The Aviationist — Read full article at the source link below.",
       "established": [
-        "Reported by The Aviationist on 2026-12-30: A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing (STOVL) variant of the Lighting II, photographed carrying […]"
+        "Reported by The Aviationist on 2026-12-30: Images of the exercise, shared on the DVIDS network , show Marines from VMFA-533 loading and inspecting the AGM-158C on Dec. 30. Notably, the weapon appears to be live, as shown by the yellow band visible around the missile’s forward section, rather than an inert training round.",
+        "Reported by The Aviationist on 2026-12-30: The U.S. Marine Corps said in the captions that the personnel of VMFA-533 and Marine Aviation Logistics Squadron 12 “maintained operational readiness through routine, safe and rapid loading of munitions.” The service also described the AGM-158C LRASM as “a stealthy, precision-guided anti-ship missile employed by the Joint Force in support of Combatant Commanders’ objectives.”"
       ],
       "notEstablished": [
         "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
@@ -599,7 +600,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 01:47 UTC",
+      "lastUpdated": "2027-01-01 02:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-30)",
@@ -637,7 +638,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 01:48 UTC",
+      "lastUpdated": "2027-01-01 02:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-30)",
@@ -675,7 +676,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 01:48 UTC",
+      "lastUpdated": "2027-01-01 02:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-30)",
@@ -713,7 +714,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 01:48 UTC",
+      "lastUpdated": "2027-01-01 02:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -751,7 +752,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 01:48 UTC",
+      "lastUpdated": "2027-01-01 02:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -788,7 +789,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 01:47 UTC",
+      "lastUpdated": "2027-01-01 02:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-29)",
@@ -826,7 +827,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 01:48 UTC",
+      "lastUpdated": "2027-01-01 02:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -864,7 +865,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 01:48 UTC",
+      "lastUpdated": "2027-01-01 02:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -902,7 +903,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 01:48 UTC",
+      "lastUpdated": "2027-01-01 02:38 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
@@ -1070,22 +1071,6 @@
         "Verify active thermal or storm-track updates on NASA FIRMS / World Monitor."
       ],
       "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000020"
-    },
-    {
-      "id": "usgs-us7000u9hv",
-      "title": "M6.0 Earthquake — 144 km S of Boyolangu, Indonesia",
-      "category": "Natural Hazards",
-      "region": "144 km S of Boyolangu, Indonesia",
-      "date": "2026-12-31",
-      "lat": -9.4194,
-      "lon": 111.8264,
-      "summary": "USGS confirmed M6.0 seismic event near 144 km S of Boyolangu, Indonesia at 67.0 km depth.",
-      "body": "Magnitude: M6.0\nLocation: 144 km S of Boyolangu, Indonesia\nDepth: 67.0 km\nCoordinates: -9.4194, 111.8264\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
-      "watchpoints": [
-        "Check USGS PAGER impact estimate and aftershock forecast.",
-        "Monitor tsunami advisories if epicenter is shallow and offshore."
-      ],
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv"
     },
     {
       "id": "usgs-us7000u9kz",

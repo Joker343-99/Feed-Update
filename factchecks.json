@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01T01:48:13Z",
+  "updatedAt": "2027-01-01T02:38:47Z",
   "count": 38,
-  "apiItems": 28,
-  "rssItems": 10,
+  "apiItems": 29,
+  "rssItems": 9,
   "checks": [
     {
       "id": "fc-ktrumpcubafreehotel",
@@ -16,17 +16,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-acerussiasarsenalhtml",
-      "claim": "Putin issued an official statement giving Trump a 24-hour ultimatum to withdraw U.S. troops from Cuba or face Russia's arsenal",
-      "claimant": "x.com",
-      "rating": "AI Voice",
-      "publisher": "Lead Stories",
-      "date": "2026-12-30",
-      "title": "Fact Check: Putin Did NOT Issue Official Statement Giving Trump 24-Hour Ultimatum to Withdraw U.S. Troops from Cuba or Face Russia's Arsenal",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-putin-did-not-issue-official-statement-giving-trump-24-hour-ultimatum-to-withdraw-us-troops-from-cuba-or-face-russias-arsenal.html",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-outhisowncountryhtml",
       "claim": "Real screenshot shows Trump post saying \"Governor Carney\" should worry less about Cuba's sovereignty and more about his own country",
       "claimant": "x.com",
@@ -35,6 +24,17 @@
       "date": "2026-12-30",
       "title": "Fact Check: Trump Did NOT Post On Truth Social That 'Governor Carney' Should 'Worry Less About Cuba's Sovereignty' -- It Came From Comedy Account",
       "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-trump-did-not-post-on-truth-social-saying-governor-carney-should-worry-less-about-cubas-sovereignty-and-more-about-his-own-country.html",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-acerussiasarsenalhtml",
+      "claim": "Putin issued an official statement giving Trump a 24-hour ultimatum to withdraw U.S. troops from Cuba or face Russia's arsenal",
+      "claimant": "x.com",
+      "rating": "AI Voice",
+      "publisher": "Lead Stories",
+      "date": "2026-12-30",
+      "title": "Fact Check: Putin Did NOT Issue Official Statement Giving Trump 24-Hour Ultimatum to Withdraw U.S. Troops from Cuba or Face Russia's Arsenal",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-putin-did-not-issue-official-statement-giving-trump-24-hour-ultimatum-to-withdraw-us-troops-from-cuba-or-face-russias-arsenal.html",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -346,15 +346,15 @@
       "sourceType": "RSS Feed"
     },
     {
-      "id": "rss-msaboutinterestrates",
-      "claim": "Trump’s False, Unsupported Claims About Interest Rates",
-      "claimant": "Multiple / See Article",
-      "rating": "Analysis",
+      "id": "fc-msaboutinterestrates",
+      "claim": "Lowering interest rates \"alone would allow us to develop a major surplus, which would be used to rapidly pay down our 40 Trillion Dollars in Debt.\"",
+      "claimant": "Donald Trump",
+      "rating": "False",
       "publisher": "FactCheck.org",
       "date": "2026-12-14",
-      "title": "Prior to the Federal Reserve announcing an increase in its benchmark interest rate on Dec. 9, President Donald Trump said that rates should be cut while making unsubstantiated claims that a rate decre…",
+      "title": "Trump's False, Unsupported Claims About Interest Rates",
       "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/",
-      "sourceType": "RSS Feed"
+      "sourceType": "Google Fact Check API"
     },
     {
       "id": "rss-romotionwebsiteupdate",
@@ -366,6 +366,17 @@
       "title": "Centers for Disease Control and Prevention Director Dr. Erica Schwartz has indicated that a lawsuit brought by the American Academy of Pediatrics and other medical groups prevents her from promoting v…",
       "url": "https://www.factcheck.org/2026/12/cdc-director-wrongly-suggests-lawsuit-prevents-vaccine-promotion-website-update/",
       "sourceType": "RSS Feed"
+    },
+    {
+      "id": "fc-anceuseconomytitanic",
+      "claim": "U.S. Vice President J.D. Vance once said, “You don't turn the Titanic around overnight. It takes time to fix what was broken,” describing the state of the U.S. economy.",
+      "claimant": "Unspecified",
+      "rating": "Correct Attribution",
+      "publisher": "Snopes",
+      "date": "2026-10-21",
+      "title": "Did JD Vance compare US economy to Titanic?",
+      "url": "https://www.snopes.com/fact-check/vance-us-economy-titanic/",
+      "sourceType": "Google Fact Check API"
     },
     {
       "id": "fc-usmilitarybaseskuwait",
@@ -390,36 +401,25 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "fc-tariffsboycottthreat",
+      "claim": "Mexico's president threatened a global boycott of US goods in an open letter to US voters.",
+      "claimant": "Facebook user",
+      "rating": "False. There's no evidence Claudia Sheinbaum made the statement, which has been circulating online without attribution since before she became president.",
+      "publisher": "AAP",
+      "date": "2025-04-15",
+      "title": "Mexican president didn't say US economy will 'crumble' in tariffs ...",
+      "url": "https://aap.com.au/factcheck/mexican-president-didnt-say-us-economy-will-crumble-in-tariffs-boycott-threat/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
       "id": "fc-heuseconomya68755181",
-      "claim": "\"Biden is destroying law and order, and our economy is in a free fall.\"",
-      "claimant": "Tim Scott",
-      "rating": "Misleading",
+      "claim": "\"Joe Biden unleashed inflation on America, at record levels, and it doesn't go away.\"",
+      "claimant": "Glenn Allen Youngkin",
+      "rating": "False",
       "publisher": "DW.com",
       "date": "2024-04-06",
       "title": "Fact check: Is Biden or Trump better for the US economy?",
       "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-atesbudgetgapsanders",
-      "claim": "The budget hole in Bernie Sanders’ plans “is bigger than the size of the entire economy of the United States.\"",
-      "claimant": "Pete Buttigieg",
-      "rating": "Half True",
-      "publisher": "PolitiFact",
-      "date": "2020-02-19",
-      "title": "Buttigieg’s bad math exaggerates money gap in Sanders’ plans",
-      "url": "https://politifact.com/factchecks/2020/feb/20/pete-buttigieg/buttigiegs-bad-math-exaggerates-budget-gap-sanders/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-tradingandinvestment",
-      "claim": "The UK is the largest investor in the US economy.",
-      "claimant": "Unspecified",
-      "rating": "Correct. UK-based companies invested around $541 billion in the USA in 2017, based on official US figures. That made it the top investor in the country.",
-      "publisher": "Full Fact",
-      "date": "2019-06-06",
-      "title": "UK-US trading and investment: a special relationship – Full Fact",
-      "url": "https://fullfact.org/economy/uk-us-trading-and-investment/",
       "sourceType": "Google Fact Check API"
     }
   ]
