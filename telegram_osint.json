@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:10:19Z",
+  "updatedAt": "2027-01-01T22:48:05Z",
   "maxAgeHours": 24,
   "channelCount": 15,
   "channels": [
@@ -45,7 +45,7 @@
       "theater": "Global",
       "tier": "Aggregator",
       "lang": "en",
-      "count": 2,
+      "count": 1,
       "ok": true
     },
     {
@@ -90,7 +90,7 @@
       "theater": "Ukraine / Europe",
       "tier": "Official",
       "lang": "uk",
-      "count": 4,
+      "count": 3,
       "ok": true
     },
     {
@@ -99,7 +99,7 @@
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
       "lang": "uk",
-      "count": 5,
+      "count": 4,
       "ok": true
     },
     {
@@ -141,16 +141,208 @@
   ],
   "items": [
     {
-      "id": "englishabuali/84075",
+      "id": "kpszsu/109128",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "uk",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T22:46:03+00:00",
+      "text": "🛵 Ударні БпЛА з акваторії Чорного моря курсом на Миколаївщину",
+      "url": "https://t.me/kpszsu/109128"
+    },
+    {
+      "id": "englishabuali/84086",
       "channel": "englishabuali",
       "channelName": "Abu Ali Express (EN)",
       "theater": "Middle East",
       "tier": "Aggregator",
       "lang": "en",
       "translatedFrom": null,
-      "publishedAt": "2027-01-01T22:09:59+00:00",
-      "text": "Channels identified with the Shiite axis:\n\n\"The sound of explosions was heard in the city of Mashhad in northeastern Iran. It is not yet clear whether these are attacks on the city or fire from the Iranian air defense systems.\"",
-      "url": "https://t.me/englishabuali/84075"
+      "publishedAt": "2027-01-01T22:45:05+00:00",
+      "text": "It began with an assassination attempt in Mashhad and now dozens of strikes are taking place in several cities across Iran.\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84086"
+    },
+    {
+      "id": "englishabuali/84085",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T22:44:32+00:00",
+      "text": "Shia channels report dozens of strikes in Tehran\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84085"
+    },
+    {
+      "id": "englishabuali/84084",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T22:42:37+00:00",
+      "text": "Reports of the activation of Iranian air defense systems in Tehran, Qom, and Karaj.\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84084"
+    },
+    {
+      "id": "kpszsu/109127",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "uk",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T22:41:38+00:00",
+      "text": "🏍 Харківщина: реактивний БпЛА повз Барвінкове в північному напрямку",
+      "url": "https://t.me/kpszsu/109127"
+    },
+    {
+      "id": "englishabuali/84083",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T22:40:16+00:00",
+      "text": "New York Post: Trump has ordered a new wave of strikes against Iran, thereby escalating the war after ten months of fighting.\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84083"
+    },
+    {
+      "id": "englishabuali/84082",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T22:39:05+00:00",
+      "text": "Al Jazeera network: Dozens of Israeli fighter jets are taking off from their bases in northern Israel.\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84082"
+    },
+    {
+      "id": "englishabuali/84081",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T22:37:25+00:00",
+      "text": "Channels affiliated with the Shiite axis report sounds of explosions in Tehran and Karaj\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84081"
+    },
+    {
+      "id": "kpszsu/109126",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "uk",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T22:25:03+00:00",
+      "text": "🏍 Чернігівщина: Реактивний БпЛА повз Славутич, курсом на Київщину.",
+      "url": "https://t.me/kpszsu/109126"
+    },
+    {
+      "id": "kpszsu/109125",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "uk",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T22:20:14+00:00",
+      "text": "💣 КАБи на Запорізьку область, Сумщину та Донеччину",
+      "url": "https://t.me/kpszsu/109125"
+    },
+    {
+      "id": "OSINTLive/608594",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Global",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T22:19:42+00:00",
+      "text": "Michael A. Horowitz\nThree explosions reported in Mashhad, per Iranian media",
+      "url": "https://t.me/OSINTLive/608594"
+    },
+    {
+      "id": "OSINTLive/608593",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Global",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T22:19:36+00:00",
+      "text": "OSINTtechnical\nIranian media reports an explosion in the far northeastern city of Mashhad, with smoke spotted rising.",
+      "url": "https://t.me/OSINTLive/608593"
+    },
+    {
+      "id": "OSINTLive/608592",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T22:19:35+00:00",
+      "text": "RT @clashreport: BREAKING: Explosions were heard in the city of Mashhad in northeastern Iran.",
+      "url": "https://t.me/OSINTLive/608592"
+    },
+    {
+      "id": "OSINTLive/608591",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T22:19:34+00:00",
+      "text": "Michael A. Horowitz\nRT @lookner: Report from @Vahid of explosions heard in Mashhad, Iran",
+      "url": "https://t.me/OSINTLive/608591"
+    },
+    {
+      "id": "OSINTLive/608590",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T22:19:33+00:00",
+      "text": "The Spectator Index\nBREAKING: Iranian state media confirms there have been blasts in Mashhad in northeastern Iran",
+      "url": "https://t.me/OSINTLive/608590"
+    },
+    {
+      "id": "OSINTLive/608589",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T22:19:32+00:00",
+      "text": "Visioner\nBREAKING | 🇺🇸🇮🇷🇮🇱‼️‼️ The anticipated U.S. attack on Iran is expected to go well beyond a limited military operation, according to Israeli newspaper Yedioth Ahronoth.\n\nHeavy U.S. aerial refueling activity is being reported between Qatar and Israel, while fighter jets have reportedly been observed over Israel, Syria, Jordan and Iraq.\n\nThe scale of the reported aerial activity would be consistent with preparat…",
+      "url": "https://t.me/OSINTLive/608589"
+    },
+    {
+      "id": "kpszsu/109124",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "uk",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T22:14:59+00:00",
+      "text": "🏍 Запоріжжя: реактивні БпЛА над містом",
+      "url": "https://t.me/kpszsu/109124"
     },
     {
       "id": "kpszsu/109123",
@@ -158,167 +350,11 @@
       "channelName": "Ukrainian Air Force",
       "theater": "Ukraine / Europe",
       "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T22:06:41+00:00",
-      "text": "[UK→EN] 🛵 Chernihiv region: a group of attack UAVs pass Kholmy heading south.",
+      "text": "🛵 Чернігівщина: група ударних БпЛА повз Холми курсом на південь.",
       "url": "https://t.me/kpszsu/109123"
-    },
-    {
-      "id": "kpszsu/109122",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2027-01-01T22:05:03+00:00",
-      "text": "[UK→EN] 🏍 A jet UAV passes Komyshuvakha on its way to Zaporizhzhia",
-      "url": "https://t.me/kpszsu/109122"
-    },
-    {
-      "id": "kpszsu/109121",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2027-01-01T21:57:32+00:00",
-      "text": "[UK→EN] 💣 KAB to Zaporizhzhia region and Donetsk region",
-      "url": "https://t.me/kpszsu/109121"
-    },
-    {
-      "id": "kpszsu/109119",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2027-01-01T21:55:36+00:00",
-      "text": "[UK→EN] 🛵 Strike BpLA in Chernihiv Oblast past Bobrovytsia with a short cut to Kyiv Oblast",
-      "url": "https://t.me/kpszsu/109119"
-    },
-    {
-      "id": "englishabuali/84074",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T21:53:03+00:00",
-      "text": "Syrian media: Israel's air defense systems shot down an unidentified UAV in the Daraa Governorate in southern Syria.\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84074"
-    },
-    {
-      "id": "kpszsu/109118",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2027-01-01T21:51:50+00:00",
-      "text": "[UK→EN] ⚠ Attention!\n🛫 Activity of enemy tactical aviation in the southeast direction!",
-      "url": "https://t.me/kpszsu/109118"
-    },
-    {
-      "id": "englishabuali/84073",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T21:51:20+00:00",
-      "text": "Ebrahim Rezaei, spokesperson for the National Security Committee of the Iranian parliament:\n\n“Today, compared to last year, Iran is more prepared and stronger, while the enemy is weaker and more contemptible. The ammunition depots are filled with missiles and UAVs, and the armed forces are at the highest level of readiness to deliver a devastating response to the enemy, to its infrastructure, and to its 51st state.”…",
-      "url": "https://t.me/englishabuali/84073"
-    },
-    {
-      "id": "OSINTLive/608575",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T21:49:06+00:00",
-      "text": "Michael A. Horowitz\nRT @manniefabian: The IDF says it bombed a building in southern Lebanon a short while ago that was used by Hezbollah operatives.\n\nThe building in Kfar Tebnit \"was used by the organization’s terrorists to threaten IDF troops operating in the area and was destroyed to remove the threat,\" the military says.\n\nThe IDF adds that it is continuing to carry out strikes in the area.",
-      "url": "https://t.me/OSINTLive/608575"
-    },
-    {
-      "id": "OSINTLive/608574",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T21:49:05+00:00",
-      "text": "Israeli military:\n\n\"The IDF is striking in southern Lebanon: A structure used by Hezbollah terrorists to threaten IDF soldiers was dismantled.\n\nA short while ago, the IDF struck and dismantled a structure used by terrorists from the Hezbollah terrorist organization in the area of Tebnit in southern Lebanon. The structure was used by the Hezbollah terrorists to pose a threat to IDF soldiers operating in the area and w…",
-      "url": "https://t.me/OSINTLive/608574"
-    },
-    {
-      "id": "OSINTLive/608572",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T21:49:04+00:00",
-      "text": "ELINT News\nRT @FaytuksNetwork: A Saudi Saab 2000 airborne early warning aircraft and a Beech King Air 350ER surveillance aircraft are airborne southeast of Riyadh, near Al-Kharj - Flightradar24",
-      "url": "https://t.me/OSINTLive/608572"
-    },
-    {
-      "id": "OSINTLive/608573",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T21:49:04+00:00",
-      "text": "The Spectator Index\nBREAKING: Israeli strikes on Hezbollah targets in southern Lebanon",
-      "url": "https://t.me/OSINTLive/608573"
-    },
-    {
-      "id": "OSINTLive/608570",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T21:48:59+00:00",
-      "text": "The Spectator Index\nBREAKING: UK Prime Minister met with senior ministers regarding Iran, amid possibility of US strikes, according to Bloomberg.",
-      "url": "https://t.me/OSINTLive/608570"
-    },
-    {
-      "id": "OSINTLive/608571",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T21:48:59+00:00",
-      "text": "OSINTtechnical\nUK Prime Minister Burnham hosted a sudden meeting this evening on the security situation in Iran - Bloomberg\n\nThe UK Foreign Office announced earlier today that it evacuated its diplomatic staff from Tehran.",
-      "url": "https://t.me/OSINTLive/608571"
-    },
-    {
-      "id": "englishabuali/84072",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T21:44:15+00:00",
-      "text": "IDF Spokesperson: The IDF is striking in southern Lebanon: a structure used by Hezbollah terrorists to threaten our forces has been destroyed\n\nThe IDF struck and destroyed a short time ago a structure used by Hezbollah terrorists in the Tibnit area in southern Lebanon. The structure was used by the organization’s terrorists to threaten IDF forces operating in the area, and was destroyed to remove the threat. The IDF…",
-      "url": "https://t.me/englishabuali/84072"
     },
     {
       "id": "idfofficial/19695",
@@ -331,42 +367,6 @@
       "publishedAt": "2027-01-01T21:42:42+00:00",
       "text": "IDF: The IDF is striking in southern Lebanon: A structure used by Hezbollah terrorists to threaten IDF soldiers was dismantled\n\nA short while ago, the IDF struck and dismantled a structure used by terrorists from the Hezbollah terrorist organization in the area of Tebnit in southern Lebanon. The structure was used by the Hezbollah terrorists to pose a threat to IDF soldiers operating in the area and was dismantled in…",
       "url": "https://t.me/idfofficial/19695"
-    },
-    {
-      "id": "kpszsu/109117",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2027-01-01T21:24:58+00:00",
-      "text": "[UK→EN] 🛵 BpLA in Chernihiv Oblast, heading for Nizhyn.",
-      "url": "https://t.me/kpszsu/109117"
-    },
-    {
-      "id": "englishabuali/84071",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T21:08:52+00:00",
-      "text": "Fighter jets in the skies of the Iraqi Kurdistan region.\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84071"
-    },
-    {
-      "id": "englishabuali/84070",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T21:02:15+00:00",
-      "text": "Iraqi channels affiliated with the Shiite axis:\nFighter jets in the skies over the Nasiriyah area in southern Iraq.\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84070"
     },
     {
       "id": "war_monitor/48659",
@@ -386,10 +386,10 @@
       "channelName": "General Staff ZSU",
       "theater": "Ukraine / Europe",
       "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T20:13:57+00:00",
-      "text": "[UK→EN] Operational information as of 22:00 01.01.2027 regarding repelling the Russian invasion\n\nA total of 44 combat clashes took place since the beginning of this day.\n\nThe enemy engaged 4,624 kamikaze drones for destruction and carried out 761 attacks on populated areas and positions of our troops.\n\nDuring the day, in the North-Slobozhansk direction, the enemy carried out one assault operation and three shelling of the po…",
+      "text": "Оперативна інформація станом на 22:00 01.01.2027 щодо відбиття російського вторгнення\n\nЗагалом від початку цієї доби відбулося 44 бойові зіткнення.\n\nПротивник залучив для ураження 4624 дрони-камікадзе та здійснив 761 обстріл населених пунктів і позицій наших військ.\n\nУпродовж доби на Північно-Слобожанському напрямку противник здійснив одну штурмову дію та три обстріли позицій наших військ і населених пунктів.\n\nНа Пів…",
       "url": "https://t.me/GeneralStaffZSU/43353"
     },
     {
@@ -410,10 +410,10 @@
       "channelName": "DeepState UA",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T19:21:03+00:00",
-      "text": "[UK→EN] 🔄 The map has been updated\n\n⚔️ The enemy infiltrated near Dobropill.\n\n💬 In case of inaccuracies, you can inform us about it via the bot @newsdeepstatebot.\n\n🗺 deepstatemap.live\n\nMap🛑Blog🛑Write to us🛑ZSUHelp🛑Support us",
+      "text": "🔄 Мапу оновлено\n\n⚔️ Ворог інфільтрувався поблизу Добропілля.\n\n💬 У випадку неточностей, можете повідомити нам про це через бот @newsdeepstatebot.\n\n🗺 deepstatemap.live\n\nМапа🛑Блог🛑Написати нам🛑 ЗСУHelp🛑Підтримати нас",
       "url": "https://t.me/DeepStateUA/24362"
     },
     {
@@ -434,10 +434,10 @@
       "channelName": "elTOQUE",
       "theater": "Cuba / Caribbean",
       "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
+      "lang": "es",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T19:02:00+00:00",
-      "text": "[ES→EN] Exchange rates, food prices, cryptocurrencies, remittances, forecasts, historical charts and specialized indicators. How much time do you need to gather all that information separately? 📊📈\n\nelTOQUE Markets centralizes the economic data you need to follow the Cuban market, compare it and convert it into useful information for your decisions.\nLess time searching.\n\n👉 More information to decide at eltoquemarkets.com",
+      "text": "Tasas de cambio, precios de alimentos, criptomonedas, remesas, pronósticos, gráficos históricos e indicadores especializados. ¿Cuánto tiempo necesitas para reunir toda esa información por separado? 📊📈\n\nelTOQUE Markets centraliza los datos económicos que necesitas para seguir el mercado cubano, compararlos y convertirlos en información útil para tus decisiones.\nMenos tiempo buscando.\n\n👉 Más información para decidir en…",
       "url": "https://t.me/eltoquecom/3140"
     },
     {
@@ -446,10 +446,10 @@
       "channelName": "DeepState UA",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T18:53:23+00:00",
-      "text": "[UK→EN] 🔄 And to sum up, I would still like to go through the percentage indicators by region:\n🛑Donetsk 73.3% (+1.67% for the year)\n🛑Zaporizka 65.6% (+0.97%)\n🛑Dnipropetrovsk 0.08% (-0.47%)\n🛑Kharkivska 5.07% (+0.42%)\n🛑 Sumy 1.46% (+0.43%)\n🛑Luhansk 99.5% (-0.12%)\n🛑 Kherson 57.3% (0)\n🛑Mykolaivska 0.6% (0)\n🛑AR Crimea 100% (0)",
+      "text": "🔄 І для підбиття підсумків ще хочеться пройтися по відсоткових показниках у розрізі областей:\n🛑Донецька 73.3% (+1.67% за рік)\n🛑Запорізька 65.6% (+0.97%)\n🛑Дніпропетровська 0.08% (-0.47%)\n🛑Харківська 5.07% (+0.42%)\n🛑Сумська 1.46% (+0.43%)\n🛑Луганська 99.5% (-0.12%)\n🛑Херсонська 57.3% (0)\n🛑Миколаївська 0.6% (0)\n🛑АР Крим 100% (0)",
       "url": "https://t.me/DeepStateUA/24361"
     },
     {
@@ -506,10 +506,10 @@
       "channelName": "elTOQUE",
       "theater": "Cuba / Caribbean",
       "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
+      "lang": "es",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T17:35:07+00:00",
-      "text": "[ES→EN] Update of informal currency market rates in Cuba\nDate: 01/01/2027\n\nImage 1: Representative rate of the informal market (elTOQUE)\n\nEUR: 1007.50 CUP\nUSD: 970.00 CUP\n\nThere are offers in the ranges:\nEUR: from 990.00 to 1020.00 CUP\nUSD: from 940.00 to 1070.00 CUP\n\nImage 2: Official exchange rates in Cuba",
+      "text": "Actualización de tasas de mercado informal de divisas en Cuba\nFecha: 01/01/2027\n\nImagen 1: Tasa representativa del mercado informal (elTOQUE)\n\nEUR: 1007.50 CUP\nUSD: 970.00 CUP\n\nHay ofertas en los rangos:\nEUR: de 990.00 a 1020.00 CUP\nUSD: de 940.00 a 1070.00 CUP\n\nImagen 2: Tasas de cambio oficiales en Cuba",
       "url": "https://t.me/eltoquecom/3138"
     },
     {
@@ -530,10 +530,10 @@
       "channelName": "DeepState UA",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T17:06:01+00:00",
-      "text": "[UK→EN] 🟥 Today marks the 118th anniversary of Stepan Bandera's birthday\n\n🇺🇦 Bandera was the leader of the Ukrainian nationalist movement and the leader of the OUN(B).\n\n🎂 Happy Birthday to one of the most outstanding Ukrainian military and political figures of the 20th century.\n\nMap🛑Blog🛑Write to us🛑ZSUHelp🛑Support us",
+      "text": "🟥 Сьогодні виповнюється 118 років від дня народження Степана Бандери\n\n🇺🇦 Бандера був провідником українського націоналістичного руху та лідером ОУН(Б).\n\n🎂 З Днем Народження одного з найвидатніших українських військово-політичних діячів ХХ століття.\n\nМапа🛑Блог🛑Написати нам🛑 ЗСУHelp🛑Підтримати нас",
       "url": "https://t.me/DeepStateUA/24360"
     },
     {
@@ -542,10 +542,10 @@
       "channelName": "elTOQUE",
       "theater": "Cuba / Caribbean",
       "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
+      "lang": "es",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T17:05:07+00:00",
-      "text": "[ES→EN] There are families who will spend the holidays separated by thousands of kilometers. For many, a remittance is also a way to accompany, help and be present.\n\nBut how to choose the best option so that more money reaches those waiting in Cuba? 🤔\n\nelTOQUE's remittance comparator allows you to review rates, commissions, amounts received and delivery methods before sending. Compare with us before sending 👉 https://eltoque…",
+      "text": "Hay familias que pasarán las fiestas separadas por miles de kilómetros. Para muchas, una remesa es también una manera de acompañar, ayudar y estar presentes.\n\nPero, ¿cómo elegir la mejor opción para que llegue más dinero a quienes esperan en Cuba? 🤔\n\nEl comparador de remesas de elTOQUE te permite revisar tarifas, comisiones, cantidades recibidas y modalidades de entrega antes de enviar. Compara con nosotros antes de…",
       "url": "https://t.me/eltoquecom/3137"
     },
     {
@@ -566,10 +566,10 @@
       "channelName": "elTOQUE",
       "theater": "Cuba / Caribbean",
       "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
+      "lang": "es",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T15:02:13+00:00",
-      "text": "[ES→EN] #MostRead2026 | The energy crisis also hit tourism last year.\n\nHotels in different Cuban destinations completely or partially closed their operations, while several international chains announced changes in their presence in Cuba.\n\nWhich facilities stopped working and which ones were affected? Check our list of hotels closed in Cuba during 2026 👉 https://ltq.cx/cS5",
+      "text": "#LoMásLeído2026 | La crisis energética también golpeó al turismo el pasado año.\n\nHoteles de distintos destinos cubanos cerraron total o parcialmente sus operaciones, mientras varias cadenas internacionales anunciaron cambios en su presencia en Cuba.\n\n¿Qué instalaciones dejaron de funcionar y cuáles fueron las afectadas? Consulta nuestra lista de hoteles cerrados en Cuba durante 2026 👉 https://ltq.cx/cS5",
       "url": "https://t.me/eltoquecom/3136"
     },
     {
@@ -602,10 +602,10 @@
       "channelName": "14ymedio",
       "theater": "Cuba / Caribbean",
       "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
+      "lang": "es",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T13:57:47+00:00",
-      "text": "[ES→EN] 🗞🇨🇺☁️ Good morning. We share this Friday's notes, which can be read with VPN from Cuba:\n\n💬 “The Castros would rather die than flee the country” https://bit.ly/4ASWxb6\n\n📂 Cuba Archive asks the world's democracies to help Cubans regain their freedom https://bit.ly/4C0XpLw\n\n🐚 The official Yorubas predict economic prosperity and the independents, the victory of the enemies https://bit.ly/4lAcFu5\n\n⚰️ #Obituary #2026 Death…",
+      "text": "🗞🇨🇺☁️ Buenos días. Les compartimos las notas de este viernes, que se pueden leer con VPN desde Cuba:\n\n💬 “Los Castro preferirían morir antes que huir del país” https://bit.ly/4ASWxb6\n\n📂 Archivo Cuba pide a las democracias del mundo que ayuden a los cubanos a recuperar su libertad https://bit.ly/4C0XpLw\n\n🐚 Los yorubas oficialistas auguran prosperidad económica y los independientes, el vencimiento de los enemigos https:…",
       "url": "https://t.me/diario14ymedio/4810"
     },
     {
@@ -626,10 +626,10 @@
       "channelName": "InformNapalm",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T12:42:08+00:00",
-      "text": "[UK→EN] Putin's AI avatar once again officially congratulated Russians on the New Year. Even a year ago, this caused discussions, and today the signs of a possible digital replacement are becoming more and more visible. Exactly one year ago, on January 1, 2026, the international intelligence community InformNapalm was the first…",
+      "text": "ШІ-аватар Путіна вчергове офіційно вітав росіян з Новим роком. Ще рік тому це викликало дискусії, а сьогодні ознаки можливої цифрової підміни стають дедалі помітнішими. Рівно рік тому, 1 січня 2026 року, міжнародна розвідувальна спільнота InformNapalm першою…",
       "url": "https://t.me/informnapalm/29289"
     },
     {
@@ -638,10 +638,10 @@
       "channelName": "elTOQUE",
       "theater": "Cuba / Caribbean",
       "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
+      "lang": "es",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T12:30:01+00:00",
-      "text": "[ES→EN] In 2026, long before the United States decided to annihilate Cuban drones, Cuba could not live another day of misery and despair. One day after the North American attack, people do not know if there will be more bombs, if it was a preview of something more severe, if it was nothing more than a warning, if they were bombs warned of or if the objective was nothing more than to fan the flame that would activate the Cuba…",
+      "text": "En 2026, mucho antes de que Estados Unidos decidiera aniquilar los drones cubanos, en Cuba no se podía vivir un día más de miseria y desesperación. Un día después del ataque norteamericano, la gente no sabe si habrá más bombas, si se trataba de un adelanto de algo más severo, si no era más que una advertencia, si eran bombas avisadas o si el objetivo no era más que avivar la llama que activara al pueblo cubano.\n\nhttp…",
       "url": "https://t.me/eltoquecom/3135"
     },
     {
@@ -650,10 +650,10 @@
       "channelName": "elTOQUE",
       "theater": "Cuba / Caribbean",
       "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
+      "lang": "es",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T12:26:05+00:00",
-      "text": "[ES→EN] Update of informal currency market rates in Cuba\nDate: 01/01/2027\n\nImage 1: Representative rate of the informal market (elTOQUE)\n\nEUR: 1000.00 CUP\nUSD: 970.00 CUP\n\nThere are offers in the ranges:\nEUR: from 990.00 to 1015.00 CUP\nUSD: from 900.00 to 1100.00 CUP\n\nImage 2: Official exchange rates in Cuba\n\nImage 3: Representative rate of the cryptocurrency market",
+      "text": "Actualización de tasas de mercado informal de divisas en Cuba\nFecha: 01/01/2027\n\nImagen 1: Tasa representativa del mercado informal (elTOQUE)\n\nEUR: 1000.00 CUP\nUSD: 970.00 CUP\n\nHay ofertas en los rangos:\nEUR: de 990.00 a 1015.00 CUP\nUSD: de 900.00 a 1100.00 CUP\n\nImagen 2: Tasas de cambio oficiales en Cuba\n\nImagen 3: Tasa representativa del mercado de criptomonedas",
       "url": "https://t.me/eltoquecom/3132"
     },
     {
@@ -662,10 +662,10 @@
       "channelName": "InformNapalm",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T12:12:27+00:00",
-      "text": "[UK→EN] In general, we analyzed the videos of Putin's New Year's address in 2023-2025 quite deeply and noticed an interesting trend. The official website of the Kremlin annually publishes the dictator's address, which creates his digital avatar, that is, the official Kremlin actively uses...",
+      "text": "Загалом ми досить глибоко аналізували новорічні відео звернення Путіна в 2023-2025 роках і помітили цікаву тенденцію. На офіційному сайті Кремля щорічно викладають звернення диктатора, які створюють його цифровий аватар, тобто офіційний Кремль активно використовує…",
       "url": "https://t.me/informnapalm/29288"
     },
     {
@@ -686,10 +686,10 @@
       "channelName": "DeepState UA",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T10:36:40+00:00",
-      "text": "[UK→EN] 🏹 In 2026, the increase in the occupied territories amounted to 846.2 square km of Ukrainian territory — 5.1 times less than in 2025\n\n🇷🇺 Summing up this year, we can safely say that the enemy has slowed down at least 5 times. The tactics of Katsap infiltrations without an ocean of infantry sent to slaughter in the name of General Gerasimov ceases to work.\n\n🤯 But there is another interesting metric. In the first half…",
+      "text": "🏹 За 2026 рік приріст окупованих територій склав 846.2 кв км української території — у 5.1 разів менше, ніж у 2025 році\n\n🇷🇺 Підсумовуючи цей рік можна сміливо казати, що ворог сповільнився щонайменше у 5 разів. Тактика кацапських інфільтрацій без океану піхоти, відправленої на убій в ім’я генерала герасімова, перестає працювати.\n\n🤯 Але є ще одна цікава метрика. За перше півріччя 2026 року приріст склав цілих 770 кв к…",
       "url": "https://t.me/DeepStateUA/24359"
     },
     {
@@ -758,10 +758,10 @@
       "channelName": "General Staff ZSU",
       "theater": "Ukraine / Europe",
       "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T06:02:59+00:00",
-      "text": "[UK→EN] Operational information as of 08:00 on 01/01/2027 regarding the repulsion of the Russian invasion and the enemy's violation of the ceasefire regime\n\nGlory to Ukraine!\n\nThe 1773 era of large-scale armed aggression of the Russian Federation against Ukraine began.\n\nSince the beginning of the second stage of the ceasefire regime, as of 08:00 on January 1, 2027, 5,726 violations by the enemy have been recorded, including…",
+      "text": "Оперативна інформація станом на 08:00 01.01.2027 щодо відбиття російського вторгнення і порушення ворогом режиму припинення вогню\n\nСлава Україні!\n\nРозпочалася 1773-тя доба широкомасштабної збройної агресії рф проти України.\n\nВід початку другого етапу режиму припинення вогню станом на 08:00 1 січня 2027 року зафіксовано 5726 порушень з боку противника, зокрема 4681 удар безпілотними літальними апаратами, 990 обстрілів…",
       "url": "https://t.me/GeneralStaffZSU/43351"
     },
     {
@@ -770,47 +770,11 @@
       "channelName": "General Staff ZSU",
       "theater": "Ukraine / Europe",
       "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2027-01-01T04:49:26+00:00",
-      "text": "[UK→EN] Total enemy combat losses since the start of a full-scale invasion as of January 1, 2027\n\nThe enemy does not stop the assaults and tries to move forward. Ukrainian defense forces repel these attacks and inflict casualties on the occupiers, as they have done every day since the beginning of the full-scale invasion.\n\nPersonnel:\n* about 1,715,836 (+759) people\n\nArmament and military equipment:\n* Tanks: 12,630\n* Armored…",
-      "url": "https://t.me/GeneralStaffZSU/43350"
-    },
-    {
-      "id": "DeepStateUA/24358",
-      "channel": "DeepStateUA",
-      "channelName": "DeepState UA",
-      "theater": "Ukraine / Europe",
-      "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2026-12-31T22:23:08+00:00",
-      "text": "[UK→EN] 🎄 Happy New Year, friends!\n\n🫡 Thanks to the Defense Forces for the opportunity to meet him! And we do everything possible to make it a year of victory!",
-      "url": "https://t.me/DeepStateUA/24358"
-    },
-    {
-      "id": "OSINTdefender/21034",
-      "channel": "OSINTdefender",
-      "channelName": "OSINTdefender",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
+      "lang": "uk",
       "translatedFrom": null,
-      "publishedAt": "2026-12-31T22:15:50+00:00",
-      "text": "Happy New Year! May 2027 bring you joy, good health, and plenty of bright new beginnings.\n\nSubscribe to @OSINTdefender | 💬 Chat room",
-      "url": "https://t.me/OSINTdefender/21034"
-    },
-    {
-      "id": "GeneralStaffZSU/43349",
-      "channel": "GeneralStaffZSU",
-      "channelName": "General Staff ZSU",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2026-12-31T22:15:02+00:00",
-      "text": "[UK→EN] 🎄 Happy New Year, Ukraine!\n\nThe year 2027 has come.\n\nOnce upon a time, our grandmothers used to say at the festive table, \"Let there be no war.\" Now this is the most cherished desire in every Ukrainian family.\n\nWe wish you a peaceful sky. Quiet nights. A call from the person you are waiting for. The return home of all our people from the front, from captivity, from abroad. And that this year we finally repelled the e…",
-      "url": "https://t.me/GeneralStaffZSU/43349"
+      "publishedAt": "2027-01-01T04:49:26+00:00",
+      "text": "Загальні бойові втрати противника від початку повномасштабного вторгнення станом на 01 січня 2027 року\n\nПротивник не припиняє штурмів і намагається просуватися вперед. Сили оборони України відбивають ці атаки та завдають окупантам втрат, як і щодня від початку повномасштабного вторгнення.\n\nОсобовий склад:\n* близько 1 715 836 (+759) осіб\n\nОзброєння та військова техніка:\n* Танки: 12 630\n* Бойові броньовані машини: 26 6…",
+      "url": "https://t.me/GeneralStaffZSU/43350"
     }
   ]
 }
