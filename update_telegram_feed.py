@@ -1,15 +1,18 @@
 #!/usr/bin/env python3
 """
 Zero-dependency public Telegram OSINT feed updater for Joker343-99/Feed-Update.
-Fetches https://t.me/s/<handle> (public web preview, no API key or login required),
-extracts recent posts with timestamps and direct links, tags each item with
-theater and analytical source tier, and writes telegram_osint.json.
+- Fetches https://t.me/s/<handle> (public web preview, no API key or login required).
+- Strips raw Twitter/X media URLs (/photo/1, /video/1), t.co links, and "tweet" stubs.
+- Automatically translates non-English posts (Ukrainian, Spanish, Russian) to English.
+- Fixes theater auto-tagging so Cuba/Caribbean only matches real Cuba/Caribbean items.
+- Writes telegram_osint.json for thomastrader.com Live Desk.
 """
 import html as html_lib
 import json
 import re
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
@@ -23,8 +26,8 @@ CHANNELS = [
     {"handle": "eltoquecom", "name": "elTOQUE", "theater": "Cuba / Caribbean", "tier": "Ground Press", "lang": "es"},
     {"handle": "diario14ymedio", "name": "14ymedio", "theater": "Cuba / Caribbean", "tier": "Ground Press", "lang": "es"},
     {"handle": "martinoticiasoficial", "name": "Martí Noticias", "theater": "Cuba / Caribbean", "tier": "State-Funded", "lang": "es"},
-    {"handle": "osintlive", "name": "OSINT Live", "theater": "Cuba / Caribbean", "tier": "Aggregator", "lang": "en"},
     # Global / Multi-Theater
+    {"handle": "osintlive", "name": "OSINT Live", "theater": "Global", "tier": "Aggregator", "lang": "en"},
     {"handle": "OSINTdefender", "name": "OSINTdefender", "theater": "Global", "tier": "Aggregator", "lang": "en"},
     {"handle": "informnapalm", "name": "InformNapalm", "theater": "Ukraine / Europe", "tier": "OSINT Telemetry", "lang": "uk"},
     # Middle East
@@ -42,25 +45,65 @@ CHANNELS = [
 
 MAX_POSTS_PER_CHANNEL = 6
 MAX_TOTAL_ITEMS = 85
-REQUEST_DELAY_SEC = 1.4
+REQUEST_DELAY_SEC = 1.2
 TIMEOUT_SEC = 15
 
+# Theater classification patterns (checked against English text)
 CUBA_RE = re.compile(r"\b(cuba|cuban|havana|guantanamo|caribbean|diaz-canel|díaz-canel|southcom|straits of florida)\b", re.I)
 ME_RE = re.compile(r"\b(iran|israel|gaza|hormuz|houthi|yemen|lebanon|hezbollah|syria|iraq|idf|irgc|riyadh|centcom)\b", re.I)
 UA_RE = re.compile(r"\b(ukraine|ukrainian|kyiv|donetsk|kharkiv|crimea|zsu|iskander|kinzhal|shahed|geran|russia|russian)\b", re.I)
 
+# Filter out non-OSINT noise (sports/entertainment) from noisy mirror channels like @osintlive
+NOISE_RE = re.compile(r"\b(texas bowl|nfl|nba|mlb|nhl|ncaa|touchdown|playoffs|baylor bears|missouri tigers|ejected following)\b", re.I)
 
-def strip_html(raw: str) -> str:
-    text = re.sub(r"<br\s*/?>", "\n", raw, flags=re.I)
+# Strip embedded media/social URLs and Twitter mirror artifacts
+MEDIA_URL_RE = re.compile(r"https?://(?:www\.)?(?:twitter\.com|x\.com|t\.co|pic\.twitter\.com|instagram\.com|tiktok\.com|youtu\.be|youtube\.com)/\S+", re.I)
+ANY_MEDIA_EXT_RE = re.compile(r"https?://\S+\.(?:jpg|jpeg|png|gif|webp|mp4|mov|webm)(?:\?\S*)?", re.I)
+
+
+def clean_post_text(raw_html: str) -> str:
+    text = re.sub(r"<br\s*/?>", "\n", raw_html, flags=re.I)
     text = re.sub(r"<[^>]+>", "", text)
     text = html_lib.unescape(text)
-    text = re.sub(r"[ \t]+", " ", text)
-    text = re.sub(r"\n{3,}", "\n\n", text)
-    return text.strip()
+    # Remove raw Twitter/X photo & video links and media URLs
+    text = MEDIA_URL_RE.sub("", text)
+    text = ANY_MEDIA_EXT_RE.sub("", text)
+    # Remove standalone "tweet" / "Open Source Intel" / "WarMonitor" / "RT @...:" clutter lines
+    lines = []
+    for ln in text.splitlines():
+        s = re.sub(r"[ \t]+", " ", ln).strip()
+        if not s:
+            if lines and lines[-1] != "":
+                lines.append("")
+            continue
+        if s.lower() in ("tweet", "video", "photo", "media", "open source intel", "warmonitor"):
+            continue
+        lines.append(s)
+    cleaned = "\n".join(lines).strip()
+    cleaned = re.sub(r"\n{3,}", "\n\n", cleaned)
+    return cleaned
+
+
+def translate_to_english(text: str, src_lang: str) -> tuple:
+    """Translates non-English text to English via free public Google Translate endpoint (no API key)."""
+    if not text or src_lang == "en":
+        return text, False
+    try:
+        q = urllib.parse.quote(text[:900])
+        url = f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=en&dt=t&q={q}"
+        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            data = json.loads(resp.read().decode("utf-8", errors="replace"))
+        translated = "".join(part[0] for part in data[0] if part and part[0]).strip()
+        if translated:
+            return translated, True
+    except Exception:
+        pass
+    return text, False
 
 
 def infer_theater(default_theater: str, text: str) -> str:
-    if default_theater in ("Global", "Cuba / Caribbean"):
+    if default_theater == "Global":
         if CUBA_RE.search(text):
             return "Cuba / Caribbean"
         if ME_RE.search(text):
@@ -86,25 +129,39 @@ def parse_channel_html(page_html: str, meta: dict) -> list:
         )
         if not text_m:
             continue
-        clean = strip_html(text_m.group(1))
-        if len(clean) < 25:
+        clean = clean_post_text(text_m.group(1))
+        if len(clean) < 30:
             continue
-        snippet = clean[:420].rstrip() + ("…" if len(clean) > 420 else "")
-        theater = infer_theater(meta["theater"], clean)
-        posts.append(
+        if meta["handle"] == "osintlive" and NOISE_RE.search(clean):
+            continue
+        posts.append((post_ref, published, clean))
+
+    # Only translate the latest N posts per channel to keep runs fast
+    selected = posts[-MAX_POSTS_PER_CHANNEL:]
+    out = []
+    for post_ref, published, clean in selected:
+        translated_text, did_translate = translate_to_english(clean, meta["lang"])
+        if did_translate:
+            time.sleep(0.25)
+        snippet = translated_text[:420].rstrip() + ("…" if len(translated_text) > 420 else "")
+        if did_translate:
+            snippet = f"[{meta['lang'].upper()}→EN] " + snippet
+        theater = infer_theater(meta["theater"], translated_text)
+        out.append(
             {
                 "id": post_ref,
                 "channel": meta["handle"],
                 "channelName": meta["name"],
                 "theater": theater,
                 "tier": meta["tier"],
-                "lang": meta["lang"],
+                "lang": "en" if did_translate else meta["lang"],
+                "translatedFrom": meta["lang"] if did_translate else None,
                 "publishedAt": published,
                 "text": snippet,
                 "url": f"https://t.me/{post_ref}",
             }
         )
-    return posts[-MAX_POSTS_PER_CHANNEL:]
+    return out
 
 
 def fetch_channel(meta: dict) -> tuple:
