@@ -1,5 +1,6 @@
 {
-  "updatedAt": "2027-01-01T05:42:22Z",
+  "updatedAt": "2027-01-01T06:22:02Z",
+  "maxAgeHours": 24,
   "channelCount": 15,
   "channels": [
     {
@@ -17,7 +18,7 @@
       "theater": "Cuba / Caribbean",
       "tier": "Ground Press",
       "lang": "es",
-      "count": 6,
+      "count": 1,
       "ok": true
     },
     {
@@ -26,7 +27,7 @@
       "theater": "Cuba / Caribbean",
       "tier": "State-Funded",
       "lang": "es",
-      "count": 6,
+      "count": 0,
       "ok": true
     },
     {
@@ -44,7 +45,7 @@
       "theater": "Global",
       "tier": "Aggregator",
       "lang": "en",
-      "count": 6,
+      "count": 4,
       "ok": true
     },
     {
@@ -53,7 +54,7 @@
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
       "lang": "uk",
-      "count": 6,
+      "count": 2,
       "ok": true
     },
     {
@@ -62,7 +63,7 @@
       "theater": "Middle East",
       "tier": "Official",
       "lang": "en",
-      "count": 6,
+      "count": 3,
       "ok": true
     },
     {
@@ -80,7 +81,7 @@
       "theater": "Ukraine / Europe",
       "tier": "Official",
       "lang": "uk",
-      "count": 6,
+      "count": 2,
       "ok": true
     },
     {
@@ -98,7 +99,7 @@
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
       "lang": "uk",
-      "count": 6,
+      "count": 3,
       "ok": true
     },
     {
@@ -107,7 +108,7 @@
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
       "lang": "uk",
-      "count": 6,
+      "count": 3,
       "ok": true
     },
     {
@@ -139,6 +140,18 @@
     }
   ],
   "items": [
+    {
+      "id": "GeneralStaffZSU/43351",
+      "channel": "GeneralStaffZSU",
+      "channelName": "General Staff ZSU",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-01T06:02:59+00:00",
+      "text": "[UK→EN] Operational information as of 08:00 on 01/01/2027 regarding the repulsion of the Russian invasion and the enemy's violation of the ceasefire regime\n\nGlory to Ukraine!\n\nThe 1773 era of large-scale armed aggression of the Russian Federation against Ukraine began.\n\nSince the beginning of the second stage of the ceasefire regime, as of 08:00 on January 1, 2027, 5,726 violations by the enemy have been recorded, including…",
+      "url": "https://t.me/GeneralStaffZSU/43351"
+    },
     {
       "id": "OSINTLive/608357",
       "channel": "osintlive",
@@ -268,7 +281,7 @@
       "lang": "en",
       "translatedFrom": "uk",
       "publishedAt": "2026-12-31T22:15:02+00:00",
-      "text": "[UK→EN] 🎄 Happy New Year, Ukraine!\n\nThe year 2027 has come.\n\nOnce upon a time, our grandmothers used to say at the festive table, \"Let there be no war.\" Now this is the most cherished wish in every Ukrainian family.\n\nWe wish you a peaceful sky. Quiet nights. A call from the person you are waiting for. The return home of all our people from the front, from captivity, from abroad. And that this year we finally repelled the ene…",
+      "text": "[UK→EN] 🎄 Happy New Year, Ukraine!\n\nThe year 2027 has come.\n\nOnce upon a time, our grandmothers used to say at the festive table, \"Let there be no war.\" Now this is the most cherished desire in every Ukrainian family.\n\nWe wish you a peaceful sky. Quiet nights. A call from the person you are waiting for. The return home of all our people from the front, from captivity, from abroad. And that this year we finally repelled the e…",
       "url": "https://t.me/GeneralStaffZSU/43349"
     },
     {
@@ -508,7 +521,7 @@
       "lang": "en",
       "translatedFrom": "uk",
       "publishedAt": "2026-12-31T18:29:01+00:00",
-      "text": "[UK→EN] Ceasefire status\n\nThe ceasefire came into effect on December 30 at 11:01 p.m. It is designed for 48 hours, operates throughout the territory of Ukraine and covers all types of weapons.\n\nSince the beginning of the day, Russia has not launched missile strikes, used aerial bombs, and has not carried out massive drone attacks.\n\nHowever, violations are recorded. Since the beginning of the second stage of the ceasefire reg…",
+      "text": "[UK→EN] Ceasefire status\n\nThe ceasefire came into effect on December 30 at 11:01 p.m. It is designed for 48 hours, operates throughout the territory of Ukraine and covers all types of weapons.\n\nSince the beginning of the day, Russia has not launched missile strikes, used aerial bombs, and has not carried out massive drone attacks.\n\nHowever, violations are recorded. Since the beginning of the second phase of the ceasefire, as…",
       "url": "https://t.me/GeneralStaffZSU/43346"
     },
     {
@@ -594,18 +607,6 @@
       "publishedAt": "2026-12-31T17:16:27+00:00",
       "text": "• 📕 #Comic from Rybar №95: Field Post Office of Grandfather Frost\nThe biggest miracles have a child's handwriting\n\nIn December 2025, Grandfather Frost received a rather unusual mailing address: field post of the 3rd General Army. This is where letters from children of military personnel were sent as part of the \"Army Christmas Wish Tree\" campaign. But some kids this year had just one request instead of long lists of…",
       "url": "https://t.me/rybar_in_english/36822"
-    },
-    {
-      "id": "GeneralStaffZSU/43345",
-      "channel": "GeneralStaffZSU",
-      "channelName": "General Staff ZSU",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2026-12-31T16:32:02+00:00",
-      "text": "[UK→EN] ⚡️ 2026: partners study in Ukraine, and our combat experience becomes part of the security of NATO and Europe\n\nThe partners helped Ukraine with weapons and training and increasingly learned from its soldiers. The declaration of the NATO summit in Ankara recorded Ukraine's contribution to transatlantic security.\n\n🤝 Recognition\nNATO Secretary General Mark Rutte called Ukraine \"number one in the world\" in the field of d…",
-      "url": "https://t.me/GeneralStaffZSU/43345"
     },
     {
       "id": "war_monitor/48657",
@@ -760,7 +761,7 @@
       "lang": "en",
       "translatedFrom": "uk",
       "publishedAt": "2026-12-31T11:21:57+00:00",
-      "text": "[UK→EN] New Year — on home soil: seven Air Force soldiers returned from captivity\n➖➖➖➖➖➖➖➖➖\nToday, on the last day of 2026, seven Air Force servicemen returned home. They will celebrate the New Year in Ukraine. Not so long ago, their families could only dream of such a holiday.\n\nWith return:\n\nsenior soldier Oleg Moroz\nsoldier Mykola Babenko\nsoldier Yevgeny Berestenko\nsoldier Mykola Zhurba\nsoldier Serhiy Naselevskyi\nsoldier O…",
+      "text": "[UK→EN] New Year — on home soil: seven Air Force soldiers returned from captivity\n➖➖➖➖➖➖➖➖➖\nToday, on the last day of 2026, seven Air Force servicemen returned home. They will celebrate the New Year in Ukraine. Not so long ago, their families could only dream of such a holiday.\n\nWith return:\n\nsenior soldier Oleg Moroz\nsoldier Mykola Babenko\nsoldier Yevgeny Berestenko\nsoldier Mykola Zhurba\nsoldier Serhii Naselevskyi\nsoldier O…",
       "url": "https://t.me/kpszsu/109107"
     },
     {
@@ -810,354 +811,6 @@
       "publishedAt": "2026-12-31T08:36:01+00:00",
       "text": "#Iran\n\nKilling Ali Khamenei did not quickly change the war because Iran’s governing and security institutions remained intact, allowing senior officials and the Islamic Revolutionary Guard Corps to maintain decision-making and military operations. A leadership change alone was unlikely to collapse the system or end its strategy, while both sides remained engaged in the broader conflict.\n\nSubscribe to @OSINTdefender |…",
       "url": "https://t.me/OSINTdefender/21031"
-    },
-    {
-      "id": "idfofficial/19688",
-      "channel": "idfofficial",
-      "channelName": "IDF Official",
-      "theater": "Middle East",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2026-12-31T04:01:16+00:00",
-      "text": "IDF: Attached is an infographic summarizing IDF activity figures for 2026: https://bit.ly/4mcIbyr\n\nAttached are photos of IDF activities across all operational arenas in 2026: https://idfanc.activetrail.biz/IDFANC23122026",
-      "url": "https://t.me/idfofficial/19688"
-    },
-    {
-      "id": "DeepStateUA/24355",
-      "channel": "DeepStateUA",
-      "channelName": "DeepState UA",
-      "theater": "Ukraine / Europe",
-      "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2026-12-31T00:30:34+00:00",
-      "text": "[UK→EN] 🔄 The map has been updated\n\n⚔️ The enemy advanced near Bilytskyi.\n\n💬 In case of inaccuracies, you can inform us about it via the bot @newsdeepstatebot.\n\n🗺 deepstatemap.live\n\nMap🛑Blog🛑Write to us🛑ZSUHelp🛑Support us",
-      "url": "https://t.me/DeepStateUA/24355"
-    },
-    {
-      "id": "DeepStateUA/24354",
-      "channel": "DeepStateUA",
-      "channelName": "DeepState UA",
-      "theater": "Ukraine / Europe",
-      "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2026-12-31T00:08:41+00:00",
-      "text": "[UK→EN] 🪖 🇺🇦 Deep State Digest: December 30\n\n🇪🇪 Estonia handed over the first batch of locomotives to Ukraine - together with Estonian companies, the country can replace more than 10% of about 600 destroyed by Russia.\n\n💸 The EBRD has approved a loan of up to €49.1 million for the second phase of the Power One project — 160 MW storage units and a 9.2 MW gas piston plant.\n\n🇹🇼 Taiwan has overtaken China in exports to the US for…",
-      "url": "https://t.me/DeepStateUA/24354"
-    },
-    {
-      "id": "diario14ymedio/4808",
-      "channel": "diario14ymedio",
-      "channelName": "14ymedio",
-      "theater": "Cuba / Caribbean",
-      "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
-      "publishedAt": "2026-12-30T23:19:32+00:00",
-      "text": "[ES→EN] 🗞🇨🇺☁️ Good afternoon! We share more notes from this Wednesday that can be read with VPN from Cuba:\n\n🪖 \"Let them defend themselves\", complaints of forced military mobilization in Cuba are growing https://bit.ly/4k9CAHO\n\n🇪🇸 Spain sent almost 400 drones to Cuba in the first ten months of 2026 https://bit.ly/4AXcWv3\n\n❗ \"They pulled out my teeth, they broke my ribs\": Yasmany González denounces torture in prison https://bi…",
-      "url": "https://t.me/diario14ymedio/4808"
-    },
-    {
-      "id": "idfofficial/19687",
-      "channel": "idfofficial",
-      "channelName": "IDF Official",
-      "theater": "Middle East",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2026-12-30T21:55:02+00:00",
-      "text": "IDF: The IDF dismantled a Hezbollah underground terror shaft built near a mosque in southern Lebanon\n\nA short while ago, the IDF conducted a precise strike targeting an underground shaft belonging to the Hezbollah terrorist organization in the Zibqin area in southern Lebanon. The shaft was used by Hezbollah for terrorist purposes against IDF soldiers, and was struck in order to remove the threat it posed.\n\nThe site h…",
-      "url": "https://t.me/idfofficial/19687"
-    },
-    {
-      "id": "war_monitor/48654",
-      "channel": "war_monitor",
-      "channelName": "War Monitor",
-      "theater": "Ukraine / Europe",
-      "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2026-12-30T21:00:55+00:00",
-      "text": "[UK→EN] From 11:01 p.m. on 12/30/26, the truce comes into effect.\nIt should be valid until 23:01 on 01.01.27.\n\nWe stay in touch. quiet night",
-      "url": "https://t.me/war_monitor/48654"
-    },
-    {
-      "id": "kpszsu/109106",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2026-12-30T20:39:24+00:00",
-      "text": "[UK→EN] 🛵 BpLA heading for Sumy from the north",
-      "url": "https://t.me/kpszsu/109106"
-    },
-    {
-      "id": "kpszsu/109104",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2026-12-30T20:32:17+00:00",
-      "text": "[UK→EN] 🛵Kharkivshchyna attack UAV headed for Dergacha/Mala Danylivka from the north.",
-      "url": "https://t.me/kpszsu/109104"
-    },
-    {
-      "id": "OSINTdefender/21030",
-      "channel": "OSINTdefender",
-      "channelName": "OSINTdefender",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2026-12-30T19:47:52+00:00",
-      "text": "#Syria\n\nGadi Eisenkot denied reports that he had agreed to withdraw Israeli forces from southern Syria, calling them false and baseless. He said Israel had agreed in principle to dialogue on Syria with the United States, but no format had been set and no troop-withdrawal discussions were underway.\n\nSubscribe to @OSINTdefender | 💬 Chat room",
-      "url": "https://t.me/OSINTdefender/21030"
-    },
-    {
-      "id": "idfofficial/19686",
-      "channel": "idfofficial",
-      "channelName": "IDF Official",
-      "theater": "Middle East",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2026-12-30T19:46:05+00:00",
-      "text": "IDF: A short while ago, during an IDF activity in the Security Zone in southern Syria, fire was directed toward the IDF soldiers. No injuries were reported.\n\nIDF soldiers are conducting searches in the area, and Israeli Air Force aircraft have been dispatched to the area.\n\nIDF soldiers remain in continuous contact with the communities in the sector and will continue operating in the Security zone in southern Syria to…",
-      "url": "https://t.me/idfofficial/19686"
-    },
-    {
-      "id": "OSINTdefender/21029",
-      "channel": "OSINTdefender",
-      "channelName": "OSINTdefender",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2026-12-30T19:45:39+00:00",
-      "text": "#Israel #Iran\n\nBenjamin Netanyahu told the Knesset that his bloc would support Prime Minister Gadi Eisenkot’s government if it launched an operation against Iran, while continuing to oppose it on other issues. Netanyahu argued that eliminating the Iranian regime was necessary to remove the threat.\n\nSubscribe to @OSINTdefender | 💬 Chat room",
-      "url": "https://t.me/OSINTdefender/21029"
-    },
-    {
-      "id": "kpszsu/109103",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2026-12-30T19:37:41+00:00",
-      "text": "[UK→EN] 🏍 Dnipropetrovsk region: jet UAV on Marganets/Hirnytske",
-      "url": "https://t.me/kpszsu/109103"
-    },
-    {
-      "id": "kpszsu/109102",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2026-12-30T19:36:11+00:00",
-      "text": "[UK→EN] 🏍 Jet UAV from Donetsk region to Kharkiv region, heading for Lozova.",
-      "url": "https://t.me/kpszsu/109102"
-    },
-    {
-      "id": "informnapalm/29285",
-      "channel": "informnapalm",
-      "channelName": "InformNapalm",
-      "theater": "Ukraine / Europe",
-      "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2026-12-30T18:12:09+00:00",
-      "text": "[UK→EN] Putin’s New Year’s address to Russians, if he suddenly decided to tell the truth:\n\n\"Dear citizens of Russia!\n\nThe year 2026 is coming to an end. He was not easy. Especially for those who did not experience it.\n\nWe are confidently completing the fifth calendar year of our three-day special military operation.\n\nWe have achieved particular success in the field of cartography. On the maps of the Chief of the General Staf…",
-      "url": "https://t.me/informnapalm/29285"
-    },
-    {
-      "id": "diario14ymedio/4807",
-      "channel": "diario14ymedio",
-      "channelName": "14ymedio",
-      "theater": "Cuba / Caribbean",
-      "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
-      "publishedAt": "2026-12-30T17:23:54+00:00",
-      "text": "[ES→EN] 🗞 And a selection with the most notable news and articles of the week in '14ymedio' in a downloadable PDF version",
-      "url": "https://t.me/diario14ymedio/4807"
-    },
-    {
-      "id": "diario14ymedio/4806",
-      "channel": "diario14ymedio",
-      "channelName": "14ymedio",
-      "theater": "Cuba / Caribbean",
-      "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
-      "publishedAt": "2026-12-30T17:23:10+00:00",
-      "text": "[ES→EN] 🗞🇨🇺☁️ Good morning! We share with you the first notes from this Wednesday that can be read with VPN from Cuba:\n\n🌑 #CrónicasDeLaHabana Another shadow in the last days of the year, by Yoani Sánchez https://bit.ly/4uoRn4L\n\n🇺🇸 Trump vindicates the Monroe doctrine and receives the support of his Latin American allies https://bit.ly/3Y5rLxY\n\n⚓ \"Their ships do not float and their planes do not fly\", the diagnosis of a forme…",
-      "url": "https://t.me/diario14ymedio/4806"
-    },
-    {
-      "id": "war_monitor/48653",
-      "channel": "war_monitor",
-      "channelName": "War Monitor",
-      "theater": "Ukraine / Europe",
-      "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2026-12-30T15:00:03+00:00",
-      "text": "[UK→EN] Friends, you can support the monitor financially using the link below.\n\nFunds are needed for the development of the project and its functioning, we will be very grateful for your help.\n\nhttps://send.monobank.ua/jar/3T4pHc1iHR\n\n4874100036284753\n\nThank you for joining 🤝",
-      "url": "https://t.me/war_monitor/48653"
-    },
-    {
-      "id": "DeepStateUA/24346",
-      "channel": "DeepStateUA",
-      "channelName": "DeepState UA",
-      "theater": "Ukraine / Europe",
-      "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2026-12-30T14:43:56+00:00",
-      "text": "[UK→EN] 🇺🇦 Ukraine returned another 350 defenders from Russian captivity\n\n📱 Kyrylo Budanov announced the third stage of the big exchange. The exchange was implemented within the framework of the agreements reached in November during the tripartite negotiations in Abu Dhabi. Mainly soldiers and sergeants, as well as two officers whom he met in Chernihiv Oblast, returned home.\n\n📌 According to the results of the exchange, they…",
-      "url": "https://t.me/DeepStateUA/24346"
-    },
-    {
-      "id": "informnapalm/29284",
-      "channel": "informnapalm",
-      "channelName": "InformNapalm",
-      "theater": "Ukraine / Europe",
-      "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2026-12-30T14:20:27+00:00",
-      "text": "[UK→EN] 🔥 The year 2026 is coming to an end, and we want to briefly summarize the activities of our international volunteer intelligence community. InformNapalm 2026 results: volunteer intelligence with international implications https://informnapalm.org/ua/informnapalm…",
-      "url": "https://t.me/informnapalm/29284"
-    },
-    {
-      "id": "war_monitor/48647",
-      "channel": "war_monitor",
-      "channelName": "War Monitor",
-      "theater": "Ukraine / Europe",
-      "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2026-12-30T12:29:17+00:00",
-      "text": "[UK→EN] Launch of Dainzhal in the direction of Khmelnytskyi",
-      "url": "https://t.me/war_monitor/48647"
-    },
-    {
-      "id": "diario14ymedio/4805",
-      "channel": "diario14ymedio",
-      "channelName": "14ymedio",
-      "theater": "Cuba / Caribbean",
-      "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
-      "publishedAt": "2026-12-29T22:52:11+00:00",
-      "text": "[ES→EN] 🗞🇨🇺🌤 Good afternoon! We share more notes from this Tuesday that can be read with VPN from Cuba:\n\n🇪🇸 \"Anyway, we want free Cuba,\" Cubans cry out at Puerta del Sol in Madrid https://bit.ly/4ul8bJS\n\n⚾ “Long live Cuba”, the message that cost Cuban Lázaro Alonso his job in Nicaragua https://bit.ly/49Mg0z3\n\n⚠ The US raises the level of travel risk after the attack and six countries advise against visiting Cuba https://bit.…",
-      "url": "https://t.me/diario14ymedio/4805"
-    },
-    {
-      "id": "diario14ymedio/4804",
-      "channel": "diario14ymedio",
-      "channelName": "14ymedio",
-      "theater": "Cuba / Caribbean",
-      "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
-      "publishedAt": "2026-12-29T17:25:14+00:00",
-      "text": "[ES→EN] 🗞🇨🇺☁️ Good morning! We share with you the first notes from this Tuesday that can be read with VPN from Cuba:\n\n🗳️ #Editorial Sovereignty begins with the right to decide https://bit.ly/4mafC4H\n\n❓ The whereabouts of the opponents arrested after the US attack remain unknown https://bit.ly/4BeeT7o\n\n⚖️ Cuba will seek condemnation of the US attack in the General Assembly to override the Security Council's veto https://bit.l…",
-      "url": "https://t.me/diario14ymedio/4804"
-    },
-    {
-      "id": "informnapalm/29283",
-      "channel": "informnapalm",
-      "channelName": "InformNapalm",
-      "theater": "Ukraine / Europe",
-      "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2026-12-29T15:44:00+00:00",
-      "text": "[UK→EN] 🔥 The year 2026 is coming to an end, and we want to briefly summarize the activities of our international volunteer intelligence community.\n\nInformNapalm 2026 results: volunteer intelligence with international implications\nhttps://informnapalm.org/ua/informnapalm-2026-year-in-review/\n\nWe recall the most high-profile research and joint operations of the year, the results of which have already become public, and their…",
-      "url": "https://t.me/informnapalm/29283"
-    },
-    {
-      "id": "informnapalm/29282",
-      "channel": "informnapalm",
-      "channelName": "InformNapalm",
-      "theater": "Ukraine / Europe",
-      "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2026-12-29T09:05:08+00:00",
-      "text": "[UK→EN] From OSINT signals to real events: the US struck Cuba. Back on October 27, 2026, the international intelligence community InformNapalm published an analytical article by our volunteer Andrii Luchkov, in which, based on a set of OSINT signals, it was considered...",
-      "url": "https://t.me/informnapalm/29282"
-    },
-    {
-      "id": "martinoticiasoficial/1348",
-      "channel": "martinoticiasoficial",
-      "channelName": "Martí Noticias",
-      "theater": "Cuba / Caribbean",
-      "tier": "State-Funded",
-      "lang": "en",
-      "translatedFrom": "es",
-      "publishedAt": "2026-12-28T12:29:40+00:00",
-      "text": "[ES→EN] US military attacks on a naval shipyard in Havana destroyed offensive weapons, \"specifically air and sea attack drones, that threatened the United States.\" https://wxyz.page/XJRDq",
-      "url": "https://t.me/martinoticiasoficial/1348"
-    },
-    {
-      "id": "martinoticiasoficial/1346",
-      "channel": "martinoticiasoficial",
-      "channelName": "Martí Noticias",
-      "theater": "Cuba / Caribbean",
-      "tier": "State-Funded",
-      "lang": "en",
-      "translatedFrom": "es",
-      "publishedAt": "2026-12-28T10:23:34+00:00",
-      "text": "[ES→EN] President Donald Trump reported that, under his orders, the US Armed Forces and the Southern Command carried out a precision attack against military installations in the port of Havana. https://www.facebook.com/share/v/1EoWum2iD4/",
-      "url": "https://t.me/martinoticiasoficial/1346"
-    },
-    {
-      "id": "martinoticiasoficial/1344",
-      "channel": "martinoticiasoficial",
-      "channelName": "Martí Noticias",
-      "theater": "Cuba / Caribbean",
-      "tier": "State-Funded",
-      "lang": "en",
-      "translatedFrom": "es",
-      "publishedAt": "2026-12-23T12:55:20+00:00",
-      "text": "[ES→EN] 💵 Informal market in Cuba: the MLC drops slightly this December 23\nThe dollar and the euro maintain their prices, while the MLC registers a small decrease.\n📊 Reference rates:\n🇺🇸 USD: 970 CUP\n🇪🇺 EUR: 1,015 CUP\n🟩 MLC: 18.13 CUP (-0.06)\n🔗 Follow the evolution of the informal market: https://wxyz.page/yaD0A\n✅ Tool developed by Martí Noticias with data from elTOQUE.\n#Cuba #ExchangeRate",
-      "url": "https://t.me/martinoticiasoficial/1344"
-    },
-    {
-      "id": "martinoticiasoficial/1343",
-      "channel": "martinoticiasoficial",
-      "channelName": "Martí Noticias",
-      "theater": "Cuba / Caribbean",
-      "tier": "State-Funded",
-      "lang": "en",
-      "translatedFrom": "es",
-      "publishedAt": "2026-12-22T14:33:16+00:00",
-      "text": "[ES→EN] 🚨 EXCLUSIVE | Raúl Castro's grandson seeks to contact Marco Rubio\n\nRaúl Guillermo Rodríguez Castro would have turned to Cuban exile figures to try to communicate with Marco Rubio, according to Martí Noticias sources.\n\nBusinessman Iván Herrera confirms the contacts.\n\n🎙 Mario Pentón tells the details in Cuba al Día.\n\n❓Negotiation or maneuver of the regime? Web: https://wxyz.page/yZwRA YouTube:",
-      "url": "https://t.me/martinoticiasoficial/1343"
-    },
-    {
-      "id": "martinoticiasoficial/1342",
-      "channel": "martinoticiasoficial",
-      "channelName": "Martí Noticias",
-      "theater": "Cuba / Caribbean",
-      "tier": "State-Funded",
-      "lang": "en",
-      "translatedFrom": "es",
-      "publishedAt": "2026-12-22T13:35:36+00:00",
-      "text": "[ES→EN] 📉 The MLC falls again in the Cuban informal market\nThis December 22, the main currencies are quoted like this:\n🇺🇸 USD: 970 CUP\n🇪🇺 EUR: 1,015 CUP\n🟢 MLC: 18.19 CUP (−0.14)\n📊 Follow the evolution of exchange rates in Cuba using the tool developed by Martí Noticias with data from elTOQUE.\n🔗 https://wxyz.page/yaD0A\n#Cuba #ExchangeRate",
-      "url": "https://t.me/martinoticiasoficial/1342"
     }
   ]
 }
