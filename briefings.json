@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T18:49:56Z",
+  "updatedAt": "2027-01-01T19:32:31Z",
   "briefings": [
     {
       "id": "b-1",
@@ -107,7 +107,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 18:49 UTC",
+      "lastUpdated": "2027-01-01 19:32 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2027-01-01)",
@@ -115,6 +115,44 @@
         "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
       ],
       "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+    },
+    {
+      "id": "news-bc875e0e18",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "category": "Maritime",
+      "region": "Havana, Cuba",
+      "date": "2027-01-01",
+      "lat": 23.1136,
+      "lon": -82.3666,
+      "bluf": "The BBC's Will Grant reports from the destroyed military facility and naval shipyard in Cuba, days after the US launched what it described as a \"precision strike\".",
+      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "body": "The BBC's Will Grant reports from the destroyed military facility and naval shipyard in Cuba, days after the US launched what it described as a \"precision strike\".\n\nUS President Donald Trump says the strikes targeted weapons that threatened the US, a claim Cuba denies.\n\nSource: BBC World — Read full article at the source link below.",
+      "established": [
+        "Reported by BBC World on 2027-01-01: The BBC's Will Grant reports from the destroyed military facility and naval shipyard in Cuba, days after the US launched what it described as a \"precision strike\".",
+        "Reported by BBC World on 2027-01-01: US President Donald Trump says the strikes targeted weapons that threatened the US, a claim Cuba denies."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "BBC World",
+          "date": "2027-01-01",
+          "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2027-01-01 19:32 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: BBC World (2027-01-01)",
+        "Location: Havana, Cuba (23.1136, -82.3666)",
+        "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
+      ],
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "news-214d7fa8fd",
@@ -145,7 +183,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 18:49 UTC",
+      "lastUpdated": "2027-01-01 19:32 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2027-01-01)",
@@ -153,44 +191,6 @@
         "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
       ],
       "sourceUrl": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "news-4cc5c1d774",
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "category": "Geopolitics",
-      "region": "Gaza Strip",
-      "date": "2027-01-01",
-      "lat": 31.3547,
-      "lon": 34.3088,
-      "bluf": "In one of the deadliest attacks, seven members of one family, including two children and a woman, were killed by Israeli shelling on a home in Gaza City minutes after 2027 started, relatives and witnesses said.",
-      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "body": "In one of the deadliest attacks, seven members of one family, including two children and a woman, were killed by Israeli shelling on a home in Gaza City minutes after 2027 started, relatives and witnesses said.\n\nThe Israeli military said it had carried out strikes against \"terrorists\" in the al-Tuffah neighbourhood of Gaza City, Jabalia and Zawayda, but did not give details.\n\nThere have been near daily Israeli attacks since new Prime Minister Gadi Eisenkot took office vowing to end Hamas rule in Gaza.\n\nSource: BBC World — Read full article at the source link below.",
-      "established": [
-        "Reported by BBC World on 2027-01-01: In one of the deadliest attacks, seven members of one family, including two children and a woman, were killed by Israeli shelling on a home in Gaza City minutes after 2027 started, relatives and witnesses said.",
-        "Reported by BBC World on 2027-01-01: The Israeli military said it had carried out strikes against \"terrorists\" in the al-Tuffah neighbourhood of Gaza City, Jabalia and Zawayda, but did not give details."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "BBC World",
-          "date": "2027-01-01",
-          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 18:49 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: BBC World (2027-01-01)",
-        "Location: Gaza Strip (31.3547, 34.3088)",
-        "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
-      ],
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "news-46fcb74a55",
@@ -221,7 +221,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 18:49 UTC",
+      "lastUpdated": "2027-01-01 19:32 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -259,7 +259,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 18:49 UTC",
+      "lastUpdated": "2027-01-01 19:32 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -297,7 +297,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 18:49 UTC",
+      "lastUpdated": "2027-01-01 19:32 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-31)",
@@ -335,7 +335,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 18:49 UTC",
+      "lastUpdated": "2027-01-01 19:32 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-31)",
@@ -373,7 +373,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 18:49 UTC",
+      "lastUpdated": "2027-01-01 19:32 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-31)",
@@ -411,7 +411,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 18:49 UTC",
+      "lastUpdated": "2027-01-01 19:32 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -449,7 +449,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 18:49 UTC",
+      "lastUpdated": "2027-01-01 19:32 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -487,7 +487,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 18:49 UTC",
+      "lastUpdated": "2027-01-01 19:32 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-31)",
@@ -525,7 +525,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 18:49 UTC",
+      "lastUpdated": "2027-01-01 19:32 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -563,7 +563,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 18:49 UTC",
+      "lastUpdated": "2027-01-01 19:32 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -601,7 +601,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 18:49 UTC",
+      "lastUpdated": "2027-01-01 19:32 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-30)",
@@ -639,7 +639,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 18:49 UTC",
+      "lastUpdated": "2027-01-01 19:32 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-30)",
@@ -677,7 +677,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 18:49 UTC",
+      "lastUpdated": "2027-01-01 19:32 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-30)",
@@ -715,7 +715,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 18:49 UTC",
+      "lastUpdated": "2027-01-01 19:32 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -753,7 +753,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 18:49 UTC",
+      "lastUpdated": "2027-01-01 19:32 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -790,7 +790,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 18:49 UTC",
+      "lastUpdated": "2027-01-01 19:32 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-29)",
@@ -828,7 +828,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 18:49 UTC",
+      "lastUpdated": "2027-01-01 19:32 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -866,7 +866,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 18:49 UTC",
+      "lastUpdated": "2027-01-01 19:32 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -904,7 +904,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 18:49 UTC",
+      "lastUpdated": "2027-01-01 19:32 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
