@@ -2,9 +2,9 @@
 """
 Zero-dependency public Telegram OSINT feed updater for Joker343-99/Feed-Update.
 - Fetches https://t.me/s/<handle> (public web preview, no API key or login required).
+- Automatically drops posts older than MAX_AGE_HOURS (default: 24 hours).
 - Strips raw Twitter/X media URLs (/photo/1, /video/1), t.co links, and "tweet" stubs.
 - Automatically translates non-English posts (Ukrainian, Spanish, Russian) to English.
-- Fixes theater auto-tagging so Cuba/Caribbean only matches real Cuba/Caribbean items.
 - Writes telegram_osint.json for thomastrader.com Live Desk.
 """
 import html as html_lib
@@ -14,7 +14,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -43,32 +43,40 @@ CHANNELS = [
     {"handle": "rybar_in_english", "name": "Rybar (EN)", "theater": "Global", "tier": "Counter-Narrative", "lang": "en"},
 ]
 
+MAX_AGE_HOURS = 24  # Automatically expire posts older than 24 hours (change to 36 or 48 if desired)
 MAX_POSTS_PER_CHANNEL = 6
 MAX_TOTAL_ITEMS = 85
 REQUEST_DELAY_SEC = 1.2
 TIMEOUT_SEC = 15
 
-# Theater classification patterns (checked against English text)
 CUBA_RE = re.compile(r"\b(cuba|cuban|havana|guantanamo|caribbean|diaz-canel|díaz-canel|southcom|straits of florida)\b", re.I)
 ME_RE = re.compile(r"\b(iran|israel|gaza|hormuz|houthi|yemen|lebanon|hezbollah|syria|iraq|idf|irgc|riyadh|centcom)\b", re.I)
 UA_RE = re.compile(r"\b(ukraine|ukrainian|kyiv|donetsk|kharkiv|crimea|zsu|iskander|kinzhal|shahed|geran|russia|russian)\b", re.I)
 
-# Filter out non-OSINT noise (sports/entertainment) from noisy mirror channels like @osintlive
 NOISE_RE = re.compile(r"\b(texas bowl|nfl|nba|mlb|nhl|ncaa|touchdown|playoffs|baylor bears|missouri tigers|ejected following)\b", re.I)
 
-# Strip embedded media/social URLs and Twitter mirror artifacts
 MEDIA_URL_RE = re.compile(r"https?://(?:www\.)?(?:twitter\.com|x\.com|t\.co|pic\.twitter\.com|instagram\.com|tiktok\.com|youtu\.be|youtube\.com)/\S+", re.I)
 ANY_MEDIA_EXT_RE = re.compile(r"https?://\S+\.(?:jpg|jpeg|png|gif|webp|mp4|mov|webm)(?:\?\S*)?", re.I)
+
+
+def is_recent(iso_ts: str, cutoff_utc: datetime) -> bool:
+    if not iso_ts:
+        return False
+    try:
+        dt = datetime.fromisoformat(iso_ts.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt >= cutoff_utc
+    except ValueError:
+        return False
 
 
 def clean_post_text(raw_html: str) -> str:
     text = re.sub(r"<br\s*/?>", "\n", raw_html, flags=re.I)
     text = re.sub(r"<[^>]+>", "", text)
     text = html_lib.unescape(text)
-    # Remove raw Twitter/X photo & video links and media URLs
     text = MEDIA_URL_RE.sub("", text)
     text = ANY_MEDIA_EXT_RE.sub("", text)
-    # Remove standalone "tweet" / "Open Source Intel" / "WarMonitor" / "RT @...:" clutter lines
     lines = []
     for ln in text.splitlines():
         s = re.sub(r"[ \t]+", " ", ln).strip()
@@ -113,7 +121,7 @@ def infer_theater(default_theater: str, text: str) -> str:
     return default_theater
 
 
-def parse_channel_html(page_html: str, meta: dict) -> list:
+def parse_channel_html(page_html: str, meta: dict, cutoff_utc: datetime) -> list:
     posts = []
     chunks = re.split(r'<div class="tgme_widget_message_wrap\b', page_html)[1:]
     for chunk in chunks:
@@ -123,6 +131,8 @@ def parse_channel_html(page_html: str, meta: dict) -> list:
         post_ref = id_m.group(1)
         time_m = re.search(r'<time[^>]+datetime="([^"]+)"', chunk)
         published = time_m.group(1) if time_m else ""
+        if not is_recent(published, cutoff_utc):
+            continue
         text_m = re.search(
             r'<div class="tgme_widget_message_text[^"]*"[^>]*>([\s\S]*?)</div>',
             chunk,
@@ -136,7 +146,6 @@ def parse_channel_html(page_html: str, meta: dict) -> list:
             continue
         posts.append((post_ref, published, clean))
 
-    # Only translate the latest N posts per channel to keep runs fast
     selected = posts[-MAX_POSTS_PER_CHANNEL:]
     out = []
     for post_ref, published, clean in selected:
@@ -164,22 +173,24 @@ def parse_channel_html(page_html: str, meta: dict) -> list:
     return out
 
 
-def fetch_channel(meta: dict) -> tuple:
+def fetch_channel(meta: dict, cutoff_utc: datetime) -> tuple:
     url = f"https://t.me/s/{meta['handle']}"
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept-Language": "en-US,en;q=0.9"})
     try:
         with urllib.request.urlopen(req, timeout=TIMEOUT_SEC) as resp:
             body = resp.read().decode("utf-8", errors="replace")
-        return parse_channel_html(body, meta), None
+        return parse_channel_html(body, meta, cutoff_utc), None
     except (urllib.error.URLError, TimeoutError, Exception) as exc:
         return [], str(exc)
 
 
 def main():
+    now_utc = datetime.now(timezone.utc)
+    cutoff_utc = now_utc - timedelta(hours=MAX_AGE_HOURS)
     all_items = []
     channel_status = []
     for idx, meta in enumerate(CHANNELS):
-        items, err = fetch_channel(meta)
+        items, err = fetch_channel(meta, cutoff_utc)
         all_items.extend(items)
         channel_status.append(
             {
@@ -192,7 +203,7 @@ def main():
                 "ok": err is None,
             }
         )
-        print(f"[{idx+1}/{len(CHANNELS)}] @{meta['handle']}: {len(items)} posts" + (f" (err: {err})" if err else ""))
+        print(f"[{idx+1}/{len(CHANNELS)}] @{meta['handle']}: {len(items)} posts (<{MAX_AGE_HOURS}h)" + (f" (err: {err})" if err else ""))
         if idx < len(CHANNELS) - 1:
             time.sleep(REQUEST_DELAY_SEC)
 
@@ -207,7 +218,8 @@ def main():
             break
 
     payload = {
-        "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "updatedAt": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "maxAgeHours": MAX_AGE_HOURS,
         "channelCount": len(CHANNELS),
         "channels": channel_status,
         "items": deduped,
@@ -215,7 +227,7 @@ def main():
 
     with open("telegram_osint.json", "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
-    print(f"Wrote telegram_osint.json with {len(deduped)} items from {len(CHANNELS)} channels.")
+    print(f"Wrote telegram_osint.json with {len(deduped)} posts from the last {MAX_AGE_HOURS}h.")
 
 
 if __name__ == "__main__":
