@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:45:10Z",
+  "updatedAt": "2027-01-01T10:43:06Z",
   "maxAgeHours": 24,
   "channelCount": 15,
   "channels": [
@@ -99,7 +99,7 @@
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
       "lang": "uk",
-      "count": 3,
+      "count": 4,
       "ok": true
     },
     {
@@ -117,7 +117,7 @@
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
       "lang": "uk",
-      "count": 6,
+      "count": 5,
       "ok": true
     },
     {
@@ -135,82 +135,190 @@
       "theater": "Global",
       "tier": "Counter-Narrative",
       "lang": "en",
-      "count": 3,
+      "count": 4,
       "ok": true
     }
   ],
   "items": [
     {
-      "id": "OSINTLive/608397",
+      "id": "OSINTLive/608410",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Global",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T10:41:46+00:00",
+      "text": "Sana'a roads nearly empty of cars on Friday. Houthis diverted the city's fuel to their war fronts, leaving stations closed.",
+      "url": "https://t.me/OSINTLive/608410"
+    },
+    {
+      "id": "OSINTLive/608409",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T10:41:44+00:00",
+      "text": "Hashem Abu al-Hassan, a Hezbollah supporter, was killed last night when a hand grenade exploded in his hand in the Zokak el-Blat neighborhood, according to a security source cited by MTV Lebanon. Additional reports say he was about to throw the grenade at Lebanese forces.\n\nLast night a grenade was thrown at Lebanese army during Hezbollah protests leaving many soldiers injured.\n\nHezbollah rioters threw a grenade near…",
+      "url": "https://t.me/OSINTLive/608409"
+    },
+    {
+      "id": "OSINTLive/608408",
       "channel": "osintlive",
       "channelName": "OSINT Live",
       "theater": "Ukraine / Europe",
       "tier": "Aggregator",
       "lang": "en",
       "translatedFrom": null,
-      "publishedAt": "2027-01-01T09:41:22+00:00",
-      "text": "RT @MilitaryTimes: Ukrainian troops say they are losing drones as Russian EW cuts access and Starlink service slows, adding urgency to Europe’s search for an alternative to Elon Musk’s network. https://www.militarytimes.com/industry/techwatch/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/?taid=6b3696010d9618000110e6ce&utm_campaign=trueanthem&utm_medium=socia…",
-      "url": "https://t.me/OSINTLive/608397"
+      "publishedAt": "2027-01-01T10:41:42+00:00",
+      "text": "WarTranslated\nZelensky says in his New Year address that Ukrainian ballistic missiles will be in regular use in 2027 and Ukraine will do everything to launch the FREYJA anti-ballistic program next year.\n\nUkraine will receive Gripen fighters in February to shoot down glide bombs, and talks with the US on 100 new F-16s are underway. Ukraine also signed 11 Drone Deals in 2026 with countries in the Middle East and Europe…",
+      "url": "https://t.me/OSINTLive/608408"
     },
     {
-      "id": "OSINTLive/608396",
+      "id": "OSINTLive/608405",
       "channel": "osintlive",
       "channelName": "OSINT Live",
       "theater": "Ukraine / Europe",
       "tier": "Aggregator",
       "lang": "en",
       "translatedFrom": null,
-      "publishedAt": "2027-01-01T09:41:18+00:00",
-      "text": "WarTranslated\nRussian occupiers have broken the second stage of the ceasefire 5,726 times since it began, as of 08:00 on January 1, 2027, Ukraine's General Staff says. That includes 4,681 drone strikes, 990 shellings and 55 assaults. Six civilians were killed and 15 injured, it adds.",
-      "url": "https://t.me/OSINTLive/608396"
+      "publishedAt": "2027-01-01T10:41:40+00:00",
+      "text": "WarTranslated\nThe EU banned Russian LNG imports on January 1, and Russia loses the Yamal gas market worth about 1 billion euros a year. Pipeline gas under long-term contracts must end by September 30, 2027, and Slovakia plans to keep buying Russian gas until then.",
+      "url": "https://t.me/OSINTLive/608405"
     },
     {
-      "id": "OSINTLive/608395",
+      "id": "OSINTLive/608406",
       "channel": "osintlive",
       "channelName": "OSINT Live",
-      "theater": "Global",
+      "theater": "Ukraine / Europe",
       "tier": "Aggregator",
       "lang": "en",
       "translatedFrom": null,
-      "publishedAt": "2027-01-01T09:41:17+00:00",
-      "text": "WarTranslated\nSkyFall founder Igor Rybakov has teased a photo of an unidentified, likely small interceptor missile. He promised to share details soon.",
-      "url": "https://t.me/OSINTLive/608395"
+      "publishedAt": "2027-01-01T10:41:40+00:00",
+      "text": "WarTranslated\nZelensky tells The Atlantic that Ukraine will be ready to support the Baltic states if Russia attacks them, because \"they supported us during this war.\" He adds that Ukraine would help any European country facing Russian aggression, not just Lithuania, Latvia and Estonia.",
+      "url": "https://t.me/OSINTLive/608406"
     },
     {
-      "id": "OSINTLive/608394",
+      "id": "OSINTLive/608404",
       "channel": "osintlive",
       "channelName": "OSINT Live",
-      "theater": "Global",
+      "theater": "Middle East",
       "tier": "Aggregator",
       "lang": "en",
       "translatedFrom": null,
-      "publishedAt": "2027-01-01T09:41:16+00:00",
-      "text": "WarTranslated\nHappy New Year 2027, dear followers! May the news you get in 2027 be timely and true.",
-      "url": "https://t.me/OSINTLive/608394"
+      "publishedAt": "2027-01-01T10:41:39+00:00",
+      "text": "Syria's Sharaa observed New Year celebrations outside Damascus.",
+      "url": "https://t.me/OSINTLive/608404"
     },
     {
-      "id": "OSINTLive/608392",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
+      "id": "DeepStateUA/24359",
+      "channel": "DeepStateUA",
+      "channelName": "DeepState UA",
+      "theater": "Ukraine / Europe",
+      "tier": "OSINT Telemetry",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-01T10:36:40+00:00",
+      "text": "[UK→EN] 🏹 In 2026, the increase in the occupied territories amounted to 846.2 square km of Ukrainian territory — 5.1 times less than in 2025\n\n🇷🇺 Summing up this year, we can safely say that the enemy has slowed down at least 5 times. The tactics of Katsap infiltrations without an ocean of infantry sent to slaughter in the name of General Gerasimov ceases to work.\n\n🤯 But there is another interesting metric. In the first half…",
+      "url": "https://t.me/DeepStateUA/24359"
+    },
+    {
+      "id": "rybar_in_english/36846",
+      "channel": "rybar_in_english",
+      "channelName": "Rybar (EN)",
+      "theater": "Ukraine / Europe",
+      "tier": "Counter-Narrative",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T10:34:49+00:00",
+      "text": "• 📝The Intelligence Race📝\n\nPicture this: a single construction site in Tennessee is about to overtake 27 countries with a combined population of 450 million in computing power. And this isn't a forecast for 2030, but a matter of months away.\n\nAccording to the European Commission's assessment, AI computing power is distributed as follows: the US has 28 GW, China has 4 GW, and the EU has about 2 GW. The Memphis data ce…",
+      "url": "https://t.me/rybar_in_english/36846"
+    },
+    {
+      "id": "englishabuali/84046",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
       "tier": "Aggregator",
       "lang": "en",
       "translatedFrom": null,
-      "publishedAt": "2027-01-01T09:41:15+00:00",
-      "text": "RT @CNBC: This was a terrible year for the housing market. Mortgage rates shot higher, consumer confidence plummeted, the stock market sank and global and domestic political volatility ran high. Existing home sales will likely end the year with the worst reading since 1995, according to Lawrence Yun, chief economist for the National Association of Realtors.\n\nYun doesn’t think things will get better in 2027. http://cn…",
-      "url": "https://t.me/OSINTLive/608392"
+      "publishedAt": "2027-01-01T10:28:03+00:00",
+      "text": "“New Year’s” celebrations tonight in the city of Rotterdam, Netherlands: massive fireworks and the detonation of a fuel bomb. To comment, follow this link",
+      "url": "https://t.me/englishabuali/84046"
     },
     {
-      "id": "OSINTLive/608393",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
+      "id": "englishabuali/84045",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
       "tier": "Aggregator",
       "lang": "en",
       "translatedFrom": null,
-      "publishedAt": "2027-01-01T09:41:15+00:00",
-      "text": "RT @cpscott16: Donald Trump doesn’t need to convict a single American under the Communist Control Act to make it effective.\n\nHe just needs to make people spend their life savings defending themselves against the federal government. Even when they are inevitably found innocent.\n\nHe uses this tactic in business.",
-      "url": "https://t.me/OSINTLive/608393"
+      "publishedAt": "2027-01-01T10:17:36+00:00",
+      "text": "“New Year’s” celebrations tonight in the city of Rotterdam, Netherlands: massive fireworks and the detonation of a fuel bomb.\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84045"
+    },
+    {
+      "id": "mod_russia_en/31466",
+      "channel": "mod_russia_en",
+      "channelName": "Russian MoD (EN)",
+      "theater": "Ukraine / Europe",
+      "tier": "Counter-Narrative",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T10:13:51+00:00",
+      "text": "💥 Before the ceasefire regime, from 26 to 30 December 2026, the Armed Forces of the Russian Federation carried out one massive and nine group strikes, which hit enterprises of the Ukrainian defence industry, production and storage areas of unmanned aerial…",
+      "url": "https://t.me/mod_russia_en/31466"
+    },
+    {
+      "id": "mod_russia_en/31465",
+      "channel": "mod_russia_en",
+      "channelName": "Russian MoD (EN)",
+      "theater": "Ukraine / Europe",
+      "tier": "Counter-Narrative",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T10:13:16+00:00",
+      "text": "Russian Defence Ministry reports on progress of special military operation (26 December 2026–1 January 2027) ❗️ In accordance with the order of the Supreme Commander-in-Chief of the Russian Armed Forces, all the Groups of Forces deployed in the special military…",
+      "url": "https://t.me/mod_russia_en/31465"
+    },
+    {
+      "id": "mod_russia_en/31464",
+      "channel": "mod_russia_en",
+      "channelName": "Russian MoD (EN)",
+      "theater": "Ukraine / Europe",
+      "tier": "Counter-Narrative",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T10:12:54+00:00",
+      "text": "Russian Defence Ministry reports on progress of special military operation (26 December 2026–1 January 2027)\n\n❗️ In accordance with the order of the Supreme Commander-in-Chief of the Russian Armed Forces, all the Groups of Forces deployed in the special military operation zone strictly observe the ceasefire from 00:01 of 31 December remaining in previously taken lines and positions.\n\nDespite the announcement of a cea…",
+      "url": "https://t.me/mod_russia_en/31464"
+    },
+    {
+      "id": "englishabuali/84044",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T10:01:33+00:00",
+      "text": "Gaza Strip: Fatality in third UAV strike since midnight – a total of 14 Gazan fatalities from IDF fire in the new calendar year A short time ago, a UAV struck the al-Razayneh family home in the Jabaliya refugee camp. According to Gazan journalists, there…",
+      "url": "https://t.me/englishabuali/84044"
+    },
+    {
+      "id": "englishabuali/84042",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T09:54:13+00:00",
+      "text": "One killed and 40 injured in last night's riots in Beirut between Lebanese security forces and Hezbollah activists\n\nA Hezbollah activist, Hasham Abu al-Hasan, was killed by a tear gas grenade that struck his neck. He served as a supervisor at Nasrallah's tomb compound.\n\nIn addition, 10 Lebanese Army soldiers were injured (as a result of a hand grenade), and another 30 Hezbollah supporters were wounded in clashes with…",
+      "url": "https://t.me/englishabuali/84042"
     },
     {
       "id": "englishabuali/84040",
@@ -249,30 +357,6 @@
       "url": "https://t.me/englishabuali/84039"
     },
     {
-      "id": "englishabuali/84038",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T08:10:03+00:00",
-      "text": "IDF Spokesperson: In 2026, 113 IDF fallen soldiers were recorded according to the following breakdown:\n\n50 fallen in operational activity\n19 from illness\n13 in civilian road accidents\nand 5 in other circumstances that we cannot specify.\n\nAn additional 26 cases are being investigated under suspicion of suicide, including 16 conscript soldiers, 7 reservists, and 3 career soldiers.\n\none comment",
-      "url": "https://t.me/englishabuali/84038"
-    },
-    {
-      "id": "englishabuali/84036",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T07:57:59+00:00",
-      "text": "Official Iranian channels are publishing footage distributed this morning by the hacker group Khantala, which claims it is from the \"Robotics Division,\" whose goal is to produce one million miniature drones to carry out disruption operations in various countries.\n\nIn the footage, IDF soldiers can be seen assembling drones.\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84036"
-    },
-    {
       "id": "idfofficial/19692",
       "channel": "idfofficial",
       "channelName": "IDF Official",
@@ -283,30 +367,6 @@
       "publishedAt": "2027-01-01T07:41:27+00:00",
       "text": "Joint IDF and ISA announcement:\n\nThe IDF and ISA eliminated two Hamas terrorists, one of them infiltrated Israeli territory during the October 7th Massacre\n\nEarlier this week (Wednesday), the IDF and ISA struck in the central Gaza Strip and eliminated the terrorist Baraa Hassan Muhammad Taha, a Nukhba cell commander in Hamas’ military wing.\n\nThe terrorist infiltrated Israeli territory during the October 7th Massacre.…",
       "url": "https://t.me/idfofficial/19692"
-    },
-    {
-      "id": "englishabuali/84035",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T07:40:18+00:00",
-      "text": "The start of the new civil year in the Gaza Strip: 13 killed by IDF fire since midnight 1. Earlier tonight, according to Gazan sources, 7 members of the al-Khalili family were killed in the Tuffah neighborhood in eastern Gaza City as a result of IDF artillery…",
-      "url": "https://t.me/englishabuali/84035"
-    },
-    {
-      "id": "englishabuali/84034",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T07:40:05+00:00",
-      "text": "The start of the new civil year in the Gaza Strip: 13 killed by IDF fire since midnight\n\n1. Earlier tonight, according to Gazan sources, 7 members of the al-Khalili family were killed in the Tuffah neighborhood in eastern Gaza City as a result of IDF artillery shelling.\n\n2. Afterwards, it was reported that two people were killed in an Israeli UAV strike early in the morning near the technological college in Deir al-B…",
-      "url": "https://t.me/englishabuali/84034"
     },
     {
       "id": "mod_russia_en/31463",
@@ -401,7 +461,7 @@
       "lang": "en",
       "translatedFrom": "uk",
       "publishedAt": "2026-12-31T22:15:02+00:00",
-      "text": "[UK→EN] 🎄 Happy New Year, Ukraine!\n\nThe year 2027 has come.\n\nOnce upon a time, our grandmothers used to say at the festive table, \"Let there be no war.\" Now this is the most cherished desire in every Ukrainian family.\n\nWe wish you a peaceful sky. Quiet nights. A call from the person you are waiting for. The return home of all our people from the front, from captivity, from abroad. And that this year we finally repelled the e…",
+      "text": "[UK→EN] 🎄 Happy New Year, Ukraine!\n\nThe year 2027 has come.\n\nOnce upon a time, our grandmothers used to say at the festive table, \"Let there be no war.\" Now this is the most cherished wish in every Ukrainian family.\n\nWe wish you a peaceful sky. Quiet nights. A call from the person you are waiting for. The return home of all our people from the front, from captivity, from abroad. And that this year we finally repelled the ene…",
       "url": "https://t.me/GeneralStaffZSU/43349"
     },
     {
@@ -473,7 +533,7 @@
       "lang": "en",
       "translatedFrom": "es",
       "publishedAt": "2026-12-31T20:25:30+00:00",
-      "text": "[ES→EN] In recent days, a helicopter flew over residential areas of Bauta, Artemisa province. Recordings sent by citizens to our media show the passage of an aircraft from different points, in the midst of the military movements that are reported in various areas of Cuba after the US attack against military installations in Havana.\n\nAre there military movements in your area? We read you 👇🏽\n\n📹 5 MB",
+      "text": "[ES→EN] In recent days, a helicopter flew over residential areas of Bauta, Artemisa province. Recordings sent by citizens to our media show the passage of an aircraft from different points, in the midst of the military movements that are reported in various areas of Cuba after the US attack against military installations in Havana.\n\nAre there military movements in your area? We read you 👇🏽\n\n📹 5MB",
       "url": "https://t.me/eltoquecom/3128"
     },
     {
@@ -569,7 +629,7 @@
       "lang": "en",
       "translatedFrom": "uk",
       "publishedAt": "2026-12-31T18:29:01+00:00",
-      "text": "[UK→EN] Ceasefire status\n\nThe ceasefire came into effect on December 30 at 11:01 p.m. It is designed for 48 hours, operates throughout the territory of Ukraine and covers all types of weapons.\n\nSince the beginning of the day, Russia has not launched missile strikes, used aerial bombs, and has not carried out massive drone attacks.\n\nHowever, violations are recorded. Since the beginning of the second phase of the ceasefire, as…",
+      "text": "[UK→EN] Ceasefire status\n\nThe ceasefire came into effect on December 30 at 11:01 p.m. It is designed for 48 hours, operates throughout the territory of Ukraine and covers all types of weapons.\n\nSince the beginning of the day, Russia has not launched missile strikes, used aerial bombs, and has not carried out massive drone attacks.\n\nHowever, violations are recorded. Since the beginning of the second stage of the ceasefire reg…",
       "url": "https://t.me/GeneralStaffZSU/43346"
     },
     {
@@ -681,18 +741,6 @@
       "url": "https://t.me/war_monitor/48656"
     },
     {
-      "id": "mod_russia_en/31460",
-      "channel": "mod_russia_en",
-      "channelName": "Russian MoD (EN)",
-      "theater": "Ukraine / Europe",
-      "tier": "Counter-Narrative",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2026-12-31T15:14:44+00:00",
-      "text": "Layer by layer, printing skills for Victory\n\n🛠 At their own laboratory, specialists from the 31st Unmanned Systems Battalion design and 3D-print components for drone frames, mounts and mounting assemblies.\n\n🤝 The engineers work closely with drone teams rapidly adapting equipment to meet specific mission requirements and reducing the time needed to restore equipment to service.\n\n📍 Zaporozhye direction\n\n🔹 Russian Defen…",
-      "url": "https://t.me/mod_russia_en/31460"
-    },
-    {
       "id": "ukraine_context/11169",
       "channel": "ukraine_context",
       "channelName": "Ukraine Context",
@@ -753,18 +801,6 @@
       "url": "https://t.me/war_monitor/48655"
     },
     {
-      "id": "mod_russia_en/31459",
-      "channel": "mod_russia_en",
-      "channelName": "Russian MoD (EN)",
-      "theater": "Ukraine / Europe",
-      "tier": "Counter-Narrative",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2026-12-31T12:32:22+00:00",
-      "text": "⚡️ Three hundred fifty Russian servicemen were returned from the territory controlled by the Kiev regime.\n\nIn exchange, 350 AFU prisoners of war were transferred.\n\nAfter the necessary psychological and medical assistance has been provided, all the released servicemen will be taken to the Russian Federation for treatment and rehabilitation in medical institutions of the Russian Defence Ministry.\n\nIn total, 700 Russian…",
-      "url": "https://t.me/mod_russia_en/31459"
-    },
-    {
       "id": "kpszsu/109108",
       "channel": "kpszsu",
       "channelName": "Ukrainian Air Force",
@@ -797,32 +833,8 @@
       "lang": "en",
       "translatedFrom": "uk",
       "publishedAt": "2026-12-31T11:21:57+00:00",
-      "text": "[UK→EN] New Year — on home soil: seven Air Force soldiers returned from captivity\n➖➖➖➖➖➖➖➖➖\nToday, on the last day of 2026, seven Air Force servicemen returned home. They will celebrate the New Year in Ukraine. Not so long ago, their families could only dream of such a holiday.\n\nWith return:\n\nsenior soldier Oleg Moroz\nsoldier Mykola Babenko\nsoldier Yevgeny Berestenko\nsoldier Mykola Zhurba\nsoldier Serhii Naselevskyi\nsoldier O…",
+      "text": "[UK→EN] New Year — on home soil: seven Air Force soldiers returned from captivity\n➖➖➖➖➖➖➖➖➖\nToday, on the last day of 2026, seven Air Force servicemen returned home. They will celebrate the New Year in Ukraine. Not so long ago, their families could only dream of such a holiday.\n\nWith return:\n\nsenior soldier Oleg Moroz\nsoldier Mykola Babenko\nsoldier Yevgeny Berestenko\nsoldier Mykola Zhurba\nsoldier Serhiy Naselevskyi\nsoldier O…",
       "url": "https://t.me/kpszsu/109107"
-    },
-    {
-      "id": "mod_russia_en/31458",
-      "channel": "mod_russia_en",
-      "channelName": "Russian MoD (EN)",
-      "theater": "Ukraine / Europe",
-      "tier": "Counter-Narrative",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2026-12-31T11:03:15+00:00",
-      "text": "Before the ceasefire regime, units of the Sever Group of Forces inflicted fire damage on manpower and hardware of a mechanised brigade of the AFU and a territorial defence brigade close to Tsupovka, Kolodeznoye, and Sonino (Kharkov region). 💥 In Sumy region…",
-      "url": "https://t.me/mod_russia_en/31458"
-    },
-    {
-      "id": "ukraine_context/11167",
-      "channel": "ukraine_context",
-      "channelName": "Ukraine Context",
-      "theater": "Ukraine / Europe",
-      "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2026-12-31T10:16:48+00:00",
-      "text": "[UK→EN] The final stage of this year's prisoner exchange will take place today. Buses from both sides have already arrived at the Belarusian-Ukrainian border. In a few hours, another 350 Ukrainians will be at home.",
-      "url": "https://t.me/ukraine_context/11167"
     }
   ]
 }
