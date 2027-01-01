@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T17:12:50Z",
+  "updatedAt": "2027-01-01T17:50:25Z",
   "maxAgeHours": 24,
   "channelCount": 15,
   "channels": [
@@ -18,7 +18,7 @@
       "theater": "Cuba / Caribbean",
       "tier": "Ground Press",
       "lang": "es",
-      "count": 2,
+      "count": 1,
       "ok": true
     },
     {
@@ -63,7 +63,7 @@
       "theater": "Middle East",
       "tier": "Official",
       "lang": "en",
-      "count": 2,
+      "count": 3,
       "ok": true
     },
     {
@@ -99,7 +99,7 @@
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
       "lang": "uk",
-      "count": 4,
+      "count": 3,
       "ok": true
     },
     {
@@ -117,7 +117,7 @@
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
       "lang": "uk",
-      "count": 4,
+      "count": 3,
       "ok": true
     },
     {
@@ -140,6 +140,114 @@
     }
   ],
   "items": [
+    {
+      "id": "OSINTLive/608477",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T17:44:42+00:00",
+      "text": "Faytuks News\nUK diplomatic staff have been temporarily withdrawn from Iran \"due to the security situation\"\n\n#Iran #FCDOTravelAdvice UK staff have been temporarily withdrawn due to the security situation. Our embassy continues to operate remotely https://ow.ly/z84i510kqAT - FCDO Travel Advice",
+      "url": "https://t.me/OSINTLive/608477"
+    },
+    {
+      "id": "OSINTLive/608476",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Cuba / Caribbean",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T17:44:40+00:00",
+      "text": "OSINTdefender\nCuban officials allowed media access to inspect several drones, asserting that the U.S. strike on the Havana port shipyard did not destroy them all, according to CNN Havana bureau chief Patrick Oppmann. Cuban officials said the drones are solely for defensive purposes and lack the range to reach the United States.\n\nThe White House said on December 28th that U.S. forces destroyed all targeted offensive w…",
+      "url": "https://t.me/OSINTLive/608476"
+    },
+    {
+      "id": "OSINTLive/608474",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T17:44:38+00:00",
+      "text": "Trump is set to meet again with top national security officials Friday to discuss Iran, a U.S. official said. - Axios",
+      "url": "https://t.me/OSINTLive/608474"
+    },
+    {
+      "id": "OSINTLive/608475",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Global",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T17:44:38+00:00",
+      "text": "NEW: The UK has temporarily withdrawn staff from its embassy in Tehran over security concerns.",
+      "url": "https://t.me/OSINTLive/608475"
+    },
+    {
+      "id": "OSINTLive/608473",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T17:44:37+00:00",
+      "text": "Visioner\nBREAKING | 🇮🇱🇮🇷🇺🇸‼️‼️ Israeli security officials have instructed several government ministers to prepare for a possible war with Iran within the past 24 hours, according to Channel 12.\n\nNo operational details were disclosed, and some officials were instructed to avoid measures that could trigger public panic. KAN News reports that Israeli National Security Adviser Nitzan Alon is expected to brief ministers o…",
+      "url": "https://t.me/OSINTLive/608473"
+    },
+    {
+      "id": "OSINTLive/608472",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T17:44:31+00:00",
+      "text": "OSINTtechnical\nThe UK has temporarily withdrawn its embassy staff from Iran due to “the security situation,” the British Foreign Office announced this evening.",
+      "url": "https://t.me/OSINTLive/608472"
+    },
+    {
+      "id": "eltoquecom/3138",
+      "channel": "eltoquecom",
+      "channelName": "elTOQUE",
+      "theater": "Cuba / Caribbean",
+      "tier": "Ground Press",
+      "lang": "en",
+      "translatedFrom": "es",
+      "publishedAt": "2027-01-01T17:35:07+00:00",
+      "text": "[ES→EN] Update of informal currency market rates in Cuba\nDate: 01/01/2027\n\nImage 1: Representative rate of the informal market (elTOQUE)\n\nEUR: 1007.50 CUP\nUSD: 970.00 CUP\n\nThere are offers in the ranges:\nEUR: from 990.00 to 1020.00 CUP\nUSD: from 940.00 to 1070.00 CUP\n\nImage 2: Official exchange rates in Cuba",
+      "url": "https://t.me/eltoquecom/3138"
+    },
+    {
+      "id": "englishabuali/84059",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T17:28:57+00:00",
+      "text": "British Foreign Office:\n\nBritish staff members have been temporarily evacuated from Iran due to the security situation. Our embassy continues to operate remotely.\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84059"
+    },
+    {
+      "id": "idfofficial/19694",
+      "channel": "idfofficial",
+      "channelName": "IDF Official",
+      "theater": "Middle East",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T17:18:16+00:00",
+      "text": "IDF: In several strikes throughout the day in the Gaza Strip, the IDF eliminated more than five terrorists, including a sniper who infiltrated Israel during the October 7th Massacre\n\nThroughout the day (Friday), the IDF struck several locations across the Gaza Strip, eliminating terrorists from the Hamas and Islamic Jihad terrorist organizations, including:\n\n* Ahmed Khalil Ahmed Abu Samra, a sniper in Hamas' military…",
+      "url": "https://t.me/idfofficial/19694"
+    },
     {
       "id": "DeepStateUA/24360",
       "channel": "DeepStateUA",
@@ -177,30 +285,6 @@
       "url": "https://t.me/englishabuali/84058"
     },
     {
-      "id": "OSINTLive/608463",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Cuba / Caribbean",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T16:44:11+00:00",
-      "text": "OSINTdefender\nRT @natsecboogie: From @CNN_Oppmann we have a photo of one of the Cuban drones that survived the airstrikes conducted by the US military on December 28th.\n\nThe drone is another Skywalker X8 kit w/ a M8N style module on it. Also noted in the photo is the ESC affixed externally on the drone frame.\n\nCuban officials say attack failed to destroy all the drones and that they are only for defensive purposes, t…",
-      "url": "https://t.me/OSINTLive/608463"
-    },
-    {
-      "id": "OSINTLive/608462",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T16:44:05+00:00",
-      "text": "WATCH: Thousands of drones lit up the sky over Abu Dhabi last night to welcome the new year, forming massive portraits of the UAE’s leaders alongside messages of appreciation in Arabic as part of the Sheikh Zayed Festival.",
-      "url": "https://t.me/OSINTLive/608462"
-    },
-    {
       "id": "englishabuali/84057",
       "channel": "englishabuali",
       "channelName": "Abu Ali Express (EN)",
@@ -223,54 +307,6 @@
       "publishedAt": "2027-01-01T16:30:14+00:00",
       "text": "Fwd from @\n📝Traces in El-Fasher📝\nWSJ on genocide with a Ukrainian accent\n\nAround New Year's, The Wall Street Journal published a \"bombshell\" — Ukrainian fighters helped Sudanese rebels accused of killing thousands of civilians. Under the pretext of countering Russia, the Kyiv regime sent around 300 GUR operatives there to support the \"Rapid Support Forces.\" Kyrylo Budanov personally oversaw the operations.\n\nFor month…",
       "url": "https://t.me/rybar_in_english/36851"
-    },
-    {
-      "id": "OSINTLive/608461",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T16:13:54+00:00",
-      "text": "A U.S. E-3 Sentry AWACS aircraft was severely damaged and more than 10 U.S. personnel were injured when Iran launched missiles and drones at Prince Sultan Air Base in Saudi Arabia on March 27. Iranian state media IRIB has released footage it shows a Shahed-136 drone hitting and destroying the aircraft.",
-      "url": "https://t.me/OSINTLive/608461"
-    },
-    {
-      "id": "OSINTLive/608460",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Ukraine / Europe",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T16:13:50+00:00",
-      "text": "OSINTdefender\nNewly published video shows what appears to be an Iranian Shahed-136 one way attack drone diving into a parked U.S. Air Force E-3 \"Sentry\" Airborne Warning and Control System (AWACS) aircraft at Prince Sultan Air Base, Saudi Arabia, during the March 27th attack.\n\nImages posted to social media following the incident identified the aircraft as E-3G 81-0005. At least 10 U.S. service members were injured, a…",
-      "url": "https://t.me/OSINTLive/608460"
-    },
-    {
-      "id": "OSINTLive/608456",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Ukraine / Europe",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T16:13:46+00:00",
-      "text": "WarTranslated\nUkrainian President Volodymyr Zelensky says Ukraine is expecting three 48-hour ceasefires, the first in five years.",
-      "url": "https://t.me/OSINTLive/608456"
-    },
-    {
-      "id": "OSINTLive/608457",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Cuba / Caribbean",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T16:13:46+00:00",
-      "text": "OSINTdefender\nTop U.S. intelligence officials, including CIA Director John Ratcliffe and Director of National Intelligence Jay Clayton, recently addressed a letter to senior lawmakers on the House and Senate Intelligence Committees claiming that Cuba has been “moving forward rapidly” to develop its drone capabilities, saying Havana “remains an adversary with an ability to threaten U.S. interests.” According to CBS Ne…",
-      "url": "https://t.me/OSINTLive/608457"
     },
     {
       "id": "eltoquecom/3136",
@@ -403,18 +439,6 @@
       "publishedAt": "2027-01-01T12:29:54+00:00",
       "text": "Gaza Strip: Two killed in a UAV strike a short time ago on Al-Mazra’a Street in Deir al-Balah in the center of the Strip The home of the Al-Azaizeh family, adjacent to the house of the mayor of Deir al-Balah (whose son was eliminated this morning), was attacked.…",
       "url": "https://t.me/englishabuali/84050"
-    },
-    {
-      "id": "englishabuali/84049",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T12:26:45+00:00",
-      "text": "Gaza Strip: Two killed in a UAV strike a short time ago on Al-Mazra’a Street in Deir al-Balah in the center of the Strip The home of the Al-Azaizeh family, adjacent to the house of the mayor of Deir al-Balah (whose son was eliminated this morning), was attacked.…",
-      "url": "https://t.me/englishabuali/84049"
     },
     {
       "id": "eltoquecom/3132",
@@ -585,18 +609,6 @@
       "url": "https://t.me/GeneralStaffZSU/43350"
     },
     {
-      "id": "eltoquecom/3130",
-      "channel": "eltoquecom",
-      "channelName": "elTOQUE",
-      "theater": "Cuba / Caribbean",
-      "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
-      "publishedAt": "2026-12-31T22:59:01+00:00",
-      "text": "[ES→EN] Is the dollar heading up or down? What can happen to the rate in the next 24 hours? 🤔\n\nSami shows you his daily dollar forecast on a visual card: expected direction, probability, range and explanation of the result.\n\n💱 Don't just check how the dollar is doing. See how it looks tomorrow.\n\nDownload the app and try it for free:\n📌App Store: https://ltq.cx/jQJ\n📌Play Store: https://ltq.cx/pvA",
-      "url": "https://t.me/eltoquecom/3130"
-    },
-    {
       "id": "DeepStateUA/24358",
       "channel": "DeepStateUA",
       "channelName": "DeepState UA",
@@ -629,7 +641,7 @@
       "lang": "en",
       "translatedFrom": "uk",
       "publishedAt": "2026-12-31T22:15:02+00:00",
-      "text": "[UK→EN] 🎄 Happy New Year, Ukraine!\n\nThe year 2027 has come.\n\nOnce upon a time, our grandmothers used to say at the festive table, \"Let there be no war.\" Now this is the most cherished wish in every Ukrainian family.\n\nWe wish you a peaceful sky. Quiet nights. A call from the person you are waiting for. The return home of all our people from the front, from captivity, from abroad. And that this year we finally repelled the ene…",
+      "text": "[UK→EN] 🎄 Happy New Year, Ukraine!\n\nThe year 2027 has come.\n\nOnce upon a time, our grandmothers used to say at the festive table, \"Let there be no war.\" Now this is the most cherished desire in every Ukrainian family.\n\nWe wish you a peaceful sky. Quiet nights. A call from the person you are waiting for. The return home of all our people from the front, from captivity, from abroad. And that this year we finally repelled the e…",
       "url": "https://t.me/GeneralStaffZSU/43349"
     },
     {
@@ -725,7 +737,7 @@
       "lang": "en",
       "translatedFrom": "uk",
       "publishedAt": "2026-12-31T18:29:01+00:00",
-      "text": "[UK→EN] Ceasefire status\n\nThe ceasefire came into effect on December 30 at 11:01 p.m. It is designed for 48 hours, operates throughout the territory of Ukraine and covers all types of weapons.\n\nSince the beginning of the day, Russia has not launched missile strikes, used aerial bombs, and has not carried out massive drone attacks.\n\nHowever, violations are recorded. Since the beginning of the second stage of the ceasefire reg…",
+      "text": "[UK→EN] Ceasefire status\n\nThe ceasefire came into effect on December 30 at 11:01 p.m. It is designed for 48 hours, operates throughout the territory of Ukraine and covers all types of weapons.\n\nSince the beginning of the day, Russia has not launched missile strikes, used aerial bombs, and has not carried out massive drone attacks.\n\nHowever, violations are recorded. Since the beginning of the second phase of the ceasefire, as…",
       "url": "https://t.me/GeneralStaffZSU/43346"
     },
     {
@@ -751,42 +763,6 @@
       "publishedAt": "2026-12-31T17:52:38+00:00",
       "text": "#USA\n\nRaytheon’s $548.5 million U.S. Navy contract covers 12 Next Generation Jammer Mid-Band Extended shipsets: 10 for the Navy and two for the Royal Australian Air Force. The systems will equip EA-18G Growler aircraft, with contract work expected to finish by July 2031.\n\nSubscribe to @OSINTdefender | 💬 Chat room",
       "url": "https://t.me/OSINTdefender/21032"
-    },
-    {
-      "id": "diario14ymedio/4809",
-      "channel": "diario14ymedio",
-      "channelName": "14ymedio",
-      "theater": "Cuba / Caribbean",
-      "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
-      "publishedAt": "2026-12-31T17:49:49+00:00",
-      "text": "[ES→EN] 🗞🇨🇺☁️ We wish a happy New Year's Eve to all our readers this Thursday and a successful 2027. We share the notes that can be read with VPN from Cuba:\n\n📉 #Editorial 2026, the year of the debacle https://bit.ly/4lxHAqR\n\n🥖 #DayPhoto Saying goodbye to the year in a line to buy bread https://bit.ly/4AQcn64\n\n🎯 Against whom is the regime preparing to fight?, by Reinaldo Escobar https://bit.ly/4DrGWBL\n\n✈️ US tanker planes con…",
-      "url": "https://t.me/diario14ymedio/4809"
-    },
-    {
-      "id": "ukraine_context/11175",
-      "channel": "ukraine_context",
-      "channelName": "Ukraine Context",
-      "theater": "Ukraine / Europe",
-      "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2026-12-31T17:30:42+00:00",
-      "text": "[UK→EN] Many personnel decisions are being prepared. And not only in the diplomatic corps.",
-      "url": "https://t.me/ukraine_context/11175"
-    },
-    {
-      "id": "DeepStateUA/24357",
-      "channel": "DeepStateUA",
-      "channelName": "DeepState UA",
-      "theater": "Ukraine / Europe",
-      "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2026-12-31T17:16:44+00:00",
-      "text": "[UK→EN] ⚔️ Video with the commander of 129 OVMBr about a successful operation to recapture territory near Vilkhuvatka in Kharkiv Oblast\n\n🤝 With the joint efforts of 475 OSHP, 120 ORP, 129 OVMBr and related units, countermeasures were carried out, as a result of which many Katsap bastards were captured.\n\n🚰 Near Ustinivka, it was possible to surround the enemy group, which was accumulating for further infiltrations to the west…",
-      "url": "https://t.me/DeepStateUA/24357"
     }
   ]
 }
