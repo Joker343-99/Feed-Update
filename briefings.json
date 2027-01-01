@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:38:20Z",
+  "updatedAt": "2027-01-01T00:22:34Z",
   "briefings": [
     {
       "id": "b-1",
@@ -107,7 +107,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 23:38 UTC",
+      "lastUpdated": "2027-01-01 00:22 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -145,7 +145,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 23:38 UTC",
+      "lastUpdated": "2027-01-01 00:22 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -155,15 +155,15 @@
       "sourceUrl": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/"
     },
     {
-      "id": "news-62f8041380",
-      "title": "Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba",
+      "id": "news-deedc35a9c",
+      "title": "Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba (Updated)",
       "category": "Aviation & OSINT",
       "region": "Cuba",
       "date": "2026-12-31",
       "lat": 21.5218,
       "lon": -77.7812,
       "bluf": "As a tumultuous 2026 enters its last hours, President Donald Trump is reportedly considering a new wave of attacks on Iran , and U.S. aerial refueling tankers are headed back toward the Middle East. A senior IDF official told us Israel would almost certainly be involved. At the same time, Washington is still...",
-      "summary": "Aerial refueling tankers are heading back to the Middle East while air operations surrounding Cuba ramp-up. The post Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba appeared first on TWZ .",
+      "summary": "Aerial refueling tankers are heading back to the Middle East while air operations continue over Cuba. The post Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba (Updated) appeared first on TWZ...",
       "body": "As a tumultuous 2026 enters its last hours, President Donald Trump is reportedly considering a new wave of attacks on Iran , and U.S. aerial refueling tankers are headed back toward the Middle East. A senior IDF official told us Israel would almost certainly be involved. At the same time, Washington is still weighing how to respond if Cuba retaliates for Monday’s U.S. attack on Havana .\n\nThursday afternoon, U.S. President Donald Trump told Axios he has yet to make a decision on attacking Iran again.\n\n“I can’t tell you,” he said. “We haven’t made a decision. No decisions yet.”\n\nSource: The War Zone — Read full article at the source link below.",
       "established": [
         "Reported by The War Zone on 2026-12-31: As a tumultuous 2026 enters its last hours, President Donald Trump is reportedly considering a new wave of attacks on Iran , and U.S. aerial refueling tankers are headed back toward the Middle East. A senior IDF official told us Israel would almost certainly be involved. At the same time, Washington is still weighing how to respond if Cuba retaliates for Monday’s U.S. attack on Havana .",
@@ -183,7 +183,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 23:38 UTC",
+      "lastUpdated": "2027-01-01 00:22 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-31)",
@@ -221,7 +221,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 23:38 UTC",
+      "lastUpdated": "2027-01-01 00:22 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-31)",
@@ -259,7 +259,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 23:38 UTC",
+      "lastUpdated": "2027-01-01 00:22 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-31)",
@@ -297,7 +297,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 23:38 UTC",
+      "lastUpdated": "2027-01-01 00:22 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -335,7 +335,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 23:38 UTC",
+      "lastUpdated": "2027-01-01 00:22 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -373,7 +373,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 23:38 UTC",
+      "lastUpdated": "2027-01-01 00:22 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -411,7 +411,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 23:38 UTC",
+      "lastUpdated": "2027-01-01 00:22 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-31)",
@@ -449,7 +449,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 23:38 UTC",
+      "lastUpdated": "2027-01-01 00:22 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-31)",
@@ -486,7 +486,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 23:38 UTC",
+      "lastUpdated": "2027-01-01 00:22 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2026-12-31)",
@@ -524,7 +524,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 23:38 UTC",
+      "lastUpdated": "2027-01-01 00:22 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -562,7 +562,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 23:38 UTC",
+      "lastUpdated": "2027-01-01 00:22 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -600,7 +600,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 23:38 UTC",
+      "lastUpdated": "2027-01-01 00:22 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-30)",
@@ -638,7 +638,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 23:38 UTC",
+      "lastUpdated": "2027-01-01 00:22 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-30)",
@@ -676,7 +676,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 23:38 UTC",
+      "lastUpdated": "2027-01-01 00:22 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-30)",
@@ -714,7 +714,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 23:38 UTC",
+      "lastUpdated": "2027-01-01 00:22 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -752,7 +752,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 23:38 UTC",
+      "lastUpdated": "2027-01-01 00:22 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -789,7 +789,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 23:38 UTC",
+      "lastUpdated": "2027-01-01 00:22 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-29)",
@@ -827,7 +827,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 23:38 UTC",
+      "lastUpdated": "2027-01-01 00:22 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -865,7 +865,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 23:38 UTC",
+      "lastUpdated": "2027-01-01 00:22 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -903,7 +903,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2026-12-31 23:38 UTC",
+      "lastUpdated": "2027-01-01 00:22 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
@@ -917,7 +917,7 @@
       "title": "Green earthquake (Magnitude 6M, Depth:67km) in South Of Java, Indonesia 31/12/2026 02:17 UTC, [unknown].",
       "category": "Natural Hazards",
       "region": "South Of Java, Indonesia",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "lat": -9.4194,
       "lon": 111.8264,
       "summary": "On 12/31/2026 2:17:00 AM, an earthquake occurred in South Of Java, Indonesia potentially affecting [unknown]. The earthquake had Magnitude 6M, Depth:67km.",
@@ -933,7 +933,7 @@
       "title": "Green earthquake (Magnitude 6M, Depth:186.875km) in Argentina 30/12/2026 13:08 UTC, Few people affected in MMI",
       "category": "Natural Hazards",
       "region": "Argentina",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "lat": -23.9806,
       "lon": -66.7402,
       "summary": "On 12/30/2026 1:08:41 PM, an earthquake occurred in Argentina potentially affecting Few people affected in MMI IV. The earthquake had Magnitude 6M, Depth:186.875km.",
@@ -949,7 +949,7 @@
       "title": "Green forest fire notification in South Sudan, Central African Republic",
       "category": "Natural Hazards",
       "region": "South Sudan, Central African Republic",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "lat": 6.0035,
       "lon": 26.8184,
       "summary": "On 30/12/2026, a forest fire started in South Sudan, Central African Republic, until 31/12/2026.",
@@ -965,7 +965,7 @@
       "title": "Green forest fire notification in Nigeria",
       "category": "Natural Hazards",
       "region": "Nigeria",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "lat": 10.7517,
       "lon": 5.5565,
       "summary": "On 30/12/2026, a forest fire started in Nigeria, until 31/12/2026.",
@@ -981,9 +981,9 @@
       "title": "Green forest fire notification in Australia",
       "category": "Natural Hazards",
       "region": "Australia",
-      "date": "2026-12-31",
-      "lat": -22.5005,
-      "lon": 132.518,
+      "date": "2027-01-01",
+      "lat": -22.5,
+      "lon": 132.5181,
       "summary": "On 29/12/2026, a forest fire started in Australia, until 31/12/2026.",
       "body": "On 29/12/2026, a forest fire started in Australia, until 31/12/2026.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
       "watchpoints": [
@@ -993,20 +993,20 @@
       "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034813"
     },
     {
-      "id": "gdacs-1034804",
+      "id": "gdacs-1034796",
       "title": "Green forest fire notification in Australia",
       "category": "Natural Hazards",
       "region": "Australia",
-      "date": "2026-12-31",
-      "lat": -29.9889,
-      "lon": 131.5107,
+      "date": "2027-01-01",
+      "lat": -17.2565,
+      "lon": 134.1723,
       "summary": "On 29/12/2026, a forest fire started in Australia, until 31/12/2026.",
       "body": "On 29/12/2026, a forest fire started in Australia, until 31/12/2026.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
       "watchpoints": [
         "GDACS Alert Level: Green",
         "Cross-check local emergency notices and satellite imagery for evolving impact."
       ],
-      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034804"
+      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034796"
     },
     {
       "id": "eonet-EONET_27375",
