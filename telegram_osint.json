@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T17:50:25Z",
+  "updatedAt": "2027-01-01T18:39:05Z",
   "maxAgeHours": 24,
   "channelCount": 15,
   "channels": [
@@ -45,7 +45,7 @@
       "theater": "Global",
       "tier": "Aggregator",
       "lang": "en",
-      "count": 3,
+      "count": 1,
       "ok": true
     },
     {
@@ -90,7 +90,7 @@
       "theater": "Ukraine / Europe",
       "tier": "Official",
       "lang": "uk",
-      "count": 6,
+      "count": 5,
       "ok": true
     },
     {
@@ -108,7 +108,7 @@
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
       "lang": "uk",
-      "count": 0,
+      "count": 1,
       "ok": true
     },
     {
@@ -141,6 +141,102 @@
   ],
   "items": [
     {
+      "id": "englishabuali/84063",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T18:34:43+00:00",
+      "text": "Documentation from March 2026 published now for the first time:\nAn Iranian UAV of the Shahed 136 model strikes an American E-3 Sentry aircraft, which is used for early warning and airborne control (AWACS), at the Al Amir Sultan Air Force Base in Saudi Arabia.\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84063"
+    },
+    {
+      "id": "rybar_in_english/36853",
+      "channel": "rybar_in_english",
+      "channelName": "Rybar (EN)",
+      "theater": "Ukraine / Europe",
+      "tier": "Counter-Narrative",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T18:29:38+00:00",
+      "text": "• 📝Chronicles of the special military operation📝\nfor January 1, 2027\n\n🧨January first turned out to be relatively calm. Both sides consistently reported local violations, but there were no strikes on deep territory.\n\nIn Kyiv, emergency power outages occurred. Online, messages appeared about alleged missile launches toward Rostov Region. Subsequently, this information was not confirmed.\n\nIn Belgorod and Kursk Regions,…",
+      "url": "https://t.me/rybar_in_english/36853"
+    },
+    {
+      "id": "war_monitor/48658",
+      "channel": "war_monitor",
+      "channelName": "War Monitor",
+      "theater": "Ukraine / Europe",
+      "tier": "OSINT Telemetry",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-01T18:27:18+00:00",
+      "text": "[UK→EN] We remind you that the ceasefire regime is valid until 23:01 of the current day.",
+      "url": "https://t.me/war_monitor/48658"
+    },
+    {
+      "id": "OSINTLive/608480",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T18:14:52+00:00",
+      "text": "OSINTdefender\nThe United Kingdom Foreign Commonwealth & Development Office has announced that all U.K. staff have been temporarily withdrawn from their embassy in Iran \"due to the security situation.\"\n\nThe withdrawal comes as President Donald J. Trump is reportedly weighing resuming major strikes on Iran amid frustration with attacks on commercial ships in the region and a lack of progress in negotiations.\n\nSource:…",
+      "url": "https://t.me/OSINTLive/608480"
+    },
+    {
+      "id": "OSINTLive/608479",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Ukraine / Europe",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T18:14:50+00:00",
+      "text": "Visioner\nBIG | 🇵🇱🇷🇺‼️‼️ Poland has formally protested to Russia after a Russian drone flew nearly 20 kilometers through Polish airspace during Moscow’s December 26 attack on Ukraine.\n\nAccording to Polish public broadcaster TVP, Warsaw delivered diplomatic protest notes in both capitals, attaching photographic evidence of the drone’s Russian origin. Poland’s Defense Ministry said the drone entered near Hrubieszów, rem…",
+      "url": "https://t.me/OSINTLive/608479"
+    },
+    {
+      "id": "OSINTLive/608478",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Cuba / Caribbean",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T18:14:47+00:00",
+      "text": "Visioner\nBIG | 🇺🇸🇨🇺‼️‼️ U.S. intelligence chiefs have warned Congress that Cuba is expanding its military drone program and deepening security ties with Washington’s adversaries, Axios reports.\n\nA newly declassified five-page letter dated December 31, signed by the heads of the ODNI, CIA, NSA and DIA, says Havana accelerated military preparations following the U.S. capture of Nicolás Maduro in early 2026. The agencie…",
+      "url": "https://t.me/OSINTLive/608478"
+    },
+    {
+      "id": "rybar_in_english/36852",
+      "channel": "rybar_in_english",
+      "channelName": "Rybar (EN)",
+      "theater": "Ukraine / Europe",
+      "tier": "Counter-Narrative",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T18:00:52+00:00",
+      "text": "• Fwd from @\n📝The year of choice has arrived📝\nRussia and Armenia — year-end summary\n\nArmenia's authorities' attempt to sit on two stools predictably backfired in 2026. Everything unfolded as we predicted after the more restrained 2025, when contradictions could still hide behind diplomatic formulations.\n\nThe course toward European integration and attempts to change legislation to comply with EU norms resulted in Russ…",
+      "url": "https://t.me/rybar_in_english/36852"
+    },
+    {
+      "id": "englishabuali/84060",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T17:52:05+00:00",
+      "text": "New York: Four people were evacuated to the hospital following a truck explosion in the East Village in Manhattan.\n\nThe condition of two of the injured is defined as critical, and one of them was trapped under the rubble.\n\nEmergency teams are checking the stability of the buildings adjacent to the explosion site.\n\nThe circumstances of the explosion are still unknown.\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84060"
+    },
+    {
       "id": "OSINTLive/608477",
       "channel": "osintlive",
       "channelName": "OSINT Live",
@@ -165,18 +261,6 @@
       "url": "https://t.me/OSINTLive/608476"
     },
     {
-      "id": "OSINTLive/608474",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T17:44:38+00:00",
-      "text": "Trump is set to meet again with top national security officials Friday to discuss Iran, a U.S. official said. - Axios",
-      "url": "https://t.me/OSINTLive/608474"
-    },
-    {
       "id": "OSINTLive/608475",
       "channel": "osintlive",
       "channelName": "OSINT Live",
@@ -187,30 +271,6 @@
       "publishedAt": "2027-01-01T17:44:38+00:00",
       "text": "NEW: The UK has temporarily withdrawn staff from its embassy in Tehran over security concerns.",
       "url": "https://t.me/OSINTLive/608475"
-    },
-    {
-      "id": "OSINTLive/608473",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T17:44:37+00:00",
-      "text": "Visioner\nBREAKING | 🇮🇱🇮🇷🇺🇸‼️‼️ Israeli security officials have instructed several government ministers to prepare for a possible war with Iran within the past 24 hours, according to Channel 12.\n\nNo operational details were disclosed, and some officials were instructed to avoid measures that could trigger public panic. KAN News reports that Israeli National Security Adviser Nitzan Alon is expected to brief ministers o…",
-      "url": "https://t.me/OSINTLive/608473"
-    },
-    {
-      "id": "OSINTLive/608472",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T17:44:31+00:00",
-      "text": "OSINTtechnical\nThe UK has temporarily withdrawn its embassy staff from Iran due to “the security situation,” the British Foreign Office announced this evening.",
-      "url": "https://t.me/OSINTLive/608472"
     },
     {
       "id": "eltoquecom/3138",
@@ -357,18 +417,6 @@
       "url": "https://t.me/englishabuali/84053"
     },
     {
-      "id": "englishabuali/84051",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T14:06:33+00:00",
-      "text": "Gaza Strip: Two killed in another strike in Khan Yunis in the south of the Strip\n\nGazan sources report two fatalities a short time ago in a UAV strike in the Al-Mazra'a – Al-Qarara area, in the Mawasi of Khan Yunis.\n\nThe deceased are:\nAbdallah Al-Abadla\nBaraa' Al-Abadla\n\n##\nThis brings the number of people killed by IDF fire since midnight to 19.\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84051"
-    },
-    {
       "id": "diario14ymedio/4810",
       "channel": "diario14ymedio",
       "channelName": "14ymedio",
@@ -429,18 +477,6 @@
       "url": "https://t.me/eltoquecom/3135"
     },
     {
-      "id": "englishabuali/84050",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T12:29:54+00:00",
-      "text": "Gaza Strip: Two killed in a UAV strike a short time ago on Al-Mazra’a Street in Deir al-Balah in the center of the Strip The home of the Al-Azaizeh family, adjacent to the house of the mayor of Deir al-Balah (whose son was eliminated this morning), was attacked.…",
-      "url": "https://t.me/englishabuali/84050"
-    },
-    {
       "id": "eltoquecom/3132",
       "channel": "eltoquecom",
       "channelName": "elTOQUE",
@@ -463,18 +499,6 @@
       "publishedAt": "2027-01-01T12:12:27+00:00",
       "text": "[UK→EN] In general, we analyzed the videos of Putin's New Year's address in 2023-2025 quite deeply and noticed an interesting trend. The official website of the Kremlin annually publishes the dictator's address, which creates his digital avatar, that is, the official Kremlin actively uses...",
       "url": "https://t.me/informnapalm/29288"
-    },
-    {
-      "id": "rybar_in_english/36847",
-      "channel": "rybar_in_english",
-      "channelName": "Rybar (EN)",
-      "theater": "Global",
-      "tier": "Counter-Narrative",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T12:00:40+00:00",
-      "text": "• Fwd from @\n📝A Road Without Guarantees📝\nthe name Donny doesn't help\n\nThe Armenian authorities have been talking for a year and a half about the \"Trump Route\" project (TRIPP), which is supposed to connect Azerbaijan with Nakhchivan and Turkey through Armenian Syunik. But what do the Armenians themselves think about it?\n\nAccording to a survey by the American IRI*, 51% of Armenian citizens do not support the declaratio…",
-      "url": "https://t.me/rybar_in_english/36847"
     },
     {
       "id": "ukraine_context/11180",
@@ -511,18 +535,6 @@
       "publishedAt": "2027-01-01T10:36:40+00:00",
       "text": "[UK→EN] 🏹 In 2026, the increase in the occupied territories amounted to 846.2 square km of Ukrainian territory — 5.1 times less than in 2025\n\n🇷🇺 Summing up this year, we can safely say that the enemy has slowed down at least 5 times. The tactics of Katsap infiltrations without an ocean of infantry sent to slaughter in the name of General Gerasimov ceases to work.\n\n🤯 But there is another interesting metric. In the first half…",
       "url": "https://t.me/DeepStateUA/24359"
-    },
-    {
-      "id": "rybar_in_english/36846",
-      "channel": "rybar_in_english",
-      "channelName": "Rybar (EN)",
-      "theater": "Ukraine / Europe",
-      "tier": "Counter-Narrative",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T10:34:49+00:00",
-      "text": "• 📝The Intelligence Race📝\n\nPicture this: a single construction site in Tennessee is about to overtake 27 countries with a combined population of 450 million in computing power. And this isn't a forecast for 2030, but a matter of months away.\n\nAccording to the European Commission's assessment, AI computing power is distributed as follows: the US has 28 GW, China has 4 GW, and the EU has about 2 GW. The Memphis data ce…",
-      "url": "https://t.me/rybar_in_english/36846"
     },
     {
       "id": "mod_russia_en/31466",
@@ -727,42 +739,6 @@
       "publishedAt": "2026-12-31T19:17:09+00:00",
       "text": "[UK→EN] Commander-in-Chief of the Armed Forces of Ukraine, Lieutenant General Drapaty:\n\nToday is the New Year. Christmas tree gifts for children, results of 2026, first plans for 2027. I wish each and every one of us the fulfillment of both our common dreams and yours, which are very personal.\n\nChildren need a fairy tale about a miracle, and let them have it. And we know that it takes adults to make children's dreams come tr…",
       "url": "https://t.me/informnapalm/29287"
-    },
-    {
-      "id": "GeneralStaffZSU/43346",
-      "channel": "GeneralStaffZSU",
-      "channelName": "General Staff ZSU",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2026-12-31T18:29:01+00:00",
-      "text": "[UK→EN] Ceasefire status\n\nThe ceasefire came into effect on December 30 at 11:01 p.m. It is designed for 48 hours, operates throughout the territory of Ukraine and covers all types of weapons.\n\nSince the beginning of the day, Russia has not launched missile strikes, used aerial bombs, and has not carried out massive drone attacks.\n\nHowever, violations are recorded. Since the beginning of the second phase of the ceasefire, as…",
-      "url": "https://t.me/GeneralStaffZSU/43346"
-    },
-    {
-      "id": "OSINTdefender/21033",
-      "channel": "OSINTdefender",
-      "channelName": "OSINTdefender",
-      "theater": "Ukraine / Europe",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2026-12-31T17:53:48+00:00",
-      "text": "#Turkey\n\nAnkara — Turkey has confirmed that its Russian-made S-400 long-range air defense systems have left the country, but their final destination remains unknown as of December 31, 2026.\n\nSubscribe to @OSINTdefender | 💬 Chat room",
-      "url": "https://t.me/OSINTdefender/21033"
-    },
-    {
-      "id": "OSINTdefender/21032",
-      "channel": "OSINTdefender",
-      "channelName": "OSINTdefender",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2026-12-31T17:52:38+00:00",
-      "text": "#USA\n\nRaytheon’s $548.5 million U.S. Navy contract covers 12 Next Generation Jammer Mid-Band Extended shipsets: 10 for the Navy and two for the Royal Australian Air Force. The systems will equip EA-18G Growler aircraft, with contract work expected to finish by July 2031.\n\nSubscribe to @OSINTdefender | 💬 Chat room",
-      "url": "https://t.me/OSINTdefender/21032"
     }
   ]
 }
