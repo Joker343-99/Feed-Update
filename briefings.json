@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T07:58:33Z",
+  "updatedAt": "2027-01-01T08:53:35Z",
   "briefings": [
     {
       "id": "b-1",
@@ -79,6 +79,44 @@
       "sourceUrl": "https://www.worldmonitor.app/"
     },
     {
+      "id": "news-2b6816a946",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "category": "Geopolitics",
+      "region": "Iran",
+      "date": "2027-01-01",
+      "lat": 32.4279,
+      "lon": 53.688,
+      "bluf": "Image source, EPA/Shutterstock Image caption, The Strait of Hormuz has been severely restricted as a result of the US-Iran war",
+      "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "body": "Image source, EPA/Shutterstock Image caption, The Strait of Hormuz has been severely restricted as a result of the US-Iran war\n\nUS President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.\n\nWhen questioned by reporters at his Mar-a-Lago resort in Florida he expressed frustration with Tehran, which he accused of \"misbehaving\".\n\nSource: BBC World — Read full article at the source link below.",
+      "established": [
+        "Reported by BBC World on 2027-01-01: Image source, EPA/Shutterstock Image caption, The Strait of Hormuz has been severely restricted as a result of the US-Iran war",
+        "Reported by BBC World on 2027-01-01: US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "BBC World",
+          "date": "2027-01-01",
+          "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2027-01-01 08:53 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: BBC World (2027-01-01)",
+        "Location: Iran (32.4279, 53.688)",
+        "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
+      ],
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "id": "news-45d6f0594c",
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "category": "Geopolitics",
@@ -107,7 +145,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 07:58 UTC",
+      "lastUpdated": "2027-01-01 08:53 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2027-01-01)",
@@ -145,7 +183,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 07:58 UTC",
+      "lastUpdated": "2027-01-01 08:53 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -183,7 +221,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 07:58 UTC",
+      "lastUpdated": "2027-01-01 08:53 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -221,7 +259,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 07:58 UTC",
+      "lastUpdated": "2027-01-01 08:53 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-31)",
@@ -259,7 +297,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 07:58 UTC",
+      "lastUpdated": "2027-01-01 08:53 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-31)",
@@ -297,7 +335,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 07:58 UTC",
+      "lastUpdated": "2027-01-01 08:53 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-31)",
@@ -335,7 +373,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 07:58 UTC",
+      "lastUpdated": "2027-01-01 08:53 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-31)",
@@ -373,7 +411,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 07:58 UTC",
+      "lastUpdated": "2027-01-01 08:53 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -411,7 +449,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 07:58 UTC",
+      "lastUpdated": "2027-01-01 08:53 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -449,7 +487,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 07:58 UTC",
+      "lastUpdated": "2027-01-01 08:53 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -487,7 +525,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 07:58 UTC",
+      "lastUpdated": "2027-01-01 08:53 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-31)",
@@ -495,43 +533,6 @@
         "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
       ],
       "sourceUrl": "https://thediplomat.com/2027/01/what-the-us-strike-on-cuba-means-for-taiwan/"
-    },
-    {
-      "id": "news-b79d887abd",
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "category": "Geopolitics",
-      "region": "Havana, Cuba",
-      "date": "2026-12-31",
-      "lat": 23.1136,
-      "lon": -82.3666,
-      "bluf": "The BBC's Will Grant explains how it feels in the streets of Havana, Cuba, just days after the US launched strikes on a military facility and naval shipyard. US President Donald Trump says the strikes targeted weapons that threatened the US, a claim Cuba denies.",
-      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-      "body": "The BBC's Will Grant explains how it feels in the streets of Havana, Cuba, just days after the US launched strikes on a military facility and naval shipyard. US President Donald Trump says the strikes targeted weapons that threatened the US, a claim Cuba denies.\n\nSource: BBC World — Read full article at the source link below.",
-      "established": [
-        "Reported by BBC World on 2026-12-31: The BBC's Will Grant explains how it feels in the streets of Havana, Cuba, just days after the US launched strikes on a military facility and naval shipyard. US President Donald Trump says the strikes targeted weapons that threatened the US, a claim Cuba denies."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "BBC World",
-          "date": "2026-12-31",
-          "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 07:58 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: BBC World (2026-12-31)",
-        "Location: Havana, Cuba (23.1136, -82.3666)",
-        "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
-      ],
-      "sourceUrl": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "news-a662b46c50",
@@ -562,7 +563,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 07:58 UTC",
+      "lastUpdated": "2027-01-01 08:53 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -600,7 +601,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 07:58 UTC",
+      "lastUpdated": "2027-01-01 08:53 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -638,7 +639,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 07:58 UTC",
+      "lastUpdated": "2027-01-01 08:53 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-30)",
@@ -676,7 +677,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 07:58 UTC",
+      "lastUpdated": "2027-01-01 08:53 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-30)",
@@ -714,7 +715,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 07:58 UTC",
+      "lastUpdated": "2027-01-01 08:53 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-30)",
@@ -752,7 +753,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 07:58 UTC",
+      "lastUpdated": "2027-01-01 08:53 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -790,7 +791,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 07:58 UTC",
+      "lastUpdated": "2027-01-01 08:53 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -828,7 +829,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 07:58 UTC",
+      "lastUpdated": "2027-01-01 08:53 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -866,7 +867,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 07:58 UTC",
+      "lastUpdated": "2027-01-01 08:53 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -904,7 +905,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-01 07:58 UTC",
+      "lastUpdated": "2027-01-01 08:53 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
@@ -951,8 +952,8 @@
       "category": "Natural Hazards",
       "region": "Nigeria",
       "date": "2027-01-01",
-      "lat": 10.7517,
-      "lon": 5.5565,
+      "lat": 10.7459,
+      "lon": 5.5594,
       "summary": "On 30/12/2026, a forest fire started in Nigeria, until 31/12/2026.",
       "body": "On 30/12/2026, a forest fire started in Nigeria, until 31/12/2026.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
       "watchpoints": [
@@ -978,20 +979,20 @@
       "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034817"
     },
     {
-      "id": "gdacs-1034813",
+      "id": "gdacs-1034804",
       "title": "Green forest fire notification in Australia",
       "category": "Natural Hazards",
       "region": "Australia",
       "date": "2027-01-01",
-      "lat": -22.5,
-      "lon": 132.5181,
+      "lat": -29.9889,
+      "lon": 131.5107,
       "summary": "On 29/12/2026, a forest fire started in Australia, until 31/12/2026.",
       "body": "On 29/12/2026, a forest fire started in Australia, until 31/12/2026.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
       "watchpoints": [
         "GDACS Alert Level: Green",
         "Cross-check local emergency notices and satellite imagery for evolving impact."
       ],
-      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034813"
+      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034804"
     },
     {
       "id": "gdacs-1034796",
@@ -999,10 +1000,10 @@
       "category": "Natural Hazards",
       "region": "Australia",
       "date": "2027-01-01",
-      "lat": -17.2565,
-      "lon": 134.1723,
-      "summary": "On 29/12/2026, a forest fire started in Australia, until 31/12/2026.",
-      "body": "On 29/12/2026, a forest fire started in Australia, until 31/12/2026.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "lat": -17.2562,
+      "lon": 134.1737,
+      "summary": "On 29/12/2026, a forest fire started in Australia, until 01/01/2027.",
+      "body": "On 29/12/2026, a forest fire started in Australia, until 01/01/2027.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
       "watchpoints": [
         "GDACS Alert Level: Green",
         "Cross-check local emergency notices and satellite imagery for evolving impact."
