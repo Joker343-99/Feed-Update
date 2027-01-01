@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T02:38:47Z",
+  "updatedAt": "2027-01-01T03:40:37Z",
   "count": 38,
   "apiItems": 29,
   "rssItems": 9,
@@ -148,14 +148,14 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-officeofseafoodusda",
-      "claim": "In December, U.S. President Donald Trump announced that his administration created an \"Office of Seafood\" as part of the Department of Agriculture.",
+      "id": "fc-pchristmasypostjesus",
+      "claim": "A screenshot shows an authentic Truth Social post from December in which U.S. President Donald Trump says, \"Nobody has ever sacrificed more for Christianity than I have.\"",
       "claimant": "Unspecified",
-      "rating": "True",
-      "publisher": "Snopes",
+      "rating": "Fake",
+      "publisher": "Snopes.com",
       "date": "2026-12-24",
-      "title": "Did Trump announce 'Office of Seafood' within USDA? Tracing the timeline",
-      "url": "https://www.snopes.com/fact-check/trump-office-of-seafood-usda/",
+      "title": "Did Trump post that no one has sacrificed more for Christianity than him?",
+      "url": "https://www.snopes.com/fact-check/trump-christmasy-post-jesus/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -225,17 +225,6 @@
       "sourceType": "RSS Feed"
     },
     {
-      "id": "fc-afttakingamidblockade",
-      "claim": "Iran's first domestically made aircraft takes off from Tehran's Mehrabad Airport.",
-      "claimant": "Unspecified",
-      "rating": "misleading",
-      "publisher": "misbar.com",
-      "date": "2026-12-22",
-      "title": "Does the Video Show Iran’s First Domestically Made Aircraft Taking Off Amid the Blockade?",
-      "url": "https://www.misbar.com/en/factcheck/2026/12/22/does-video-show-iran%E2%80%99s-first-domestically-made-aircraft-taking-amid-blockade",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-9salialsalemairbase",
       "claim": "The latest Iranian attack on Ali Al Salem Air Base in Kuwait.",
       "claimant": "Unspecified",
@@ -244,6 +233,17 @@
       "date": "2026-12-22",
       "title": "Does the Video Show Iran’s Latest Attack on Kuwait’s Ali Al Salem Air Base?",
       "url": "https://www.misbar.com/en/factcheck/2026/12/22/does-video-show-iran%E2%80%99s-latest-attack-kuwait%E2%80%99s-ali-al-salem-air-base",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-afttakingamidblockade",
+      "claim": "Iran's first domestically made aircraft takes off from Tehran's Mehrabad Airport.",
+      "claimant": "Unspecified",
+      "rating": "misleading",
+      "publisher": "misbar.com",
+      "date": "2026-12-22",
+      "title": "Does the Video Show Iran’s First Domestically Made Aircraft Taking Off Amid the Blockade?",
+      "url": "https://www.misbar.com/en/factcheck/2026/12/22/does-video-show-iran%E2%80%99s-first-domestically-made-aircraft-taking-amid-blockade",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -347,7 +347,7 @@
     },
     {
       "id": "fc-msaboutinterestrates",
-      "claim": "Lowering interest rates \"alone would allow us to develop a major surplus, which would be used to rapidly pay down our 40 Trillion Dollars in Debt.\"",
+      "claim": "\"There is no Inflation.\"",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
@@ -391,7 +391,7 @@
     },
     {
       "id": "fc-entuseconomicgrowth",
-      "claim": "\"Under the Biden administration, America was plagued by the nightmare of stagflation, meaning low growth and high inflation, a recipe for misery, failure and decline.\"",
+      "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
@@ -413,9 +413,9 @@
     },
     {
       "id": "fc-heuseconomya68755181",
-      "claim": "\"Joe Biden unleashed inflation on America, at record levels, and it doesn't go away.\"",
-      "claimant": "Glenn Allen Youngkin",
-      "rating": "False",
+      "claim": "\"In the last four years, reckless spending has driven the national debt past $34 trillion.\"",
+      "claimant": "Americans for Prosperity",
+      "rating": "Misleading",
       "publisher": "DW.com",
       "date": "2024-04-06",
       "title": "Fact check: Is Biden or Trump better for the US economy?",
