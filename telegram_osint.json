@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T15:29:06Z",
+  "updatedAt": "2027-01-02T16:04:37Z",
   "maxAgeHours": 24,
   "channelCount": 15,
   "channels": [
@@ -117,7 +117,7 @@
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
       "lang": "uk",
-      "count": 3,
+      "count": 4,
       "ok": true
     },
     {
@@ -126,7 +126,7 @@
       "theater": "Ukraine / Europe",
       "tier": "Counter-Narrative",
       "lang": "en",
-      "count": 4,
+      "count": 5,
       "ok": true
     },
     {
@@ -141,15 +141,123 @@
   ],
   "items": [
     {
+      "id": "englishabuali/84235",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T16:00:27+00:00",
+      "text": "Operation “True Alliance”: Interim Summary\n\n1. Around midnight, the US and Israel launched Operation “True Alliance.” The operation began with an attempted assassination of Mojtaba Khamenei, the Supreme Leader, as well as Ahmad Vahidi, commander of the Iranian Revolutionary Guard Corps in the city of Mashhad in northeastern Iran.\n\nReporters on Channel 12 claimed that the assassination was successful (Vahidi and Khame…",
+      "url": "https://t.me/englishabuali/84235"
+    },
+    {
+      "id": "mod_russia_en/31472",
+      "channel": "mod_russia_en",
+      "channelName": "Russian MoD (EN)",
+      "theater": "Ukraine / Europe",
+      "tier": "Counter-Narrative",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T16:00:02+00:00",
+      "text": "❗️ The Armed Forces of the Russian Federation continue delivering strikes by unmanned aerial vehicles against ships used in the interests of the AFU.\n\n💥 Today, a dry cargo ship delivering military and dual-use cargo to Ukraine was hit in the Black Sea waters south-west of Odessa.\n\n🔹Russian Defence Ministry",
+      "url": "https://t.me/mod_russia_en/31472"
+    },
+    {
+      "id": "ukraine_context/11184",
+      "channel": "ukraine_context",
+      "channelName": "Ukraine Context",
+      "theater": "Ukraine / Europe",
+      "tier": "OSINT Telemetry",
+      "lang": "uk",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T15:56:31+00:00",
+      "text": "Дуже показовий матеріал⁠ командира роти 93-ї ОМБр «Холодний Яр» Євгена Черепні про те, про що ми систематично писали ще з осені, — критичну ситуацію з прифронтовою логістикою на Донеччині.\n\nКожен кілометр вчасно не відремонтованої дороги — це додатковий час під російськими дронами, ускладнене постачання боєприпасів, проведення ротацій та евакуація поранених.\n\nІ, на жаль, за чиєсь зволікання з ремонтом доріг та облашт…",
+      "url": "https://t.me/ukraine_context/11184"
+    },
+    {
+      "id": "OSINTLive/609651",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T15:49:37+00:00",
+      "text": "Michael A. Horowitz\nIranian IRGC navy claims to have targeted eight ships in the Gulf and Sea of Oman, in the last hour, following threat to vessels in the region",
+      "url": "https://t.me/OSINTLive/609651"
+    },
+    {
+      "id": "OSINTLive/609650",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Global",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T15:49:36+00:00",
+      "text": "At least 161 people have been killed and another 765 wounded in several Iranian provinces amid renewed U.S.-Israeli hostilities, according to Iranian officials.",
+      "url": "https://t.me/OSINTLive/609650"
+    },
+    {
+      "id": "OSINTLive/609648",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T15:49:35+00:00",
+      "text": "Disclose.tv\nNOW - White House Press Secretary Waltz on Iran: \"They are obsessed with trying to get a nuclear weapon. If they can't get a nuclear weapon, they'll go to a biological weapon.\"",
+      "url": "https://t.me/OSINTLive/609648"
+    },
+    {
+      "id": "OSINTLive/609649",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Global",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T15:49:35+00:00",
+      "text": "Faytuks News\nThis comes as air raid warnings are currently sounding at the airbase.\n\nI understand that the evacuation of non-military personnel from RAF Akrotiri in Cyprus is now under way. - George Allison",
+      "url": "https://t.me/OSINTLive/609649"
+    },
+    {
+      "id": "OSINTLive/609647",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T15:49:33+00:00",
+      "text": "Faytuks News\nNew sirens are sounding in Akrotiri in Cyprus. This has happened multiple times today.\n\nIran has previously launched missiles towards the RAF base on the Island\n\nΤΩΡΑ - Νέες σειρήνες στο Ακρωτήρι, απογειώθηκε μόλις κι άλλο μαχητικό αεροσκάφος.\n\nLink στο πρώτο σχόλιο. - ink.com",
+      "url": "https://t.me/OSINTLive/609647"
+    },
+    {
+      "id": "OSINTLive/609646",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Global",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T15:49:31+00:00",
+      "text": "\"A building can be bombed and hit many times, but technology cannot be destroyed from the air by bombs.\"\n\nIranian FM Araghchi on the nuclear program.",
+      "url": "https://t.me/OSINTLive/609646"
+    },
+    {
       "id": "kpszsu/109352",
       "channel": "kpszsu",
       "channelName": "Ukrainian Air Force",
       "theater": "Ukraine / Europe",
       "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-02T15:27:14+00:00",
-      "text": "[UK→EN] 🏍 Reactive BpLA in Ivankova district (Kyiv Oblast) course west to Zhytomyr Oblast.",
+      "text": "🏍 Реактивний БпЛА в р-ні Іванкова (Київщина) курс західний на Житомирщину.",
       "url": "https://t.me/kpszsu/109352"
     },
     {
@@ -177,87 +285,15 @@
       "url": "https://t.me/englishabuali/84233"
     },
     {
-      "id": "OSINTLive/609619",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T15:18:18+00:00",
-      "text": "OSINTdefender\nU.S. Secretary of State Marco Rubio says that Iran is increasing its attempts to fund terrorism, build chemical weapons, and “assassinate people” while decrying Iran for attacking commercial shipping, something he claims hasn’t been done since the Nazis in World War ll.",
-      "url": "https://t.me/OSINTLive/609619"
-    },
-    {
-      "id": "OSINTLive/609620",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T15:18:18+00:00",
-      "text": "Hegseth on Iran:\n\nThe IRGC economic and military war machine will be crippled.\n\nJust wait and see.",
-      "url": "https://t.me/OSINTLive/609620"
-    },
-    {
-      "id": "OSINTLive/609618",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T15:18:15+00:00",
-      "text": "Disclose.tv\nNOW - War Secretary Hegseth says negotiations with Iran are over: \"That chapter is closed. Now we negotiate with bombs.\"",
-      "url": "https://t.me/OSINTLive/609618"
-    },
-    {
-      "id": "OSINTLive/609617",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T15:18:13+00:00",
-      "text": "Hegseth: \"We are ending this war by finishing it\"",
-      "url": "https://t.me/OSINTLive/609617"
-    },
-    {
-      "id": "OSINTLive/609615",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T15:18:11+00:00",
-      "text": "Disclose.tv\nNOW - War Secretary Hegseth says the U.S. and Israeli objectives are to \"degrade and defeat\" Iran's nuclear, chemical and biological weapons programs and cripple the IRGC's \"economic and military war machine.\"",
-      "url": "https://t.me/OSINTLive/609615"
-    },
-    {
-      "id": "OSINTLive/609616",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T15:18:11+00:00",
-      "text": "The Spectator Index\nBREAKING: Iran’s Foreign Minister says that Iran has shut the Strait of Hormuz",
-      "url": "https://t.me/OSINTLive/609616"
-    },
-    {
       "id": "GeneralStaffZSU/43358",
       "channel": "GeneralStaffZSU",
       "channelName": "General Staff ZSU",
       "theater": "Ukraine / Europe",
       "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-02T15:10:33+00:00",
-      "text": "[UK→EN] 💥 The defense forces hit the logistics and communications of the occupiers\n\nAfter the ceasefire ended on January 1 at 11:01 p.m., Russia was the first to open fire. In response, on the night of January 2, the Defense Forces of Ukraine hit a number of important enemy military facilities in the temporarily occupied territories of Kherson, Zaporizhzhia, and Luhansk regions.\n\nAt the TOT of the Kherson region, two telecom…",
+      "text": "💥 Сили оборони вдарили по логістиці та зв’язку окупантів\n\nПісля завершення режиму припинення вогню 1 січня о 23:01 росія першою відкрила вогонь. У відповідь у ніч на 2 січня Сили оборони України уразили низку важливих військових об’єктів противника на тимчасово окупованих територіях Херсонської, Запорізької та Луганської областей.\n\nНа ТОТ Херсонської області уражено дві телекомунікаційні вежі в районах Нижніх Торгаїв…",
       "url": "https://t.me/GeneralStaffZSU/43358"
     },
     {
@@ -278,10 +314,10 @@
       "channelName": "elTOQUE",
       "theater": "Cuba / Caribbean",
       "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
+      "lang": "es",
+      "translatedFrom": null,
       "publishedAt": "2027-01-02T15:05:04+00:00",
-      "text": "[ES→EN] #MostRead2026 | In 2026, the Cuban Government modified the rules to finance the construction and repair of homes for low-income people and families with three or more minor children.\n\nSubsidies increased up to 603%, but the conditions for managing and executing the works also changed. What can the beneficiaries decide and what remains under state control?\n\n👉 Read the keys to these provisions in one of the most read t…",
+      "text": "#LoMásLeído2026 | El Gobierno cubano modificó en 2026 las reglas para financiar la construcción y reparación de viviendas de personas con bajos ingresos y familias con tres o más hijos menores de edad.\n\nLos subsidios aumentaron hasta un 603 %, pero también cambiaron las condiciones para administrar y ejecutar las obras. ¿Qué pueden decidir los beneficiarios y qué queda bajo control estatal?\n\n👉 Lee las claves de esas…",
       "url": "https://t.me/eltoquecom/3145"
     },
     {
@@ -314,10 +350,10 @@
       "channelName": "Ukrainian Air Force",
       "theater": "Ukraine / Europe",
       "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-02T14:45:50+00:00",
-      "text": "[UK→EN] 🏍 Reactive BpLA in the district of Mykolaivka (Odessia), course north",
+      "text": "🏍 Реактивний БпЛА в р-ні Миколаївки (Одещина) курс північний",
       "url": "https://t.me/kpszsu/109351"
     },
     {
@@ -326,10 +362,10 @@
       "channelName": "Ukrainian Air Force",
       "theater": "Ukraine / Europe",
       "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-02T14:45:01+00:00",
-      "text": "[UK→EN] 🏍 Sumyshchyna: jet UAVs in Trostyanets and Konotopa districts on a western course.",
+      "text": "🏍 Сумщина: реактивні БпЛА в р-ні Тростянця та Конотопа західним курсом.",
       "url": "https://t.me/kpszsu/109350"
     },
     {
@@ -338,10 +374,10 @@
       "channelName": "Ukrainian Air Force",
       "theater": "Ukraine / Europe",
       "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-02T14:43:40+00:00",
-      "text": "[UK→EN] 🏍 Reactive BpLA in Kherson region heading for Mykolaiv region.",
+      "text": "🏍 Реактивний БпЛА на Херсонщині курсом на Миколаївщину.",
       "url": "https://t.me/kpszsu/109349"
     },
     {
@@ -350,10 +386,10 @@
       "channelName": "Ukrainian Air Force",
       "theater": "Ukraine / Europe",
       "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-02T14:42:53+00:00",
-      "text": "[UK→EN] 🏍 Reactive BpLA from the north of Mykolayiv region to Kirovohrad region.",
+      "text": "🏍 Реактивний БпЛА з півночі Миколаївщини на Кіровоградщину.",
       "url": "https://t.me/kpszsu/109348"
     },
     {
@@ -362,10 +398,10 @@
       "channelName": "Ukrainian Air Force",
       "theater": "Ukraine / Europe",
       "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-02T14:42:09+00:00",
-      "text": "[UK→EN] 🏍 Jet UAV in Zvenigorodka district (Cherkashchyna) heading for Kyiv region",
+      "text": "🏍 Реактивний БпЛА в р-ні Звенигородки (Черкащина) курсом на Київщину",
       "url": "https://t.me/kpszsu/109347"
     },
     {
@@ -405,27 +441,15 @@
       "url": "https://t.me/englishabuali/84230"
     },
     {
-      "id": "englishabuali/84229",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T14:26:25+00:00",
-      "text": "U.S. Ambassador to Israel Mike Huckabee regarding the resumption of fighting against Iran:\n\n▪️ It doesn't matter who is the Prime Minister of Israel. The people of Israel and the government of Israel are in complete agreement with the United States in understanding that Israel's enemy is first and foremost America's enemy.\n\nIsrael has always been just the appetizer. America is the main course.\n\n▪️ A good leader does…",
-      "url": "https://t.me/englishabuali/84229"
-    },
-    {
       "id": "ukraine_context/11183",
       "channel": "ukraine_context",
       "channelName": "Ukraine Context",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-02T14:02:29+00:00",
-      "text": "[UK→EN] Zelensky had a conversation with Trump.\n\nThe topics are the same: the next phase of the armistice and missiles for Patriot and NASAMS, which the US is delaying.\n\nA possible personal meeting was also discussed.",
+      "text": "Відбулася розмова Зеленського з Трампом.\n\nТеми — ті ж самі: наступний етап перемирʼя та ракети для Patriot і NASAMS, які затримує США.\n\nТакож обговорювалась можлива особиста зустріч.",
       "url": "https://t.me/ukraine_context/11183"
     },
     {
@@ -482,10 +506,10 @@
       "channelName": "elTOQUE",
       "theater": "Cuba / Caribbean",
       "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
+      "lang": "es",
+      "translatedFrom": null,
       "publishedAt": "2027-01-02T12:26:06+00:00",
-      "text": "[ES→EN] Update of informal currency market rates in Cuba\nDate: 01/02/2027\n\nImage 1: Representative rate of the informal market (elTOQUE)\n\nEUR: 1005.00 CUP\nUSD: 970.00 CUP\n\nThere are offers in the ranges:\nEUR: from 990.00 to 1020.00 CUP\nUSD: from 920.00 to 1000.00 CUP\n\nImage 2: Official exchange rates in Cuba\n\nImage 3: Representative rate of the cryptocurrency market",
+      "text": "Actualización de tasas de mercado informal de divisas en Cuba\nFecha: 02/01/2027\n\nImagen 1: Tasa representativa del mercado informal (elTOQUE)\n\nEUR: 1005.00 CUP\nUSD: 970.00 CUP\n\nHay ofertas en los rangos:\nEUR: de 990.00 a 1020.00 CUP\nUSD: de 920.00 a 1000.00 CUP\n\nImagen 2: Tasas de cambio oficiales en Cuba\n\nImagen 3: Tasa representativa del mercado de criptomonedas",
       "url": "https://t.me/eltoquecom/3142"
     },
     {
@@ -506,10 +530,10 @@
       "channelName": "DeepState UA",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-02T12:21:48+00:00",
-      "text": "[UK→EN] 🇺🇦 484,269 munitions defused during the war and 12,351 hectares of demined land in 2026\n\n🖥 According to the Ministry of Defense of Ukraine, during 2026, sappers discovered and destroyed 3,599 explosive objects, and since the beginning of the full-scale war, their number reached 484,269.\n\n🛑 2,583.36 hectares of agricultural land;\n\n🛑 153.04 km of highways;\n\n🛑 357.8 km of railway tracks.\n\nℹ️ Units of the Armed Forces of…",
+      "text": "🇺🇦 484 269 знешкоджених боєприпасів за час війни та 12 351 га розмінованої землі у 2026 році\n\n🖥 За даними Міністерства оборони України, протягом 2026 року сапери виявили та знищили 3 599 вибухонебезпечних предметів, а від початку повномасштабної війни їхня кількість сягнула 484 269.\n\n🛑 2 583,36 га сільськогосподарських угідь;\n\n🛑 153,04 км автомобільних доріг;\n\n🛑 357,8 км залізничних колій.\n\nℹ️ На звільнених територія…",
       "url": "https://t.me/DeepStateUA/24363"
     },
     {
@@ -542,10 +566,10 @@
       "channelName": "elTOQUE",
       "theater": "Cuba / Caribbean",
       "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
+      "lang": "es",
+      "translatedFrom": null,
       "publishedAt": "2027-01-02T12:05:01+00:00",
-      "text": "[ES→EN] The anti-authoritarian community Tránsfugas spreads the statement “Not without us”, which elTOQUE publishes with its authorization.\n\nThe text refers to the attack carried out by the United States against Cuban military bases on December 28, 2026, the risk of escalation of the conflict and the demands for political transformation in Cuba.\n\n#Cuba #HumanRights #Turnaways\n\nhttps://t.me/iv?url=https%3A%2F%2Feltoque.com%2F…",
+      "text": "La comunidad antiautoritaria Tránsfugas difunde el comunicado «No sin nosotras/os», que elTOQUE publica con su autorización.\n\nEl texto se refiere al ataque ejecutado por Estados Unidos contra bases militares cubanas el 28 de diciembre de 2026, al riesgo de escalada del conflicto y a las demandas de transformación política en Cuba.\n\n#Cuba #DerechosHumanos #Tránsfugas\n\nhttps://t.me/iv?url=https%3A%2F%2Feltoque.com%2Fno…",
       "url": "https://t.me/eltoquecom/3141"
     },
     {
@@ -698,10 +722,10 @@
       "channelName": "Ukraine Context",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-02T07:44:08+00:00",
-      "text": "[UK→EN] Tonight, Trump moved one step closer to his third impeachment than to his first Nobel Peace Prize.\n\nAlready tomorrow, the new composition of the US Congress will begin work, in both chambers of which the majority will be Democrats, who, to put it mildly, are \"not happy\" with Trump's latest performances in Cuba and Iran.",
+      "text": "Цієї ночі Трамп став ще на крок ближче до свого третього імпічменту, ніж до першої Нобелівської премії миру.\n\nУже завтра розпочне роботу новий склад Конгресу США, в обох палатах якого більшість матимуть демократи, які, м’яко кажучи, «не в захваті» від останніх перформансів Трампа на Кубі та в Ірані.",
       "url": "https://t.me/ukraine_context/11181"
     },
     {
@@ -710,10 +734,10 @@
       "channelName": "General Staff ZSU",
       "theater": "Ukraine / Europe",
       "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-02T06:03:37+00:00",
-      "text": "[UK→EN] Operational information as of 08:00 02.01.2027 regarding repelling the Russian invasion\n\nGlory to Ukraine!\n\nThe 1774th day of large-scale armed aggression of the Russian Federation against Ukraine began.\n\nUkrainian defenders continue to systematically destroy the enemy, put up effective resistance in all areas of the front and inflict significant losses on the occupiers.\n\nIn total, the Russian invaders lost 693 peopl…",
+      "text": "Оперативна інформація станом на 08:00 02.01.2027 щодо відбиття російського вторгнення\n\nСлава Україні!\n\nРозпочалася 1774-та доба широкомасштабної збройної агресії рф проти України.\n\nУкраїнські захисники продовжують системне нищення ворога, чинять ефективний спротив на всіх ділянках фронту та завдають окупантам відчутних втрат.\n\nЗагалом минулої доби втрати російських загарбників склали 693 особи. Також знешкоджено шіст…",
       "url": "https://t.me/GeneralStaffZSU/43356"
     },
     {
@@ -722,10 +746,10 @@
       "channelName": "General Staff ZSU",
       "theater": "Ukraine / Europe",
       "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-02T05:03:26+00:00",
-      "text": "[UK→EN] Total enemy combat losses since the start of a full-scale invasion as of January 02, 2027\n\nThe enemy does not stop the assaults and tries to move forward. Ukrainian defense forces repel these attacks and inflict casualties on the occupiers, as they have done every day since the beginning of the full-scale invasion.\n\nPersonnel:\n* about 1,716,529 (+693) people\n\nArmament and military equipment:\n* Tanks: 12,630\n* Armored…",
+      "text": "Загальні бойові втрати противника від початку повномасштабного вторгнення станом на 02 січня 2027 року\n\nПротивник не припиняє штурмів і намагається просуватися вперед. Сили оборони України відбивають ці атаки та завдають окупантам втрат, як і щодня від початку повномасштабного вторгнення.\n\nОсобовий склад:\n* близько 1 716 529 (+693) осіб\n\nОзброєння та військова техніка:\n* Танки: 12 630\n* Бойові броньовані машини: 26 6…",
       "url": "https://t.me/GeneralStaffZSU/43355"
     },
     {
@@ -734,10 +758,10 @@
       "channelName": "General Staff ZSU",
       "theater": "Ukraine / Europe",
       "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-02T04:00:01+00:00",
-      "text": "[UK→EN] Results of the second phase of the ceasefire regime\n\nOn January 1, at 11:01 p.m., the second phase of the ceasefire ended. It lasted 48 hours, was active on the entire territory of Ukraine and covered all types of weapons.\n\nDuring this time, Russia did not launch missile strikes or use aerial bombs, but actively used unmanned aerial vehicles, shelled our positions and settlements, and continued assault operations.\n\nI…",
+      "text": "Підсумки другого етапу режиму припинення вогню\n\n1 січня о 23:01 завершився другий етап режиму припинення вогню. Він тривав 48 годин, діяв на всій території України та охоплював усі типи озброєння.\n\nЗа цей час росія не завдавала ракетних ударів та не застосовувала авіабомби, проте активно використовувала безпілотні літальні апарати, обстрілювала наші позиції й населені пункти та продовжувала штурмові дії.\n\nУсього від…",
       "url": "https://t.me/GeneralStaffZSU/43354"
     },
     {
@@ -746,10 +770,10 @@
       "channelName": "War Monitor",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T21:00:53+00:00",
-      "text": "[UK→EN] 🟣 Threat of ballistics from Bryansk. WARNING.\n\nProbable launch of ballistic missiles of the \"Iskander\" / S-400 complexes.\nor the work of enemy anti-aircraft S-300.\n\nDo not be in the open air - it is dangerous!",
+      "text": "🟣 Загроза балістики з Брянська. Увага.\n\nІмовірний пуск балістичних ракет комплексів «Іскандер» / С-400.\nабо робота ворожої ППО С-300.\n\nНе знаходьтесь під відкритим небом — це небезпечно!",
       "url": "https://t.me/war_monitor/48659"
     },
     {
@@ -758,10 +782,10 @@
       "channelName": "General Staff ZSU",
       "theater": "Ukraine / Europe",
       "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T20:13:57+00:00",
-      "text": "[UK→EN] Operational information as of 22:00 01.01.2027 regarding repelling the Russian invasion\n\nA total of 44 combat clashes took place since the beginning of this day.\n\nThe enemy engaged 4,624 kamikaze drones for destruction and carried out 761 attacks on populated areas and positions of our troops.\n\nDuring the day, in the North-Slobozhansk direction, the enemy carried out one assault operation and three shelling of the po…",
+      "text": "Оперативна інформація станом на 22:00 01.01.2027 щодо відбиття російського вторгнення\n\nЗагалом від початку цієї доби відбулося 44 бойові зіткнення.\n\nПротивник залучив для ураження 4624 дрони-камікадзе та здійснив 761 обстріл населених пунктів і позицій наших військ.\n\nУпродовж доби на Північно-Слобожанському напрямку противник здійснив одну штурмову дію та три обстріли позицій наших військ і населених пунктів.\n\nНа Пів…",
       "url": "https://t.me/GeneralStaffZSU/43353"
     },
     {
@@ -770,10 +794,10 @@
       "channelName": "DeepState UA",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T19:21:03+00:00",
-      "text": "[UK→EN] 🔄 The map has been updated\n\n⚔️ The enemy infiltrated near Dobropill.\n\n💬 In case of inaccuracies, you can inform us about it via the bot @newsdeepstatebot.\n\n🗺 deepstatemap.live\n\nMap🛑Blog🛑Write to us🛑ZSUHelp🛑Support us",
+      "text": "🔄 Мапу оновлено\n\n⚔️ Ворог інфільтрувався поблизу Добропілля.\n\n💬 У випадку неточностей, можете повідомити нам про це через бот @newsdeepstatebot.\n\n🗺 deepstatemap.live\n\nМапа🛑Блог🛑Написати нам🛑 ЗСУHelp🛑Підтримати нас",
       "url": "https://t.me/DeepStateUA/24362"
     },
     {
@@ -782,10 +806,10 @@
       "channelName": "elTOQUE",
       "theater": "Cuba / Caribbean",
       "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
+      "lang": "es",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T19:02:00+00:00",
-      "text": "[ES→EN] Exchange rates, food prices, cryptocurrencies, remittances, forecasts, historical charts and specialized indicators. How much time do you need to gather all that information separately? 📊📈\n\nelTOQUE Markets centralizes the economic data you need to follow the Cuban market, compare it and convert it into useful information for your decisions.\nLess time searching.\n\n👉 More information to decide at eltoquemarkets.com",
+      "text": "Tasas de cambio, precios de alimentos, criptomonedas, remesas, pronósticos, gráficos históricos e indicadores especializados. ¿Cuánto tiempo necesitas para reunir toda esa información por separado? 📊📈\n\nelTOQUE Markets centraliza los datos económicos que necesitas para seguir el mercado cubano, compararlos y convertirlos en información útil para tus decisiones.\nMenos tiempo buscando.\n\n👉 Más información para decidir en…",
       "url": "https://t.me/eltoquecom/3140"
     },
     {
@@ -794,10 +818,10 @@
       "channelName": "DeepState UA",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T18:53:23+00:00",
-      "text": "[UK→EN] 🔄 And to sum up, I would still like to go through the percentage indicators by region:\n🛑Donetsk 73.3% (+1.67% for the year)\n🛑Zaporizka 65.6% (+0.97%)\n🛑Dnipropetrovsk 0.08% (-0.47%)\n🛑Kharkivska 5.07% (+0.42%)\n🛑 Sumy 1.46% (+0.43%)\n🛑Luhansk 99.5% (-0.12%)\n🛑 Kherson 57.3% (0)\n🛑Mykolaivska 0.6% (0)\n🛑AR Crimea 100% (0)",
+      "text": "🔄 І для підбиття підсумків ще хочеться пройтися по відсоткових показниках у розрізі областей:\n🛑Донецька 73.3% (+1.67% за рік)\n🛑Запорізька 65.6% (+0.97%)\n🛑Дніпропетровська 0.08% (-0.47%)\n🛑Харківська 5.07% (+0.42%)\n🛑Сумська 1.46% (+0.43%)\n🛑Луганська 99.5% (-0.12%)\n🛑Херсонська 57.3% (0)\n🛑Миколаївська 0.6% (0)\n🛑АР Крим 100% (0)",
       "url": "https://t.me/DeepStateUA/24361"
     },
     {
@@ -818,10 +842,10 @@
       "channelName": "War Monitor",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T18:27:18+00:00",
-      "text": "[UK→EN] We remind you that the ceasefire regime is valid until 23:01 of the current day.",
+      "text": "Нагадуємо, режим припинення вогню діє до 23:01 поточної доби.",
       "url": "https://t.me/war_monitor/48658"
     },
     {
@@ -830,10 +854,10 @@
       "channelName": "elTOQUE",
       "theater": "Cuba / Caribbean",
       "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
+      "lang": "es",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T17:35:07+00:00",
-      "text": "[ES→EN] Update of informal currency market rates in Cuba\nDate: 01/01/2027\n\nImage 1: Representative rate of the informal market (elTOQUE)\n\nEUR: 1007.50 CUP\nUSD: 970.00 CUP\n\nThere are offers in the ranges:\nEUR: from 990.00 to 1020.00 CUP\nUSD: from 940.00 to 1070.00 CUP\n\nImage 2: Official exchange rates in Cuba",
+      "text": "Actualización de tasas de mercado informal de divisas en Cuba\nFecha: 01/01/2027\n\nImagen 1: Tasa representativa del mercado informal (elTOQUE)\n\nEUR: 1007.50 CUP\nUSD: 970.00 CUP\n\nHay ofertas en los rangos:\nEUR: de 990.00 a 1020.00 CUP\nUSD: de 940.00 a 1070.00 CUP\n\nImagen 2: Tasas de cambio oficiales en Cuba",
       "url": "https://t.me/eltoquecom/3138"
     },
     {
@@ -842,10 +866,10 @@
       "channelName": "DeepState UA",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T17:06:01+00:00",
-      "text": "[UK→EN] 🟥 Today marks the 118th anniversary of Stepan Bandera's birthday\n\n🇺🇦 Bandera was the leader of the Ukrainian nationalist movement and the leader of the OUN(B).\n\n🎂 Happy Birthday to one of the most outstanding Ukrainian military and political figures of the 20th century.\n\nMap🛑Blog🛑Write to us🛑ZSUHelp🛑Support us",
+      "text": "🟥 Сьогодні виповнюється 118 років від дня народження Степана Бандери\n\n🇺🇦 Бандера був провідником українського націоналістичного руху та лідером ОУН(Б).\n\n🎂 З Днем Народження одного з найвидатніших українських військово-політичних діячів ХХ століття.\n\nМапа🛑Блог🛑Написати нам🛑 ЗСУHelp🛑Підтримати нас",
       "url": "https://t.me/DeepStateUA/24360"
     },
     {
@@ -854,10 +878,10 @@
       "channelName": "elTOQUE",
       "theater": "Cuba / Caribbean",
       "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
+      "lang": "es",
+      "translatedFrom": null,
       "publishedAt": "2027-01-01T17:05:07+00:00",
-      "text": "[ES→EN] There are families who will spend the holidays separated by thousands of kilometers. For many, a remittance is also a way to accompany, help and be present.\n\nBut how to choose the best option so that more money reaches those waiting in Cuba? 🤔\n\nelTOQUE's remittance comparator allows you to review rates, commissions, amounts received and delivery methods before sending. Compare with us before sending 👉 https://eltoque…",
+      "text": "Hay familias que pasarán las fiestas separadas por miles de kilómetros. Para muchas, una remesa es también una manera de acompañar, ayudar y estar presentes.\n\nPero, ¿cómo elegir la mejor opción para que llegue más dinero a quienes esperan en Cuba? 🤔\n\nEl comparador de remesas de elTOQUE te permite revisar tarifas, comisiones, cantidades recibidas y modalidades de entrega antes de enviar. Compara con nosotros antes de…",
       "url": "https://t.me/eltoquecom/3137"
     }
   ]
