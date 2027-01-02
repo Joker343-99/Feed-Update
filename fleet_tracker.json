@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T00:20:56Z",
+  "updatedAt": "2027-01-02T01:30:44Z",
   "usniTitle": "",
   "usniDate": "",
   "usniUrl": "https://news.usni.org/category/fleet-tracker",
@@ -7,13 +7,6 @@
   "overrides": [],
   "sightings": {
     "USA": [
-      {
-        "nation": "USA",
-        "title": "First U.S. Navy MQ-25A Stingray Arrives at NAS Patuxent River",
-        "date": "Dec 23, 2026",
-        "source": "Naval News",
-        "url": "https://www.navalnews.com/naval-news/2026/12/first-mq-25a-stingray-arrives-nas-patuxent-river/"
-      },
       {
         "nation": "USA",
         "title": "U.S. Navy Expeditionary Sea Base Near Cuba Gives Pentagon Options",
@@ -27,6 +20,13 @@
         "date": "Dec 24, 2026",
         "source": "The War Zone",
         "url": "https://www.twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system"
+      },
+      {
+        "nation": "USA",
+        "title": "U.S. Navy Assesses Threat to Merchant Shipping Near Cuba as ‘Low’",
+        "date": "Dec 30, 2026",
+        "source": "gCaptain",
+        "url": "https://gcaptain.com/u-s-navy-assesses-threat-to-merchant-shipping-near-cuba-as-low/"
       }
     ],
     "China": [],
