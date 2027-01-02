@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T05:06:52Z",
+  "updatedAt": "2027-01-02T05:48:02Z",
   "count": 38,
   "apiItems": 29,
   "rssItems": 9,
@@ -93,17 +93,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-ongtoiumlparty782237",
-      "claim": "Video shows Pakistan flags being waved in Kerala after Congress’ victory.",
-      "claimant": "Social media users",
-      "rating": "False",
-      "publisher": "NewsMeter",
-      "date": "2026-12-28",
-      "title": "Fact Check: Kerala Congress supporters wave Pakistan flags? No, flags belong to IUML party",
-      "url": "https://newsmeter.in/fact-check/fact-check-kerala-congress-supporters-wave-pakistan-flags-no-flags-belong-to-iuml-party-782237",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-hirchowdhuryfactcheck",
       "claim": "The video shows INC members assaulting the former leader of the Congress in the Lok Sabha, Adhir Ranjan Chowdhury.",
       "claimant": "Facebook,Instagram",
@@ -112,6 +101,17 @@
       "date": "2026-12-28",
       "title": "Does This Video Show Congress Workers Assaulting Adhir Ranjan Chowdhury? No!",
       "url": "https://www.thequint.com/news/webqoof/this-video-doesnt-show-congress-workers-assaulting-adhir-chowdhury-fact-check",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-ongtoiumlparty782237",
+      "claim": "Video shows Pakistan flags being waved in Kerala after Congress’ victory.",
+      "claimant": "Social media users",
+      "rating": "False",
+      "publisher": "NewsMeter",
+      "date": "2026-12-28",
+      "title": "Fact Check: Kerala Congress supporters wave Pakistan flags? No, flags belong to IUML party",
+      "url": "https://newsmeter.in/fact-check/fact-check-kerala-congress-supporters-wave-pakistan-flags-no-flags-belong-to-iuml-party-782237",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -154,7 +154,7 @@
       "rating": "True",
       "publisher": "Snopes.com",
       "date": "2026-12-24",
-      "title": "Did Trump announce 'Office of Seafood' within USDA? Tracing the ...",
+      "title": "Did Trump announce 'Office of Seafood' within USDA? Tracing the timeline",
       "url": "https://www.snopes.com/fact-check/trump-office-of-seafood-usda/",
       "sourceType": "Google Fact Check API"
     },
@@ -347,7 +347,7 @@
     },
     {
       "id": "fc-msaboutinterestrates",
-      "claim": "\"There is no Inflation.\"",
+      "claim": "Lowering interest rates \"alone would allow us to develop a major surplus, which would be used to rapidly pay down our 40 Trillion Dollars in Debt.\"",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
@@ -391,7 +391,7 @@
     },
     {
       "id": "fc-entuseconomicgrowth",
-      "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
+      "claim": "\"Under the Biden administration, America was plagued by the nightmare of stagflation, meaning low growth and high inflation, a recipe for misery, failure and decline.\"",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
@@ -401,25 +401,25 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-atesbudgetgapsanders",
-      "claim": "The budget hole in Bernie Sanders’ plans “is bigger than the size of the entire economy of the United States.\"",
-      "claimant": "Pete Buttigieg",
-      "rating": "Half True",
-      "publisher": "PolitiFact",
-      "date": "2020-02-19",
-      "title": "Buttigieg’s bad math exaggerates money gap in Sanders’ plans",
-      "url": "https://politifact.com/factchecks/2020/feb/20/pete-buttigieg/buttigiegs-bad-math-exaggerates-budget-gap-sanders/",
+      "id": "fc-tariffsboycottthreat",
+      "claim": "Mexico's president threatened a global boycott of US goods in an open letter to US voters.",
+      "claimant": "Facebook user",
+      "rating": "False. There's no evidence Claudia Sheinbaum made the statement, which has been circulating online without attribution since before she became president.",
+      "publisher": "aap.com.au",
+      "date": "2025-04-15",
+      "title": "Mexican president didn't say US economy will 'crumble' in tariffs ...",
+      "url": "https://aap.com.au/factcheck/mexican-president-didnt-say-us-economy-will-crumble-in-tariffs-boycott-threat/",
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-tradingandinvestment",
-      "claim": "The UK is the largest investor in the US economy.",
-      "claimant": "Unspecified",
-      "rating": "Correct. UK-based companies invested around $541 billion in the USA in 2017, based on official US figures. That made it the top investor in the country.",
-      "publisher": "Full Fact",
-      "date": "2019-06-06",
-      "title": "UK-US trading and investment: a special relationship – Full Fact",
-      "url": "https://fullfact.org/economy/uk-us-trading-and-investment/",
+      "id": "fc-heuseconomya68755181",
+      "claim": "\"Biden is destroying law and order, and our economy is in a free fall.\"",
+      "claimant": "Tim Scott",
+      "rating": "Misleading",
+      "publisher": "DW News",
+      "date": "2024-04-06",
+      "title": "Fact check: Is Biden or Trump better for the US economy?",
+      "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
       "sourceType": "Google Fact Check API"
     }
   ]
