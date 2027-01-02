@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T07:34:42Z",
+  "updatedAt": "2027-01-02T08:22:19Z",
   "liveCount": 18,
   "streams": [
     {
@@ -14,9 +14,9 @@
       "id": "slot-2",
       "presetKey": "cbsnews",
       "label": "LiveNOW from FOX",
-      "hint": "LIVE: U.S. and Israel launch strikes against Iran, Middle East updates",
+      "hint": "LIVE NEWS: Trump speaks after joint strikes on Iran, NYC box truck blast, Rose Bowl postponed",
       "searchUrl": "https://www.youtube.com/@livenowfox/streams",
-      "url": "CHQX-z_LUoM"
+      "url": "7KozCPMShYw"
     },
     {
       "id": "slot-3",
@@ -96,8 +96,8 @@
       "label": "LiveNOW from FOX",
       "status": "live",
       "isLive": true,
-      "videoId": "CHQX-z_LUoM",
-      "liveTitle": "LIVE: U.S. and Israel launch strikes against Iran, Middle East updates",
+      "videoId": "7KozCPMShYw",
+      "liveTitle": "LIVE NEWS: Trump speaks after joint strikes on Iran, NYC box truck blast, Rose Bowl postponed",
       "lastSearchTs": 1798635402
     },
     {
