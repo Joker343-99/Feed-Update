@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T11:52:42Z",
+  "updatedAt": "2027-01-02T12:49:48Z",
   "count": 38,
   "apiItems": 29,
   "rssItems": 9,
@@ -347,9 +347,9 @@
     },
     {
       "id": "fc-msaboutinterestrates",
-      "claim": "\"There is no Inflation.\"",
+      "claim": "\"We should have a GDP of 20, and even 25%, and low Interest Rates will let us do that.\"",
       "claimant": "Donald Trump",
-      "rating": "False",
+      "rating": "Unsupported",
       "publisher": "FactCheck.org",
       "date": "2026-12-14",
       "title": "Trump's False, Unsupported Claims About Interest Rates",
@@ -366,17 +366,6 @@
       "title": "Centers for Disease Control and Prevention Director Dr. Erica Schwartz has indicated that a lawsuit brought by the American Academy of Pediatrics and other medical groups prevents her from promoting v…",
       "url": "https://www.factcheck.org/2026/12/cdc-director-wrongly-suggests-lawsuit-prevents-vaccine-promotion-website-update/",
       "sourceType": "RSS Feed"
-    },
-    {
-      "id": "fc-imsoffakegdpfigures",
-      "claim": "The U.S. Bureau of Economic Analysis' late October estimate of 3.4% GDP growth in the third quarter of 2026 was “fake” and a “massive, and purposeful, error.”",
-      "claimant": "Donald Trump",
-      "rating": "No evidence",
-      "publisher": "FactCheck.org",
-      "date": "2026-12-02",
-      "title": "Trump Offers No Evidence to Support His Claims of 'Fake' GDP ...",
-      "url": "https://www.factcheck.org/2026/12/trump-offers-no-evidence-to-support-his-claims-of-fake-gdp-figures/",
-      "sourceType": "Google Fact Check API"
     },
     {
       "id": "fc-anceuseconomytitanic",
@@ -402,7 +391,7 @@
     },
     {
       "id": "fc-entuseconomicgrowth",
-      "claim": "\"Under the Biden administration, America was plagued by the nightmare of stagflation, meaning low growth and high inflation, a recipe for misery, failure and decline.\"",
+      "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
@@ -420,6 +409,17 @@
       "date": "2025-03-11",
       "title": "Trump's Flawed Claim that Tariffs Made the U.S. Its 'Richest'",
       "url": "https://www.factcheck.org/2025/03/trumps-flawed-claim-that-tariffs-made-the-u-s-its-richest/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-inasmallestsince2010",
+      "claim": "U.S. President Joe Biden accurately claimed in June 2024 that the U.S. trade deficit with China had reached its lowest level since 2010.",
+      "claimant": "Unspecified",
+      "rating": "True",
+      "publisher": "Snopes.com",
+      "date": "2024-07-01",
+      "title": "US Trade Deficit with China Smallest Since 2010?",
+      "url": "https://www.snopes.com/fact-check/us-trade-deficit-with-china-smallest-since-2010/",
       "sourceType": "Google Fact Check API"
     }
   ]

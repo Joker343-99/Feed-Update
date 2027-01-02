@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T11:52:34Z",
+  "updatedAt": "2027-01-02T12:49:37Z",
   "briefings": [
     {
       "id": "b-1",
@@ -79,6 +79,44 @@
       "sourceUrl": "https://www.worldmonitor.app/"
     },
     {
+      "id": "news-beb7fd8538",
+      "title": "Footage Released of First MOAB Drop in a Decade as U.S.-Iran War Resumes",
+      "category": "Aviation & OSINT",
+      "region": "Iran",
+      "date": "2027-01-02",
+      "lat": 32.4279,
+      "lon": 53.688,
+      "bluf": "Containing over 18,000lbs of H-6 high explosive, and measuring at over 30 feet long, the Massive Ordnance Air Blast is designed for use against wide-area surface targets and soft cave and tunnel networks. Its only rival in terms of sheer size and weight amongst the U.S. Air Force’s conventional arsenal is the...",
+      "summary": "A GBU-43/B Massive Ordnance Air Blast (MOAB) bomb was dropped on IRGC facilities on Farsi Island, in the middle of the Persian Gulf, by a C-130. It is only the second time the ‘Mother of All Bombs’ has seen combat. For the first time since ...",
+      "body": "Containing over 18,000lbs of H-6 high explosive, and measuring at over 30 feet long, the Massive Ordnance Air Blast is designed for use against wide-area surface targets and soft cave and tunnel networks. Its only rival in terms of sheer size and weight amongst the U.S. Air Force’s conventional arsenal is the GBU-57 Massive Ordnance Penetrator (MOP), which is specialised for use against deeply hardened bunker complexes.\n\nDuring the initial hour of CENTCOM’s resumption of Operation Epic Fury, U.S. forces dropped a GBU-43 Massive Ordnance Air Blast munition on an Iranian island used by the Islamic Revolutionary Guard Corps (IRGC) to threaten regional neighbors and commercial shipping transiting the Strait of Hormuz. The strike targeted the IRGC’s presence on the island.\n\nDue to its size, specifically its length, the MOAB is deployed exclusively by airdrop from the rear cargo door of a C-130. This places some restrictions on how it can be used, since the C-130 is not designed to safely penetrate deep into hostile airspace like the B-2 Spirit stealth bombers which delivered 14 MOPs against Iranian nuclear facilities in June 2025.\n\nSource: The Aviationist — Read full article at the source link below.",
+      "established": [
+        "Reported by The Aviationist on 2027-01-02: Containing over 18,000lbs of H-6 high explosive, and measuring at over 30 feet long, the Massive Ordnance Air Blast is designed for use against wide-area surface targets and soft cave and tunnel networks. Its only rival in terms of sheer size and weight amongst the U.S. Air Force’s conventional arsenal is the GBU-57 Massive Ordnance Penetrator (MOP), which is specialised for use against deeply hardened bunker complexes.",
+        "Reported by The Aviationist on 2027-01-02: During the initial hour of CENTCOM’s resumption of Operation Epic Fury, U.S. forces dropped a GBU-43 Massive Ordnance Air Blast munition on an Iranian island used by the Islamic Revolutionary Guard Corps (IRGC) to threaten regional neighbors and commercial shipping transiting the Strait of Hormuz. The strike targeted the IRGC’s presence on the island."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The Aviationist",
+          "date": "2027-01-02",
+          "url": "https://theaviationist.com/2027/01/02/footage-moab-drop-epic-fury/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2027-01-02 12:49 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: The Aviationist (2027-01-02)",
+        "Location: Iran (32.4279, 53.688)",
+        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
+      ],
+      "sourceUrl": "https://theaviationist.com/2027/01/02/footage-moab-drop-epic-fury/"
+    },
+    {
       "id": "news-420ad4be25",
       "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
       "category": "Geopolitics",
@@ -86,11 +124,11 @@
       "date": "2027-01-02",
       "lat": 38.8899,
       "lon": -77.0091,
-      "bluf": "Image source, Reuters By Anthony Zurcher North America correspondent Published 8 hours ago In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran.",
+      "bluf": "Image source, Reuters By Anthony Zurcher North America correspondent Published 9 hours ago In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran.",
       "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
-      "body": "Image source, Reuters By Anthony Zurcher North America correspondent Published 8 hours ago In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran.\n\nAmerican voters had given his Republican Party a sweeping rebuke, and polls indicated that the economic costs of the Iran War - namely rising fuel prices - were a major reason why.\n\nWhen asked just days after those elections whether he planned to escalate that conflict, he told CBS: \"Well, I'm not looking to. I don't think there's any reason to.\"\n\nSource: BBC World — Read full article at the source link below.",
+      "body": "Image source, Reuters By Anthony Zurcher North America correspondent Published 9 hours ago In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran.\n\nAmerican voters had given his Republican Party a sweeping rebuke, and polls indicated that the economic costs of the Iran War - namely rising fuel prices - were a major reason why.\n\nWhen asked just days after those elections whether he planned to escalate that conflict, he told CBS: \"Well, I'm not looking to. I don't think there's any reason to.\"\n\nSource: BBC World — Read full article at the source link below.",
       "established": [
-        "Reported by BBC World on 2027-01-02: Image source, Reuters By Anthony Zurcher North America correspondent Published 8 hours ago In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran.",
+        "Reported by BBC World on 2027-01-02: Image source, Reuters By Anthony Zurcher North America correspondent Published 9 hours ago In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran.",
         "Reported by BBC World on 2027-01-02: American voters had given his Republican Party a sweeping rebuke, and polls indicated that the economic costs of the Iran War - namely rising fuel prices - were a major reason why."
       ],
       "notEstablished": [
@@ -107,7 +145,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 11:52 UTC",
+      "lastUpdated": "2027-01-02 12:49 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2027-01-02)",
@@ -145,7 +183,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 11:52 UTC",
+      "lastUpdated": "2027-01-02 12:49 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2027-01-02)",
@@ -183,7 +221,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 11:52 UTC",
+      "lastUpdated": "2027-01-02 12:49 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2027-01-01)",
@@ -191,6 +229,43 @@
         "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
       ],
       "sourceUrl": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran"
+    },
+    {
+      "id": "news-f03e56965d",
+      "title": "Ukrainian F-16s Are Now Using ASRAAM Missiles",
+      "category": "Aviation & OSINT",
+      "region": "Ukraine",
+      "date": "2027-01-01",
+      "lat": 48.3794,
+      "lon": 31.1656,
+      "bluf": "The Ukrainian Air Force showed in a video an F-16 Fighting Falcon with a mixed load of AIM-132 ASRAAM (Advanced Short-Range Air-to-Air Missile) and AIM-9 Sidewinder missiles. The Ukrainian Air Force showed for the first time its F-16s are using the UK-made AIM-132 Advanced Short-Range Air-to-Air Missile (ASRAAM)....",
+      "summary": "The Ukrainian Air Force showed in a video an F-16 Fighting Falcon with a mixed load of AIM-132 ASRAAM (Advanced Short-Range Air-to-Air Missile) and AIM-9 Sidewinder missiles. The Ukrainian Air Force showed for the first time its F-16s are u...",
+      "body": "The Ukrainian Air Force showed in a video an F-16 Fighting Falcon with a mixed load of AIM-132 ASRAAM (Advanced Short-Range Air-to-Air Missile) and AIM-9 Sidewinder missiles. The Ukrainian Air Force showed for the first time its F-16s are using the UK-made AIM-132 Advanced Short-Range Air-to-Air Missile (ASRAAM). The images were part of a short […]\n\nSource: The Aviationist — Read full article at the source link below.",
+      "established": [
+        "Reported by The Aviationist on 2027-01-01: The Ukrainian Air Force showed in a video an F-16 Fighting Falcon with a mixed load of AIM-132 ASRAAM (Advanced Short-Range Air-to-Air Missile) and AIM-9 Sidewinder missiles. The Ukrainian Air Force showed for the first time its F-16s are using the UK-made AIM-132 Advanced Short-Range Air-to-Air Missile (ASRAAM). The images were part of a short […]"
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The Aviationist",
+          "date": "2027-01-01",
+          "url": "https://theaviationist.com/2027/01/01/ukrainian-f-16s-are-now-using-asraam-missiles/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2027-01-02 12:49 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: The Aviationist (2027-01-01)",
+        "Location: Ukraine (48.3794, 31.1656)",
+        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
+      ],
+      "sourceUrl": "https://theaviationist.com/2027/01/01/ukrainian-f-16s-are-now-using-asraam-missiles/"
     },
     {
       "id": "news-3f4b7acfc7",
@@ -221,7 +296,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 11:52 UTC",
+      "lastUpdated": "2027-01-02 12:49 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2027-01-01)",
@@ -259,7 +334,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 11:52 UTC",
+      "lastUpdated": "2027-01-02 12:49 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -297,7 +372,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 11:52 UTC",
+      "lastUpdated": "2027-01-02 12:49 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -335,7 +410,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 11:52 UTC",
+      "lastUpdated": "2027-01-02 12:49 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-31)",
@@ -373,7 +448,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 11:52 UTC",
+      "lastUpdated": "2027-01-02 12:49 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-31)",
@@ -411,7 +486,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 11:52 UTC",
+      "lastUpdated": "2027-01-02 12:49 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -449,7 +524,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 11:52 UTC",
+      "lastUpdated": "2027-01-02 12:49 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -487,7 +562,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 11:52 UTC",
+      "lastUpdated": "2027-01-02 12:49 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-31)",
@@ -525,7 +600,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 11:52 UTC",
+      "lastUpdated": "2027-01-02 12:49 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -563,7 +638,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 11:52 UTC",
+      "lastUpdated": "2027-01-02 12:49 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -571,43 +646,6 @@
         "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
       ],
       "sourceUrl": "https://www.twz.com/news-features/u-s-navy-expeditionary-sea-base-near-cuba-gives-pentagon-lots-of-options"
-    },
-    {
-      "id": "news-4b8918f19b",
-      "title": "USMC F-35B in Japan Seen Carrying Live AGM-158C LRASM",
-      "category": "Aviation & OSINT",
-      "region": "Tokyo, Japan",
-      "date": "2026-12-30",
-      "lat": 35.6762,
-      "lon": 139.6503,
-      "bluf": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing...",
-      "summary": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance i...",
-      "body": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing (STOVL) variant of the Lightning II, photographed carrying […]\n\nSource: The Aviationist — Read full article at the source link below.",
-      "established": [
-        "Reported by The Aviationist on 2026-12-30: A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing (STOVL) variant of the Lightning II, photographed carrying […]"
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "The Aviationist",
-          "date": "2026-12-30",
-          "url": "https://theaviationist.com/2026/12/30/usmc-f-35b-japan-live-agm-158c-lrasm/"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 11:52 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: The Aviationist (2026-12-30)",
-        "Location: Tokyo, Japan (35.6762, 139.6503)",
-        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
-      ],
-      "sourceUrl": "https://theaviationist.com/2026/12/30/usmc-f-35b-japan-live-agm-158c-lrasm/"
     },
     {
       "id": "news-b900f183bd",
@@ -638,7 +676,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 11:52 UTC",
+      "lastUpdated": "2027-01-02 12:49 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-30)",
@@ -676,7 +714,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 11:52 UTC",
+      "lastUpdated": "2027-01-02 12:49 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-30)",
@@ -714,7 +752,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 11:52 UTC",
+      "lastUpdated": "2027-01-02 12:49 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -752,7 +790,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 11:52 UTC",
+      "lastUpdated": "2027-01-02 12:49 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -760,43 +798,6 @@
         "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
       ],
       "sourceUrl": "https://breakingdefense.com/2026/12/chinas-military-muscle-japans-currency-crunch-and-russias-asian-outreach-2027-preview/"
-    },
-    {
-      "id": "news-292ffe4262",
-      "title": "Another Chinese AEW&C Aircraft Emerges in New Images",
-      "category": "Aviation & OSINT",
-      "region": "China",
-      "date": "2026-12-29",
-      "lat": 35.8617,
-      "lon": 104.1954,
-      "bluf": "Provisionally identified as the KJ-900, the aircraft features a dorsal radar array and multiple external antenna fairings that could point to additional Signal Intelligence and Electronic Warfare capabilities. A new Airborne Early Warning and Control (AEW&C) aircraft has emerged in China, provisionally identified...",
-      "summary": "Provisionally identified as the KJ-900, the aircraft features a dorsal radar array and multiple external antenna fairings that could point to additional Signal Intelligence and Electronic Warfare capabilities. A new Airborne Early Warning a...",
-      "body": "Provisionally identified as the KJ-900, the aircraft features a dorsal radar array and multiple external antenna fairings that could point to additional Signal Intelligence and Electronic Warfare capabilities. A new Airborne Early Warning and Control (AEW&C) aircraft has emerged in China, provisionally identified by observers as the KJ-900. Chinese military aviation researcher Andreas Rupprecht shared […]\n\nSource: The Aviationist — Read full article at the source link below.",
-      "established": [
-        "Reported by The Aviationist on 2026-12-29: Provisionally identified as the KJ-900, the aircraft features a dorsal radar array and multiple external antenna fairings that could point to additional Signal Intelligence and Electronic Warfare capabilities. A new Airborne Early Warning and Control (AEW&C) aircraft has emerged in China, provisionally identified by observers as the KJ-900. Chinese military aviation researcher Andreas Rupprecht shared […]"
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "The Aviationist",
-          "date": "2026-12-29",
-          "url": "https://theaviationist.com/2026/12/29/another-chinese-aewc-aircraft-emerges/"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 11:52 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: The Aviationist (2026-12-29)",
-        "Location: China (35.8617, 104.1954)",
-        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
-      ],
-      "sourceUrl": "https://theaviationist.com/2026/12/29/another-chinese-aewc-aircraft-emerges/"
     },
     {
       "id": "news-908dc45b08",
@@ -827,7 +828,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 11:52 UTC",
+      "lastUpdated": "2027-01-02 12:49 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -865,7 +866,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 11:52 UTC",
+      "lastUpdated": "2027-01-02 12:49 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -903,7 +904,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 11:52 UTC",
+      "lastUpdated": "2027-01-02 12:49 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
@@ -911,6 +912,38 @@
         "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
       ],
       "sourceUrl": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/"
+    },
+    {
+      "id": "gdacs-1034842",
+      "title": "Green forest fire notification in Australia",
+      "category": "Natural Hazards",
+      "region": "Australia",
+      "date": "2027-01-02",
+      "lat": -18.0482,
+      "lon": 125.4786,
+      "summary": "On 01/01/2027, a forest fire started in Australia, until 02/01/2027.",
+      "body": "On 01/01/2027, a forest fire started in Australia, until 02/01/2027.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "watchpoints": [
+        "GDACS Alert Level: Green",
+        "Cross-check local emergency notices and satellite imagery for evolving impact."
+      ],
+      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034842"
+    },
+    {
+      "id": "gdacs-1034843",
+      "title": "Green forest fire notification in Australia",
+      "category": "Natural Hazards",
+      "region": "Australia",
+      "date": "2027-01-02",
+      "lat": -16.3316,
+      "lon": 135.1689,
+      "summary": "On 01/01/2027, a forest fire started in Australia, until 02/01/2027.",
+      "body": "On 01/01/2027, a forest fire started in Australia, until 02/01/2027.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "watchpoints": [
+        "GDACS Alert Level: Green",
+        "Cross-check local emergency notices and satellite imagery for evolving impact."
+      ],
+      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034843"
     },
     {
       "id": "gdacs-1585305",
@@ -929,15 +962,31 @@
       "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1585305"
     },
     {
+      "id": "gdacs-1034844",
+      "title": "Green forest fire notification in Australia",
+      "category": "Natural Hazards",
+      "region": "Australia",
+      "date": "2027-01-02",
+      "lat": -19.0278,
+      "lon": 138.6494,
+      "summary": "On 31/12/2026, a forest fire started in Australia, until 02/01/2027.",
+      "body": "On 31/12/2026, a forest fire started in Australia, until 02/01/2027.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "watchpoints": [
+        "GDACS Alert Level: Green",
+        "Cross-check local emergency notices and satellite imagery for evolving impact."
+      ],
+      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034844"
+    },
+    {
       "id": "gdacs-1034835",
       "title": "Green forest fire notification in Australia",
       "category": "Natural Hazards",
       "region": "Australia",
       "date": "2027-01-02",
-      "lat": -16.4269,
-      "lon": 132.4547,
-      "summary": "On 31/12/2026, a forest fire started in Australia, until 01/01/2027.",
-      "body": "On 31/12/2026, a forest fire started in Australia, until 01/01/2027.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "lat": -16.432,
+      "lon": 132.4578,
+      "summary": "On 31/12/2026, a forest fire started in Australia, until 02/01/2027.",
+      "body": "On 31/12/2026, a forest fire started in Australia, until 02/01/2027.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
       "watchpoints": [
         "GDACS Alert Level: Green",
         "Cross-check local emergency notices and satellite imagery for evolving impact."
@@ -959,54 +1008,6 @@
         "Cross-check local emergency notices and satellite imagery for evolving impact."
       ],
       "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034828"
-    },
-    {
-      "id": "gdacs-1585181",
-      "title": "Green earthquake (Magnitude 6M, Depth:186.875km) in Argentina 30/12/2026 13:08 UTC, Few people affected in MMI",
-      "category": "Natural Hazards",
-      "region": "Argentina",
-      "date": "2027-01-02",
-      "lat": -23.9806,
-      "lon": -66.7402,
-      "summary": "On 12/30/2026 1:08:41 PM, an earthquake occurred in Argentina potentially affecting Few people affected in MMI IV. The earthquake had Magnitude 6M, Depth:186.875km.",
-      "body": "On 12/30/2026 1:08:41 PM, an earthquake occurred in Argentina potentially affecting Few people affected in MMI IV. The earthquake had Magnitude 6M, Depth:186.875km.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
-      "watchpoints": [
-        "GDACS Alert Level: Green",
-        "Cross-check local emergency notices and satellite imagery for evolving impact."
-      ],
-      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1585181"
-    },
-    {
-      "id": "gdacs-1034836",
-      "title": "Green forest fire notification in Central African Republic, Sudan",
-      "category": "Natural Hazards",
-      "region": "Central African Republic, Sudan",
-      "date": "2027-01-02",
-      "lat": 8.9458,
-      "lon": 23.1725,
-      "summary": "On 30/12/2026, a forest fire started in Central African Republic, Sudan, until 02/01/2027.",
-      "body": "On 30/12/2026, a forest fire started in Central African Republic, Sudan, until 02/01/2027.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
-      "watchpoints": [
-        "GDACS Alert Level: Green",
-        "Cross-check local emergency notices and satellite imagery for evolving impact."
-      ],
-      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034836"
-    },
-    {
-      "id": "gdacs-1034812",
-      "title": "Green forest fire notification in Nigeria",
-      "category": "Natural Hazards",
-      "region": "Nigeria",
-      "date": "2027-01-02",
-      "lat": 10.7488,
-      "lon": 5.5612,
-      "summary": "On 30/12/2026, a forest fire started in Nigeria, until 02/01/2027.",
-      "body": "On 30/12/2026, a forest fire started in Nigeria, until 02/01/2027.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
-      "watchpoints": [
-        "GDACS Alert Level: Green",
-        "Cross-check local emergency notices and satellite imagery for evolving impact."
-      ],
-      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034812"
     },
     {
       "id": "eonet-EONET_27375",
