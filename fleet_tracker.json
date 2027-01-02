@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T14:55:33Z",
+  "updatedAt": "2027-01-02T15:37:24Z",
   "usniTitle": "",
   "usniDate": "",
   "usniUrl": "https://news.usni.org/category/fleet-tracker",
@@ -41,17 +41,17 @@
       },
       {
         "nation": "Iran",
+        "title": "Gulf Shipping Crisis Enters Dangerous New Phase as U.S. Resumes Iran Offensive",
+        "date": "Jan 02, 2027",
+        "source": "gCaptain",
+        "url": "https://gcaptain.com/gulf-shipping-crisis-enters-dangerous-new-phase-as-u-s-resumes-iran-offensive/"
+      },
+      {
+        "nation": "Iran",
         "title": "Vehicle Carrier Ablaze After Attack Off UAE Coast",
         "date": "Dec 30, 2026",
         "source": "gCaptain",
         "url": "https://gcaptain.com/vehicle-carrier-ablaze-after-attack-off-uae-coast/"
-      },
-      {
-        "nation": "Iran",
-        "title": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria",
-        "date": "Dec 30, 2026",
-        "source": "gCaptain",
-        "url": "https://gcaptain.com/iraq-tests-hormuz-bypass-with-second-oil-cargo-through-syria/"
       }
     ],
     "Cuba": [
