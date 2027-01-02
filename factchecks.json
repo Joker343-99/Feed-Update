@@ -1,20 +1,9 @@
 {
-  "updatedAt": "2027-01-02T10:38:13Z",
-  "count": 37,
-  "apiItems": 28,
+  "updatedAt": "2027-01-02T11:17:05Z",
+  "count": 39,
+  "apiItems": 30,
   "rssItems": 9,
   "checks": [
-    {
-      "id": "fc-trumpcubahugeflorida",
-      "claim": "Following U.S. airstrikes on Cuba in late December, President Donald Trump said, \"Cuba is huge. It's got four sides of borders,\" and \"Cuba is sort of like the Florida. Because it's south.\"",
-      "claimant": "Unspecified",
-      "rating": "False",
-      "publisher": "Snopes.com",
-      "date": "2026-12-31",
-      "title": "Did Trump say Cuba is 'huge' and like Florida 'because it's South'?",
-      "url": "https://www.snopes.com/fact-check/trump-cuba-huge-florida/",
-      "sourceType": "Google Fact Check API"
-    },
     {
       "id": "fc-ktrumpcubafreehotel",
       "claim": "Then-real estate developer Donald Trump opened a 1999 speech by saying, \"When Cuba's free, I get the first hotel? Is that true? Sounds like a good deal to me.\"",
@@ -24,6 +13,17 @@
       "date": "2026-12-31",
       "title": "Did Trump say he'd get 'first hotel' when Cuba was 'free' in 1999?",
       "url": "https://www.snopes.com/fact-check/trump-cuba-free-hotel/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-trumpcubahugeflorida",
+      "claim": "Following U.S. airstrikes on Cuba in late December, President Donald Trump said, \"Cuba is huge. It's got four sides of borders,\" and \"Cuba is sort of like the Florida. Because it's south.\"",
+      "claimant": "Unspecified",
+      "rating": "False",
+      "publisher": "Snopes.com",
+      "date": "2026-12-31",
+      "title": "Did Trump say Cuba is 'huge' and like Florida 'because it's South'?",
+      "url": "https://www.snopes.com/fact-check/trump-cuba-huge-florida/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -368,6 +368,17 @@
       "sourceType": "RSS Feed"
     },
     {
+      "id": "fc-imsoffakegdpfigures",
+      "claim": "The U.S. Bureau of Economic Analysis' late October estimate of 3.4% GDP growth in the third quarter of 2026 was “fake” and a “massive, and purposeful, error.”",
+      "claimant": "Donald Trump",
+      "rating": "No evidence",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-02",
+      "title": "Trump Offers No Evidence to Support His Claims of 'Fake' GDP ...",
+      "url": "https://www.factcheck.org/2026/12/trump-offers-no-evidence-to-support-his-claims-of-fake-gdp-figures/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
       "id": "fc-anceuseconomytitanic",
       "claim": "U.S. Vice President J.D. Vance once said, “You don't turn the Titanic around overnight. It takes time to fix what was broken,” describing the state of the U.S. economy.",
       "claimant": "Unspecified",
@@ -390,25 +401,36 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-entuseconomicgrowth",
-      "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
+      "id": "fc-pickedinflationboast",
+      "claim": "\"We inherited the worst inflation in the history of America from the Biden administration. And as you know, last week, it was announced that inflation is way down. It’s down more than it’s been in over six years.\"",
       "claimant": "Donald Trump",
-      "rating": "False",
+      "rating": "Misleading",
       "publisher": "FactCheck.org",
-      "date": "2026-02-11",
-      "title": "Trump Oversells Recent U.S. Economic Growth",
-      "url": "https://www.factcheck.org/2026/02/trump-oversells-recent-u-s-economic-growth/",
+      "date": "2026-08-05",
+      "title": "Trump's Cherry-Picked Inflation Boast",
+      "url": "https://www.factcheck.org/2026/08/trumps-cherry-picked-inflation-boast/",
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-heuseconomya68755181",
-      "claim": "\"This is the Trump stock market because my polls against Biden are so good that investors are projecting that I will win, and that will drive the market up.\"",
+      "id": "fc-ntspendingsecondterm",
+      "claim": "“Consumer confidence is way up.\"",
       "claimant": "Donald Trump",
       "rating": "False",
+      "publisher": "PolitiFact",
+      "date": "2026-05-06",
+      "title": "President Donald Trump said U.S. consumer confidence is 'way up ...",
+      "url": "https://politifact.com/factchecks/2026/may/06/donald-trump/consumer-confidence-sentiment-spending-second-term/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-whatistruea76117703",
+      "claim": "\"In my first 10 months, I ended eight wars,\" Trump said. \"Cambodia and Thailand, Pakistan and India — would have been a nuclear war, 35 million people said the prime minister of Pakistan would have died if it were not for my involvement — Kosovo and Serbia, Israel and Iran, Egypt and Ethiopia, Armenia and Azerbaijan, the Congo and Rwanda. And, of course, the war in Gaza, which proceeds at a very low level.\"",
+      "claimant": "Donald Trump",
+      "rating": "false",
       "publisher": "DW News",
-      "date": "2024-04-06",
-      "title": "Fact check: Is Biden or Trump better for the US economy?",
-      "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
+      "date": "2026-02-25",
+      "title": "Fact check: Trump's State of the Union address debunked",
+      "url": "https://www.dw.com/en/fact-check-donald-trump-claims-biden-inflation-ending-wars-migration-what-is-true/a-76117703",
       "sourceType": "Google Fact Check API"
     }
   ]
