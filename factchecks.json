@@ -1,20 +1,9 @@
 {
-  "updatedAt": "2027-01-02T05:48:02Z",
+  "updatedAt": "2027-01-02T06:24:28Z",
   "count": 38,
   "apiItems": 29,
   "rssItems": 9,
   "checks": [
-    {
-      "id": "fc-ktrumpcubafreehotel",
-      "claim": "Then-real estate developer Donald Trump opened a 1999 speech by saying, \"When Cuba's free, I get the first hotel? Is that true? Sounds like a good deal to me.\"",
-      "claimant": "Unspecified",
-      "rating": "Correct Attribution",
-      "publisher": "Snopes",
-      "date": "2026-12-31",
-      "title": "Did Trump say he'd get 'first hotel' when Cuba was 'free' in 1999?",
-      "url": "https://www.snopes.com/fact-check/trump-cuba-free-hotel/",
-      "sourceType": "Google Fact Check API"
-    },
     {
       "id": "fc-trumpcubahugeflorida",
       "claim": "Following U.S. airstrikes on Cuba in late December, President Donald Trump said, \"Cuba is huge. It's got four sides of borders,\" and \"Cuba is sort of like the Florida. Because it's south.\"",
@@ -24,6 +13,17 @@
       "date": "2026-12-31",
       "title": "Did Trump say Cuba is 'huge' and like Florida 'because it's South'?",
       "url": "https://www.snopes.com/fact-check/trump-cuba-huge-florida/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-ktrumpcubafreehotel",
+      "claim": "Then-real estate developer Donald Trump opened a 1999 speech by saying, \"When Cuba's free, I get the first hotel? Is that true? Sounds like a good deal to me.\"",
+      "claimant": "Unspecified",
+      "rating": "Correct Attribution",
+      "publisher": "Snopes",
+      "date": "2026-12-31",
+      "title": "Did Trump say he'd get 'first hotel' when Cuba was 'free' in 1999?",
+      "url": "https://www.snopes.com/fact-check/trump-cuba-free-hotel/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -368,6 +368,17 @@
       "sourceType": "RSS Feed"
     },
     {
+      "id": "fc-imsoffakegdpfigures",
+      "claim": "The U.S. Bureau of Economic Analysis' late October estimate of 3.4% GDP growth in the third quarter of 2026 was “fake” and a “massive, and purposeful, error.”",
+      "claimant": "Donald Trump",
+      "rating": "No evidence",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-02",
+      "title": "Trump Offers No Evidence to Support His Claims of 'Fake' GDP ...",
+      "url": "https://www.factcheck.org/2026/12/trump-offers-no-evidence-to-support-his-claims-of-fake-gdp-figures/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
       "id": "fc-anceuseconomytitanic",
       "claim": "U.S. Vice President J.D. Vance once said, “You don't turn the Titanic around overnight. It takes time to fix what was broken,” describing the state of the U.S. economy.",
       "claimant": "Unspecified",
@@ -391,7 +402,7 @@
     },
     {
       "id": "fc-entuseconomicgrowth",
-      "claim": "\"Under the Biden administration, America was plagued by the nightmare of stagflation, meaning low growth and high inflation, a recipe for misery, failure and decline.\"",
+      "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
@@ -409,17 +420,6 @@
       "date": "2025-04-15",
       "title": "Mexican president didn't say US economy will 'crumble' in tariffs ...",
       "url": "https://aap.com.au/factcheck/mexican-president-didnt-say-us-economy-will-crumble-in-tariffs-boycott-threat/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-heuseconomya68755181",
-      "claim": "\"Biden is destroying law and order, and our economy is in a free fall.\"",
-      "claimant": "Tim Scott",
-      "rating": "Misleading",
-      "publisher": "DW News",
-      "date": "2024-04-06",
-      "title": "Fact check: Is Biden or Trump better for the US economy?",
-      "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
       "sourceType": "Google Fact Check API"
     }
   ]
