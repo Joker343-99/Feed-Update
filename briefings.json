@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T08:22:15Z",
+  "updatedAt": "2027-01-02T09:08:50Z",
   "briefings": [
     {
       "id": "b-1",
@@ -86,11 +86,11 @@
       "date": "2027-01-02",
       "lat": 38.8899,
       "lon": -77.0091,
-      "bluf": "Image source, Reuters By Anthony Zurcher North America correspondent Published 4 hours ago In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran.",
+      "bluf": "Image source, Reuters By Anthony Zurcher North America correspondent Published 5 hours ago In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran.",
       "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
-      "body": "Image source, Reuters By Anthony Zurcher North America correspondent Published 4 hours ago In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran.\n\nAmerican voters had given his Republican Party a sweeping rebuke, and polls indicated that the economic costs of the Iran War - namely rising fuel prices - were a major reason why.\n\nWhen asked just days after those elections whether he planned to escalate that conflict, he told CBS: \"Well, I'm not looking to. I don't think there's any reason to.\"\n\nSource: BBC World — Read full article at the source link below.",
+      "body": "Image source, Reuters By Anthony Zurcher North America correspondent Published 5 hours ago In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran.\n\nAmerican voters had given his Republican Party a sweeping rebuke, and polls indicated that the economic costs of the Iran War - namely rising fuel prices - were a major reason why.\n\nWhen asked just days after those elections whether he planned to escalate that conflict, he told CBS: \"Well, I'm not looking to. I don't think there's any reason to.\"\n\nSource: BBC World — Read full article at the source link below.",
       "established": [
-        "Reported by BBC World on 2027-01-02: Image source, Reuters By Anthony Zurcher North America correspondent Published 4 hours ago In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran.",
+        "Reported by BBC World on 2027-01-02: Image source, Reuters By Anthony Zurcher North America correspondent Published 5 hours ago In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran.",
         "Reported by BBC World on 2027-01-02: American voters had given his Republican Party a sweeping rebuke, and polls indicated that the economic costs of the Iran War - namely rising fuel prices - were a major reason why."
       ],
       "notEstablished": [
@@ -107,7 +107,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 08:22 UTC",
+      "lastUpdated": "2027-01-02 09:08 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2027-01-02)",
@@ -145,7 +145,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 08:22 UTC",
+      "lastUpdated": "2027-01-02 09:08 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2027-01-02)",
@@ -183,7 +183,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 08:22 UTC",
+      "lastUpdated": "2027-01-02 09:08 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2027-01-01)",
@@ -221,7 +221,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 08:22 UTC",
+      "lastUpdated": "2027-01-02 09:08 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2027-01-01)",
@@ -259,7 +259,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 08:22 UTC",
+      "lastUpdated": "2027-01-02 09:08 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -297,7 +297,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 08:22 UTC",
+      "lastUpdated": "2027-01-02 09:08 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -335,7 +335,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 08:22 UTC",
+      "lastUpdated": "2027-01-02 09:08 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-31)",
@@ -343,44 +343,6 @@
         "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
       ],
       "sourceUrl": "https://www.twz.com/news-features/chinas-nuclear-warhead-production-has-slowed-and-the-pentagon-isnt-sure-why"
-    },
-    {
-      "id": "news-a0a6e62c0d",
-      "title": "U.S. Signals ‘Renewed Cooperation’ On Turkish F-35s After S-400 Transfer",
-      "category": "Aviation & OSINT",
-      "region": "Russia",
-      "date": "2026-12-31",
-      "lat": 55.7558,
-      "lon": 37.6173,
-      "bluf": "Turkey’s MND said: “The S-400 long-range air and missile defense systems have left our country, and a letter concerning the matter has been sent by our minister to the U.S. Secretary of War.”",
-      "summary": "Turkey says its Russian-made S-400 systems have left the country, with U.S. officials acknowledging that the development could now pave the way for Ankara’s readmission into the F-35 program. Taking another step towards its possible readmis...",
-      "body": "Turkey’s MND said: “The S-400 long-range air and missile defense systems have left our country, and a letter concerning the matter has been sent by our minister to the U.S. Secretary of War.”\n\nSubsequent U.S. statements, while remaining non-committal and citing fresh Congressional and Pentagon approvals, welcomed the move as significant progress toward resolving the longstanding dispute, saying it could pave the way for “renewed cooperation” on the F-35. U.S. Ambassador to Turkey Tom Barrack welcomed the Turkish statement, but made clear that Washington had yet to verify the removal of the systems.\n\n“Türkiye has announced that its S-400s have left the country, a welcome step by a NATO ally and a tribute to Presidents Trump and Erdoğan. U.S. verification comes next. CAATSA relief and F-35 eligibility then follow separate paths under U.S. law, each involving Congress,” Barrack said .\n\nSource: The Aviationist — Read full article at the source link below.",
-      "established": [
-        "Reported by The Aviationist on 2026-12-31: Turkey’s MND said: “The S-400 long-range air and missile defense systems have left our country, and a letter concerning the matter has been sent by our minister to the U.S. Secretary of War.”",
-        "Reported by The Aviationist on 2026-12-31: Subsequent U.S. statements, while remaining non-committal and citing fresh Congressional and Pentagon approvals, welcomed the move as significant progress toward resolving the longstanding dispute, saying it could pave the way for “renewed cooperation” on the F-35. U.S. Ambassador to Turkey Tom Barrack welcomed the Turkish statement, but made clear that Washington had yet to verify the removal of the systems."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "The Aviationist",
-          "date": "2026-12-31",
-          "url": "https://theaviationist.com/2026/12/31/turkish-s-400-transfer/"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 08:22 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: The Aviationist (2026-12-31)",
-        "Location: Russia (55.7558, 37.6173)",
-        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
-      ],
-      "sourceUrl": "https://theaviationist.com/2026/12/31/turkish-s-400-transfer/"
     },
     {
       "id": "news-47942d0f52",
@@ -411,7 +373,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 08:22 UTC",
+      "lastUpdated": "2027-01-02 09:08 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-31)",
@@ -449,7 +411,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 08:22 UTC",
+      "lastUpdated": "2027-01-02 09:08 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -487,7 +449,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 08:22 UTC",
+      "lastUpdated": "2027-01-02 09:08 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -525,7 +487,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 08:22 UTC",
+      "lastUpdated": "2027-01-02 09:08 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-31)",
@@ -563,7 +525,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 08:22 UTC",
+      "lastUpdated": "2027-01-02 09:08 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -601,7 +563,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 08:22 UTC",
+      "lastUpdated": "2027-01-02 09:08 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -618,12 +580,11 @@
       "date": "2026-12-30",
       "lat": 35.6762,
       "lon": 139.6503,
-      "bluf": "Images of the exercise, shared on the DVIDS network , show Marines from VMFA-533 loading and inspecting the AGM-158C on Dec. 30. Notably, the weapon appears to be live, as shown by the yellow band visible around the missile’s forward section, rather than an inert training round.",
+      "bluf": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing...",
       "summary": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance i...",
-      "body": "Images of the exercise, shared on the DVIDS network , show Marines from VMFA-533 loading and inspecting the AGM-158C on Dec. 30. Notably, the weapon appears to be live, as shown by the yellow band visible around the missile’s forward section, rather than an inert training round.\n\nThe U.S. Marine Corps said in the captions that the personnel of VMFA-533 and Marine Aviation Logistics Squadron 12 “maintained operational readiness through routine, safe and rapid loading of munitions.” The service also described the AGM-158C LRASM as “a stealthy, precision-guided anti-ship missile employed by the Joint Force in support of Combatant Commanders’ objectives.”\n\n🇺🇲🇯🇵 U.S. Marines inspect an AGM-158C LRASM under the starboard wing of a F-35B Lightning II STOVL stealth multirole fighter, assigned to VMFA-533, at MCAS Iwakuni, Yamaguchi, Japan, Dec. 30, 2026.\n\nSource: The Aviationist — Read full article at the source link below.",
+      "body": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing (STOVL) variant of the Lighting II, photographed carrying […]\n\nSource: The Aviationist — Read full article at the source link below.",
       "established": [
-        "Reported by The Aviationist on 2026-12-30: Images of the exercise, shared on the DVIDS network , show Marines from VMFA-533 loading and inspecting the AGM-158C on Dec. 30. Notably, the weapon appears to be live, as shown by the yellow band visible around the missile’s forward section, rather than an inert training round.",
-        "Reported by The Aviationist on 2026-12-30: The U.S. Marine Corps said in the captions that the personnel of VMFA-533 and Marine Aviation Logistics Squadron 12 “maintained operational readiness through routine, safe and rapid loading of munitions.” The service also described the AGM-158C LRASM as “a stealthy, precision-guided anti-ship missile employed by the Joint Force in support of Combatant Commanders’ objectives.”"
+        "Reported by The Aviationist on 2026-12-30: A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing (STOVL) variant of the Lighting II, photographed carrying […]"
       ],
       "notEstablished": [
         "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
@@ -639,7 +600,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 08:22 UTC",
+      "lastUpdated": "2027-01-02 09:08 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-30)",
@@ -677,7 +638,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 08:22 UTC",
+      "lastUpdated": "2027-01-02 09:08 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-30)",
@@ -715,7 +676,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 08:22 UTC",
+      "lastUpdated": "2027-01-02 09:08 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-30)",
@@ -753,7 +714,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 08:22 UTC",
+      "lastUpdated": "2027-01-02 09:08 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -791,7 +752,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 08:22 UTC",
+      "lastUpdated": "2027-01-02 09:08 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -799,6 +760,43 @@
         "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
       ],
       "sourceUrl": "https://breakingdefense.com/2026/12/chinas-military-muscle-japans-currency-crunch-and-russias-asian-outreach-2027-preview/"
+    },
+    {
+      "id": "news-292ffe4262",
+      "title": "Another Chinese AEW&C Aircraft Emerges in New Images",
+      "category": "Aviation & OSINT",
+      "region": "China",
+      "date": "2026-12-29",
+      "lat": 35.8617,
+      "lon": 104.1954,
+      "bluf": "Provisionally identified as the KJ-900, the aircraft features a dorsal radar array and multiple external antenna fairings that could point to additional Signal Intelligence and Electronic Warfare capabilities. A new Airborne Early Warning and Control (AEW&C) aircraft has emerged in China, provisionally identified...",
+      "summary": "Provisionally identified as the KJ-900, the aircraft features a dorsal radar array and multiple external antenna fairings that could point to additional Signal Intelligence and Electronic Warfare capabilities. A new Airborne Early Warning a...",
+      "body": "Provisionally identified as the KJ-900, the aircraft features a dorsal radar array and multiple external antenna fairings that could point to additional Signal Intelligence and Electronic Warfare capabilities. A new Airborne Early Warning and Control (AEW&C) aircraft has emerged in China, provisionally identified by observers as the KJ-900. Chinese military aviation researcher Andreas Rupprecht shared […]\n\nSource: The Aviationist — Read full article at the source link below.",
+      "established": [
+        "Reported by The Aviationist on 2026-12-29: Provisionally identified as the KJ-900, the aircraft features a dorsal radar array and multiple external antenna fairings that could point to additional Signal Intelligence and Electronic Warfare capabilities. A new Airborne Early Warning and Control (AEW&C) aircraft has emerged in China, provisionally identified by observers as the KJ-900. Chinese military aviation researcher Andreas Rupprecht shared […]"
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The Aviationist",
+          "date": "2026-12-29",
+          "url": "https://theaviationist.com/2026/12/29/another-chinese-aewc-aircraft-emerges/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2027-01-02 09:08 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: The Aviationist (2026-12-29)",
+        "Location: China (35.8617, 104.1954)",
+        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
+      ],
+      "sourceUrl": "https://theaviationist.com/2026/12/29/another-chinese-aewc-aircraft-emerges/"
     },
     {
       "id": "news-908dc45b08",
@@ -829,7 +827,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 08:22 UTC",
+      "lastUpdated": "2027-01-02 09:08 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -867,7 +865,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 08:22 UTC",
+      "lastUpdated": "2027-01-02 09:08 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -905,7 +903,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 08:22 UTC",
+      "lastUpdated": "2027-01-02 09:08 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
@@ -979,6 +977,22 @@
       "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1585181"
     },
     {
+      "id": "gdacs-1034836",
+      "title": "Green forest fire notification in Central African Republic, Sudan",
+      "category": "Natural Hazards",
+      "region": "Central African Republic, Sudan",
+      "date": "2027-01-02",
+      "lat": 8.9458,
+      "lon": 23.1725,
+      "summary": "On 30/12/2026, a forest fire started in Central African Republic, Sudan, until 02/01/2027.",
+      "body": "On 30/12/2026, a forest fire started in Central African Republic, Sudan, until 02/01/2027.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
+      "watchpoints": [
+        "GDACS Alert Level: Green",
+        "Cross-check local emergency notices and satellite imagery for evolving impact."
+      ],
+      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034836"
+    },
+    {
       "id": "gdacs-1034812",
       "title": "Green forest fire notification in Nigeria",
       "category": "Natural Hazards",
@@ -993,22 +1007,6 @@
         "Cross-check local emergency notices and satellite imagery for evolving impact."
       ],
       "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034812"
-    },
-    {
-      "id": "gdacs-1034817",
-      "title": "Green forest fire notification in South Sudan, Central African Republic",
-      "category": "Natural Hazards",
-      "region": "South Sudan, Central African Republic",
-      "date": "2027-01-02",
-      "lat": 6.0127,
-      "lon": 26.8174,
-      "summary": "On 30/12/2026, a forest fire started in South Sudan, Central African Republic, until 02/01/2027.",
-      "body": "On 30/12/2026, a forest fire started in South Sudan, Central African Republic, until 02/01/2027.\n\nAuto-ingested from the UN/EC Global Disaster Alert and Coordination System (GDACS).",
-      "watchpoints": [
-        "GDACS Alert Level: Green",
-        "Cross-check local emergency notices and satellite imagery for evolving impact."
-      ],
-      "sourceUrl": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034817"
     },
     {
       "id": "eonet-EONET_27375",
