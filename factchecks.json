@@ -1,9 +1,20 @@
 {
-  "updatedAt": "2027-01-02T17:36:15Z",
+  "updatedAt": "2027-01-02T18:09:34Z",
   "count": 37,
   "apiItems": 29,
   "rssItems": 8,
   "checks": [
+    {
+      "id": "fc-fromoctober2024782514",
+      "claim": "Viral videos show missile launches, air raid sirens and explosions in Iran amid the US-Israel-Iran conflict on January 2, 2027.",
+      "claimant": "Social media users",
+      "rating": "False",
+      "publisher": "NewsMeter",
+      "date": "2027-01-02",
+      "title": "Fact Check: Videos show recent missile attacks amid US-Israel-Iran ...",
+      "url": "https://newsmeter.in/fact-check/videos-show-recent-missile-attacks-amid-us-israel-iran-conflict-no-both-clips-are-from-october-2024-782514",
+      "sourceType": "Google Fact Check API"
+    },
     {
       "id": "fc-ktrumpcubafreehotel",
       "claim": "Then-real estate developer Donald Trump opened a 1999 speech by saying, \"When Cuba's free, I get the first hotel? Is that true? Sounds like a good deal to me.\"",
@@ -20,7 +31,7 @@
       "claim": "Following U.S. airstrikes on Cuba in late December, President Donald Trump said, \"Cuba is huge. It's got four sides of borders,\" and \"Cuba is sort of like the Florida. Because it's south.\"",
       "claimant": "Unspecified",
       "rating": "False",
-      "publisher": "Snopes",
+      "publisher": "Snopes.com",
       "date": "2026-12-31",
       "title": "Did Trump say Cuba is 'huge' and like Florida 'because it's South'?",
       "url": "https://www.snopes.com/fact-check/trump-cuba-huge-florida/",
@@ -225,17 +236,6 @@
       "sourceType": "RSS Feed"
     },
     {
-      "id": "fc-rryingmissilematerials",
-      "claim": "U.S. forces seizing an Iranian cargo ship.",
-      "claimant": "Unspecified",
-      "rating": "misleading",
-      "publisher": "misbar.com",
-      "date": "2026-12-16",
-      "title": "Does the Video Show U.S. Forces Seizing an Iranian Ship Carrying Missile Materials?",
-      "url": "https://www.misbar.com/en/factcheck/2026/12/16/does-video-show-us-forces-seizing-iranian-ship-carrying-missile-materials",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "rss-orultraprocessedfoods",
       "claim": "Q&A on the New Federal Definition for Ultraprocessed Foods",
       "claimant": "Multiple / See Article",
@@ -251,7 +251,7 @@
       "claim": "Outgoing Republican House Speaker Mike Johnson said in December he would refuse to administer the oath of office to incoming Congress members who would not swear on the Bible.",
       "claimant": "Unspecified",
       "rating": "False",
-      "publisher": "Snopes",
+      "publisher": "Snopes.com",
       "date": "2026-12-15",
       "title": "Did Mike Johnson say he wouldn't swear in Congress members who don't take oath on the Bible?",
       "url": "https://www.snopes.com/fact-check/mike-johnson-oath-congress-bible/",
@@ -302,17 +302,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-midtermelectionvictory",
-      "claim": "Australians celebrating the Democrats victory in the U.S. midterm elections and the defeat of President Donald Trumps party in congressional elections.",
-      "claimant": "Unspecified",
-      "rating": "misleading",
-      "publisher": "misbar.com",
-      "date": "2026-11-05",
-      "title": "Old Video Does Not Show Australians Celebrating Democrats’ U.S. Midterm Election Victory",
-      "url": "https://www.misbar.com/en/factcheck/2026/11/05/old-video-does-not-show-australians-celebrating-democrats%E2%80%99-us-midterm-election-victory",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-siehegsethimpeachment",
       "claim": "After Democrats won a majority in both congressional chambers in 2026, U.S. Rep. Thomas Massie, R-Ky., said he would try to impeach Defense Secretary Pete Hegseth.",
       "claimant": "Unspecified",
@@ -321,6 +310,17 @@
       "date": "2026-11-05",
       "title": "Massie said he'll bring back impeachment articles against Hegseth. Here's what would happen next",
       "url": "https://www.snopes.com/fact-check/massie-hegseth-impeachment/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-midtermelectionvictory",
+      "claim": "Australians celebrating the Democrats victory in the U.S. midterm elections and the defeat of President Donald Trumps party in congressional elections.",
+      "claimant": "Unspecified",
+      "rating": "misleading",
+      "publisher": "misbar.com",
+      "date": "2026-11-05",
+      "title": "Old Video Does Not Show Australians Celebrating Democrats’ U.S. Midterm Election Victory",
+      "url": "https://www.misbar.com/en/factcheck/2026/11/05/old-video-does-not-show-australians-celebrating-democrats%E2%80%99-us-midterm-election-victory",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -339,7 +339,7 @@
       "claim": "U.S. Vice President J.D. Vance once said, “You don't turn the Titanic around overnight. It takes time to fix what was broken,” describing the state of the U.S. economy.",
       "claimant": "Unspecified",
       "rating": "Correct Attribution",
-      "publisher": "Snopes.com",
+      "publisher": "Snopes",
       "date": "2026-10-21",
       "title": "Did JD Vance compare US economy to Titanic?",
       "url": "https://www.snopes.com/fact-check/vance-us-economy-titanic/",
@@ -368,6 +368,17 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "fc-rumpnewrulescongress",
+      "claim": "In 2026, U.S. President Donald Trump promoted a proposal called \"The TRUMP Rules\" that would restrict legislative lawmakers' privileges and actions.",
+      "claimant": "Unspecified",
+      "rating": "False",
+      "publisher": "Snopes",
+      "date": "2026-07-06",
+      "title": "Posts falsely claim Trump proposed new rules restricting Congress ...",
+      "url": "https://www.snopes.com/fact-check/trump-new-rules-congress/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
       "id": "fc-entuseconomicgrowth",
       "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
       "claimant": "Donald Trump",
@@ -376,17 +387,6 @@
       "date": "2026-02-11",
       "title": "Trump Oversells Recent U.S. Economic Growth",
       "url": "https://www.factcheck.org/2026/02/trump-oversells-recent-u-s-economic-growth/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-governmentshutdownbu",
-      "claim": "“If the government shuts down, members of Congress still get paid. The janitors never get paid.”",
-      "claimant": "Dan Koh",
-      "rating": "Mostly True",
-      "publisher": "PolitiFact",
-      "date": "2025-09-30",
-      "title": "Congress gets paid during a government shutdown. What about the ...",
-      "url": "https://politifact.com/factchecks/2025/sep/30/dan-koh/congress-gets-paid-during-a-government-shutdown-bu/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -402,9 +402,9 @@
     },
     {
       "id": "fc-heuseconomya68755181",
-      "claim": "\"In the last four years, reckless spending has driven the national debt past $34 trillion.\"",
-      "claimant": "Americans for Prosperity",
-      "rating": "Misleading",
+      "claim": "\"Joe Biden unleashed inflation on America, at record levels, and it doesn't go away.\"",
+      "claimant": "Glenn Allen Youngkin",
+      "rating": "False",
       "publisher": "DW News",
       "date": "2024-04-06",
       "title": "Fact check: Is Biden or Trump better for the US economy?",

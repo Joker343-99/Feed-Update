@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T17:36:08Z",
+  "updatedAt": "2027-01-02T18:09:26Z",
   "briefings": [
     {
       "id": "b-1",
@@ -107,7 +107,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 17:36 UTC",
+      "lastUpdated": "2027-01-02 18:09 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2027-01-02)",
@@ -115,6 +115,44 @@
         "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
       ],
       "sourceUrl": "https://gcaptain.com/gulf-shipping-crisis-enters-dangerous-new-phase-as-u-s-resumes-iran-offensive/"
+    },
+    {
+      "id": "news-beb7fd8538",
+      "title": "Footage Released of First MOAB Drop in a Decade as U.S.-Iran War Resumes",
+      "category": "Aviation & OSINT",
+      "region": "Iran",
+      "date": "2027-01-02",
+      "lat": 32.4279,
+      "lon": 53.688,
+      "bluf": "Containing over 18,000lbs of H-6 high explosive, and measuring at over 30 feet long, the Massive Ordnance Air Blast is designed for use against wide-area surface targets and soft cave and tunnel networks. Its only rival in terms of sheer size and weight amongst the U.S. Air Force’s conventional arsenal is the...",
+      "summary": "A GBU-43/B Massive Ordnance Air Blast (MOAB) bomb was dropped on IRGC facilities on Farsi Island, in the middle of the Persian Gulf, by a C-130. It is only the second time the ‘Mother of All Bombs’ has seen combat. For the first time since ...",
+      "body": "Containing over 18,000lbs of H-6 high explosive, and measuring at over 30 feet long, the Massive Ordnance Air Blast is designed for use against wide-area surface targets and soft cave and tunnel networks. Its only rival in terms of sheer size and weight amongst the U.S. Air Force’s conventional arsenal is the GBU-57 Massive Ordnance Penetrator (MOP), which is specialised for use against deeply hardened bunker complexes.\n\nDuring the initial hour of CENTCOM’s resumption of Operation Epic Fury, U.S. forces dropped a GBU-43 Massive Ordnance Air Blast munition on an Iranian island used by the Islamic Revolutionary Guard Corps (IRGC) to threaten regional neighbors and commercial shipping transiting the Strait of Hormuz. The strike targeted the IRGC’s presence on the island.\n\nDue to its size, specifically its length, the MOAB is deployed exclusively by airdrop from the rear cargo door of a C-130. This places some restrictions on how it can be used, since the C-130 is not designed to safely penetrate deep into hostile airspace like the B-2 Spirit stealth bombers which delivered 14 MOPs against Iranian nuclear facilities in June 2025.\n\nSource: The Aviationist — Read full article at the source link below.",
+      "established": [
+        "Reported by The Aviationist on 2027-01-02: Containing over 18,000lbs of H-6 high explosive, and measuring at over 30 feet long, the Massive Ordnance Air Blast is designed for use against wide-area surface targets and soft cave and tunnel networks. Its only rival in terms of sheer size and weight amongst the U.S. Air Force’s conventional arsenal is the GBU-57 Massive Ordnance Penetrator (MOP), which is specialised for use against deeply hardened bunker complexes.",
+        "Reported by The Aviationist on 2027-01-02: During the initial hour of CENTCOM’s resumption of Operation Epic Fury, U.S. forces dropped a GBU-43 Massive Ordnance Air Blast munition on an Iranian island used by the Islamic Revolutionary Guard Corps (IRGC) to threaten regional neighbors and commercial shipping transiting the Strait of Hormuz. The strike targeted the IRGC’s presence on the island."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The Aviationist",
+          "date": "2027-01-02",
+          "url": "https://theaviationist.com/2027/01/02/footage-moab-drop-epic-fury/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2027-01-02 18:09 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: The Aviationist (2027-01-02)",
+        "Location: Iran (32.4279, 53.688)",
+        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
+      ],
+      "sourceUrl": "https://theaviationist.com/2027/01/02/footage-moab-drop-epic-fury/"
     },
     {
       "id": "news-50165615ca",
@@ -145,7 +183,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 17:36 UTC",
+      "lastUpdated": "2027-01-02 18:09 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2027-01-02)",
@@ -183,7 +221,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 17:36 UTC",
+      "lastUpdated": "2027-01-02 18:09 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2027-01-02)",
@@ -195,13 +233,13 @@
     {
       "id": "news-014acf2cca",
       "title": "Non-kinetic strikes to the MOAB: How the US reopened fighting with Iran",
-      "category": "Maritime",
+      "category": "Geopolitics",
       "region": "Iran",
       "date": "2027-01-02",
       "lat": 32.4279,
       "lon": 53.688,
       "bluf": "WASHINGTON — The US military’s renewed fighting against Iran opened with “non-kinetic” capabilities that grew into a bombing campaign that struck hundreds of targets with nearly 1,000 munitions, including the “mother of all bombs,” Chairman of the Joint Chiefs of Staff Gen. Dan Caine and Defense Secretary Pete...",
-      "summary": "“Overall, in the first two waves, CENTCOM conducted a complex, coordinated joint operation against Iran, combining long-range strikes from air, land, space, cyber, and maritime domains,” said Chairman of the Joint Chiefs of Staff Gen. Dan C...",
+      "summary": "After senior officials revealed details of widespread strikes, President Donald Trump said Iran’s top leader was among the joint operation’s casualties.",
       "body": "WASHINGTON — The US military’s renewed fighting against Iran opened with “non-kinetic” capabilities that grew into a bombing campaign that struck hundreds of targets with nearly 1,000 munitions, including the “mother of all bombs,” Chairman of the Joint Chiefs of Staff Gen. Dan Caine and Defense Secretary Pete Hegseth told reporters today.\n\nCaine and Hegseth offered those and other details about the new strikes during a press conference, as President Donald Trump and senior administration officials argued action was necessary to confront a host of threats emanating from Tehran after ceasefire negotiations broke down.\n\n“The US military will continue until we have destroyed Iran’s war machine, and it won’t be long. Their chemical weapons and their ability to project power,” Trump told reporters at his Mar-a-Lago private resort in Florida this morning. “We will keep going until all military objectives are completed, and we will have a total victory. And I define a victory as Iran will never have a nuclear weapon.”\n\nSource: Breaking Defense — Read full article at the source link below.",
       "established": [
         "Reported by Breaking Defense on 2027-01-02: WASHINGTON — The US military’s renewed fighting against Iran opened with “non-kinetic” capabilities that grew into a bombing campaign that struck hundreds of targets with nearly 1,000 munitions, including the “mother of all bombs,” Chairman of the Joint Chiefs of Staff Gen. Dan Caine and Defense Secretary Pete Hegseth told reporters today.",
@@ -221,12 +259,12 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 17:36 UTC",
+      "lastUpdated": "2027-01-02 18:09 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2027-01-02)",
         "Location: Iran (32.4279, 53.688)",
-        "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
+        "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
       ],
       "sourceUrl": "https://breakingdefense.com/2027/01/non-kinetic-strikes-to-the-moab-how-the-us-reopened-fighting-with-iran/"
     },
@@ -259,7 +297,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 17:36 UTC",
+      "lastUpdated": "2027-01-02 18:09 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2027-01-02)",
@@ -297,7 +335,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 17:36 UTC",
+      "lastUpdated": "2027-01-02 18:09 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2027-01-02)",
@@ -335,7 +373,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 17:36 UTC",
+      "lastUpdated": "2027-01-02 18:09 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2027-01-01)",
@@ -343,6 +381,43 @@
         "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
       ],
       "sourceUrl": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran"
+    },
+    {
+      "id": "news-f03e56965d",
+      "title": "Ukrainian F-16s Are Now Using ASRAAM Missiles",
+      "category": "Aviation & OSINT",
+      "region": "Ukraine",
+      "date": "2027-01-01",
+      "lat": 48.3794,
+      "lon": 31.1656,
+      "bluf": "The Ukrainian Air Force showed in a video an F-16 Fighting Falcon with a mixed load of AIM-132 ASRAAM (Advanced Short-Range Air-to-Air Missile) and AIM-9 Sidewinder missiles. The Ukrainian Air Force showed for the first time its F-16s are using the UK-made AIM-132 Advanced Short-Range Air-to-Air Missile (ASRAAM)....",
+      "summary": "The Ukrainian Air Force showed in a video an F-16 Fighting Falcon with a mixed load of AIM-132 ASRAAM (Advanced Short-Range Air-to-Air Missile) and AIM-9 Sidewinder missiles. The Ukrainian Air Force showed for the first time its F-16s are u...",
+      "body": "The Ukrainian Air Force showed in a video an F-16 Fighting Falcon with a mixed load of AIM-132 ASRAAM (Advanced Short-Range Air-to-Air Missile) and AIM-9 Sidewinder missiles. The Ukrainian Air Force showed for the first time its F-16s are using the UK-made AIM-132 Advanced Short-Range Air-to-Air Missile (ASRAAM). The images were part of a short […]\n\nSource: The Aviationist — Read full article at the source link below.",
+      "established": [
+        "Reported by The Aviationist on 2027-01-01: The Ukrainian Air Force showed in a video an F-16 Fighting Falcon with a mixed load of AIM-132 ASRAAM (Advanced Short-Range Air-to-Air Missile) and AIM-9 Sidewinder missiles. The Ukrainian Air Force showed for the first time its F-16s are using the UK-made AIM-132 Advanced Short-Range Air-to-Air Missile (ASRAAM). The images were part of a short […]"
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The Aviationist",
+          "date": "2027-01-01",
+          "url": "https://theaviationist.com/2027/01/01/ukrainian-f-16s-are-now-using-asraam-missiles/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2027-01-02 18:09 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: The Aviationist (2027-01-01)",
+        "Location: Ukraine (48.3794, 31.1656)",
+        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
+      ],
+      "sourceUrl": "https://theaviationist.com/2027/01/01/ukrainian-f-16s-are-now-using-asraam-missiles/"
     },
     {
       "id": "news-3f4b7acfc7",
@@ -373,7 +448,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 17:36 UTC",
+      "lastUpdated": "2027-01-02 18:09 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2027-01-01)",
@@ -411,7 +486,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 17:36 UTC",
+      "lastUpdated": "2027-01-02 18:09 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -449,7 +524,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 17:36 UTC",
+      "lastUpdated": "2027-01-02 18:09 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -487,7 +562,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 17:36 UTC",
+      "lastUpdated": "2027-01-02 18:09 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-31)",
@@ -495,44 +570,6 @@
         "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
       ],
       "sourceUrl": "https://www.twz.com/news-features/chinas-nuclear-warhead-production-has-slowed-and-the-pentagon-isnt-sure-why"
-    },
-    {
-      "id": "news-a0a6e62c0d",
-      "title": "U.S. Signals ‘Renewed Cooperation’ On Turkish F-35s After S-400 Transfer",
-      "category": "Aviation & OSINT",
-      "region": "Russia",
-      "date": "2026-12-31",
-      "lat": 55.7558,
-      "lon": 37.6173,
-      "bluf": "Turkey’s MND said: “The S-400 long-range air and missile defense systems have left our country, and a letter concerning the matter has been sent by our minister to the U.S. Secretary of War.”",
-      "summary": "Turkey says its Russian-made S-400 systems have left the country, with U.S. officials acknowledging that the development could now pave the way for Ankara’s readmission into the F-35 program. Taking another step towards its possible readmis...",
-      "body": "Turkey’s MND said: “The S-400 long-range air and missile defense systems have left our country, and a letter concerning the matter has been sent by our minister to the U.S. Secretary of War.”\n\nSubsequent U.S. statements, while remaining non-committal and citing fresh Congressional and Pentagon approvals, welcomed the move as significant progress toward resolving the longstanding dispute, saying it could pave the way for “renewed cooperation” on the F-35. U.S. Ambassador to Turkey Tom Barrack welcomed the Turkish statement, but made clear that Washington had yet to verify the removal of the systems.\n\n“Türkiye has announced that its S-400s have left the country, a welcome step by a NATO ally and a tribute to Presidents Trump and Erdoğan. U.S. verification comes next. CAATSA relief and F-35 eligibility then follow separate paths under U.S. law, each involving Congress,” Barrack said .\n\nSource: The Aviationist — Read full article at the source link below.",
-      "established": [
-        "Reported by The Aviationist on 2026-12-31: Turkey’s MND said: “The S-400 long-range air and missile defense systems have left our country, and a letter concerning the matter has been sent by our minister to the U.S. Secretary of War.”",
-        "Reported by The Aviationist on 2026-12-31: Subsequent U.S. statements, while remaining non-committal and citing fresh Congressional and Pentagon approvals, welcomed the move as significant progress toward resolving the longstanding dispute, saying it could pave the way for “renewed cooperation” on the F-35. U.S. Ambassador to Turkey Tom Barrack welcomed the Turkish statement, but made clear that Washington had yet to verify the removal of the systems."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "The Aviationist",
-          "date": "2026-12-31",
-          "url": "https://theaviationist.com/2026/12/31/turkish-s-400-transfer/"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 17:36 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: The Aviationist (2026-12-31)",
-        "Location: Russia (55.7558, 37.6173)",
-        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
-      ],
-      "sourceUrl": "https://theaviationist.com/2026/12/31/turkish-s-400-transfer/"
     },
     {
       "id": "news-47942d0f52",
@@ -563,7 +600,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 17:36 UTC",
+      "lastUpdated": "2027-01-02 18:09 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-31)",
@@ -601,7 +638,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 17:36 UTC",
+      "lastUpdated": "2027-01-02 18:09 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-31)",
@@ -639,7 +676,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 17:36 UTC",
+      "lastUpdated": "2027-01-02 18:09 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -647,43 +684,6 @@
         "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
       ],
       "sourceUrl": "https://www.twz.com/news-features/u-s-navy-expeditionary-sea-base-near-cuba-gives-pentagon-lots-of-options"
-    },
-    {
-      "id": "news-4b8918f19b",
-      "title": "USMC F-35B in Japan Seen Carrying Live AGM-158C LRASM",
-      "category": "Aviation & OSINT",
-      "region": "Tokyo, Japan",
-      "date": "2026-12-30",
-      "lat": 35.6762,
-      "lon": 139.6503,
-      "bluf": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing...",
-      "summary": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance i...",
-      "body": "A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing (STOVL) variant of the Lightning II, photographed carrying […]\n\nSource: The Aviationist — Read full article at the source link below.",
-      "established": [
-        "Reported by The Aviationist on 2026-12-30: A U.S. Marine Corps F-35B was photographed for the first time while undergoing a routine ordnance-loading exercise with an AGM-158C LRASM at MCAS Iwakuni, Japan. The AGM-158C Long-Range Anti-Ship Missile (LRASM) has made a rare appearance in the Indo-Pacific, with an F-35B, the Short Take-Off Vertical Landing (STOVL) variant of the Lightning II, photographed carrying […]"
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "The Aviationist",
-          "date": "2026-12-30",
-          "url": "https://theaviationist.com/2026/12/30/usmc-f-35b-japan-live-agm-158c-lrasm/"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 17:36 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: The Aviationist (2026-12-30)",
-        "Location: Tokyo, Japan (35.6762, 139.6503)",
-        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
-      ],
-      "sourceUrl": "https://theaviationist.com/2026/12/30/usmc-f-35b-japan-live-agm-158c-lrasm/"
     },
     {
       "id": "news-b900f183bd",
@@ -714,7 +714,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 17:36 UTC",
+      "lastUpdated": "2027-01-02 18:09 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-30)",
@@ -752,7 +752,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 17:36 UTC",
+      "lastUpdated": "2027-01-02 18:09 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-30)",
@@ -790,7 +790,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 17:36 UTC",
+      "lastUpdated": "2027-01-02 18:09 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -828,7 +828,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 17:36 UTC",
+      "lastUpdated": "2027-01-02 18:09 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -866,7 +866,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 17:36 UTC",
+      "lastUpdated": "2027-01-02 18:09 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -904,7 +904,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 17:36 UTC",
+      "lastUpdated": "2027-01-02 18:09 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
