@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-02T03:19:14Z",
-  "count": 38,
-  "apiItems": 29,
+  "updatedAt": "2027-01-02T04:10:48Z",
+  "count": 37,
+  "apiItems": 28,
   "rssItems": 9,
   "checks": [
     {
@@ -391,7 +391,7 @@
     },
     {
       "id": "fc-entuseconomicgrowth",
-      "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
+      "claim": "\"Under the Biden administration, America was plagued by the nightmare of stagflation, meaning low growth and high inflation, a recipe for misery, failure and decline.\"",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
@@ -401,25 +401,14 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-kbiden15millionjobs",
-      "claim": "The U.S. economy added 15 million jobs between the time U.S. President Joe Biden took office and February 2024.",
-      "claimant": "Unspecified",
-      "rating": "Mixture",
-      "publisher": "Snopes",
-      "date": "2024-03-21",
-      "title": "US Economy Added 15M Jobs During Biden Administration?",
-      "url": "https://www.snopes.com/fact-check/biden-15-million-jobs/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-atesbudgetgapsanders",
-      "claim": "The budget hole in Bernie Sanders’ plans “is bigger than the size of the entire economy of the United States.\"",
-      "claimant": "Pete Buttigieg",
-      "rating": "Half True",
-      "publisher": "PolitiFact",
-      "date": "2020-02-19",
-      "title": "Buttigieg’s bad math exaggerates money gap in Sanders’ plans",
-      "url": "https://politifact.com/factchecks/2020/feb/20/pete-buttigieg/buttigiegs-bad-math-exaggerates-budget-gap-sanders/",
+      "id": "fc-heuseconomya68755181",
+      "claim": "\"Biden is destroying law and order, and our economy is in a free fall.\"",
+      "claimant": "Tim Scott",
+      "rating": "Misleading",
+      "publisher": "DW News",
+      "date": "2024-04-06",
+      "title": "Fact check: Is Biden or Trump better for the US economy?",
+      "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
       "sourceType": "Google Fact Check API"
     }
   ]
