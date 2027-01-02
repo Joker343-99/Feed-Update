@@ -1,20 +1,9 @@
 {
-  "updatedAt": "2027-01-02T09:58:27Z",
+  "updatedAt": "2027-01-02T10:38:13Z",
   "count": 37,
   "apiItems": 28,
   "rssItems": 9,
   "checks": [
-    {
-      "id": "fc-ktrumpcubafreehotel",
-      "claim": "Then-real estate developer Donald Trump opened a 1999 speech by saying, \"When Cuba's free, I get the first hotel? Is that true? Sounds like a good deal to me.\"",
-      "claimant": "Unspecified",
-      "rating": "Correct Attribution",
-      "publisher": "Snopes.com",
-      "date": "2026-12-31",
-      "title": "Did Trump say he'd get 'first hotel' when Cuba was 'free' in 1999?",
-      "url": "https://www.snopes.com/fact-check/trump-cuba-free-hotel/",
-      "sourceType": "Google Fact Check API"
-    },
     {
       "id": "fc-trumpcubahugeflorida",
       "claim": "Following U.S. airstrikes on Cuba in late December, President Donald Trump said, \"Cuba is huge. It's got four sides of borders,\" and \"Cuba is sort of like the Florida. Because it's south.\"",
@@ -24,6 +13,17 @@
       "date": "2026-12-31",
       "title": "Did Trump say Cuba is 'huge' and like Florida 'because it's South'?",
       "url": "https://www.snopes.com/fact-check/trump-cuba-huge-florida/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-ktrumpcubafreehotel",
+      "claim": "Then-real estate developer Donald Trump opened a 1999 speech by saying, \"When Cuba's free, I get the first hotel? Is that true? Sounds like a good deal to me.\"",
+      "claimant": "Unspecified",
+      "rating": "Correct Attribution",
+      "publisher": "Snopes.com",
+      "date": "2026-12-31",
+      "title": "Did Trump say he'd get 'first hotel' when Cuba was 'free' in 1999?",
+      "url": "https://www.snopes.com/fact-check/trump-cuba-free-hotel/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -402,9 +402,9 @@
     },
     {
       "id": "fc-heuseconomya68755181",
-      "claim": "\"In the last four years, reckless spending has driven the national debt past $34 trillion.\"",
-      "claimant": "Americans for Prosperity",
-      "rating": "Misleading",
+      "claim": "\"This is the Trump stock market because my polls against Biden are so good that investors are projecting that I will win, and that will drive the market up.\"",
+      "claimant": "Donald Trump",
+      "rating": "False",
       "publisher": "DW News",
       "date": "2024-04-06",
       "title": "Fact check: Is Biden or Trump better for the US economy?",
