@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T12:19:02Z",
+  "updatedAt": "2027-01-02T13:22:11Z",
   "maxAgeHours": 24,
   "channelCount": 15,
   "channels": [
@@ -54,7 +54,7 @@
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
       "lang": "uk",
-      "count": 1,
+      "count": 0,
       "ok": true
     },
     {
@@ -99,7 +99,7 @@
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
       "lang": "uk",
-      "count": 3,
+      "count": 4,
       "ok": true
     },
     {
@@ -141,16 +141,268 @@
   ],
   "items": [
     {
-      "id": "englishabuali/84211",
+      "id": "englishabuali/84220",
       "channel": "englishabuali",
       "channelName": "Abu Ali Express (EN)",
       "theater": "Middle East",
       "tier": "Aggregator",
       "lang": "en",
       "translatedFrom": null,
-      "publishedAt": "2027-01-02T12:16:21+00:00",
-      "text": "Ali Akbar Velayati, advisor to the Supreme Leader of Iran: “What will happen soon will be a divine miracle.”\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84211"
+      "publishedAt": "2027-01-02T13:17:38+00:00",
+      "text": "Iran: Steel industry factories in Qazvin were attacked.\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84220"
+    },
+    {
+      "id": "kpszsu/109341",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-02T13:14:42+00:00",
+      "text": "[UK→EN] 🏍 Jet UAV over the city of Zaporizhzhia.",
+      "url": "https://t.me/kpszsu/109341"
+    },
+    {
+      "id": "OSINTLive/609474",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T13:11:36+00:00",
+      "text": "Security assessment in Jerusalem this morning. PM Eisenkot sat with the defense minister and Israel's security chiefs.",
+      "url": "https://t.me/OSINTLive/609474"
+    },
+    {
+      "id": "OSINTLive/609473",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T13:11:33+00:00",
+      "text": "Iran claims A U.S./Israeli MALE drone was downed by Iranian air defenses north of Bandar Abbas.\n\nThe report remains unverified.",
+      "url": "https://t.me/OSINTLive/609473"
+    },
+    {
+      "id": "OSINTLive/609472",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Global",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T13:11:31+00:00",
+      "text": "Akrotiri, Cyprus is under mandatory evacuation. The village sits beside the British air base.",
+      "url": "https://t.me/OSINTLive/609472"
+    },
+    {
+      "id": "OSINTLive/609471",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Ukraine / Europe",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T13:11:30+00:00",
+      "text": "OSINTdefender\nCrazy video footage captured the moment that an Iranian Shahed-136 slammed into the side of the U.S. Embassy this morning in the Iraqi capital of Baghdad.",
+      "url": "https://t.me/OSINTLive/609471"
+    },
+    {
+      "id": "OSINTLive/609469",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Global",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T13:11:28+00:00",
+      "text": "OSINTdefender\nMandatory evacuation ordered now for the Cypriot village of Akrotiri near the British airbase RAF Akrotiri, following several large explosions heard near the base resulting from the possible interception of Iranian ballistic missiles launched at Cyprus.",
+      "url": "https://t.me/OSINTLive/609469"
+    },
+    {
+      "id": "OSINTLive/609470",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T13:11:28+00:00",
+      "text": "Israel’s National Spokesperson on Iran:\n\nThere is no immediate chemical threat.",
+      "url": "https://t.me/OSINTLive/609470"
+    },
+    {
+      "id": "englishabuali/84219",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T13:10:13+00:00",
+      "text": "Sources affiliated with the Iranian axis:\n\nGeneral Ibn al-Raza, who previously served as acting Iranian Minister of Defense, was killed in this morning’s strikes.\n\nHis wife was also killed with him in the strike.\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84219"
+    },
+    {
+      "id": "englishabuali/84218",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T13:06:01+00:00",
+      "text": "Iranian opposition sources:\nIt has been confirmed that Abdollah Arasteh, an expert in electronics and electrical engineering and a professor at Sharif University of Technology, was killed along with his wife and two daughters in an Israeli Air Force strike early this morning.\n\nArasteh was active in the missile industry of the Iranian Ministry of Defense, and his name had previously appeared many times in documents st…",
+      "url": "https://t.me/englishabuali/84218"
+    },
+    {
+      "id": "kpszsu/109340",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-02T13:02:44+00:00",
+      "text": "[UK→EN] 🏍 Chernihiv region: jet UAV on Borzna, heading south",
+      "url": "https://t.me/kpszsu/109340"
+    },
+    {
+      "id": "englishabuali/84217",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T12:51:30+00:00",
+      "text": "Iraq: Footage of the moments a UAV struck the US Embassy compound in Iraq.\n\nThe photographer standing near the embassy is elated and shouts with joy.\n\n2 comments",
+      "url": "https://t.me/englishabuali/84217"
+    },
+    {
+      "id": "englishabuali/84216",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T12:48:55+00:00",
+      "text": "12 killed and 13 wounded in Saudi Arabia as a result of shrapnel from the interception of two Iranian ballistic missiles.\n\n##\nThe Qatari Al-Talfazion Al-Arabi channel does not refer to them as \"martyrs\"—a term usually given to those killed in military action—but rather diminishes their status.\nThe same goes for Arab Israeli channels.\nIn their eyes, those killed in Saudi Arabia are not worthy of the title \"martyr.\"\n\no…",
+      "url": "https://t.me/englishabuali/84216"
+    },
+    {
+      "id": "rybar_in_english/36905",
+      "channel": "rybar_in_english",
+      "channelName": "Rybar (EN)",
+      "theater": "Middle East",
+      "tier": "Counter-Narrative",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T12:45:57+00:00",
+      "text": "📝NEVER HAPPENED BEFORE, AND HERE WE GO AGAIN📝\n\nThe resumption of strikes on Iran was only a matter of time. And here it is: the Iranians are striking back across the entire region, Iraq is taking hits, and the Israelis are already halting gas production.\n\nIt looks like our Middle East editorial team @rybar_mena won't be getting a New Year's break. We're continuing to monitor the situation, compile maps, and analyze t…",
+      "url": "https://t.me/rybar_in_english/36905"
+    },
+    {
+      "id": "englishabuali/84215",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T12:45:32+00:00",
+      "text": "Cyprus: The air defense systems were activated in Limassol.\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84215"
+    },
+    {
+      "id": "kpszsu/109339",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-02T12:39:39+00:00",
+      "text": "[UK→EN] ⚠ Attention!\n🛫 Activity of enemy tactical aviation in the southeast direction!\n🚀🚀The threat of using aviation means of destruction for the frontline areas!",
+      "url": "https://t.me/kpszsu/109339"
+    },
+    {
+      "id": "kpszsu/109338",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-02T12:36:58+00:00",
+      "text": "[UK→EN] 🏍 Zhytomyr: jet UAV from the north",
+      "url": "https://t.me/kpszsu/109338"
+    },
+    {
+      "id": "kpszsu/109336",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-02T12:26:08+00:00",
+      "text": "[UK→EN] 🏍 Mykolaiv: jet UAV from the south",
+      "url": "https://t.me/kpszsu/109336"
+    },
+    {
+      "id": "eltoquecom/3142",
+      "channel": "eltoquecom",
+      "channelName": "elTOQUE",
+      "theater": "Cuba / Caribbean",
+      "tier": "Ground Press",
+      "lang": "en",
+      "translatedFrom": "es",
+      "publishedAt": "2027-01-02T12:26:06+00:00",
+      "text": "[ES→EN] Update of informal currency market rates in Cuba\nDate: 01/02/2027\n\nImage 1: Representative rate of the informal market (elTOQUE)\n\nEUR: 1005.00 CUP\nUSD: 970.00 CUP\n\nThere are offers in the ranges:\nEUR: from 990.00 to 1020.00 CUP\nUSD: from 920.00 to 1000.00 CUP\n\nImage 2: Official exchange rates in Cuba\n\nImage 3: Representative rate of the cryptocurrency market",
+      "url": "https://t.me/eltoquecom/3142"
+    },
+    {
+      "id": "kpszsu/109335",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-02T12:25:06+00:00",
+      "text": "[UK→EN] 🏍 Kharkiv Region: Reactive UAV headed for the village of Balaklia.",
+      "url": "https://t.me/kpszsu/109335"
+    },
+    {
+      "id": "idfofficial/19731",
+      "channel": "idfofficial",
+      "channelName": "IDF Official",
+      "theater": "Middle East",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T12:24:56+00:00",
+      "text": "IDF: Chief of the General Staff at the Air Force command bunker ahead of the strike: “We have undergone a lengthy, thorough and highly complex operational planning process. We are entering another operation, a coordinated one. It is complex, but we have the accumulated experience, and we all understand how essential this mission is.”\n\n“I want to address all Israeli Air Force pilots from here: We are underway. We have…",
+      "url": "https://t.me/idfofficial/19731"
+    },
+    {
+      "id": "DeepStateUA/24363",
+      "channel": "DeepStateUA",
+      "channelName": "DeepState UA",
+      "theater": "Ukraine / Europe",
+      "tier": "OSINT Telemetry",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-02T12:21:48+00:00",
+      "text": "[UK→EN] 🇺🇦 484,269 munitions defused during the war and 12,351 hectares of demined land in 2026\n\n🖥 According to the Ministry of Defense of Ukraine, during 2026, sappers discovered and destroyed 3,599 explosive objects, and since the beginning of the full-scale war, their number reached 484,269.\n\n🛑 2,583.36 hectares of agricultural land;\n\n🛑 153.04 km of highways;\n\n🛑 357.8 km of railway tracks.\n\nℹ️ Units of the Armed Forces of…",
+      "url": "https://t.me/DeepStateUA/24363"
     },
     {
       "id": "rybar_in_english/36902",
@@ -163,90 +415,6 @@
       "publishedAt": "2027-01-02T12:16:07+00:00",
       "text": "📝Remembered about refineries📝\nAttacks on Iranian petrochemistry\n\nDue to total Internet shutdown in Iran, there are few on-the-ground videos in social media, so we have to wait for satellite imagery to assess the effectiveness of American-Israeli strikes. However, some materials still make their way into the information space.\n\nApparently, petrochemical facilities in Khuzestan and Markazi provinces were among the targ…",
       "url": "https://t.me/rybar_in_english/36902"
-    },
-    {
-      "id": "kpszsu/109333",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2027-01-02T12:09:45+00:00",
-      "text": "[UK→EN] 🏍 Kyiv region: Reactive UAV through the exclusion zone of the Chernobyl nuclear power plant heading north of Zhytomyr region",
-      "url": "https://t.me/kpszsu/109333"
-    },
-    {
-      "id": "OSINTLive/609403",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T12:08:32+00:00",
-      "text": "OSINTtechnical\nIsraeli Air Force KC-707 refueling a flight of F-15 Eagles on an Iran strike mission over Syria today.",
-      "url": "https://t.me/OSINTLive/609403"
-    },
-    {
-      "id": "OSINTLive/609401",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T12:08:30+00:00",
-      "text": "Azerbaijan's Defense Ministry on claims its airspace was used against Iran:\n\n\"Completely false and pure disinformation.\"",
-      "url": "https://t.me/OSINTLive/609401"
-    },
-    {
-      "id": "OSINTLive/609402",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Ukraine / Europe",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T12:08:30+00:00",
-      "text": "Moscow blames U.S.-Israeli military escalation for a sharp decline in Middle East security.\n\nRussian Foreign Ministry",
-      "url": "https://t.me/OSINTLive/609402"
-    },
-    {
-      "id": "OSINTLive/609400",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T12:08:29+00:00",
-      "text": "Jerusalem, Lachish, West Lachish and the Judean Lowlands are cleared to leave shelters.\n\nAll other alerted areas: stay inside.\n\nSirens expected shortly in Sharon, Shfela, Dan, Yarkon and Samaria. - Open Source Intel",
-      "url": "https://t.me/OSINTLive/609400"
-    },
-    {
-      "id": "OSINTLive/609399",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T12:08:28+00:00",
-      "text": "Iran’s IRGC:\n\nThe US has reopened the door to attacks on oil refineries and petrochemical infrastructure by targeting several petrochemical plants and refineries in Iran.\n\nOur response is on its way.\n\nFootage: Shazand petrochemical complex in western Iran was hit in a U.S.-Israeli strike this morning. Damage and casualties still unclear.\n\nIranian state media - Open Source Intel",
-      "url": "https://t.me/OSINTLive/609399"
-    },
-    {
-      "id": "OSINTLive/609398",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T12:08:26+00:00",
-      "text": "Chamran missile site in Jam, Bushehr Province, hit by a U.S. Air Force strike.\n\nInitial reports.",
-      "url": "https://t.me/OSINTLive/609398"
     },
     {
       "id": "rybar_in_english/36901",
@@ -285,78 +453,6 @@
       "url": "https://t.me/idfofficial/19730"
     },
     {
-      "id": "kpszsu/109332",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2027-01-02T11:54:29+00:00",
-      "text": "[UK→EN] 🏍 Chernihiv region: Reactive UAVs headed for Olyshivka, Slavutych.",
-      "url": "https://t.me/kpszsu/109332"
-    },
-    {
-      "id": "kpszsu/109331",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2027-01-02T11:51:58+00:00",
-      "text": "[UK→EN] 🏍 Vinnytsia: jet UAVs headed for Bratslav/Nemyriv",
-      "url": "https://t.me/kpszsu/109331"
-    },
-    {
-      "id": "kpszsu/109330",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2027-01-02T11:51:10+00:00",
-      "text": "[UK→EN] 🏍 Kryvyi Rih: jet UAV in the direction of the city",
-      "url": "https://t.me/kpszsu/109330"
-    },
-    {
-      "id": "englishabuali/84210",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T11:48:42+00:00",
-      "text": "Iranian media: This is what remains of the prosthetic leg of Saeed Jalili ☝️, who was eliminated last night in an Israeli strike.\n\nJalili was wounded in the Iran-Iraq War, in the 1980s.\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84210"
-    },
-    {
-      "id": "kpszsu/109329",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2027-01-02T11:46:45+00:00",
-      "text": "[UK→EN] 🏍 Chernihiv region: Reactive UAVs headed for Berezna/Kulikivka.",
-      "url": "https://t.me/kpszsu/109329"
-    },
-    {
-      "id": "kpszsu/109328",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2027-01-02T11:46:03+00:00",
-      "text": "[UK→EN] 🏍 Vinnytsia: jet UAVs headed for Trostyanets/Ladyzhyn",
-      "url": "https://t.me/kpszsu/109328"
-    },
-    {
       "id": "idfofficial/19729",
       "channel": "idfofficial",
       "channelName": "IDF Official",
@@ -367,18 +463,6 @@
       "publishedAt": "2027-01-02T11:45:58+00:00",
       "text": "IDF: A short while ago, the IDF identified missiles launched from Iran toward the territory of the State of Israel.\n\nIn the past few minutes, the Home Front Command has sent a precautionary directive directly to mobile phones in the relevant areas. The public is asked to act responsibly and follow the instructions—they save lives.\n\nDefensive systems are operating to intercept the threat.\n\nUpon receiving an alert, the…",
       "url": "https://t.me/idfofficial/19729"
-    },
-    {
-      "id": "englishabuali/84209",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T11:41:12+00:00",
-      "text": "Iranian Ministry of Health:\n\n97 killed and 386 wounded in strikes across Iran.\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84209"
     },
     {
       "id": "idfofficial/19728",
@@ -393,18 +477,6 @@
       "url": "https://t.me/idfofficial/19728"
     },
     {
-      "id": "englishabuali/84208",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T11:15:13+00:00",
-      "text": "The Balad party attacks the Eisenkot government over the renewed fighting in Iran and regards it as a direct partner in initiating the war\n\nBalad statement: Trump and Eisenkot are gambling with the fate of the peoples of the region and pushing them toward all-out war\n\nBalad condemns the renewal of the war against Iran and places joint responsibility on the American administration and the Eisenkot government for reign…",
-      "url": "https://t.me/englishabuali/84208"
-    },
-    {
       "id": "rybar_in_english/36900",
       "channel": "rybar_in_english",
       "channelName": "Rybar (EN)",
@@ -415,18 +487,6 @@
       "publishedAt": "2027-01-02T11:11:01+00:00",
       "text": "📝Back to battle📝\n\nThe thunder of combat echoes once again, not only in the Middle East. The ceasefire in the SMO zone, which lasted from December 30 to January 1, has ended, after which drones resumed flying toward targets in so-called Ukraine.\n\nThe New Year's pause in hostilities, overall, followed the same pattern as the previous ceasefire during Catholic Christmas. Both sides refrained from mass UAV and missile la…",
       "url": "https://t.me/rybar_in_english/36900"
-    },
-    {
-      "id": "englishabuali/84207",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T11:07:04+00:00",
-      "text": "IDF Spokesperson: The IDF is currently carrying out a large-scale strike at the largest uranium enrichment site in Iran, in the Natanz area.\n\nSince the damage to the site during Operation \"Am K'Lavi\", the regime has been secretly working to restore its enrichment capabilities. Further details to follow.\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84207"
     },
     {
       "id": "idfofficial/19727",
@@ -451,18 +511,6 @@
       "publishedAt": "2027-01-02T11:05:31+00:00",
       "text": "📝SPUTNIK AFRICA📝\nEver wonder what you’re not being told?\n\nSputnik Africa brings you unfiltered stories from the continent — and the world — that mainstream media won’t show.\n\nSubscribe to be aware of the latest insights: https://t.me/+k2iQAblS5no1MzUy\n\n@sputnik_africa — Africa’s story, untold.\n#add #Africa #Sputnik #Geopolitics #News #CounterInformation #Algorithms",
       "url": "https://t.me/rybar_in_english/36899"
-    },
-    {
-      "id": "englishabuali/84206",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T10:55:41+00:00",
-      "text": "Operation “True Alliance”: Interim Summary\n\n1. Around midnight, the US and Israel launched Operation “True Alliance.” The operation began\nwith an assassination attempt on Mojtaba Khamenei, the Supreme Leader, as well as Ahmad Vahidi, commander of the Iranian Revolutionary Guard Corps.\nIsraeli sources claim the assassination was successful.\n\nThe Iranians do not confirm this.\nPresident Trump estimated that the likeliho…",
-      "url": "https://t.me/englishabuali/84206"
     },
     {
       "id": "ukraine_context/11182",
@@ -523,30 +571,6 @@
       "publishedAt": "2027-01-02T09:31:30+00:00",
       "text": "With the end of the ceasefire regime, the Armed Forces of the Russian Federation continued the special military operation.\n\nPart 2 (👉 see Part 1)\n\n💥 In Kharkov direction, units of the Sever Group of Forces inflicted losses on manpower and hardware of the two territorial defence brigades close to Tsupovka and Goryanoye (Kharkov region).\n\n🔥 In Sumy region, strikes were delivered at formations of two mechanised brigades…",
       "url": "https://t.me/mod_russia_en/31471"
-    },
-    {
-      "id": "idfofficial/19725",
-      "channel": "idfofficial",
-      "channelName": "IDF Official",
-      "theater": "Middle East",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T09:21:02+00:00",
-      "text": "IDF: A short while ago, the IDF identified missiles launched from Iran toward the territory of the State of Israel.\n\nIn the past few minutes, the Home Front Command has sent a precautionary directive directly to mobile phones in the relevant areas. The public is asked to act responsibly and follow the instructions—they save lives.\n\nDefensive systems are operating to intercept the threat.\n\nUpon receiving an alert, the…",
-      "url": "https://t.me/idfofficial/19725"
-    },
-    {
-      "id": "rybar_in_english/36896",
-      "channel": "rybar_in_english",
-      "channelName": "Rybar (EN)",
-      "theater": "Middle East",
-      "tier": "Counter-Narrative",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T09:08:18+00:00",
-      "text": "📝Mass and precision📝\nand destroyed bridges will be yours\n\nThe resumption of the Israeli and US campaign against Iran began precisely with what any military operation should begin with – disabling critical infrastructure, namely bridges. The footage shows a destroyed crossing in the Urmia area.\n\nSeveral precise strikes with bombs and missiles caused the bridge deck to collapse, which cannot be quickly restored under t…",
-      "url": "https://t.me/rybar_in_english/36896"
     },
     {
       "id": "OSINTdefender/21046",
@@ -689,7 +713,7 @@
       "lang": "en",
       "translatedFrom": "uk",
       "publishedAt": "2027-01-01T21:00:53+00:00",
-      "text": "[UK→EN] 🟣 Threat of ballistics from Bryansk. WARNING.\n\nProbable launch of ballistic missiles of the \"Iskander\" / S-400 complexes.\nor the work of enemy anti-aircraft S-300.\n\nDo not be in the open air - it is dangerous!",
+      "text": "[UK→EN] 🟣 Threat of ballistics from Bryansk. WARNING.\n\nProbable launch of ballistic missiles of the \"Iskander\" / S-400 complexes.\nor the work of enemy anti-aircraft S-300.\n\nDo not be under the open sky - it is dangerous!",
       "url": "https://t.me/war_monitor/48659"
     },
     {
@@ -835,30 +859,6 @@
       "publishedAt": "2027-01-01T13:57:47+00:00",
       "text": "[ES→EN] 🗞🇨🇺☁️ Good morning. We share this Friday's notes, which can be read with VPN from Cuba:\n\n💬 “The Castros would rather die than flee the country” https://bit.ly/4ASWxb6\n\n📂 Cuba Archive asks the world's democracies to help Cubans regain their freedom https://bit.ly/4C0XpLw\n\n🐚 The official Yorubas predict economic prosperity and the independents, the victory of the enemies https://bit.ly/4lAcFu5\n\n⚰️ #Obituary #2026 Death…",
       "url": "https://t.me/diario14ymedio/4810"
-    },
-    {
-      "id": "informnapalm/29289",
-      "channel": "informnapalm",
-      "channelName": "InformNapalm",
-      "theater": "Ukraine / Europe",
-      "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2027-01-01T12:42:08+00:00",
-      "text": "[UK→EN] Putin's AI avatar once again officially congratulated Russians on the New Year. Even a year ago, this caused discussions, and today the signs of a possible digital replacement are becoming more and more visible. Exactly one year ago, on January 1, 2026, the international intelligence community InformNapalm was the first…",
-      "url": "https://t.me/informnapalm/29289"
-    },
-    {
-      "id": "eltoquecom/3135",
-      "channel": "eltoquecom",
-      "channelName": "elTOQUE",
-      "theater": "Cuba / Caribbean",
-      "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
-      "publishedAt": "2027-01-01T12:30:01+00:00",
-      "text": "[ES→EN] In 2026, long before the United States decided to annihilate Cuban drones, Cuba could not live another day of misery and despair. One day after the North American attack, people do not know if there will be more bombs, if it was a preview of something more severe, if it was nothing more than a warning, if they were bombs warned of or if the objective was nothing more than to fan the flame that would activate the Cuba…",
-      "url": "https://t.me/eltoquecom/3135"
     }
   ]
 }
