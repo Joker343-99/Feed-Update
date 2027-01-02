@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T14:48:22Z",
+  "updatedAt": "2027-01-02T15:29:06Z",
   "maxAgeHours": 24,
   "channelCount": 15,
   "channels": [
@@ -90,7 +90,7 @@
       "theater": "Ukraine / Europe",
       "tier": "Official",
       "lang": "uk",
-      "count": 4,
+      "count": 5,
       "ok": true
     },
     {
@@ -141,16 +141,172 @@
   ],
   "items": [
     {
-      "id": "OSINTLive/609571",
+      "id": "kpszsu/109352",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-02T15:27:14+00:00",
+      "text": "[UK→EN] 🏍 Reactive BpLA in Ivankova district (Kyiv Oblast) course west to Zhytomyr Oblast.",
+      "url": "https://t.me/kpszsu/109352"
+    },
+    {
+      "id": "englishabuali/84234",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T15:23:19+00:00",
+      "text": "United Arab Emirates: The air defense systems in Dubai intercept an Iranian threat.\n\n##\nAccording to previous reports, Iron Dome batteries are deployed in the United Arab Emirates.\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84234"
+    },
+    {
+      "id": "englishabuali/84233",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T15:19:58+00:00",
+      "text": "U.S. Secretary of War, Pete Hegseth:\n\n\"Last night we witnessed greatness. Greatness in the air, greatness at sea, greatness in strikes on enemy territory, and greatness in the straits, where we hold control.\n\nThe United States, together with our brave and skilled partners in the IDF, is bringing this war to an end. We are ending it through victory.\n\nWe will not pass on this generation’s war to our children.\nThere is…",
+      "url": "https://t.me/englishabuali/84233"
+    },
+    {
+      "id": "OSINTLive/609619",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T15:18:18+00:00",
+      "text": "OSINTdefender\nU.S. Secretary of State Marco Rubio says that Iran is increasing its attempts to fund terrorism, build chemical weapons, and “assassinate people” while decrying Iran for attacking commercial shipping, something he claims hasn’t been done since the Nazis in World War ll.",
+      "url": "https://t.me/OSINTLive/609619"
+    },
+    {
+      "id": "OSINTLive/609620",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T15:18:18+00:00",
+      "text": "Hegseth on Iran:\n\nThe IRGC economic and military war machine will be crippled.\n\nJust wait and see.",
+      "url": "https://t.me/OSINTLive/609620"
+    },
+    {
+      "id": "OSINTLive/609618",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T15:18:15+00:00",
+      "text": "Disclose.tv\nNOW - War Secretary Hegseth says negotiations with Iran are over: \"That chapter is closed. Now we negotiate with bombs.\"",
+      "url": "https://t.me/OSINTLive/609618"
+    },
+    {
+      "id": "OSINTLive/609617",
       "channel": "osintlive",
       "channelName": "OSINT Live",
       "theater": "Global",
       "tier": "Aggregator",
       "lang": "en",
       "translatedFrom": null,
-      "publishedAt": "2027-01-02T14:45:51+00:00",
-      "text": "Trump: \"They've had me targeted. I don't mind. I love our country. I do whatever is necessary to do the right thing for our country. They got me once.\"",
-      "url": "https://t.me/OSINTLive/609571"
+      "publishedAt": "2027-01-02T15:18:13+00:00",
+      "text": "Hegseth: \"We are ending this war by finishing it\"",
+      "url": "https://t.me/OSINTLive/609617"
+    },
+    {
+      "id": "OSINTLive/609615",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T15:18:11+00:00",
+      "text": "Disclose.tv\nNOW - War Secretary Hegseth says the U.S. and Israeli objectives are to \"degrade and defeat\" Iran's nuclear, chemical and biological weapons programs and cripple the IRGC's \"economic and military war machine.\"",
+      "url": "https://t.me/OSINTLive/609615"
+    },
+    {
+      "id": "OSINTLive/609616",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T15:18:11+00:00",
+      "text": "The Spectator Index\nBREAKING: Iran’s Foreign Minister says that Iran has shut the Strait of Hormuz",
+      "url": "https://t.me/OSINTLive/609616"
+    },
+    {
+      "id": "GeneralStaffZSU/43358",
+      "channel": "GeneralStaffZSU",
+      "channelName": "General Staff ZSU",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-02T15:10:33+00:00",
+      "text": "[UK→EN] 💥 The defense forces hit the logistics and communications of the occupiers\n\nAfter the ceasefire ended on January 1 at 11:01 p.m., Russia was the first to open fire. In response, on the night of January 2, the Defense Forces of Ukraine hit a number of important enemy military facilities in the temporarily occupied territories of Kherson, Zaporizhzhia, and Luhansk regions.\n\nAt the TOT of the Kherson region, two telecom…",
+      "url": "https://t.me/GeneralStaffZSU/43358"
+    },
+    {
+      "id": "idfofficial/19735",
+      "channel": "idfofficial",
+      "channelName": "IDF Official",
+      "theater": "Middle East",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T15:06:03+00:00",
+      "text": "IDF: A short while ago, the IDF identified missiles launched from Iran toward the territory of the State of Israel.\n\nIn the past few minutes, the Home Front Command has sent a precautionary directive directly to mobile phones in the relevant areas. The public is asked to act responsibly and follow the instructions—they save lives.\n\nDefensive systems are operating to intercept the threat.\n\nUpon receiving an alert, the…",
+      "url": "https://t.me/idfofficial/19735"
+    },
+    {
+      "id": "eltoquecom/3145",
+      "channel": "eltoquecom",
+      "channelName": "elTOQUE",
+      "theater": "Cuba / Caribbean",
+      "tier": "Ground Press",
+      "lang": "en",
+      "translatedFrom": "es",
+      "publishedAt": "2027-01-02T15:05:04+00:00",
+      "text": "[ES→EN] #MostRead2026 | In 2026, the Cuban Government modified the rules to finance the construction and repair of homes for low-income people and families with three or more minor children.\n\nSubsidies increased up to 603%, but the conditions for managing and executing the works also changed. What can the beneficiaries decide and what remains under state control?\n\n👉 Read the keys to these provisions in one of the most read t…",
+      "url": "https://t.me/eltoquecom/3145"
+    },
+    {
+      "id": "englishabuali/84232",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T14:55:24+00:00",
+      "text": "Trump on the resumption of fighting in Iran: “We will continue until we achieve all the military objectives and reach a complete victory. For me, victory means that Iran will never have nuclear weapons.” To comment, follow this link",
+      "url": "https://t.me/englishabuali/84232"
+    },
+    {
+      "id": "englishabuali/84231",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T14:50:10+00:00",
+      "text": "Trump on the resumption of fighting in Iran:\n“We will continue until we achieve all the military objectives and reach a complete victory. For me, victory means that Iran will never have nuclear weapons.”\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84231"
     },
     {
       "id": "kpszsu/109351",
@@ -163,66 +319,6 @@
       "publishedAt": "2027-01-02T14:45:50+00:00",
       "text": "[UK→EN] 🏍 Reactive BpLA in the district of Mykolaivka (Odessia), course north",
       "url": "https://t.me/kpszsu/109351"
-    },
-    {
-      "id": "OSINTLive/609570",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T14:45:49+00:00",
-      "text": "Trump:\n\nIran doesn't have an economy.\n\nThey have only one thing: the Democrats.",
-      "url": "https://t.me/OSINTLive/609570"
-    },
-    {
-      "id": "OSINTLive/609569",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T14:45:47+00:00",
-      "text": "Disclose.tv\nNOW - Trump says Iran is plotting aerosolized fentanyl attacks on large population centers to \"kill and maim thousands and thousands,\" and the activation of terror cells in many Western countries.",
-      "url": "https://t.me/OSINTLive/609569"
-    },
-    {
-      "id": "OSINTLive/609568",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T14:45:43+00:00",
-      "text": "OSINTtechnical\nThe White House has declassified intelligence related to Iranian plots against the US.\n\nMost of it remains redacted.",
-      "url": "https://t.me/OSINTLive/609568"
-    },
-    {
-      "id": "OSINTLive/609567",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T14:45:41+00:00",
-      "text": "OSINTdefender\nRT @AuroraIntel: US and Israeli aircraft heading to Iran continue over Iraq and Syria.",
-      "url": "https://t.me/OSINTLive/609567"
-    },
-    {
-      "id": "OSINTLive/609566",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T14:45:37+00:00",
-      "text": "Trump on Iran:\n\nOther presidents were afraid of the Iranians.\n\nI don't understand why.",
-      "url": "https://t.me/OSINTLive/609566"
     },
     {
       "id": "kpszsu/109350",
@@ -273,18 +369,6 @@
       "url": "https://t.me/kpszsu/109347"
     },
     {
-      "id": "kpszsu/109346",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2027-01-02T14:41:10+00:00",
-      "text": "[UK→EN] 🏍 Jet UAV from Chernihiv Oblast to the north of Kyiv Oblast.",
-      "url": "https://t.me/kpszsu/109346"
-    },
-    {
       "id": "rybar_in_english/36907",
       "channel": "rybar_in_english",
       "channelName": "Rybar (EN)",
@@ -333,42 +417,6 @@
       "url": "https://t.me/englishabuali/84229"
     },
     {
-      "id": "englishabuali/84228",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T14:18:22+00:00",
-      "text": "ISNA news agency, quoting the head of the Iranian emergency medical system:\n\n161 people were killed and 765 were wounded as a result of the airstrikes in Iran.\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84228"
-    },
-    {
-      "id": "englishabuali/84227",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T14:06:32+00:00",
-      "text": "Additional footage from IDF strikes in Iran:\nStrike on a missile battery and a military site of the Revolutionary Guards – in color.\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84227"
-    },
-    {
-      "id": "englishabuali/84226",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T14:03:45+00:00",
-      "text": "Cyprus:\nA new missile threat was declared at the British Royal Air Force base in Akrotiri, Cyprus, in the past half hour. Residents living near the base were instructed to immediately enter protected areas.\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84226"
-    },
-    {
       "id": "ukraine_context/11183",
       "channel": "ukraine_context",
       "channelName": "Ukraine Context",
@@ -391,18 +439,6 @@
       "publishedAt": "2027-01-02T14:01:14+00:00",
       "text": "IDF: Additional footage of IDF strikes in Iran: Full-color footage of a strikes on a missile battery and against military operatives at an IRGC military site\n\nAttached is footage of IDF strikes carried out as part of the opening airstrike, during which hundreds of military targets belonging to the Iranian terrorist regime were struck:\n\nAttached is color footage of a strike targeting an Iranian terrorist regime missil…",
       "url": "https://t.me/idfofficial/19733"
-    },
-    {
-      "id": "englishabuali/84225",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T13:55:16+00:00",
-      "text": "Palestinians from Nablus are documenting interceptions.\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84225"
     },
     {
       "id": "idfofficial/19732",
@@ -525,18 +561,6 @@
       "url": "https://t.me/idfofficial/19730"
     },
     {
-      "id": "idfofficial/19729",
-      "channel": "idfofficial",
-      "channelName": "IDF Official",
-      "theater": "Middle East",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T11:45:58+00:00",
-      "text": "IDF: A short while ago, the IDF identified missiles launched from Iran toward the territory of the State of Israel.\n\nIn the past few minutes, the Home Front Command has sent a precautionary directive directly to mobile phones in the relevant areas. The public is asked to act responsibly and follow the instructions—they save lives.\n\nDefensive systems are operating to intercept the threat.\n\nUpon receiving an alert, the…",
-      "url": "https://t.me/idfofficial/19729"
-    },
-    {
       "id": "rybar_in_english/36900",
       "channel": "rybar_in_english",
       "channelName": "Rybar (EN)",
@@ -554,10 +578,10 @@
       "channelName": "Ukraine Context",
       "theater": "Ukraine / Europe",
       "tier": "OSINT Telemetry",
-      "lang": "en",
-      "translatedFrom": "uk",
+      "lang": "uk",
+      "translatedFrom": null,
       "publishedAt": "2027-01-02T10:28:27+00:00",
-      "text": "[UK→EN] According to our information, new brigades will be appointed soon. Young commanders, who proved themselves well during this war, will lead more brigades.",
+      "text": "За нашою інформацією, незабаром відбудуться призначення нових комбригів. Молодих командирів, які добре проявили себе під час цієї війни, на чолі бригад стане більше.",
       "url": "https://t.me/ukraine_context/11182"
     },
     {
@@ -835,18 +859,6 @@
       "publishedAt": "2027-01-01T17:05:07+00:00",
       "text": "[ES→EN] There are families who will spend the holidays separated by thousands of kilometers. For many, a remittance is also a way to accompany, help and be present.\n\nBut how to choose the best option so that more money reaches those waiting in Cuba? 🤔\n\nelTOQUE's remittance comparator allows you to review rates, commissions, amounts received and delivery methods before sending. Compare with us before sending 👉 https://eltoque…",
       "url": "https://t.me/eltoquecom/3137"
-    },
-    {
-      "id": "eltoquecom/3136",
-      "channel": "eltoquecom",
-      "channelName": "elTOQUE",
-      "theater": "Cuba / Caribbean",
-      "tier": "Ground Press",
-      "lang": "en",
-      "translatedFrom": "es",
-      "publishedAt": "2027-01-01T15:02:13+00:00",
-      "text": "[ES→EN] #MostRead2026 | The energy crisis also hit tourism last year.\n\nHotels in different Cuban destinations completely or partially closed their operations, while several international chains announced changes in their presence in Cuba.\n\nWhich facilities stopped working and which ones were affected? Check our list of hotels closed in Cuba during 2026 👉 https://ltq.cx/cS5",
-      "url": "https://t.me/eltoquecom/3136"
     }
   ]
 }
