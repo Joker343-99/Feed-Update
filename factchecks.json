@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-02T11:17:05Z",
-  "count": 39,
-  "apiItems": 30,
+  "updatedAt": "2027-01-02T11:52:42Z",
+  "count": 38,
+  "apiItems": 29,
   "rssItems": 9,
   "checks": [
     {
@@ -20,7 +20,7 @@
       "claim": "Following U.S. airstrikes on Cuba in late December, President Donald Trump said, \"Cuba is huge. It's got four sides of borders,\" and \"Cuba is sort of like the Florida. Because it's south.\"",
       "claimant": "Unspecified",
       "rating": "False",
-      "publisher": "Snopes.com",
+      "publisher": "Snopes",
       "date": "2026-12-31",
       "title": "Did Trump say Cuba is 'huge' and like Florida 'because it's South'?",
       "url": "https://www.snopes.com/fact-check/trump-cuba-huge-florida/",
@@ -75,7 +75,7 @@
       "claim": "The FBI and director of national intelligence are investigating whether House Speaker nominee Hakeem Jeffries, D-N.Y., forewarned Cuban leaders about the Trump administration's December military strikes on Havana.",
       "claimant": "Unspecified",
       "rating": "False",
-      "publisher": "Snopes",
+      "publisher": "Snopes.com",
       "date": "2026-12-29",
       "title": "Is Hakeem Jeffries under investigation for warning Cuban leaders of US strikes?",
       "url": "https://www.snopes.com/fact-check/hakeem-jeffries-warn-cuba-strikes/",
@@ -93,17 +93,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-ongtoiumlparty782237",
-      "claim": "Video shows Pakistan flags being waved in Kerala after Congress’ victory.",
-      "claimant": "Social media users",
-      "rating": "False",
-      "publisher": "NewsMeter",
-      "date": "2026-12-28",
-      "title": "Fact Check: Kerala Congress supporters wave Pakistan flags? No, flags belong to IUML party",
-      "url": "https://newsmeter.in/fact-check/fact-check-kerala-congress-supporters-wave-pakistan-flags-no-flags-belong-to-iuml-party-782237",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-hirchowdhuryfactcheck",
       "claim": "The video shows INC members assaulting the former leader of the Congress in the Lok Sabha, Adhir Ranjan Chowdhury.",
       "claimant": "Facebook,Instagram",
@@ -112,6 +101,17 @@
       "date": "2026-12-28",
       "title": "Does This Video Show Congress Workers Assaulting Adhir Ranjan Chowdhury? No!",
       "url": "https://www.thequint.com/news/webqoof/this-video-doesnt-show-congress-workers-assaulting-adhir-chowdhury-fact-check",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-ongtoiumlparty782237",
+      "claim": "Video shows Pakistan flags being waved in Kerala after Congress’ victory.",
+      "claimant": "Social media users",
+      "rating": "False",
+      "publisher": "NewsMeter",
+      "date": "2026-12-28",
+      "title": "Fact Check: Kerala Congress supporters wave Pakistan flags? No, flags belong to IUML party",
+      "url": "https://newsmeter.in/fact-check/fact-check-kerala-congress-supporters-wave-pakistan-flags-no-flags-belong-to-iuml-party-782237",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -225,17 +225,6 @@
       "sourceType": "RSS Feed"
     },
     {
-      "id": "fc-afttakingamidblockade",
-      "claim": "Iran's first domestically made aircraft takes off from Tehran's Mehrabad Airport.",
-      "claimant": "Unspecified",
-      "rating": "misleading",
-      "publisher": "misbar.com",
-      "date": "2026-12-22",
-      "title": "Does the Video Show Iran’s First Domestically Made Aircraft Taking Off Amid the Blockade?",
-      "url": "https://www.misbar.com/en/factcheck/2026/12/22/does-video-show-iran%E2%80%99s-first-domestically-made-aircraft-taking-amid-blockade",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-9salialsalemairbase",
       "claim": "The latest Iranian attack on Ali Al Salem Air Base in Kuwait.",
       "claimant": "Unspecified",
@@ -244,6 +233,17 @@
       "date": "2026-12-22",
       "title": "Does the Video Show Iran’s Latest Attack on Kuwait’s Ali Al Salem Air Base?",
       "url": "https://www.misbar.com/en/factcheck/2026/12/22/does-video-show-iran%E2%80%99s-latest-attack-kuwait%E2%80%99s-ali-al-salem-air-base",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-afttakingamidblockade",
+      "claim": "Iran's first domestically made aircraft takes off from Tehran's Mehrabad Airport.",
+      "claimant": "Unspecified",
+      "rating": "misleading",
+      "publisher": "misbar.com",
+      "date": "2026-12-22",
+      "title": "Does the Video Show Iran’s First Domestically Made Aircraft Taking Off Amid the Blockade?",
+      "url": "https://www.misbar.com/en/factcheck/2026/12/22/does-video-show-iran%E2%80%99s-first-domestically-made-aircraft-taking-amid-blockade",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -347,9 +347,9 @@
     },
     {
       "id": "fc-msaboutinterestrates",
-      "claim": "\"We should have a GDP of 20, and even 25%, and low Interest Rates will let us do that.\"",
+      "claim": "\"There is no Inflation.\"",
       "claimant": "Donald Trump",
-      "rating": "Unsupported",
+      "rating": "False",
       "publisher": "FactCheck.org",
       "date": "2026-12-14",
       "title": "Trump's False, Unsupported Claims About Interest Rates",
@@ -401,36 +401,25 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-pickedinflationboast",
-      "claim": "\"We inherited the worst inflation in the history of America from the Biden administration. And as you know, last week, it was announced that inflation is way down. It’s down more than it’s been in over six years.\"",
-      "claimant": "Donald Trump",
-      "rating": "Misleading",
-      "publisher": "FactCheck.org",
-      "date": "2026-08-05",
-      "title": "Trump's Cherry-Picked Inflation Boast",
-      "url": "https://www.factcheck.org/2026/08/trumps-cherry-picked-inflation-boast/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-ntspendingsecondterm",
-      "claim": "“Consumer confidence is way up.\"",
+      "id": "fc-entuseconomicgrowth",
+      "claim": "\"Under the Biden administration, America was plagued by the nightmare of stagflation, meaning low growth and high inflation, a recipe for misery, failure and decline.\"",
       "claimant": "Donald Trump",
       "rating": "False",
-      "publisher": "PolitiFact",
-      "date": "2026-05-06",
-      "title": "President Donald Trump said U.S. consumer confidence is 'way up ...",
-      "url": "https://politifact.com/factchecks/2026/may/06/donald-trump/consumer-confidence-sentiment-spending-second-term/",
+      "publisher": "FactCheck.org",
+      "date": "2026-02-11",
+      "title": "Trump Oversells Recent U.S. Economic Growth",
+      "url": "https://www.factcheck.org/2026/02/trump-oversells-recent-u-s-economic-growth/",
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-whatistruea76117703",
-      "claim": "\"In my first 10 months, I ended eight wars,\" Trump said. \"Cambodia and Thailand, Pakistan and India — would have been a nuclear war, 35 million people said the prime minister of Pakistan would have died if it were not for my involvement — Kosovo and Serbia, Israel and Iran, Egypt and Ethiopia, Armenia and Azerbaijan, the Congo and Rwanda. And, of course, the war in Gaza, which proceeds at a very low level.\"",
+      "id": "fc-adetheusitsrichest",
+      "claim": "\"[W]e were richest, the richest, relatively, from, think of this, from 1870 to 1913 ... because we collected tariffs from foreign countries.\"",
       "claimant": "Donald Trump",
-      "rating": "false",
-      "publisher": "DW News",
-      "date": "2026-02-25",
-      "title": "Fact check: Trump's State of the Union address debunked",
-      "url": "https://www.dw.com/en/fact-check-donald-trump-claims-biden-inflation-ending-wars-migration-what-is-true/a-76117703",
+      "rating": "False",
+      "publisher": "FactCheck.org",
+      "date": "2025-03-11",
+      "title": "Trump's Flawed Claim that Tariffs Made the U.S. Its 'Richest'",
+      "url": "https://www.factcheck.org/2025/03/trumps-flawed-claim-that-tariffs-made-the-u-s-its-richest/",
       "sourceType": "Google Fact Check API"
     }
   ]

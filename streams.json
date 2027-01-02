@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T11:17:01Z",
+  "updatedAt": "2027-01-02T11:52:38Z",
   "liveCount": 18,
   "streams": [
     {
@@ -14,9 +14,9 @@
       "id": "slot-2",
       "presetKey": "cbsnews",
       "label": "LiveNOW from FOX",
-      "hint": "LIVE NEWS: Trump speaks after joint strikes on Iran, NYC box truck blast, Rose Bowl postponed",
+      "hint": "LIVE NEWS: Trump addresses nation after launching attack on Iran 9AM ET",
       "searchUrl": "https://www.youtube.com/@livenowfox/streams",
-      "url": "7KozCPMShYw"
+      "url": "C7R7jzobYqo"
     },
     {
       "id": "slot-3",
@@ -96,8 +96,8 @@
       "label": "LiveNOW from FOX",
       "status": "live",
       "isLive": true,
-      "videoId": "7KozCPMShYw",
-      "liveTitle": "LIVE NEWS: Trump speaks after joint strikes on Iran, NYC box truck blast, Rose Bowl postponed",
+      "videoId": "C7R7jzobYqo",
+      "liveTitle": "LIVE NEWS: Trump addresses nation after launching attack on Iran 9AM ET",
       "lastSearchTs": 1798635402
     },
     {
