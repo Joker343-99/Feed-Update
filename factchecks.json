@@ -1,31 +1,9 @@
 {
-  "updatedAt": "2027-01-02T16:57:07Z",
+  "updatedAt": "2027-01-02T17:36:15Z",
   "count": 37,
   "apiItems": 29,
   "rssItems": 8,
   "checks": [
-    {
-      "id": "fc-unked307410020270102",
-      "claim": "This video shows an Iranian strike in the heart of Tel Aviv.",
-      "claimant": "Social Media users",
-      "rating": "False",
-      "publisher": "India Today",
-      "date": "2027-01-03",
-      "title": "Fact Check: Old, unrelated videos VIRAL as strikes from ongoing US ...",
-      "url": "https://www.indiatoday.in/fact-check/story/iran-israel-conflict-fact-check-three-viral-strike-videos-debunked-3074100-2027-01-02",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-fromoctober2024782514",
-      "claim": "Viral videos show missile launches, air raid sirens and explosions in Iran amid the US-Israel-Iran conflict on January 2, 2027.",
-      "claimant": "Social media users",
-      "rating": "False",
-      "publisher": "NewsMeter",
-      "date": "2027-01-02",
-      "title": "Fact Check: Videos show recent missile attacks amid US-Israel-Iran ...",
-      "url": "https://newsmeter.in/fact-check/videos-show-recent-missile-attacks-amid-us-israel-iran-conflict-no-both-clips-are-from-october-2024-782514",
-      "sourceType": "Google Fact Check API"
-    },
     {
       "id": "fc-ktrumpcubafreehotel",
       "claim": "Then-real estate developer Donald Trump opened a 1999 speech by saying, \"When Cuba's free, I get the first hotel? Is that true? Sounds like a good deal to me.\"",
@@ -214,6 +192,17 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "fc-jetsresemblingusf16s",
+      "claim": "New Iranian Air Force fighter jets resembling U.S. F-16s.",
+      "claimant": "Unspecified",
+      "rating": "misleading",
+      "publisher": "misbar.com",
+      "date": "2026-12-20",
+      "title": "Does the Video Show New Iranian Fighter Jets Resembling U.S. F-16s?",
+      "url": "https://www.misbar.com/en/factcheck/2026/12/20/does-video-show-new-iranian-fighter-jets-resembling-us-f-16s",
+      "sourceType": "Google Fact Check API"
+    },
+    {
       "id": "rss-trolsinsenatehearing",
       "claim": "Lutnick Misleads on Chip Export Controls in Senate Hearing",
       "claimant": "Multiple / See Article",
@@ -234,6 +223,17 @@
       "title": "Our annual list of the worst falsehoods of the year. The post The Whoppers of 2026 appeared first on FactCheck.org .",
       "url": "https://www.factcheck.org/2026/12/the-whoppers-of-2026/",
       "sourceType": "RSS Feed"
+    },
+    {
+      "id": "fc-rryingmissilematerials",
+      "claim": "U.S. forces seizing an Iranian cargo ship.",
+      "claimant": "Unspecified",
+      "rating": "misleading",
+      "publisher": "misbar.com",
+      "date": "2026-12-16",
+      "title": "Does the Video Show U.S. Forces Seizing an Iranian Ship Carrying Missile Materials?",
+      "url": "https://www.misbar.com/en/factcheck/2026/12/16/does-video-show-us-forces-seizing-iranian-ship-carrying-missile-materials",
+      "sourceType": "Google Fact Check API"
     },
     {
       "id": "rss-orultraprocessedfoods",
@@ -368,17 +368,6 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-rumpnewrulescongress",
-      "claim": "In 2026, U.S. President Donald Trump promoted a proposal called \"The TRUMP Rules\" that would restrict legislative lawmakers' privileges and actions.",
-      "claimant": "Unspecified",
-      "rating": "False",
-      "publisher": "Snopes.com",
-      "date": "2026-07-06",
-      "title": "Posts falsely claim Trump proposed new rules restricting Congress ...",
-      "url": "https://www.snopes.com/fact-check/trump-new-rules-congress/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
       "id": "fc-entuseconomicgrowth",
       "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
       "claimant": "Donald Trump",
@@ -387,6 +376,17 @@
       "date": "2026-02-11",
       "title": "Trump Oversells Recent U.S. Economic Growth",
       "url": "https://www.factcheck.org/2026/02/trump-oversells-recent-u-s-economic-growth/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-governmentshutdownbu",
+      "claim": "“If the government shuts down, members of Congress still get paid. The janitors never get paid.”",
+      "claimant": "Dan Koh",
+      "rating": "Mostly True",
+      "publisher": "PolitiFact",
+      "date": "2025-09-30",
+      "title": "Congress gets paid during a government shutdown. What about the ...",
+      "url": "https://politifact.com/factchecks/2025/sep/30/dan-koh/congress-gets-paid-during-a-government-shutdown-bu/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -401,14 +401,14 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-adetheusitsrichest",
-      "claim": "\"[W]e were richest, the richest, relatively, from, think of this, from 1870 to 1913 ... because we collected tariffs from foreign countries.\"",
-      "claimant": "Donald Trump",
-      "rating": "False",
-      "publisher": "FactCheck.org",
-      "date": "2025-03-11",
-      "title": "Trump's Flawed Claim that Tariffs Made the U.S. Its 'Richest'",
-      "url": "https://www.factcheck.org/2025/03/trumps-flawed-claim-that-tariffs-made-the-u-s-its-richest/",
+      "id": "fc-heuseconomya68755181",
+      "claim": "\"In the last four years, reckless spending has driven the national debt past $34 trillion.\"",
+      "claimant": "Americans for Prosperity",
+      "rating": "Misleading",
+      "publisher": "DW News",
+      "date": "2024-04-06",
+      "title": "Fact check: Is Biden or Trump better for the US economy?",
+      "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
       "sourceType": "Google Fact Check API"
     }
   ]
