@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T16:04:37Z",
+  "updatedAt": "2027-01-02T16:48:25Z",
   "maxAgeHours": 24,
   "channelCount": 15,
   "channels": [
@@ -141,6 +141,210 @@
   ],
   "items": [
     {
+      "id": "englishabuali/84239",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T16:39:02+00:00",
+      "text": "An Iranian Shahed 136 UAV strike in Muscat, the capital of Oman, according to sources affiliated with the Shiite axis.\n\none comment",
+      "url": "https://t.me/englishabuali/84239"
+    },
+    {
+      "id": "englishabuali/84238",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T16:32:02+00:00",
+      "text": "Palestinian children play among the remnants of missiles in the Jenin area, following the Iranian missile attack on Israel and the interception attempts by the IDF.\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84238"
+    },
+    {
+      "id": "eltoquecom/3148",
+      "channel": "eltoquecom",
+      "channelName": "elTOQUE",
+      "theater": "Cuba / Caribbean",
+      "tier": "Ground Press",
+      "lang": "es",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T16:30:09+00:00",
+      "text": "Estos son los precios del cerdo observados en el mercado informal en las últimas 24 horas",
+      "url": "https://t.me/eltoquecom/3148"
+    },
+    {
+      "id": "idfofficial/19736",
+      "channel": "idfofficial",
+      "channelName": "IDF Official",
+      "theater": "Middle East",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T16:29:52+00:00",
+      "text": "IDF: A short while ago, the IDF identified missiles launched from Iran toward the territory of the State of Israel.\n\nIn the past few minutes, the Home Front Command has sent a precautionary directive directly to mobile phones in the relevant areas. The public is asked to act responsibly and follow the instructions—they save lives.\n\nDefensive systems are operating to intercept the threat.\n\nUpon receiving an alert, the…",
+      "url": "https://t.me/idfofficial/19736"
+    },
+    {
+      "id": "eltoquecom/3147",
+      "channel": "eltoquecom",
+      "channelName": "elTOQUE",
+      "theater": "Cuba / Caribbean",
+      "tier": "Ground Press",
+      "lang": "es",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T16:29:38+00:00",
+      "text": "Primero, la propaganda oficial presentó las instalaciones bombardeadas por Estados Unidos, el pasado 28 de diciembre de 2026, como un lugar dedicado a producir artículos domésticos: cocinas, ollas y otros enseres.\n\nDías después, durante un recorrido organizado para la prensa internacional, las autoridades reconocieron que en la Empresa Militar Industrial Granma se fabricaban drones aéreos y navales. Su director habló…",
+      "url": "https://t.me/eltoquecom/3147"
+    },
+    {
+      "id": "kpszsu/109355",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "uk",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T16:24:12+00:00",
+      "text": "💣Пуски керованих авіаційних бомб ворожою тактичною авіацією на південь Харківщини.",
+      "url": "https://t.me/kpszsu/109355"
+    },
+    {
+      "id": "kpszsu/109354",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "uk",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T16:23:36+00:00",
+      "text": "🏍 Загроза застосування реактивних БпЛА для Запоріжжя",
+      "url": "https://t.me/kpszsu/109354"
+    },
+    {
+      "id": "kpszsu/109353",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "uk",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T16:23:04+00:00",
+      "text": "🏍 Реактивний БпЛА з Брянської обл., рф - на Чернігівщину.",
+      "url": "https://t.me/kpszsu/109353"
+    },
+    {
+      "id": "englishabuali/84237",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T16:22:24+00:00",
+      "text": "The Iranian Revolutionary Guards confirm:\n\nWe attacked the Akrotiri base in Cyprus.\n\n##\nThe Iranians attacked targets in the past 24 hours in 9 different countries:\n\nIsrael\nJordan\nSaudi Arabia\nBahrain\nUnited Arab Emirates\nKuwait\nQatar\nCyprus\nIraq\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84237"
+    },
+    {
+      "id": "OSINTLive/609685",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T16:21:11+00:00",
+      "text": "CENTCOM: U.S. Sailors aboard USS Theodore Roosevelt (CVN 71) prepare and launch U.S. Navy fighter jets for combat operations against Iran during the resumption of Operation Epic Fury.",
+      "url": "https://t.me/OSINTLive/609685"
+    },
+    {
+      "id": "OSINTLive/609684",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T16:21:07+00:00",
+      "text": "OSINTtechnical\nMore footage of a US Navy destroyer launching Tomahawk cruise missiles into Iran last night.",
+      "url": "https://t.me/OSINTLive/609684"
+    },
+    {
+      "id": "OSINTLive/609683",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T16:21:05+00:00",
+      "text": "WarTranslated\nTrump says Iran is attacking five countries and he would call that somewhat restrained, because its situation is not what it was a year ago. He says Iran has no navy, no air force, no economy and no money, and the only thing it has is Democrats.\n\nIran wants nuclear weapons like no one else, Trump claims. He says it earlier agreed with the US under a memorandum of understanding not to build them, but \"th…",
+      "url": "https://t.me/OSINTLive/609683"
+    },
+    {
+      "id": "OSINTLive/609680",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T16:20:59+00:00",
+      "text": "Michael A. Horowitz\nRT @JoeTruzman: Posters and photos circulating online show IRGC members killed in the US-Israeli strikes on Iran:\n\n• Maj. Gen. Majid Ebn-Reza, deputy defense minister\n• Brig. Gen. Ahmad Abdollahzadeh, General Staff intelligence deputy\n• 2nd Lt. Sajjad Fadakar, Aerospace Force, per local media",
+      "url": "https://t.me/OSINTLive/609680"
+    },
+    {
+      "id": "OSINTLive/609678",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T16:20:58+00:00",
+      "text": "WarTranslated\nTrump says the US will continue its military operation until complete victory and Iran will not have nuclear weapons. Pentagon chief Pete Hegseth says the time for talks has passed and the IRGC's military and economic potential will be paralyzed.",
+      "url": "https://t.me/OSINTLive/609678"
+    },
+    {
+      "id": "OSINTLive/609677",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Global",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T16:20:55+00:00",
+      "text": "OSINTdefender\nItaly has announced that it will be joining the British and French Navy in deploying additional air-defense assets to the Eastern Mediterranean to assist in the defense of Cyprus, with the Carlo Bergamini-class frigate, ITS Carabiniere (F-593), expected to depart soon for Cyprus.",
+      "url": "https://t.me/OSINTLive/609677"
+    },
+    {
+      "id": "englishabuali/84236",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T16:17:05+00:00",
+      "text": "With the close of Shabbat, Opposition Leader Benjamin Netanyahu issues a statement expressing support for the operation against Iran and promising backing:\n\n“Israel is at a fateful moment. Once again, we have launched a crushing strike together with our friend the United States against the regime of terror in Iran, which has inscribed the destruction of Israel on its banner.\n\nAs we committed, we are giving the govern…",
+      "url": "https://t.me/englishabuali/84236"
+    },
+    {
+      "id": "rybar_in_english/36908",
+      "channel": "rybar_in_english",
+      "channelName": "Rybar (EN)",
+      "theater": "Middle East",
+      "tier": "Counter-Narrative",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T16:05:28+00:00",
+      "text": "Fwd from @\n📝Iranian Campaign in Europe?📝\n\nIn the context of the strike on the British Akrotiri air base on Cyprus, a question inevitably arises: how far can the Iranians go? All these American military facilities in Israel and the Persian Gulf countries are well-known, and everyone has heard about the conditional Muwaffaq as-Salti in Jordan.\n\nYet just a couple of months ago, the media raised the topic of threats to a…",
+      "url": "https://t.me/rybar_in_english/36908"
+    },
+    {
       "id": "englishabuali/84235",
       "channel": "englishabuali",
       "channelName": "Abu Ali Express (EN)",
@@ -177,78 +381,6 @@
       "url": "https://t.me/ukraine_context/11184"
     },
     {
-      "id": "OSINTLive/609651",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T15:49:37+00:00",
-      "text": "Michael A. Horowitz\nIranian IRGC navy claims to have targeted eight ships in the Gulf and Sea of Oman, in the last hour, following threat to vessels in the region",
-      "url": "https://t.me/OSINTLive/609651"
-    },
-    {
-      "id": "OSINTLive/609650",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T15:49:36+00:00",
-      "text": "At least 161 people have been killed and another 765 wounded in several Iranian provinces amid renewed U.S.-Israeli hostilities, according to Iranian officials.",
-      "url": "https://t.me/OSINTLive/609650"
-    },
-    {
-      "id": "OSINTLive/609648",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T15:49:35+00:00",
-      "text": "Disclose.tv\nNOW - White House Press Secretary Waltz on Iran: \"They are obsessed with trying to get a nuclear weapon. If they can't get a nuclear weapon, they'll go to a biological weapon.\"",
-      "url": "https://t.me/OSINTLive/609648"
-    },
-    {
-      "id": "OSINTLive/609649",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T15:49:35+00:00",
-      "text": "Faytuks News\nThis comes as air raid warnings are currently sounding at the airbase.\n\nI understand that the evacuation of non-military personnel from RAF Akrotiri in Cyprus is now under way. - George Allison",
-      "url": "https://t.me/OSINTLive/609649"
-    },
-    {
-      "id": "OSINTLive/609647",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T15:49:33+00:00",
-      "text": "Faytuks News\nNew sirens are sounding in Akrotiri in Cyprus. This has happened multiple times today.\n\nIran has previously launched missiles towards the RAF base on the Island\n\nΤΩΡΑ - Νέες σειρήνες στο Ακρωτήρι, απογειώθηκε μόλις κι άλλο μαχητικό αεροσκάφος.\n\nLink στο πρώτο σχόλιο. - ink.com",
-      "url": "https://t.me/OSINTLive/609647"
-    },
-    {
-      "id": "OSINTLive/609646",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T15:49:31+00:00",
-      "text": "\"A building can be bombed and hit many times, but technology cannot be destroyed from the air by bombs.\"\n\nIranian FM Araghchi on the nuclear program.",
-      "url": "https://t.me/OSINTLive/609646"
-    },
-    {
       "id": "kpszsu/109352",
       "channel": "kpszsu",
       "channelName": "Ukrainian Air Force",
@@ -271,18 +403,6 @@
       "publishedAt": "2027-01-02T15:23:19+00:00",
       "text": "United Arab Emirates: The air defense systems in Dubai intercept an Iranian threat.\n\n##\nAccording to previous reports, Iron Dome batteries are deployed in the United Arab Emirates.\n\nTo comment, follow this link",
       "url": "https://t.me/englishabuali/84234"
-    },
-    {
-      "id": "englishabuali/84233",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T15:19:58+00:00",
-      "text": "U.S. Secretary of War, Pete Hegseth:\n\n\"Last night we witnessed greatness. Greatness in the air, greatness at sea, greatness in strikes on enemy territory, and greatness in the straits, where we hold control.\n\nThe United States, together with our brave and skilled partners in the IDF, is bringing this war to an end. We are ending it through victory.\n\nWe will not pass on this generation’s war to our children.\nThere is…",
-      "url": "https://t.me/englishabuali/84233"
     },
     {
       "id": "GeneralStaffZSU/43358",
@@ -321,30 +441,6 @@
       "url": "https://t.me/eltoquecom/3145"
     },
     {
-      "id": "englishabuali/84232",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T14:55:24+00:00",
-      "text": "Trump on the resumption of fighting in Iran: “We will continue until we achieve all the military objectives and reach a complete victory. For me, victory means that Iran will never have nuclear weapons.” To comment, follow this link",
-      "url": "https://t.me/englishabuali/84232"
-    },
-    {
-      "id": "englishabuali/84231",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T14:50:10+00:00",
-      "text": "Trump on the resumption of fighting in Iran:\n“We will continue until we achieve all the military objectives and reach a complete victory. For me, victory means that Iran will never have nuclear weapons.”\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84231"
-    },
-    {
       "id": "kpszsu/109351",
       "channel": "kpszsu",
       "channelName": "Ukrainian Air Force",
@@ -369,42 +465,6 @@
       "url": "https://t.me/kpszsu/109350"
     },
     {
-      "id": "kpszsu/109349",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "uk",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T14:43:40+00:00",
-      "text": "🏍 Реактивний БпЛА на Херсонщині курсом на Миколаївщину.",
-      "url": "https://t.me/kpszsu/109349"
-    },
-    {
-      "id": "kpszsu/109348",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "uk",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T14:42:53+00:00",
-      "text": "🏍 Реактивний БпЛА з півночі Миколаївщини на Кіровоградщину.",
-      "url": "https://t.me/kpszsu/109348"
-    },
-    {
-      "id": "kpszsu/109347",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "uk",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T14:42:09+00:00",
-      "text": "🏍 Реактивний БпЛА в р-ні Звенигородки (Черкащина) курсом на Київщину",
-      "url": "https://t.me/kpszsu/109347"
-    },
-    {
       "id": "rybar_in_english/36907",
       "channel": "rybar_in_english",
       "channelName": "Rybar (EN)",
@@ -427,18 +487,6 @@
       "publishedAt": "2027-01-02T14:35:10+00:00",
       "text": "IDF: A short while ago, the IDF identified missiles launched from Iran toward the territory of the State of Israel.\n\nIn the past few minutes, the Home Front Command has sent a precautionary directive directly to mobile phones in the relevant areas. The public is asked to act responsibly and follow the instructions—they save lives.\n\nDefensive systems are operating to intercept the threat.\n\nUpon receiving an alert, the…",
       "url": "https://t.me/idfofficial/19734"
-    },
-    {
-      "id": "englishabuali/84230",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T14:31:02+00:00",
-      "text": "Southern Syria: Thousands of Druze participated today in a massive demonstration in As-Suwayda in southern Syria, demanding independence for the Druze region and recognition of their right to self-determination.\n\nDuring the demonstration, Druze community flags and Israeli flags were raised, alongside pictures of former Prime Minister Benjamin Netanyahu and current Prime Minister Gadi Eisenkot with the caption: Thank…",
-      "url": "https://t.me/englishabuali/84230"
     },
     {
       "id": "ukraine_context/11183",
@@ -571,30 +619,6 @@
       "publishedAt": "2027-01-02T12:05:01+00:00",
       "text": "La comunidad antiautoritaria Tránsfugas difunde el comunicado «No sin nosotras/os», que elTOQUE publica con su autorización.\n\nEl texto se refiere al ataque ejecutado por Estados Unidos contra bases militares cubanas el 28 de diciembre de 2026, al riesgo de escalada del conflicto y a las demandas de transformación política en Cuba.\n\n#Cuba #DerechosHumanos #Tránsfugas\n\nhttps://t.me/iv?url=https%3A%2F%2Feltoque.com%2Fno…",
       "url": "https://t.me/eltoquecom/3141"
-    },
-    {
-      "id": "idfofficial/19730",
-      "channel": "idfofficial",
-      "channelName": "IDF Official",
-      "theater": "Middle East",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T12:02:42+00:00",
-      "text": "IDF: A short while ago, the IDF identified missiles launched from Iran toward the territory of the State of Israel.\n\nIn the past few minutes, the Home Front Command has sent a precautionary directive directly to mobile phones in the relevant areas. The public is asked to act responsibly and follow the instructions—they save lives.\n\nDefensive systems are operating to intercept the threat.\n\nUpon receiving an alert, the…",
-      "url": "https://t.me/idfofficial/19730"
-    },
-    {
-      "id": "rybar_in_english/36900",
-      "channel": "rybar_in_english",
-      "channelName": "Rybar (EN)",
-      "theater": "Ukraine / Europe",
-      "tier": "Counter-Narrative",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T11:11:01+00:00",
-      "text": "📝Back to battle📝\n\nThe thunder of combat echoes once again, not only in the Middle East. The ceasefire in the SMO zone, which lasted from December 30 to January 1, has ended, after which drones resumed flying toward targets in so-called Ukraine.\n\nThe New Year's pause in hostilities, overall, followed the same pattern as the previous ceasefire during Catholic Christmas. Both sides refrained from mass UAV and missile la…",
-      "url": "https://t.me/rybar_in_english/36900"
     },
     {
       "id": "ukraine_context/11182",
@@ -849,18 +873,6 @@
       "url": "https://t.me/war_monitor/48658"
     },
     {
-      "id": "eltoquecom/3138",
-      "channel": "eltoquecom",
-      "channelName": "elTOQUE",
-      "theater": "Cuba / Caribbean",
-      "tier": "Ground Press",
-      "lang": "es",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T17:35:07+00:00",
-      "text": "Actualización de tasas de mercado informal de divisas en Cuba\nFecha: 01/01/2027\n\nImagen 1: Tasa representativa del mercado informal (elTOQUE)\n\nEUR: 1007.50 CUP\nUSD: 970.00 CUP\n\nHay ofertas en los rangos:\nEUR: de 990.00 a 1020.00 CUP\nUSD: de 940.00 a 1070.00 CUP\n\nImagen 2: Tasas de cambio oficiales en Cuba",
-      "url": "https://t.me/eltoquecom/3138"
-    },
-    {
       "id": "DeepStateUA/24360",
       "channel": "DeepStateUA",
       "channelName": "DeepState UA",
@@ -871,18 +883,6 @@
       "publishedAt": "2027-01-01T17:06:01+00:00",
       "text": "🟥 Сьогодні виповнюється 118 років від дня народження Степана Бандери\n\n🇺🇦 Бандера був провідником українського націоналістичного руху та лідером ОУН(Б).\n\n🎂 З Днем Народження одного з найвидатніших українських військово-політичних діячів ХХ століття.\n\nМапа🛑Блог🛑Написати нам🛑 ЗСУHelp🛑Підтримати нас",
       "url": "https://t.me/DeepStateUA/24360"
-    },
-    {
-      "id": "eltoquecom/3137",
-      "channel": "eltoquecom",
-      "channelName": "elTOQUE",
-      "theater": "Cuba / Caribbean",
-      "tier": "Ground Press",
-      "lang": "es",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T17:05:07+00:00",
-      "text": "Hay familias que pasarán las fiestas separadas por miles de kilómetros. Para muchas, una remesa es también una manera de acompañar, ayudar y estar presentes.\n\nPero, ¿cómo elegir la mejor opción para que llegue más dinero a quienes esperan en Cuba? 🤔\n\nEl comparador de remesas de elTOQUE te permite revisar tarifas, comisiones, cantidades recibidas y modalidades de entrega antes de enviar. Compara con nosotros antes de…",
-      "url": "https://t.me/eltoquecom/3137"
     }
   ]
 }
