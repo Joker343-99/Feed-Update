@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T06:24:22Z",
+  "updatedAt": "2027-01-02T07:34:38Z",
   "briefings": [
     {
       "id": "b-1",
@@ -79,6 +79,82 @@
       "sourceUrl": "https://www.worldmonitor.app/"
     },
     {
+      "id": "news-420ad4be25",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "category": "Geopolitics",
+      "region": "Washington, D.C.",
+      "date": "2027-01-02",
+      "lat": 38.8899,
+      "lon": -77.0091,
+      "bluf": "Image source, Reuters By Anthony Zurcher North America correspondent Published 4 hours ago In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran.",
+      "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "body": "Image source, Reuters By Anthony Zurcher North America correspondent Published 4 hours ago In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran.\n\nAmerican voters had given his Republican Party a sweeping rebuke, and polls indicated that the economic costs of the Iran War - namely rising fuel prices - were a major reason why.\n\nWhen asked just days after those elections whether he planned to escalate that conflict, he told CBS: \"Well, I'm not looking to. I don't think there's any reason to.\"\n\nSource: BBC World — Read full article at the source link below.",
+      "established": [
+        "Reported by BBC World on 2027-01-02: Image source, Reuters By Anthony Zurcher North America correspondent Published 4 hours ago In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran.",
+        "Reported by BBC World on 2027-01-02: American voters had given his Republican Party a sweeping rebuke, and polls indicated that the economic costs of the Iran War - namely rising fuel prices - were a major reason why."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "BBC World",
+          "date": "2027-01-02",
+          "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2027-01-02 07:34 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: BBC World (2027-01-02)",
+        "Location: Washington, D.C. (38.8899, -77.0091)",
+        "Compare official statements, diplomatic readouts, and primary wire reporting before treating claims as settled."
+      ],
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "news-c9c3c1a05b",
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "category": "Aviation & OSINT",
+      "region": "Iran",
+      "date": "2027-01-02",
+      "lat": 32.4279,
+      "lon": 53.688,
+      "bluf": "The US and Israel launched missile and drone strikes on Friday night against Iran, resuming hostilities in the nearly year-long war.",
+      "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+      "body": "The US and Israel launched missile and drone strikes on Friday night against Iran, resuming hostilities in the nearly year-long war.\n\nThe US said it targeted launch sites and dropped what is known as the Mother of All Bombs, reported to be its most powerful non-nuclear munition in the first hour of the attack.\n\nIt's hard to verify details on the ground so the extent of the damage is still unclear.\n\nSource: BBC World — Read full article at the source link below.",
+      "established": [
+        "Reported by BBC World on 2027-01-02: The US and Israel launched missile and drone strikes on Friday night against Iran, resuming hostilities in the nearly year-long war.",
+        "Reported by BBC World on 2027-01-02: The US said it targeted launch sites and dropped what is known as the Mother of All Bombs, reported to be its most powerful non-nuclear munition in the first hour of the attack."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "BBC World",
+          "date": "2027-01-02",
+          "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2027-01-02 07:34 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: BBC World (2027-01-02)",
+        "Location: Iran (32.4279, 53.688)",
+        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
+      ],
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "id": "news-c5890df1bd",
       "title": "U.S., Israel Launch New Strikes On Iran (Updated)",
       "category": "Aviation & OSINT",
@@ -107,7 +183,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 06:24 UTC",
+      "lastUpdated": "2027-01-02 07:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2027-01-01)",
@@ -145,7 +221,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 06:24 UTC",
+      "lastUpdated": "2027-01-02 07:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2027-01-01)",
@@ -153,82 +229,6 @@
         "Verify affected products/CVEs against CISA KEV, vendor security advisories, and patch timelines."
       ],
       "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
-    },
-    {
-      "id": "news-bc875e0e18",
-      "title": "Inside Havana shipyard targeted by US strikes",
-      "category": "Maritime",
-      "region": "Havana, Cuba",
-      "date": "2027-01-01",
-      "lat": 23.1136,
-      "lon": -82.3666,
-      "bluf": "The BBC's Will Grant reports from the destroyed military facility and naval shipyard in Cuba, days after the US launched what it described as a \"precision strike\".",
-      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
-      "body": "The BBC's Will Grant reports from the destroyed military facility and naval shipyard in Cuba, days after the US launched what it described as a \"precision strike\".\n\nUS President Donald Trump says the strikes targeted weapons that threatened the US, a claim Cuba denies.\n\nSource: BBC World — Read full article at the source link below.",
-      "established": [
-        "Reported by BBC World on 2027-01-01: The BBC's Will Grant reports from the destroyed military facility and naval shipyard in Cuba, days after the US launched what it described as a \"precision strike\".",
-        "Reported by BBC World on 2027-01-01: US President Donald Trump says the strikes targeted weapons that threatened the US, a claim Cuba denies."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "BBC World",
-          "date": "2027-01-01",
-          "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 06:24 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: BBC World (2027-01-01)",
-        "Location: Havana, Cuba (23.1136, -82.3666)",
-        "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
-      ],
-      "sourceUrl": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "news-214d7fa8fd",
-      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-      "category": "Maritime",
-      "region": "Cuba",
-      "date": "2027-01-01",
-      "lat": 21.5218,
-      "lon": -77.7812,
-      "bluf": "Watch: BBC's Will Grant tours Havana shipyard targeted by US strikes",
-      "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
-      "body": "Watch: BBC's Will Grant tours Havana shipyard targeted by US strikes\n\nCuba has defended its drone programme, saying air and naval drones made at a military site bombed by the US were intended only for \"defensive\" purposes.\n\nSpeaking during a media tour of the Granma military-industrial complex in Havana on Friday, Captain Lazaro Hernandez Gomez said the site had housed up to 30 aerial drones and 50 naval drones, which could not \"in any way be offensive\".\n\nSource: BBC World — Read full article at the source link below.",
-      "established": [
-        "Reported by BBC World on 2027-01-01: Watch: BBC's Will Grant tours Havana shipyard targeted by US strikes",
-        "Reported by BBC World on 2027-01-01: Cuba has defended its drone programme, saying air and naval drones made at a military site bombed by the US were intended only for \"defensive\" purposes."
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "BBC World",
-          "date": "2027-01-01",
-          "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 06:24 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: BBC World (2027-01-01)",
-        "Location: Cuba (21.5218, -77.7812)",
-        "Cross-check AIS vessel density, holding patterns, and maritime security advisories (MARAD / UKMTO) on Live Desk."
-      ],
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "news-46fcb74a55",
@@ -259,7 +259,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 06:24 UTC",
+      "lastUpdated": "2027-01-02 07:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -297,7 +297,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 06:24 UTC",
+      "lastUpdated": "2027-01-02 07:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -335,7 +335,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 06:24 UTC",
+      "lastUpdated": "2027-01-02 07:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-31)",
@@ -373,7 +373,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 06:24 UTC",
+      "lastUpdated": "2027-01-02 07:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-31)",
@@ -411,7 +411,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 06:24 UTC",
+      "lastUpdated": "2027-01-02 07:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-31)",
@@ -449,7 +449,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 06:24 UTC",
+      "lastUpdated": "2027-01-02 07:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -487,7 +487,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 06:24 UTC",
+      "lastUpdated": "2027-01-02 07:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -525,7 +525,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 06:24 UTC",
+      "lastUpdated": "2027-01-02 07:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-31)",
@@ -563,7 +563,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 06:24 UTC",
+      "lastUpdated": "2027-01-02 07:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -601,7 +601,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 06:24 UTC",
+      "lastUpdated": "2027-01-02 07:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -639,7 +639,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 06:24 UTC",
+      "lastUpdated": "2027-01-02 07:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2026-12-30)",
@@ -677,7 +677,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 06:24 UTC",
+      "lastUpdated": "2027-01-02 07:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-30)",
@@ -715,7 +715,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 06:24 UTC",
+      "lastUpdated": "2027-01-02 07:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-30)",
@@ -753,7 +753,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 06:24 UTC",
+      "lastUpdated": "2027-01-02 07:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -791,7 +791,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 06:24 UTC",
+      "lastUpdated": "2027-01-02 07:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -829,7 +829,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 06:24 UTC",
+      "lastUpdated": "2027-01-02 07:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -867,7 +867,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 06:24 UTC",
+      "lastUpdated": "2027-01-02 07:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -905,7 +905,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 06:24 UTC",
+      "lastUpdated": "2027-01-02 07:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
@@ -1121,22 +1121,6 @@
         "Monitor tsunami advisories if epicenter is shallow and offshore."
       ],
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9uc"
-    },
-    {
-      "id": "usgs-us7000u9qg",
-      "title": "M5.1 Earthquake — Macquarie Island region",
-      "category": "Natural Hazards",
-      "region": "Macquarie Island region",
-      "date": "2027-01-01",
-      "lat": -57.3748,
-      "lon": 157.412,
-      "summary": "USGS confirmed M5.1 seismic event near Macquarie Island region at 10.0 km depth.",
-      "body": "Magnitude: M5.1\nLocation: Macquarie Island region\nDepth: 10.0 km\nCoordinates: -57.3748, 157.412\n\nAuto-ingested from USGS Real-Time Earthquake Feeds.",
-      "watchpoints": [
-        "Check USGS PAGER impact estimate and aftershock forecast.",
-        "Monitor tsunami advisories if epicenter is shallow and offshore."
-      ],
-      "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qg"
     }
   ]
 }
