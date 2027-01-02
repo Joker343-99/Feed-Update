@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T14:15:51Z",
+  "updatedAt": "2027-01-02T14:55:35Z",
   "liveCount": 18,
   "streams": [
     {
@@ -14,7 +14,7 @@
       "id": "slot-2",
       "presetKey": "cbsnews",
       "label": "LiveNOW from FOX",
-      "hint": "LIVE NEWS: Trump addresses nation after launching attack on Iran 9AM ET",
+      "hint": "LIVE: Trump addresses nation after launching attack on Iran",
       "searchUrl": "https://www.youtube.com/@livenowfox/streams",
       "url": "C7R7jzobYqo"
     },
@@ -97,7 +97,7 @@
       "status": "live",
       "isLive": true,
       "videoId": "C7R7jzobYqo",
-      "liveTitle": "LIVE NEWS: Trump addresses nation after launching attack on Iran 9AM ET",
+      "liveTitle": "LIVE: Trump addresses nation after launching attack on Iran",
       "lastSearchTs": 1798635402
     },
     {
