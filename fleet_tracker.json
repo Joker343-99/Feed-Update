@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T04:10:43Z",
+  "updatedAt": "2027-01-02T05:06:45Z",
   "usniTitle": "",
   "usniDate": "",
   "usniUrl": "https://news.usni.org/category/fleet-tracker",
@@ -32,6 +32,13 @@
     "China": [],
     "Russia": [],
     "Iran": [
+      {
+        "nation": "Iran",
+        "title": "This Is The GBU-43 Mother Of All Bombs Striking An IRGC Island Outpost In The Persian Gulf",
+        "date": "Jan 01, 2027",
+        "source": "The War Zone",
+        "url": "https://www.twz.com/air/this-is-the-gbu-43-mother-of-all-bombs-striking-an-irgc-island-outpost-in-the-persian-gulf"
+      },
       {
         "nation": "Iran",
         "title": "Vehicle Carrier Ablaze After Attack Off UAE Coast",

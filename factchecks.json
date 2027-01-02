@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-02T04:10:48Z",
-  "count": 37,
-  "apiItems": 28,
+  "updatedAt": "2027-01-02T05:06:52Z",
+  "count": 38,
+  "apiItems": 29,
   "rssItems": 9,
   "checks": [
     {
@@ -148,14 +148,14 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-pchristmasypostjesus",
-      "claim": "A screenshot shows an authentic Truth Social post from December in which U.S. President Donald Trump says, \"Nobody has ever sacrificed more for Christianity than I have.\"",
+      "id": "fc-officeofseafoodusda",
+      "claim": "In December, U.S. President Donald Trump announced that his administration created an \"Office of Seafood\" as part of the Department of Agriculture.",
       "claimant": "Unspecified",
-      "rating": "Fake",
+      "rating": "True",
       "publisher": "Snopes.com",
       "date": "2026-12-24",
-      "title": "Did Trump post that no one has sacrificed more for Christianity than him?",
-      "url": "https://www.snopes.com/fact-check/trump-christmasy-post-jesus/",
+      "title": "Did Trump announce 'Office of Seafood' within USDA? Tracing the ...",
+      "url": "https://www.snopes.com/fact-check/trump-office-of-seafood-usda/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -347,7 +347,7 @@
     },
     {
       "id": "fc-msaboutinterestrates",
-      "claim": "Lowering interest rates \"alone would allow us to develop a major surplus, which would be used to rapidly pay down our 40 Trillion Dollars in Debt.\"",
+      "claim": "\"There is no Inflation.\"",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
@@ -391,7 +391,7 @@
     },
     {
       "id": "fc-entuseconomicgrowth",
-      "claim": "\"Under the Biden administration, America was plagued by the nightmare of stagflation, meaning low growth and high inflation, a recipe for misery, failure and decline.\"",
+      "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
@@ -401,14 +401,25 @@
       "sourceType": "Google Fact Check API"
     },
     {
-      "id": "fc-heuseconomya68755181",
-      "claim": "\"Biden is destroying law and order, and our economy is in a free fall.\"",
-      "claimant": "Tim Scott",
-      "rating": "Misleading",
-      "publisher": "DW News",
-      "date": "2024-04-06",
-      "title": "Fact check: Is Biden or Trump better for the US economy?",
-      "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
+      "id": "fc-atesbudgetgapsanders",
+      "claim": "The budget hole in Bernie Sanders’ plans “is bigger than the size of the entire economy of the United States.\"",
+      "claimant": "Pete Buttigieg",
+      "rating": "Half True",
+      "publisher": "PolitiFact",
+      "date": "2020-02-19",
+      "title": "Buttigieg’s bad math exaggerates money gap in Sanders’ plans",
+      "url": "https://politifact.com/factchecks/2020/feb/20/pete-buttigieg/buttigiegs-bad-math-exaggerates-budget-gap-sanders/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-tradingandinvestment",
+      "claim": "The UK is the largest investor in the US economy.",
+      "claimant": "Unspecified",
+      "rating": "Correct. UK-based companies invested around $541 billion in the USA in 2017, based on official US figures. That made it the top investor in the country.",
+      "publisher": "Full Fact",
+      "date": "2019-06-06",
+      "title": "UK-US trading and investment: a special relationship – Full Fact",
+      "url": "https://fullfact.org/economy/uk-us-trading-and-investment/",
       "sourceType": "Google Fact Check API"
     }
   ]
