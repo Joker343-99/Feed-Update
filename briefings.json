@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T12:49:37Z",
+  "updatedAt": "2027-01-02T13:34:49Z",
   "briefings": [
     {
       "id": "b-1",
@@ -79,6 +79,44 @@
       "sourceUrl": "https://www.worldmonitor.app/"
     },
     {
+      "id": "news-83b68a2bff",
+      "title": "Israel Announces Strikes on Natanz Nuclear Site",
+      "category": "Aviation & OSINT",
+      "region": "Israel",
+      "date": "2027-01-02",
+      "lat": 31.0461,
+      "lon": 34.8516,
+      "bluf": "The announcement comes 12 hours after the beginning of the new wave of strikes , which Israel named “Operation True Alliance” while the U.S. are describing as the “resumption of Operation Epic Fury.”",
+      "summary": "Twelve hours into the new wave of strikes, Israel says it is attacking the nuclear enrichment facilities in Natanz, where Iran “had been secretly conducting reconstruction efforts and working to reestablish the enrichment capabilities.” The...",
+      "body": "The announcement comes 12 hours after the beginning of the new wave of strikes , which Israel named “Operation True Alliance” while the U.S. are describing as the “resumption of Operation Epic Fury.”\n\nThe IDF is now conducting an extensive strike targeting the largest uranium enrichment facility in Iran in the area of Natanz. Since the facility was severely damaged in Operation Roaring Lion, the terrorist regime had been secretly conducting reconstruction efforts and working to reestablish the enrichment capabilities at the facility. Further details to follow.\n\nHundreds of targets across Iran have been reportedly hit, with the country launching retaliation attacks with ballistic missiles against Israel and U.S. installations in the region. U.S. and Israeli strikes are also targeting Iran-aligned militias in Iraq, with targets affiliated with the Popular Mobilization Forces (PMF) hit in several cities, including Baghdad.\n\nSource: The Aviationist — Read full article at the source link below.",
+      "established": [
+        "Reported by The Aviationist on 2027-01-02: The announcement comes 12 hours after the beginning of the new wave of strikes , which Israel named “Operation True Alliance” while the U.S. are describing as the “resumption of Operation Epic Fury.”",
+        "Reported by The Aviationist on 2027-01-02: The IDF is now conducting an extensive strike targeting the largest uranium enrichment facility in Iran in the area of Natanz. Since the facility was severely damaged in Operation Roaring Lion, the terrorist regime had been secretly conducting reconstruction efforts and working to reestablish the enrichment capabilities at the facility. Further details to follow."
+      ],
+      "notEstablished": [
+        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
+        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
+      ],
+      "confidence": "Single-source report",
+      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
+      "sources": [
+        {
+          "publisher": "The Aviationist",
+          "date": "2027-01-02",
+          "url": "https://theaviationist.com/2027/01/02/israel-announces-strikes-on-natanz-nuclear-site/"
+        }
+      ],
+      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
+      "lastUpdated": "2027-01-02 13:34 UTC",
+      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
+      "watchpoints": [
+        "Source: The Aviationist (2027-01-02)",
+        "Location: Israel (31.0461, 34.8516)",
+        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
+      ],
+      "sourceUrl": "https://theaviationist.com/2027/01/02/israel-announces-strikes-on-natanz-nuclear-site/"
+    },
+    {
       "id": "news-beb7fd8538",
       "title": "Footage Released of First MOAB Drop in a Decade as U.S.-Iran War Resumes",
       "category": "Aviation & OSINT",
@@ -107,7 +145,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 12:49 UTC",
+      "lastUpdated": "2027-01-02 13:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Aviationist (2027-01-02)",
@@ -124,11 +162,11 @@
       "date": "2027-01-02",
       "lat": 38.8899,
       "lon": -77.0091,
-      "bluf": "Image source, Reuters By Anthony Zurcher North America correspondent Published 9 hours ago In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran.",
+      "bluf": "Image source, Reuters By Anthony Zurcher North America correspondent Published 2 January 2027, 03:28 GMT In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran.",
       "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
-      "body": "Image source, Reuters By Anthony Zurcher North America correspondent Published 9 hours ago In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran.\n\nAmerican voters had given his Republican Party a sweeping rebuke, and polls indicated that the economic costs of the Iran War - namely rising fuel prices - were a major reason why.\n\nWhen asked just days after those elections whether he planned to escalate that conflict, he told CBS: \"Well, I'm not looking to. I don't think there's any reason to.\"\n\nSource: BBC World — Read full article at the source link below.",
+      "body": "Image source, Reuters By Anthony Zurcher North America correspondent Published 2 January 2027, 03:28 GMT In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran.\n\nAmerican voters had given his Republican Party a sweeping rebuke, and polls indicated that the economic costs of the Iran War - namely rising fuel prices - were a major reason why.\n\nWhen asked just days after those elections whether he planned to escalate that conflict, he told CBS: \"Well, I'm not looking to. I don't think there's any reason to.\"\n\nSource: BBC World — Read full article at the source link below.",
       "established": [
-        "Reported by BBC World on 2027-01-02: Image source, Reuters By Anthony Zurcher North America correspondent Published 9 hours ago In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran.",
+        "Reported by BBC World on 2027-01-02: Image source, Reuters By Anthony Zurcher North America correspondent Published 2 January 2027, 03:28 GMT In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran.",
         "Reported by BBC World on 2027-01-02: American voters had given his Republican Party a sweeping rebuke, and polls indicated that the economic costs of the Iran War - namely rising fuel prices - were a major reason why."
       ],
       "notEstablished": [
@@ -145,7 +183,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 12:49 UTC",
+      "lastUpdated": "2027-01-02 13:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2027-01-02)",
@@ -183,7 +221,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 12:49 UTC",
+      "lastUpdated": "2027-01-02 13:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BBC World (2027-01-02)",
@@ -221,7 +259,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 12:49 UTC",
+      "lastUpdated": "2027-01-02 13:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2027-01-01)",
@@ -229,43 +267,6 @@
         "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
       ],
       "sourceUrl": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran"
-    },
-    {
-      "id": "news-f03e56965d",
-      "title": "Ukrainian F-16s Are Now Using ASRAAM Missiles",
-      "category": "Aviation & OSINT",
-      "region": "Ukraine",
-      "date": "2027-01-01",
-      "lat": 48.3794,
-      "lon": 31.1656,
-      "bluf": "The Ukrainian Air Force showed in a video an F-16 Fighting Falcon with a mixed load of AIM-132 ASRAAM (Advanced Short-Range Air-to-Air Missile) and AIM-9 Sidewinder missiles. The Ukrainian Air Force showed for the first time its F-16s are using the UK-made AIM-132 Advanced Short-Range Air-to-Air Missile (ASRAAM)....",
-      "summary": "The Ukrainian Air Force showed in a video an F-16 Fighting Falcon with a mixed load of AIM-132 ASRAAM (Advanced Short-Range Air-to-Air Missile) and AIM-9 Sidewinder missiles. The Ukrainian Air Force showed for the first time its F-16s are u...",
-      "body": "The Ukrainian Air Force showed in a video an F-16 Fighting Falcon with a mixed load of AIM-132 ASRAAM (Advanced Short-Range Air-to-Air Missile) and AIM-9 Sidewinder missiles. The Ukrainian Air Force showed for the first time its F-16s are using the UK-made AIM-132 Advanced Short-Range Air-to-Air Missile (ASRAAM). The images were part of a short […]\n\nSource: The Aviationist — Read full article at the source link below.",
-      "established": [
-        "Reported by The Aviationist on 2027-01-01: The Ukrainian Air Force showed in a video an F-16 Fighting Falcon with a mixed load of AIM-132 ASRAAM (Advanced Short-Range Air-to-Air Missile) and AIM-9 Sidewinder missiles. The Ukrainian Air Force showed for the first time its F-16s are using the UK-made AIM-132 Advanced Short-Range Air-to-Air Missile (ASRAAM). The images were part of a short […]"
-      ],
-      "notEstablished": [
-        "Independent multi-source corroboration has not yet been performed automatically on this wire item.",
-        "Details behind paywalls, updates after publication, or full primary documentation require opening the linked article."
-      ],
-      "confidence": "Single-source report",
-      "confidenceDef": "automated fair-use excerpt from one public feed — verify with primary sources",
-      "sources": [
-        {
-          "publisher": "The Aviationist",
-          "date": "2027-01-01",
-          "url": "https://theaviationist.com/2027/01/01/ukrainian-f-16s-are-now-using-asraam-missiles/"
-        }
-      ],
-      "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 12:49 UTC",
-      "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
-      "watchpoints": [
-        "Source: The Aviationist (2027-01-01)",
-        "Location: Ukraine (48.3794, 31.1656)",
-        "Cross-check unfiltered ADS-B tracks, aerial refueling orbits, and regional NOTAM advisories on Live Desk."
-      ],
-      "sourceUrl": "https://theaviationist.com/2027/01/01/ukrainian-f-16s-are-now-using-asraam-missiles/"
     },
     {
       "id": "news-3f4b7acfc7",
@@ -296,7 +297,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 12:49 UTC",
+      "lastUpdated": "2027-01-02 13:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2027-01-01)",
@@ -334,7 +335,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 12:49 UTC",
+      "lastUpdated": "2027-01-02 13:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -372,7 +373,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 12:49 UTC",
+      "lastUpdated": "2027-01-02 13:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-31)",
@@ -410,7 +411,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 12:49 UTC",
+      "lastUpdated": "2027-01-02 13:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-31)",
@@ -448,7 +449,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 12:49 UTC",
+      "lastUpdated": "2027-01-02 13:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Record (2026-12-31)",
@@ -486,7 +487,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 12:49 UTC",
+      "lastUpdated": "2027-01-02 13:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -524,7 +525,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 12:49 UTC",
+      "lastUpdated": "2027-01-02 13:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: BleepingComputer (2026-12-31)",
@@ -562,7 +563,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 12:49 UTC",
+      "lastUpdated": "2027-01-02 13:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-31)",
@@ -600,7 +601,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 12:49 UTC",
+      "lastUpdated": "2027-01-02 13:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: gCaptain (2026-12-30)",
@@ -638,7 +639,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 12:49 UTC",
+      "lastUpdated": "2027-01-02 13:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The War Zone (2026-12-30)",
@@ -676,7 +677,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 12:49 UTC",
+      "lastUpdated": "2027-01-02 13:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: The Diplomat (2026-12-30)",
@@ -714,7 +715,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 12:49 UTC",
+      "lastUpdated": "2027-01-02 13:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-30)",
@@ -752,7 +753,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 12:49 UTC",
+      "lastUpdated": "2027-01-02 13:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -790,7 +791,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 12:49 UTC",
+      "lastUpdated": "2027-01-02 13:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Breaking Defense (2026-12-30)",
@@ -828,7 +829,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 12:49 UTC",
+      "lastUpdated": "2027-01-02 13:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Defense One (2026-12-29)",
@@ -866,7 +867,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 12:49 UTC",
+      "lastUpdated": "2027-01-02 13:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-16)",
@@ -904,7 +905,7 @@
         }
       ],
       "inference": "No analyst judgment added — this is an automated open-source wire excerpt. Pin to my_notes.json for your own assessment.",
-      "lastUpdated": "2027-01-02 12:49 UTC",
+      "lastUpdated": "2027-01-02 13:34 UTC",
       "changeLog": "Auto-ingested with lead excerpt via GitHub Actions.",
       "watchpoints": [
         "Source: Krebs on Security (2026-12-11)",
