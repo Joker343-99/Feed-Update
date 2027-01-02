@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T04:30:26Z",
+  "updatedAt": "2027-01-02T05:26:30Z",
   "maxAgeHours": 24,
   "channelCount": 15,
   "channels": [
@@ -141,6 +141,162 @@
   ],
   "items": [
     {
+      "id": "kpszsu/109189",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-02T05:24:23+00:00",
+      "text": "[UK→EN] 🏍 Jet UAV in the direction of the Dnipro from the south.",
+      "url": "https://t.me/kpszsu/109189"
+    },
+    {
+      "id": "kpszsu/109188",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-02T05:16:23+00:00",
+      "text": "[UK→EN] 🏍 Jet UAVs on Kharkiv and Zaporizhzhia! Stay in safe places!",
+      "url": "https://t.me/kpszsu/109188"
+    },
+    {
+      "id": "OSINTLive/609056",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T05:11:56+00:00",
+      "text": "NetBlocks: Internet connectivity in Iran has fallen further, with authorities reportedly shutting down some of the few remaining networks and further restricting public access to information and communications amid the U.S.-Israeli military campaign.",
+      "url": "https://t.me/OSINTLive/609056"
+    },
+    {
+      "id": "OSINTLive/609055",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Global",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T05:11:55+00:00",
+      "text": "The Spectator Index\nJUST IN: Israeli military begins new wave of strikes against Iranian sites",
+      "url": "https://t.me/OSINTLive/609055"
+    },
+    {
+      "id": "OSINTLive/609054",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T05:11:54+00:00",
+      "text": "Visioner\nBREAKING | 🇧🇭🇰🇼🇺🇸🇮🇱🇮🇷‼️‼️ Powerful explosions are being reported in Bahrain and Kuwait as U.S. military aviation activity continues over Israel and the eastern Mediterranean.\n\nEight U.S. Air Force aerial refueling aircraft are reportedly being tracked in the region, including six Boeing KC-46A Pegasus and two Boeing KC-135 Stratotankers.\n\nThe substantial tanker presence could support sustained U.S. air opera…",
+      "url": "https://t.me/OSINTLive/609054"
+    },
+    {
+      "id": "OSINTLive/609053",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T05:11:52+00:00",
+      "text": "Israeli military: The IDF has begun a wave of strikes targeting the Iranian terror regime's ballistic missile array and air defense systems.",
+      "url": "https://t.me/OSINTLive/609053"
+    },
+    {
+      "id": "OSINTLive/609052",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Global",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T05:11:51+00:00",
+      "text": "The Spectator Index\nBREAKING: One person killed in Dubai due to debris from Iranian attack",
+      "url": "https://t.me/OSINTLive/609052"
+    },
+    {
+      "id": "OSINTLive/609051",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Global",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T05:11:50+00:00",
+      "text": "Cyprus issues an emergency warning over an ongoing security threat, instructing people to shelter indoors and remain in place until further notice.",
+      "url": "https://t.me/OSINTLive/609051"
+    },
+    {
+      "id": "GeneralStaffZSU/43355",
+      "channel": "GeneralStaffZSU",
+      "channelName": "General Staff ZSU",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-02T05:03:26+00:00",
+      "text": "[UK→EN] Total enemy combat losses since the start of a full-scale invasion as of January 02, 2027\n\nThe enemy does not stop the assaults and tries to move forward. Ukrainian defense forces repel these attacks and inflict casualties on the occupiers, as they have done every day since the beginning of the full-scale invasion.\n\nPersonnel:\n* близько 1 716 529 (+693) осіб\n\nArmament and military equipment:\n* Tanks: 12,630\n* Armored…",
+      "url": "https://t.me/GeneralStaffZSU/43355"
+    },
+    {
+      "id": "idfofficial/19718",
+      "channel": "idfofficial",
+      "channelName": "IDF Official",
+      "theater": "Middle East",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T05:00:50+00:00",
+      "text": "IDF: Initial report: The IDF has begun a wave of strikes targeting the Iranian terror regime's ballistic missile array and air defense systems.",
+      "url": "https://t.me/idfofficial/19718"
+    },
+    {
+      "id": "kpszsu/109187",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-02T04:55:11+00:00",
+      "text": "[UK→EN] 🏍 Jet UAV on Kharkiv from the south.",
+      "url": "https://t.me/kpszsu/109187"
+    },
+    {
+      "id": "kpszsu/109184",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "uk",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T04:46:03+00:00",
+      "text": "🏍 Реактивні БпЛА на Запоріжжя з півдня.",
+      "url": "https://t.me/kpszsu/109184"
+    },
+    {
+      "id": "kpszsu/109183",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-02T04:45:33+00:00",
+      "text": "[UK→EN] 🏍 Jet UAVs in the Kharkiv region in the direction of Balaklia from the north and south.",
+      "url": "https://t.me/kpszsu/109183"
+    },
+    {
       "id": "kpszsu/109182",
       "channel": "kpszsu",
       "channelName": "Ukrainian Air Force",
@@ -165,18 +321,6 @@
       "url": "https://t.me/idfofficial/19717"
     },
     {
-      "id": "kpszsu/109181",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2027-01-02T04:24:49+00:00",
-      "text": "[UK→EN] 🚀KAB in the direction of Sumy from the east and Zaporizhzhia region.",
-      "url": "https://t.me/kpszsu/109181"
-    },
-    {
       "id": "idfofficial/19716",
       "channel": "idfofficial",
       "channelName": "IDF Official",
@@ -189,114 +333,6 @@
       "url": "https://t.me/idfofficial/19716"
     },
     {
-      "id": "kpszsu/109180",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2027-01-02T04:20:26+00:00",
-      "text": "[UK→EN] 🏍 Jet UAVs in the Dnipropetrovsk region, heading towards the Dnipro from the south and towards Kryvyi Rih from the north.",
-      "url": "https://t.me/kpszsu/109180"
-    },
-    {
-      "id": "OSINTLive/609029",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T04:11:07+00:00",
-      "text": "A 27-year-old man was taken into custody after splashing red paint on the protective glass and frame surrounding Van Gogh’s The Starry Night at New York’s MoMA during a protest against U.S. military support for Israel.",
-      "url": "https://t.me/OSINTLive/609029"
-    },
-    {
-      "id": "OSINTLive/609028",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T04:11:05+00:00",
-      "text": "U.S. Central Command (CENTCOM):\n\n\"U.S. Navy forces from the USS Theodore Roosevelt (CVN 71) and USS George H.W. Bush (CVN 77) carrier strike groups launch fighter jets and Tomahawk Land Attack Missiles during the resumption of Operation Epic Fury.\"",
-      "url": "https://t.me/OSINTLive/609028"
-    },
-    {
-      "id": "OSINTLive/609027",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T04:11:03+00:00",
-      "text": "Emirates halts check-ins for all departing flights from Dubai, advising passengers not to go to Dubai International Airport amid Iranian attacks and widespread Gulf air travel disruptions.",
-      "url": "https://t.me/OSINTLive/609027"
-    },
-    {
-      "id": "OSINTLive/609026",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T04:11:00+00:00",
-      "text": "OSINTtechnical\nAdditional footage of US Navy destroyers launching Tomahawk cruise missiles at Iran this morning.",
-      "url": "https://t.me/OSINTLive/609026"
-    },
-    {
-      "id": "OSINTLive/609025",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T04:10:58+00:00",
-      "text": "U.S. Central Command\nU.S. Navy forces from the USS Theodore Roosevelt (CVN 71) and USS George H.W. Bush (CVN 77) carrier strike groups launch fighter jets and Tomahawk Land Attack Missiles during the resumption of Operation Epic Fury.",
-      "url": "https://t.me/OSINTLive/609025"
-    },
-    {
-      "id": "OSINTLive/609024",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T04:10:23+00:00",
-      "text": "OSINTdefender\nAccording to Barak Ravid of Axios, Israel has reportedly told the U.S. that they do think that Iranian Supreme leader Mojtaba Khamenei was in the building with other key IRGC and National Security Council decision-makers in Mashad, Iran during the strike. While it’s yet to be confirmed if he was killed in the strike, they do believe he was killed successfully.",
-      "url": "https://t.me/OSINTLive/609024"
-    },
-    {
-      "id": "kpszsu/109179",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2027-01-02T04:08:34+00:00",
-      "text": "[UK→EN] 🏍 Jet UAVs on Zaporozhye from the south.",
-      "url": "https://t.me/kpszsu/109179"
-    },
-    {
-      "id": "kpszsu/109178",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2027-01-02T04:00:12+00:00",
-      "text": "[UK→EN] 🏍 Jet UAV to the east of Kropyvnytskyi, heading for the city.",
-      "url": "https://t.me/kpszsu/109178"
-    },
-    {
       "id": "GeneralStaffZSU/43354",
       "channel": "GeneralStaffZSU",
       "channelName": "General Staff ZSU",
@@ -307,18 +343,6 @@
       "publishedAt": "2027-01-02T04:00:01+00:00",
       "text": "[UK→EN] Results of the second phase of the ceasefire regime\n\nOn January 1, at 11:01 p.m., the second phase of the ceasefire ended. It lasted 48 hours, was active on the entire territory of Ukraine and covered all types of weapons.\n\nDuring this time, Russia did not launch missile strikes or use aerial bombs, but actively used unmanned aerial vehicles, shelled our positions and settlements, and continued assault operations.\n\nI…",
       "url": "https://t.me/GeneralStaffZSU/43354"
-    },
-    {
-      "id": "kpszsu/109177",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2027-01-02T03:57:03+00:00",
-      "text": "[UK→EN] 🏍 Jet UAV to the east of Kropyvnytskyi, course to the north.\n🏍 Jet UAVs on Zaporozhye from the south.",
-      "url": "https://t.me/kpszsu/109177"
     },
     {
       "id": "idfofficial/19715",
@@ -355,18 +379,6 @@
       "publishedAt": "2027-01-02T03:03:33+00:00",
       "text": "IDF: Initial footage of the strike in Iran: The Israeli Air Force is currently continuing additional waves of strikes in Iran, during which hundreds of military targets in western and central Iran were struck, including launch sites, weapons storage facilities and air defense systems belonging to the Iranian terror regime.\n\nAlongside the strikes, the aerial defense array is continuously operating to intercept threats…",
       "url": "https://t.me/idfofficial/19713"
-    },
-    {
-      "id": "idfofficial/19712",
-      "channel": "idfofficial",
-      "channelName": "IDF Official",
-      "theater": "Middle East",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T02:48:07+00:00",
-      "text": "IDF: A short while ago, the IDF identified missiles launched from Iran toward the territory of the State of Israel.\n\nIn the past few minutes, the Home Front Command has sent a precautionary directive directly to mobile phones in the relevant areas. The public is asked to act responsibly and follow the instructions—they save lives.\n\nDefensive systems are operating to intercept the threat.\n\nUpon receiving an alert, the…",
-      "url": "https://t.me/idfofficial/19712"
     },
     {
       "id": "rybar_in_english/36880",
@@ -509,7 +521,7 @@
       "lang": "en",
       "translatedFrom": "uk",
       "publishedAt": "2027-01-01T21:00:53+00:00",
-      "text": "[UK→EN] 🟣 Threat of ballistics from Bryansk. WARNING.\n\nProbable launch of ballistic missiles of the \"Iskander\" / S-400 complexes.\nor the work of enemy anti-aircraft S-300.\n\nDo not be in the open air - it is dangerous!",
+      "text": "[UK→EN] 🟣 Threat of ballistics from Bryansk. WARNING.\n\nProbable launch of ballistic missiles of the \"Iskander\" / S-400 complexes.\nor the work of enemy anti-aircraft S-300.\n\nDo not be under the open sky - it is dangerous!",
       "url": "https://t.me/war_monitor/48659"
     },
     {
@@ -799,18 +811,6 @@
       "publishedAt": "2027-01-01T06:02:59+00:00",
       "text": "[UK→EN] Operational information as of 08:00 on 01/01/2027 regarding the repulsion of the Russian invasion and the enemy's violation of the ceasefire regime\n\nGlory to Ukraine!\n\nThe 1773 era of large-scale armed aggression of the Russian Federation against Ukraine began.\n\nSince the beginning of the second stage of the ceasefire regime, as of 08:00 on January 1, 2027, 5,726 violations by the enemy have been recorded, including…",
       "url": "https://t.me/GeneralStaffZSU/43351"
-    },
-    {
-      "id": "GeneralStaffZSU/43350",
-      "channel": "GeneralStaffZSU",
-      "channelName": "General Staff ZSU",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2027-01-01T04:49:26+00:00",
-      "text": "[UK→EN] Total enemy combat losses since the start of a full-scale invasion as of January 1, 2027\n\nThe enemy does not stop the assaults and tries to move forward. Ukrainian defense forces repel these attacks and inflict casualties on the occupiers, as they have done every day since the beginning of the full-scale invasion.\n\nPersonnel:\n* about 1,715,836 (+759) people\n\nArmament and military equipment:\n* Tanks: 12,630\n* Armored…",
-      "url": "https://t.me/GeneralStaffZSU/43350"
     }
   ]
 }
