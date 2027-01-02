@@ -1,20 +1,9 @@
 {
-  "updatedAt": "2027-01-01T23:37:43Z",
-  "count": 29,
+  "updatedAt": "2027-01-02T00:21:04Z",
+  "count": 38,
   "apiItems": 29,
-  "rssItems": 0,
+  "rssItems": 9,
   "checks": [
-    {
-      "id": "fc-ktrumpcubafreehotel",
-      "claim": "Then-real estate developer Donald Trump opened a 1999 speech by saying, \"When Cuba's free, I get the first hotel? Is that true? Sounds like a good deal to me.\"",
-      "claimant": "Unspecified",
-      "rating": "Correct Attribution",
-      "publisher": "Snopes",
-      "date": "2026-12-31",
-      "title": "Did Trump say he'd get 'first hotel' when Cuba was 'free' in 1999?",
-      "url": "https://www.snopes.com/fact-check/trump-cuba-free-hotel/",
-      "sourceType": "Google Fact Check API"
-    },
     {
       "id": "fc-trumpcubahugeflorida",
       "claim": "Following U.S. airstrikes on Cuba in late December, President Donald Trump said, \"Cuba is huge. It's got four sides of borders,\" and \"Cuba is sort of like the Florida. Because it's south.\"",
@@ -24,6 +13,17 @@
       "date": "2026-12-31",
       "title": "Did Trump say Cuba is 'huge' and like Florida 'because it's South'?",
       "url": "https://www.snopes.com/fact-check/trump-cuba-huge-florida/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "fc-ktrumpcubafreehotel",
+      "claim": "Then-real estate developer Donald Trump opened a 1999 speech by saying, \"When Cuba's free, I get the first hotel? Is that true? Sounds like a good deal to me.\"",
+      "claimant": "Unspecified",
+      "rating": "Correct Attribution",
+      "publisher": "Snopes",
+      "date": "2026-12-31",
+      "title": "Did Trump say he'd get 'first hotel' when Cuba was 'free' in 1999?",
+      "url": "https://www.snopes.com/fact-check/trump-cuba-free-hotel/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -115,6 +115,17 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "rss-militarystrikeoncuba",
+      "claim": "Did Trump Need Congressional Authorization for Military Strike on Cuba?",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-28",
+      "title": "The U.S. military strike on Cuba on Dec. 28 has once again raised questions about whether the president could take such action without congressional authorization. Experts have told us that under an o…",
+      "url": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/",
+      "sourceType": "RSS Feed"
+    },
+    {
       "id": "fc-videogoesviral782040",
       "claim": "Video shows Akhilesh Yadav saying Congress does not want an alliance ahead of the 2027 UP Assembly elections.",
       "claimant": "Social media users",
@@ -192,6 +203,28 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "rss-militaryinsouthkorea",
+      "claim": "Trump Twists Shared Cost of American Military in South Korea",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-23",
+      "title": "In a meeting at his Mar-a-Lago estate with South Korean President Lee Jae Myung, President Donald Trump reiterated some of his false claims about military cost-sharing, saying that South Korea needed …",
+      "url": "https://www.factcheck.org/2026/12/trump-twists-shared-cost-of-american-military-in-south-korea/",
+      "sourceType": "RSS Feed"
+    },
+    {
+      "id": "rss-seclimatechangevideo",
+      "claim": "Lutnick’s ‘Wildly False’ Climate Change Video",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-23",
+      "title": "Invoking a pandemic meme, Commerce Secretary Howard Lutnick posted a video on social media falsely suggesting that climate models are incorrect and that humans aren’t significantly changing the climat…",
+      "url": "https://www.factcheck.org/2026/12/lutnicks-wildly-false-climate-change-video/",
+      "sourceType": "RSS Feed"
+    },
+    {
       "id": "fc-afttakingamidblockade",
       "claim": "Iran's first domestically made aircraft takes off from Tehran's Mehrabad Airport.",
       "claimant": "Unspecified",
@@ -236,6 +269,17 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "rss-hevergeoflosingsnap",
+      "claim": "In Touting Farm Bill, Jeffries Exaggerates How Many Were ‘On the Verge of Losing’ SNAP",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-21",
+      "title": "House Democratic Leader Hakeem Jeffries exaggerated the impact of Republicans' 2025 budget law in claiming that nearly 30 million Americans were “on the verge of losing” nutrition-assistance benefits …",
+      "url": "https://www.factcheck.org/2026/12/in-touting-farm-bill-jeffries-exaggerates-how-many-were-on-the-verge-of-losing-snap/",
+      "sourceType": "RSS Feed"
+    },
+    {
       "id": "fc-jetsresemblingusf16s",
       "claim": "New Iranian Air Force fighter jets resembling U.S. F-16s.",
       "claimant": "Unspecified",
@@ -245,6 +289,28 @@
       "title": "Does the Video Show New Iranian Fighter Jets Resembling U.S. F-16s?",
       "url": "https://www.misbar.com/en/factcheck/2026/12/20/does-video-show-new-iranian-fighter-jets-resembling-us-f-16s",
       "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "rss-trolsinsenatehearing",
+      "claim": "Lutnick Misleads on Chip Export Controls in Senate Hearing",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-18",
+      "title": "Asked to justify why the Commerce Department had not acted sooner to add Megaspeed — an Nvidia customer suspected of smuggling advanced computer chips into China — to a list of companies barred from r…",
+      "url": "https://www.factcheck.org/2026/12/lutnick-misleads-on-chip-export-controls-in-senate-hearing/",
+      "sourceType": "RSS Feed"
+    },
+    {
+      "id": "rss-12thewhoppersof2026",
+      "claim": "The Whoppers of 2026",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-18",
+      "title": "Our annual list of the worst falsehoods of the year. The post The Whoppers of 2026 appeared first on FactCheck.org .",
+      "url": "https://www.factcheck.org/2026/12/the-whoppers-of-2026/",
+      "sourceType": "RSS Feed"
     },
     {
       "id": "fc-rryingmissilematerials",
@@ -258,14 +324,58 @@
       "sourceType": "Google Fact Check API"
     },
     {
+      "id": "rss-orultraprocessedfoods",
+      "claim": "Q&A on the New Federal Definition for Ultraprocessed Foods",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-16",
+      "title": "The federal government has proposed its first-ever definition of ultraprocessed foods. But for now, the definition is only for research. Here, we explain what this latest action means and what researc…",
+      "url": "https://www.factcheck.org/2026/12/qa-on-the-new-federal-definition-for-ultraprocessed-foods/",
+      "sourceType": "RSS Feed"
+    },
+    {
+      "id": "rss-isfallinglacksupport",
+      "claim": "Rollins’ Claims About Why SNAP Enrollment Is Falling Lack Support",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-15",
+      "title": "Since the start of the second Trump administration, the number of people receiving food assistance benefits through the Supplemental Nutrition Assistance Program has dropped by nearly 6.6 million. Agr…",
+      "url": "https://www.factcheck.org/2026/12/rollins-claims-about-why-snap-enrollment-is-falling-lack-support/",
+      "sourceType": "RSS Feed"
+    },
+    {
       "id": "fc-msaboutinterestrates",
-      "claim": "\"We should have a GDP of 20, and even 25%, and low Interest Rates will let us do that.\"",
+      "claim": "\"There is no Inflation.\"",
       "claimant": "Donald Trump",
-      "rating": "Unsupported",
+      "rating": "False",
       "publisher": "FactCheck.org",
       "date": "2026-12-14",
       "title": "Trump's False, Unsupported Claims About Interest Rates",
       "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/",
+      "sourceType": "Google Fact Check API"
+    },
+    {
+      "id": "rss-romotionwebsiteupdate",
+      "claim": "CDC Director Wrongly Suggests Lawsuit Prevents Vaccine Promotion, Website Update",
+      "claimant": "Multiple / See Article",
+      "rating": "Analysis",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-11",
+      "title": "Centers for Disease Control and Prevention Director Dr. Erica Schwartz has indicated that a lawsuit brought by the American Academy of Pediatrics and other medical groups prevents her from promoting v…",
+      "url": "https://www.factcheck.org/2026/12/cdc-director-wrongly-suggests-lawsuit-prevents-vaccine-promotion-website-update/",
+      "sourceType": "RSS Feed"
+    },
+    {
+      "id": "fc-imsoffakegdpfigures",
+      "claim": "The U.S. Bureau of Economic Analysis' late October estimate of 3.4% GDP growth in the third quarter of 2026 was “fake” and a “massive, and purposeful, error.”",
+      "claimant": "Donald Trump",
+      "rating": "No evidence",
+      "publisher": "FactCheck.org",
+      "date": "2026-12-02",
+      "title": "Trump Offers No Evidence to Support His Claims of 'Fake' GDP ...",
+      "url": "https://www.factcheck.org/2026/12/trump-offers-no-evidence-to-support-his-claims-of-fake-gdp-figures/",
       "sourceType": "Google Fact Check API"
     },
     {
@@ -292,7 +402,7 @@
     },
     {
       "id": "fc-entuseconomicgrowth",
-      "claim": "“So, under my leadership, economic growth is exploding to numbers unheard of. They’ve never had them before.”",
+      "claim": "\"Under the Biden administration, America was plagued by the nightmare of stagflation, meaning low growth and high inflation, a recipe for misery, failure and decline.\"",
       "claimant": "Donald Trump",
       "rating": "False",
       "publisher": "FactCheck.org",
@@ -310,17 +420,6 @@
       "date": "2025-04-15",
       "title": "Mexican president didn't say US economy will 'crumble' in tariffs ...",
       "url": "https://aap.com.au/factcheck/mexican-president-didnt-say-us-economy-will-crumble-in-tariffs-boycott-threat/",
-      "sourceType": "Google Fact Check API"
-    },
-    {
-      "id": "fc-heuseconomya68755181",
-      "claim": "\"This is the Trump stock market because my polls against Biden are so good that investors are projecting that I will win, and that will drive the market up.\"",
-      "claimant": "Donald Trump",
-      "rating": "False",
-      "publisher": "DW.com",
-      "date": "2024-04-06",
-      "title": "Fact check: Is Biden or Trump better for the US economy?",
-      "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181",
       "sourceType": "Google Fact Check API"
     }
   ]
