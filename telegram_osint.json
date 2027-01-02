@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T01:14:11Z",
+  "updatedAt": "2027-01-02T02:08:16Z",
   "maxAgeHours": 24,
   "channelCount": 15,
   "channels": [
@@ -135,22 +135,238 @@
       "theater": "Global",
       "tier": "Counter-Narrative",
       "lang": "en",
-      "count": 4,
+      "count": 5,
       "ok": true
     }
   ],
   "items": [
     {
-      "id": "kpszsu/109153",
+      "id": "OSINTLive/608902",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Global",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T02:04:28+00:00",
+      "text": "OSINTtechnical\nFootage of locals in Jordan standing around a fire this morning while watching Israeli interceptors engage Iranian ballistic missiles.",
+      "url": "https://t.me/OSINTLive/608902"
+    },
+    {
+      "id": "OSINTLive/608903",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T02:04:28+00:00",
+      "text": "ELINT News\nRT @FaytuksNetwork: Israel is assessing whether Iranian Supreme Leader Mojtaba Khamenei was killed in the opening strike in Mashhad, two defense officials say - NYT",
+      "url": "https://t.me/OSINTLive/608903"
+    },
+    {
+      "id": "OSINTLive/608901",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Global",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T02:04:26+00:00",
+      "text": "RT @WeTheBrandon: Massive number of major US planes were just here on FlightRadar and they all disappeared in front of me.",
+      "url": "https://t.me/OSINTLive/608901"
+    },
+    {
+      "id": "OSINTLive/608900",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T02:04:25+00:00",
+      "text": "OSINTdefender\nFox News confirms CNN’s reporting that GBU-43 was dropped on Iran doing the opening U.S.-Israeli strikes on Iran.",
+      "url": "https://t.me/OSINTLive/608900"
+    },
+    {
+      "id": "OSINTLive/608898",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T02:04:23+00:00",
+      "text": "ELINT News\nRT @clashreport: BREAKING: Trump on Iran:\n\nThis is going to go on a long time, whatever it takes.\n\nSource: Fox News",
+      "url": "https://t.me/OSINTLive/608898"
+    },
+    {
+      "id": "OSINTLive/608899",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T02:04:23+00:00",
+      "text": "RT @Faytuks: BREAKING: Supreme Leader Mojtaba Khamenei and IRGC Commander-in-Chief Ahmad Vahidi have been struck in a bunker in Mashhad, sources tell NYT\n\nThe home of Parliament Speaker Ghalibaf was also struck",
+      "url": "https://t.me/OSINTLive/608899"
+    },
+    {
+      "id": "kpszsu/109161",
       "channel": "kpszsu",
       "channelName": "Ukrainian Air Force",
       "theater": "Ukraine / Europe",
       "tier": "Official",
       "lang": "uk",
       "translatedFrom": null,
-      "publishedAt": "2027-01-02T01:11:54+00:00",
-      "text": "🏍 Реактивний БпЛА курсом на Одещину з Чорного моря.\n🏍 Реактивні БпЛА на Запоріжжя з півдня.",
-      "url": "https://t.me/kpszsu/109153"
+      "publishedAt": "2027-01-02T01:58:43+00:00",
+      "text": "🏍 Реактивний БпЛА на півночі від Запоріжжя, курс на захід.",
+      "url": "https://t.me/kpszsu/109161"
+    },
+    {
+      "id": "kpszsu/109160",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "uk",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T01:58:17+00:00",
+      "text": "🏍 Реактивний БпЛА на півночі від Запоріжжя, курс на захід.",
+      "url": "https://t.me/kpszsu/109160"
+    },
+    {
+      "id": "kpszsu/109159",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "uk",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T01:49:34+00:00",
+      "text": "🏍 Реактивний БпЛА на Коростень на Житомирщині з півночі.",
+      "url": "https://t.me/kpszsu/109159"
+    },
+    {
+      "id": "idfofficial/19708",
+      "channel": "idfofficial",
+      "channelName": "IDF Official",
+      "theater": "Middle East",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T01:42:13+00:00",
+      "text": "IDF: A short while ago, the IDF identified missiles launched from Iran toward the territory of the State of Israel.\n\nIn the past few minutes, the Home Front Command has sent a precautionary directive directly to mobile phones in the relevant areas. The public is asked to act responsibly and follow the instructions—they save lives.\n\nDefensive systems are operating to intercept the threat.\n\nUpon receiving an alert, the…",
+      "url": "https://t.me/idfofficial/19708"
+    },
+    {
+      "id": "rybar_in_english/36875",
+      "channel": "rybar_in_english",
+      "channelName": "Rybar (EN)",
+      "theater": "Middle East",
+      "tier": "Counter-Narrative",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T01:38:37+00:00",
+      "text": "Fwd from @\n📝Who could have been killed?📝\n\nAmerican-Israeli strikes, according to The New York Times, were aimed at the homes of several senior Iranian officials. This list includes First Vice President Mohammad Reza Aref, Parliament Speaker General Mohammad Ghalibaf, Justice Minister Gholam-Hossein Mohseni-Eje'i, and Interior Minister Eskandar Momeni.\n\nAdditionally, according to the publication, the strike may have h…",
+      "url": "https://t.me/rybar_in_english/36875"
+    },
+    {
+      "id": "kpszsu/109158",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "uk",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T01:32:36+00:00",
+      "text": "🏍 Реактивний БпЛА на Житомирщину з півночі Київщини.",
+      "url": "https://t.me/kpszsu/109158"
+    },
+    {
+      "id": "idfofficial/19707",
+      "channel": "idfofficial",
+      "channelName": "IDF Official",
+      "theater": "Middle East",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T01:31:42+00:00",
+      "text": "IDF: A short while ago, the IDF identified missiles launched from Iran toward the territory of the State of Israel.\n\nIn the past few minutes, the Home Front Command has sent a precautionary directive directly to mobile phones in the relevant areas. The public is asked to act responsibly and follow the instructions—they save lives.\n\nDefensive systems are operating to intercept the threat.\n\nUpon receiving an alert, the…",
+      "url": "https://t.me/idfofficial/19707"
+    },
+    {
+      "id": "kpszsu/109157",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "uk",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T01:29:16+00:00",
+      "text": "🏍 Реактивний БпЛА на південь Одещини з моря.",
+      "url": "https://t.me/kpszsu/109157"
+    },
+    {
+      "id": "englishabuali/84155",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T01:28:31+00:00",
+      "text": "Channels identified with the Iranian axis: Ali Bagheri Kani, one of the senior members of the circle close to Khamenei, was killed in the strikes.\n\nDr. Ali Bagheri Kani, Deputy Secretary of Iran's Supreme National Security Council for International Affairs and political advisor to Mojtaba Khamenei on foreign affairs, particularly on the nuclear issue, was killed according to reports in Iran.\n\nBagheri Kani participate…",
+      "url": "https://t.me/englishabuali/84155"
+    },
+    {
+      "id": "kpszsu/109156",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "uk",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T01:26:26+00:00",
+      "text": "🏍 Реактивний БпЛА на Балаклію з півночі на Харківщині.",
+      "url": "https://t.me/kpszsu/109156"
+    },
+    {
+      "id": "idfofficial/19706",
+      "channel": "idfofficial",
+      "channelName": "IDF Official",
+      "theater": "Middle East",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T01:23:58+00:00",
+      "text": "IDF: The Chief of the General Staff and members of the IDF General Staff in the Israeli Air Force Command Center during the opening strikes of Operation ‘True Alliance’ on Iran\n\nAttached is footage from the command center: https://bit.ly/4kgSsXY\n\nAttached are photos from the command center: https://idfanc.activetrail.biz/ANC020126457812",
+      "url": "https://t.me/idfofficial/19706"
+    },
+    {
+      "id": "englishabuali/84154",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T01:23:02+00:00",
+      "text": "Channels affiliated with the Iranian Revolutionary Guards detail the 26 cities in Iran where targets were attacked tonight:\n\nTehran, Mashhad, Isfahan, Tabriz, Urmia, Shiraz, Karaj, Khorramabad, Borujerd (Lorestan Province), Kermanshah, Bandar Abbas, Sanandaj, Sirik and Jask (Hormozgan Province), Khomein (Markazi Province), Mamuniyeh, Ahvaz, Dezful and Andimeshk (Khuzestan Province), Babolsar (Mazandaran Province), Ma…",
+      "url": "https://t.me/englishabuali/84154"
+    },
+    {
+      "id": "rybar_in_english/36874",
+      "channel": "rybar_in_english",
+      "channelName": "Rybar (EN)",
+      "theater": "Middle East",
+      "tier": "Counter-Narrative",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-02T01:21:38+00:00",
+      "text": "Fwd from @\n📝What are the prospects?📝\nassessment from Orientary\n\nA few hours ago full-scale strikes on Iran began, and although it is still difficult to draw comprehensive conclusions about the conflict's prospects, we will try to determine the approximate framework of the confrontation.\n\nThe strikes will likely continue for several days, which is generally indicated by media leaks. Based on media reports, the goal of…",
+      "url": "https://t.me/rybar_in_english/36874"
     },
     {
       "id": "englishabuali/84153",
@@ -189,78 +405,6 @@
       "url": "https://t.me/rybar_in_english/36873"
     },
     {
-      "id": "OSINTLive/608838",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T01:01:39+00:00",
-      "text": "Disclose.tv\nJUST IN - U.S. bombers dropped \"Mother of all Bombs\" on Iranian sites on Friday night — CNN",
-      "url": "https://t.me/OSINTLive/608838"
-    },
-    {
-      "id": "OSINTLive/608837",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T01:01:38+00:00",
-      "text": "Pentagon chief Pete Hegseth:\n\n\"This evening, on the President’s orders, U.S. military forces executed precision missile, aerial, and drone strikes against Iran’s Islamic Revolutionary Guard Corps (IRGC).\n\nFor 47 years, Iran has killed and maimed Americans. Under the leadership President Trump—who had the courage to act—Iran is finding out what happens when you kill our people and threaten our Homeland.\n\nAs the Presid…",
-      "url": "https://t.me/OSINTLive/608837"
-    },
-    {
-      "id": "OSINTLive/608836",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T01:01:37+00:00",
-      "text": "Faytuks News\nRT @ZcohenCNN: New: US B1 bombers carrying large payloads, including the so-called ‘Mother of all Bombs,’ targeted Iranian sites as part of ongoing joint operations with Israel, a US official tells me.\n\nThe aircraft flew from US bases & dropped “big bombs, including a MOAB,” the official said.\n\nIt was not immediately clear what the B1 bombers were targeting but first time it has been used during the curr…",
-      "url": "https://t.me/OSINTLive/608836"
-    },
-    {
-      "id": "OSINTLive/608835",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T01:01:35+00:00",
-      "text": "The Spectator Index\nBREAKING: Missile alerts issued for Abu Dhabi",
-      "url": "https://t.me/OSINTLive/608835"
-    },
-    {
-      "id": "OSINTLive/608834",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T01:01:34+00:00",
-      "text": "factal: Jordan issues a nationwide shelter-in-place order as its air defenses respond to missiles over its territory amid renewed U.S.-Israeli strikes on Iran.",
-      "url": "https://t.me/OSINTLive/608834"
-    },
-    {
-      "id": "OSINTLive/608833",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Global",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T01:01:33+00:00",
-      "text": "Faytuks News\nMissile alerts sent out in ABU Dhabi in the UAE. Planes are holding.",
-      "url": "https://t.me/OSINTLive/608833"
-    },
-    {
       "id": "englishabuali/84151",
       "channel": "englishabuali",
       "channelName": "Abu Ali Express (EN)",
@@ -271,18 +415,6 @@
       "publishedAt": "2027-01-02T01:00:53+00:00",
       "text": "Report on CNN quoting an American official: The US used the \"Mother of All Bombs\" (MOAB) against Iran, for the first time in the current war.\n\nFor now, it is unclear what the target of the strike was.\n\nTo comment, follow this link",
       "url": "https://t.me/englishabuali/84151"
-    },
-    {
-      "id": "kpszsu/109152",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "uk",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T00:59:25+00:00",
-      "text": "🏍 Чернігівщина: Реактивні БпЛА повз Городню, курс південно-західний",
-      "url": "https://t.me/kpszsu/109152"
     },
     {
       "id": "idfofficial/19705",
@@ -321,66 +453,6 @@
       "url": "https://t.me/englishabuali/84150"
     },
     {
-      "id": "kpszsu/109151",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "uk",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T00:52:46+00:00",
-      "text": "🏍 Реактивний БпЛА з Брянської обл., рф - на Чернігівщину.",
-      "url": "https://t.me/kpszsu/109151"
-    },
-    {
-      "id": "englishabuali/84147",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T00:52:21+00:00",
-      "text": "The Palestinians report impacts in Al-Bireh – Ramallah.\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84147"
-    },
-    {
-      "id": "kpszsu/109150",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "uk",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T00:51:57+00:00",
-      "text": "🏍 Харківщина: Реактивний БпЛА курсом на н.п.Балаклія.",
-      "url": "https://t.me/kpszsu/109150"
-    },
-    {
-      "id": "englishabuali/84146",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T00:49:21+00:00",
-      "text": "CNN network: \"The US is refraining from striking Iran's energy infrastructure out of fear of escalation. Instead, the strikes are focused on Iran's suspected weapons programs and its military infrastructure.\" To comment, follow this link",
-      "url": "https://t.me/englishabuali/84146"
-    },
-    {
-      "id": "kpszsu/109148",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "uk",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T00:43:47+00:00",
-      "text": "🏍 Донеччина: реактивні БпЛА на Слов'янськ, Краматорськ",
-      "url": "https://t.me/kpszsu/109148"
-    },
-    {
       "id": "idfofficial/19704",
       "channel": "idfofficial",
       "channelName": "IDF Official",
@@ -393,18 +465,6 @@
       "url": "https://t.me/idfofficial/19704"
     },
     {
-      "id": "kpszsu/109147",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "uk",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T00:30:44+00:00",
-      "text": "🚀 Керована авіаційна ракета на Вознесенськ (Миколаївщина)",
-      "url": "https://t.me/kpszsu/109147"
-    },
-    {
       "id": "idfofficial/19703",
       "channel": "idfofficial",
       "channelName": "IDF Official",
@@ -415,42 +475,6 @@
       "publishedAt": "2027-01-02T00:24:15+00:00",
       "text": "IDF: A short while ago, the IDF identified missiles launched from Iran toward the territory of the State of Israel.\n\nIn the past few minutes, the Home Front Command has sent a precautionary directive directly to mobile phones in the relevant areas. The public is asked to act responsibly and follow the instructions—they save lives.\n\nDefensive systems are operating to intercept the threat.\n\nUpon receiving an alert, the…",
       "url": "https://t.me/idfofficial/19703"
-    },
-    {
-      "id": "idfofficial/19702",
-      "channel": "idfofficial",
-      "channelName": "IDF Official",
-      "theater": "Middle East",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T00:11:00+00:00",
-      "text": "IDF: First footage of Israeli Air Force aircraft taking off for targeted strikes in Iran\n\nAttached is footage: https://bit.ly/3YZfH1t\n\nAttached are photos: https://idfanc.activetrail.biz/ANS020120274567",
-      "url": "https://t.me/idfofficial/19702"
-    },
-    {
-      "id": "idfofficial/19701",
-      "channel": "idfofficial",
-      "channelName": "IDF Official",
-      "theater": "Middle East",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-02T00:10:04+00:00",
-      "text": "IDF: A short while ago, the IDF identified missiles launched from Iran toward the territory of the State of Israel.\n\nIn the past few minutes, the Home Front Command has sent a precautionary directive directly to mobile phones in the relevant areas. The public is asked to act responsibly and follow the instructions—they save lives.\n\nDefensive systems are operating to intercept the threat.\n\nUpon receiving an alert, the…",
-      "url": "https://t.me/idfofficial/19701"
-    },
-    {
-      "id": "idfofficial/19700",
-      "channel": "idfofficial",
-      "channelName": "IDF Official",
-      "theater": "Middle East",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T23:40:38+00:00",
-      "text": "IDF: A short while ago, the IDF identified missiles launched from Iran toward the territory of the State of Israel.\n\nIn the past few minutes, the Home Front Command has sent a precautionary directive directly to mobile phones in the relevant areas. The public is asked to act responsibly and follow the instructions—they save lives.\n\nDefensive systems are operating to intercept the threat.\n\nUpon receiving an alert, the…",
-      "url": "https://t.me/idfofficial/19700"
     },
     {
       "id": "rybar_in_english/36855",
@@ -487,18 +511,6 @@
       "publishedAt": "2027-01-01T20:13:57+00:00",
       "text": "Оперативна інформація станом на 22:00 01.01.2027 щодо відбиття російського вторгнення\n\nЗагалом від початку цієї доби відбулося 44 бойові зіткнення.\n\nПротивник залучив для ураження 4624 дрони-камікадзе та здійснив 761 обстріл населених пунктів і позицій наших військ.\n\nУпродовж доби на Північно-Слобожанському напрямку противник здійснив одну штурмову дію та три обстріли позицій наших військ і населених пунктів.\n\nНа Пів…",
       "url": "https://t.me/GeneralStaffZSU/43353"
-    },
-    {
-      "id": "rybar_in_english/36854",
-      "channel": "rybar_in_english",
-      "channelName": "Rybar (EN)",
-      "theater": "Global",
-      "tier": "Counter-Narrative",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T19:40:35+00:00",
-      "text": "📂Hand-picked, verified news channels on geopolitics — in one folder\n\nTelegram has no algorithm to surface good channels — you find them by luck, or someone hands you a curated list. So this is that list — consider your news feed upgraded.\n\nChannels are added by hand, not scraped by a bot — each one checked before it joins the folder. And your subscription is what keeps these authors publishing.\n\nWhat’s inside:\n\n🔶Fast…",
-      "url": "https://t.me/rybar_in_english/36854"
     },
     {
       "id": "DeepStateUA/24362",
