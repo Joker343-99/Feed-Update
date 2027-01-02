@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:29:15Z",
+  "updatedAt": "2027-01-02T00:05:03Z",
   "maxAgeHours": 24,
   "channelCount": 15,
   "channels": [
@@ -141,148 +141,232 @@
   ],
   "items": [
     {
-      "id": "englishabuali/84106",
+      "id": "englishabuali/84121",
       "channel": "englishabuali",
       "channelName": "Abu Ali Express (EN)",
       "theater": "Middle East",
       "tier": "Aggregator",
       "lang": "en",
       "translatedFrom": null,
-      "publishedAt": "2027-01-01T23:27:08+00:00",
-      "text": "Iran: Iranian television reports on the launch of the first wave of missiles toward Israel.\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84106"
+      "publishedAt": "2027-01-02T00:02:29+00:00",
+      "text": "The Democratic leader in the Senate, Chuck Schumer:\n\nThe new Democratic majority in the Senate will use all the constitutional tools at our disposal to restrain Trump.\n\nThis is a disastrous war, and it must be brought to an immediate end, as I told Secretary of State Rubio this evening.\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84121"
     },
     {
-      "id": "englishabuali/84105",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T23:26:33+00:00",
-      "text": "IDF Spokesperson on the attack against Iran:\nThe strike was carried out against military targets of the terror regime throughout Iran, including military commanders, missile launch sites, and air defense systems in central and western Iran.\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84105"
-    },
-    {
-      "id": "kpszsu/109134",
+      "id": "kpszsu/109141",
       "channel": "kpszsu",
       "channelName": "Ukrainian Air Force",
       "theater": "Ukraine / Europe",
       "tier": "Official",
       "lang": "en",
       "translatedFrom": "uk",
-      "publishedAt": "2027-01-01T23:25:44+00:00",
-      "text": "[UK→EN] 🏍 Zaporizhzhia: jet UAVs over the city",
-      "url": "https://t.me/kpszsu/109134"
+      "publishedAt": "2027-01-02T00:01:38+00:00",
+      "text": "[UK→EN] Cruise missiles in the Mykolayiv region",
+      "url": "https://t.me/kpszsu/109141"
     },
     {
-      "id": "OSINTLive/608720",
+      "id": "kpszsu/109139",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-01T23:58:54+00:00",
+      "text": "[UK→EN] 🏍 Odesa: Reactive UAV headed for Bilhorod-Dnistrovsky.",
+      "url": "https://t.me/kpszsu/109139"
+    },
+    {
+      "id": "kpszsu/109138",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-01T23:58:06+00:00",
+      "text": "[UK→EN] 🏍 Jet UAV passing Vilniansk, heading for Zaporizhzhia.",
+      "url": "https://t.me/kpszsu/109138"
+    },
+    {
+      "id": "OSINTLive/608766",
       "channel": "osintlive",
       "channelName": "OSINT Live",
       "theater": "Middle East",
       "tier": "Aggregator",
       "lang": "en",
       "translatedFrom": null,
-      "publishedAt": "2027-01-01T23:25:29+00:00",
-      "text": "BREAKING - U.S. President Donald Trump:\n\n\"PLEASE LET THIS STATEMENT SERVE TO REPRESENT THE FACT THAT IF IRAN, IN ANY WAY, SHAPE, OR FORM, ATTACKS REGIONAL ENERGY, THEIR ENERGY, AND OTHER ELEMENTS OF THE IRANIAN INFASTRUCTURE AND ECONOMY, WILL BE SIMULTANEOUSLY OBLITERATED! After decades of Iranian murder, terror, and extortion, the long wait is over.\"\n\nBREAKING: U.S. President Donald Trump releases statement on the U…",
-      "url": "https://t.me/OSINTLive/608720"
+      "publishedAt": "2027-01-01T23:57:40+00:00",
+      "text": "A person familiar with the matter tells Reuters that the joint U.S.-Israel operation targets multiple locations across Iran and could continue for several days.",
+      "url": "https://t.me/OSINTLive/608766"
     },
     {
-      "id": "OSINTLive/608719",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T23:25:26+00:00",
-      "text": "GMI\nEarly-warning alerts have been activated in Israel as Iranian ballistic missiles are en route.",
-      "url": "https://t.me/OSINTLive/608719"
-    },
-    {
-      "id": "OSINTLive/608718",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T23:25:25+00:00",
-      "text": "Michael A. Horowitz\nIsraeli Home front command issues early warning for multiple areas in Israel",
-      "url": "https://t.me/OSINTLive/608718"
-    },
-    {
-      "id": "OSINTLive/608717",
-      "channel": "osintlive",
-      "channelName": "OSINT Live",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T23:25:24+00:00",
-      "text": "OSINTtechnical\nBallistic missiles launched by Iran towards Israel, early warnings activated.",
-      "url": "https://t.me/OSINTLive/608717"
-    },
-    {
-      "id": "OSINTLive/608716",
+      "id": "OSINTLive/608764",
       "channel": "osintlive",
       "channelName": "OSINT Live",
       "theater": "Global",
       "tier": "Aggregator",
       "lang": "en",
       "translatedFrom": null,
-      "publishedAt": "2027-01-01T23:25:20+00:00",
-      "text": "Disclose.tv\nJUST IN - Iranian military launches ballistic missiles: reports",
-      "url": "https://t.me/OSINTLive/608716"
+      "publishedAt": "2027-01-01T23:57:39+00:00",
+      "text": "OSINTtechnical\nIranian-backed militias reportedly attacked the US embassy in Baghdad this morning.\n\nSmoke could be seen rising from the Green Zone.",
+      "url": "https://t.me/OSINTLive/608764"
     },
     {
-      "id": "OSINTLive/608715",
+      "id": "OSINTLive/608765",
       "channel": "osintlive",
       "channelName": "OSINT Live",
       "theater": "Middle East",
       "tier": "Aggregator",
       "lang": "en",
       "translatedFrom": null,
-      "publishedAt": "2027-01-01T23:25:19+00:00",
-      "text": "The Spectator Index\nBREAKING: Iran launches missiles towards Israel",
-      "url": "https://t.me/OSINTLive/608715"
+      "publishedAt": "2027-01-01T23:57:39+00:00",
+      "text": "The Spectator Index\nBREAKING: Iran cuts internet connectivity according to NetBlocks data",
+      "url": "https://t.me/OSINTLive/608765"
     },
     {
-      "id": "englishabuali/84104",
+      "id": "englishabuali/84120",
       "channel": "englishabuali",
       "channelName": "Abu Ali Express (EN)",
       "theater": "Middle East",
       "tier": "Aggregator",
       "lang": "en",
       "translatedFrom": null,
-      "publishedAt": "2027-01-01T23:24:32+00:00",
-      "text": "President Trump:\n\nIf Iran attacks, in any way, shape, or form, energy infrastructure in the region—its own energy infrastructure, along with other parts of its infrastructure and economy, will be destroyed simultaneously!\nAfter decades of murder, terror, and extortion by Iran, the long wait is over.\nAnd most importantly—Iran will never have nuclear weapons!\nPresident of the United States,\n\nTo comment, follow this lin…",
-      "url": "https://t.me/englishabuali/84104"
+      "publishedAt": "2027-01-01T23:57:38+00:00",
+      "text": "An American official told Fox News:\n\n“B-1 bombers took off from the US on their way to Iran as part of a covert mission.”\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84120"
     },
     {
-      "id": "englishabuali/84103",
+      "id": "OSINTLive/608763",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Global",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T23:57:37+00:00",
+      "text": "The Spectator Index\nBREAKING: Blasts in Baghdad",
+      "url": "https://t.me/OSINTLive/608763"
+    },
+    {
+      "id": "OSINTLive/608762",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T23:57:36+00:00",
+      "text": "NetBlocks reports a near-total internet blackout across Iran as the U.S. and Israel carry out a joint military campaign, largely cutting off the country’s population from the outside world.",
+      "url": "https://t.me/OSINTLive/608762"
+    },
+    {
+      "id": "OSINTLive/608760",
+      "channel": "osintlive",
+      "channelName": "OSINT Live",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T23:57:02+00:00",
+      "text": "OSINTtechnical\nTargeted US/Israeli airstrike on an apartment building in Iran's capital, Tehran, this morning.\n\nThe strike destroyed at least one unit.",
+      "url": "https://t.me/OSINTLive/608760"
+    },
+    {
+      "id": "englishabuali/84119",
       "channel": "englishabuali",
       "channelName": "Abu Ali Express (EN)",
       "theater": "Middle East",
       "tier": "Aggregator",
       "lang": "en",
       "translatedFrom": null,
-      "publishedAt": "2027-01-01T23:22:59+00:00",
-      "text": "IDF Spokesperson:\n\nThe IDF has identified that a short time ago, missiles were launched from Iran toward the territory of the State of Israel.\n\nIn the past few minutes, the Home Front Command has distributed a preliminary instruction directly to mobile phones in the relevant areas. The public is asked to act responsibly and follow the instructions – they save lives.\n\nThe defense systems are operating to intercept the…",
-      "url": "https://t.me/englishabuali/84103"
+      "publishedAt": "2027-01-01T23:56:25+00:00",
+      "text": "Jordanian skies – Iranian missiles\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84119"
     },
     {
-      "id": "englishabuali/84102",
+      "id": "englishabuali/84118",
       "channel": "englishabuali",
       "channelName": "Abu Ali Express (EN)",
       "theater": "Middle East",
       "tier": "Aggregator",
       "lang": "en",
       "translatedFrom": null,
-      "publishedAt": "2027-01-01T23:20:39+00:00",
-      "text": "Several assassination attempts in residential areas across Tehran\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84102"
+      "publishedAt": "2027-01-01T23:54:24+00:00",
+      "text": "NetBlocks: Real-time monitoring data indicate an almost complete shutdown of the internet in Iran, against the backdrop of the new joint military campaign by the US and Israel against the country.\n\nThis step is expected to leave most of the Iranian population disconnected from the outside world.\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84118"
+    },
+    {
+      "id": "englishabuali/84117",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T23:52:36+00:00",
+      "text": "Significant strikes on Shiite militia targets across Iraq.\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84117"
+    },
+    {
+      "id": "englishabuali/84116",
+      "channel": "englishabuali",
+      "channelName": "Abu Ali Express (EN)",
+      "theater": "Middle East",
+      "tier": "Aggregator",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T23:51:48+00:00",
+      "text": "The American embassy in Baghdad is under fire.\n\nTo comment, follow this link",
+      "url": "https://t.me/englishabuali/84116"
+    },
+    {
+      "id": "kpszsu/109137",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-01T23:50:47+00:00",
+      "text": "[UK→EN] 🏍 Odeshchyna: a jet UAV passes Podilsk on its way to Vinnytsia",
+      "url": "https://t.me/kpszsu/109137"
+    },
+    {
+      "id": "idfofficial/19700",
+      "channel": "idfofficial",
+      "channelName": "IDF Official",
+      "theater": "Middle East",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": null,
+      "publishedAt": "2027-01-01T23:40:38+00:00",
+      "text": "IDF: A short while ago, the IDF identified missiles launched from Iran toward the territory of the State of Israel.\n\nIn the past few minutes, the Home Front Command has sent a precautionary directive directly to mobile phones in the relevant areas. The public is asked to act responsibly and follow the instructions—they save lives.\n\nDefensive systems are operating to intercept the threat.\n\nUpon receiving an alert, the…",
+      "url": "https://t.me/idfofficial/19700"
+    },
+    {
+      "id": "kpszsu/109136",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-01T23:34:05+00:00",
+      "text": "[UK→EN] 🏍 Kyiv region: A jet UAV through the exclusion zone of the Chernobyl nuclear power plant heading west",
+      "url": "https://t.me/kpszsu/109136"
+    },
+    {
+      "id": "kpszsu/109135",
+      "channel": "kpszsu",
+      "channelName": "Ukrainian Air Force",
+      "theater": "Ukraine / Europe",
+      "tier": "Official",
+      "lang": "en",
+      "translatedFrom": "uk",
+      "publishedAt": "2027-01-01T23:31:59+00:00",
+      "text": "[UK→EN] 🏍 Odeshchyna: Reactive UAV headed for Rozdilna.",
+      "url": "https://t.me/kpszsu/109135"
     },
     {
       "id": "idfofficial/19699",
@@ -295,18 +379,6 @@
       "publishedAt": "2027-01-01T23:20:36+00:00",
       "text": "IDF: A short while ago, the IDF identified missiles launched from Iran toward the territory of the State of Israel.\n\nIn the past few minutes, the Home Front Command has sent a precautionary directive directly to mobile phones in the relevant areas. The public is asked to act responsibly and follow the instructions—they save lives.\n\nDefensive systems are operating to intercept the threat.\n\nUpon receiving an alert, the…",
       "url": "https://t.me/idfofficial/19699"
-    },
-    {
-      "id": "englishabuali/84101",
-      "channel": "englishabuali",
-      "channelName": "Abu Ali Express (EN)",
-      "theater": "Middle East",
-      "tier": "Aggregator",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T23:18:48+00:00",
-      "text": "Shiite channels: launches from Iran.\n\nTo comment, follow this link",
-      "url": "https://t.me/englishabuali/84101"
     },
     {
       "id": "idfofficial/19698",
@@ -345,30 +417,6 @@
       "url": "https://t.me/idfofficial/19697"
     },
     {
-      "id": "kpszsu/109133",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2027-01-01T23:12:13+00:00",
-      "text": "[UK→EN] 🏍 Jet UAVs from the Bryansk Region, Russian Federation - to Chernihiv Oblast.",
-      "url": "https://t.me/kpszsu/109133"
-    },
-    {
-      "id": "kpszsu/109132",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2027-01-01T23:10:29+00:00",
-      "text": "[UK→EN] 🏍 Odesa: jet UAV heading towards the Gulf from the Black Sea",
-      "url": "https://t.me/kpszsu/109132"
-    },
-    {
       "id": "idfofficial/19696",
       "channel": "idfofficial",
       "channelName": "IDF Official",
@@ -379,42 +427,6 @@
       "publishedAt": "2027-01-01T22:59:15+00:00",
       "text": "IDF: In the last few minutes, sirens were sounded all throughout Israel, with an instruction alert directly to cellular devices.\n\nThe Home Front Command has instructed residents across the country to take measures to increase their preparedness. The public is urged to remain alert, act responsibly, and follow the Home Front Command's instructions on its official platforms.\n\nThis is a proactive alert to prepare the pu…",
       "url": "https://t.me/idfofficial/19696"
-    },
-    {
-      "id": "kpszsu/109128",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2027-01-01T22:46:03+00:00",
-      "text": "[UK→EN] 🛵 Strike UAVs from the Black Sea area heading for Mykolaiv Oblast",
-      "url": "https://t.me/kpszsu/109128"
-    },
-    {
-      "id": "kpszsu/109127",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2027-01-01T22:41:38+00:00",
-      "text": "[UK→EN] 🏍 Kharkiv region: jet UAV passing Barvinkovo ​​in the north direction",
-      "url": "https://t.me/kpszsu/109127"
-    },
-    {
-      "id": "kpszsu/109126",
-      "channel": "kpszsu",
-      "channelName": "Ukrainian Air Force",
-      "theater": "Ukraine / Europe",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": "uk",
-      "publishedAt": "2027-01-01T22:25:03+00:00",
-      "text": "[UK→EN] 🏍 Chernihiv region: Reactive UAV passing Slavutych, heading for Kyiv region.",
-      "url": "https://t.me/kpszsu/109126"
     },
     {
       "id": "idfofficial/19695",
@@ -571,18 +583,6 @@
       "publishedAt": "2027-01-01T17:35:07+00:00",
       "text": "[ES→EN] Update of informal currency market rates in Cuba\nDate: 01/01/2027\n\nImage 1: Representative rate of the informal market (elTOQUE)\n\nEUR: 1007.50 CUP\nUSD: 970.00 CUP\n\nThere are offers in the ranges:\nEUR: from 990.00 to 1020.00 CUP\nUSD: from 940.00 to 1070.00 CUP\n\nImage 2: Official exchange rates in Cuba",
       "url": "https://t.me/eltoquecom/3138"
-    },
-    {
-      "id": "idfofficial/19694",
-      "channel": "idfofficial",
-      "channelName": "IDF Official",
-      "theater": "Middle East",
-      "tier": "Official",
-      "lang": "en",
-      "translatedFrom": null,
-      "publishedAt": "2027-01-01T17:18:16+00:00",
-      "text": "IDF: In several strikes throughout the day in the Gaza Strip, the IDF eliminated more than five terrorists, including a sniper who infiltrated Israel during the October 7th Massacre\n\nThroughout the day (Friday), the IDF struck several locations across the Gaza Strip, eliminating terrorists from the Hamas and Islamic Jihad terrorist organizations, including:\n\n* Ahmed Khalil Ahmed Abu Samra, a sniper in Hamas' military…",
-      "url": "https://t.me/idfofficial/19694"
     },
     {
       "id": "DeepStateUA/24360",
